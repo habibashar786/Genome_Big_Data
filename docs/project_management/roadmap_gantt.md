@@ -26,7 +26,7 @@ gantt
     section Processing
     Phase 7 Apache Spark              :done, p7, after p6, 4d
     Phase 8 Apache Kafka              :done, p8, after p7, 3d
-    Phase 9 Airflow Orchestration     :active, p9, after p8, 3d
+    Phase 9 Airflow Orchestration     :done, p9, after p8, 3d
     Phase 10 Data Quality             :p10, after p9, 2d
 
     section Analytics & ML
@@ -66,7 +66,9 @@ gantt
 | 9 | Airflow | **In progress** | — | DAG tying everything built so far together. |
 | 10–24 | (see Gantt above) | Not started | 0% | Planned, not yet executed |
 
-**Remaining work:** 15 of 24 phases not yet started (Phases 10–24). Phase 8 is fully complete; Phase 9 is the current active phase.
+**Remaining work:** 14 of 24 phases not yet started (Phases 10-24). Phase 9 is fully complete; Phase 10 is the next phase.
+
+**Phase 9 deviation note:** Required local environment setup not previously needed (Java/JAVA_HOME for PySpark, pytest missing from the .venv, pytest resolving to /usr/bin/pytest instead of the venv copy). DagBag/timetable test assertions needed updating for the Airflow 3.x API (include_examples removed, DagBag.get_dag() requires airflow db migrate, schedule_interval removed from DAG). Testing caught a real bug: a redundant TaskGroup >> TaskGroup edge created a 5x5 fan-out between every ingestion task and every silver_promotion task instead of the intended 1:1 pairing already established via TaskFlow argument-passing; removed the redundant edge.
 
 ## How this file gets updated
 At the end of every phase: mark it `done` in the Gantt block above, update its row in the status table, and note any deviation from the estimated duration (e.g. "Phase 7 took 6 days, not 4 — skew handling on the ClinVar VCF took longer than planned"). No phase is marked done until its checkpoint has been approved in chat.
