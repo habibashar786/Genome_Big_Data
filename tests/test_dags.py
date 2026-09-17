@@ -25,7 +25,7 @@ DAGS_FOLDER = str(Path(__file__).resolve().parent.parent / "orchestration" / "da
 
 
 def _load_dagbag() -> DagBag:
-    return DagBag(dag_folder=DAGS_FOLDER, include_examples=False)
+    return DagBag(dag_folder=DAGS_FOLDER)
 
 
 def test_dag_folder_has_no_import_errors():
@@ -65,7 +65,7 @@ def test_batch_pipeline_is_manually_triggered():
     endpoint, so this pipeline must never run on an implicit schedule."""
     dagbag = _load_dagbag()
     dag = dagbag.get_dag("genomeflow_batch_pipeline")
-    assert dag.timetable.summary in ("Never, external triggers only",) or dag.schedule_interval is None
+    assert type(dag.timetable).__name__ == "NullTimetable"
 
 
 def test_gold_build_depends_on_every_silver_task():

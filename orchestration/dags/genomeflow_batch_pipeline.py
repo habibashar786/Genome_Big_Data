@@ -246,7 +246,6 @@ def genomeflow_batch_pipeline():
         run_clinvar_spark_analytics(gold_marker)
         run_gtex_spark_melt(gold_marker)
 
-    ingestion_group >> silver_group >> gold_marker >> spark_group
 
 
 genomeflow_batch_pipeline()
