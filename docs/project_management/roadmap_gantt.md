@@ -63,7 +63,9 @@ gantt
 | 6 | SQL & Data Modeling | Done | 100% | Star schema DDL (`data_modeling/schema.sql`), ER + star diagrams, sample queries, and `gold_builder.py` populating gold as Parquet (Postgres load optional via DATABASE_URL, since Postgres isn't containerized until Phase 16). |
 | 7 | Apache Spark | Done | 100% | ClinVar row-heavy skew/window/broadcast job + GTEx wide-matrix RDD-flatMap melt, both validated against real PySpark (5/5 tests passing). Honest pandas-vs-Spark benchmark script provided (no fabricated numbers). |
 | 8 | Apache Kafka | Done | 100% | Event schema + producer (with demo corruption injection) + 2 independent consumer groups (bronze-writer, pathogenic-flip alerting) + DLQ, all pure logic validated offline (19/19 tests, kafka-python not even installed). Early single-broker docker-compose for testing before Phase 16. |
-| 9 | Airflow | **In progress** | — | DAG tying everything built so far together. |
+| 9 | Airflow | Done | 100% | Batch DAG (ingestion -> silver_promotion -> gold_build -> spark_analytics) + streaming demo DAG, TaskFlow API with TaskGroups. **Deviation:** required Java/JAVA_HOME + pytest venv setup; Airflow 3.x API changes (DagBag, timetable) needed test updates. Testing caught and fixed a real bug: redundant TaskGroup>>TaskGroup edge causing a 5x5 ingestion-to-silver fan-out instead of the intended 1:1 pairing. |
+| 10 | Data Quality | **In progress** | — | Scoping now. |
+| 11-24 | (see Gantt above) | Not started | 0% | Planned, not yet executed |
 | 10–24 | (see Gantt above) | Not started | 0% | Planned, not yet executed |
 
 **Remaining work:** 14 of 24 phases not yet started (Phases 10-24). Phase 9 is fully complete; Phase 10 is the next phase.
