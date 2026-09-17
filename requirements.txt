@@ -1,0 +1,17 @@
+requests>=2.31
+pandas>=2.2
+pyarrow>=15.0
+python-dotenv>=1.0
+pydantic>=2.6
+tenacity>=8.2
+pyspark>=3.5,<4.0
+kafka-python>=2.0,<3.0
+
+# Phase 9 (Orchestration). Airflow 2 reached end-of-life in April 2026, so
+# this project targets Airflow 3 -- the current stable major version -- not
+# the 2.x line most tutorials still show. TaskFlow (@dag/@task) and
+# TaskGroup, which orchestration/dags/ relies on, are stable across both
+# lines, but a few things differ (schedule= not schedule_interval, the
+# split-out Task SDK, no direct metadata-DB access from worker code). See
+# docs/architecture/orchestration_design.md before touching the DAGs.
+apache-airflow>=3.0,<4.0

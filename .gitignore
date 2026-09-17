@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data_lake/bronze/
+data_lake/silver/
+data_lake/gold/
+*.parquet
+*.log
+.pytest_cache/
