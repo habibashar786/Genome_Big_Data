@@ -56,6 +56,7 @@ def test_batch_pipeline_has_expected_tasks():
         "silver_promotion.gtex",
         "gold_build",
         "spark_analytics.clinvar_variant_burden", "spark_analytics.gtex_full_melt",
+            "data_quality_gate",
     }
     assert set(dag.task_ids) == expected_task_ids
 
@@ -112,3 +113,14 @@ def test_streaming_demo_has_one_task_and_default_params():
     assert dag.task_ids == ["replay_clinvar_events"]
     assert dag.params["limit"] == 500
     assert dag.params["corruption_rate"] == 0.05
+
+
+def test_data_quality_gate_depends_on_both_spark_tasks():
+    """The DQ gate reads gold tables the Spark tasks may have touched, so it
+    must not run until both spark_analytics tasks are done."""
+    dagbag = _load_dagbag()
+    dag = dagbag.get_dag("genomeflow_batch_pipeline")
+    dq_task = dag.get_task("data_quality_gate")
+    assert dq_task.upstream_task_ids == {
+        "spark_analytics.clinvar_variant_burden", "spark_analytics.gtex_full_melt",
+    }

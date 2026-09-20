@@ -214,6 +214,13 @@ def run_gtex_spark_melt(_gold_marker: str) -> str:
     return "ran"
 
 
+@task(task_id="data_quality_gate")
+def run_data_quality_gate(_clinvar_result: str, _gtex_result: str) -> str:
+    from data_quality.run_checks import main as run_dq_checks
+    report = run_dq_checks()
+    return report.overall_status
+
+
 @dag(
     dag_id="genomeflow_batch_pipeline",
     description="GenomeFlow bronze -> silver -> gold -> Spark analytics batch pipeline (Phases 4-8)",
@@ -243,8 +250,10 @@ def genomeflow_batch_pipeline():
     )
 
     with TaskGroup(group_id="spark_analytics") as spark_group:
-        run_clinvar_spark_analytics(gold_marker)
-        run_gtex_spark_melt(gold_marker)
+        clinvar_analytics_result = run_clinvar_spark_analytics(gold_marker)
+        gtex_melt_result = run_gtex_spark_melt(gold_marker)
+
+    run_data_quality_gate(clinvar_analytics_result, gtex_melt_result)
 
 
 

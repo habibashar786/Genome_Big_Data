@@ -27,7 +27,7 @@ gantt
     Phase 7 Apache Spark              :done, p7, after p6, 4d
     Phase 8 Apache Kafka              :done, p8, after p7, 3d
     Phase 9 Airflow Orchestration     :done, p9, after p8, 3d
-    Phase 10 Data Quality             :p10, after p9, 2d
+    Phase 10 Data Quality             :done, p10, after p9, 2d
 
     section Analytics & ML
     Phase 11 Analytics                :p11, after p10, 3d
@@ -64,11 +64,11 @@ gantt
 | 7 | Apache Spark | Done | 100% | ClinVar row-heavy skew/window/broadcast job + GTEx wide-matrix RDD-flatMap melt, both validated against real PySpark (5/5 tests passing). Honest pandas-vs-Spark benchmark script provided (no fabricated numbers). |
 | 8 | Apache Kafka | Done | 100% | Event schema + producer (with demo corruption injection) + 2 independent consumer groups (bronze-writer, pathogenic-flip alerting) + DLQ, all pure logic validated offline (19/19 tests, kafka-python not even installed). Early single-broker docker-compose for testing before Phase 16. |
 | 9 | Airflow | Done | 100% | Batch DAG (ingestion -> silver_promotion -> gold_build -> spark_analytics) + streaming demo DAG, TaskFlow API with TaskGroups. **Deviation:** required Java/JAVA_HOME + pytest venv setup; Airflow 3.x API changes (DagBag, timetable) needed test updates. Testing caught and fixed a real bug: redundant TaskGroup>>TaskGroup edge causing a 5x5 ingestion-to-silver fan-out instead of the intended 1:1 pairing. |
-| 10 | Data Quality | **In progress** | — | Scoping now. |
+| 10 | Data Quality | Done | 100% | Pydantic-based `data_quality/` module (no Great Expectations/Deequ, consistent with project's existing style). Three checks: GRCh38 reference-build consistency (silver + gold), gene_key resolution rate on fact_variant/fact_expression (warn >1%, fail >5%), and silver drop-rate from each source's `_lineage.json` sidecar (warn >10%, fail >25%). Wired into the batch DAG as a `data_quality_gate` task after both Spark analytics tasks; raises on any hard failure. 6 new tests (5 checks + 1 DAG dependency test), 63/63 total passing. |
 | 11-24 | (see Gantt above) | Not started | 0% | Planned, not yet executed |
 | 10–24 | (see Gantt above) | Not started | 0% | Planned, not yet executed |
 
-**Remaining work:** 14 of 24 phases not yet started (Phases 10-24). Phase 9 is fully complete; Phase 10 is the next phase.
+**Remaining work:** 13 of 24 phases not yet started (Phases 11-24). Phase 10 is fully complete; Phase 11 (Analytics) is the next phase.
 
 **Phase 9 deviation note:** Required local environment setup not previously needed (Java/JAVA_HOME for PySpark, pytest missing from the .venv, pytest resolving to /usr/bin/pytest instead of the venv copy). DagBag/timetable test assertions needed updating for the Airflow 3.x API (include_examples removed, DagBag.get_dag() requires airflow db migrate, schedule_interval removed from DAG). Testing caught a real bug: a redundant TaskGroup >> TaskGroup edge created a 5x5 fan-out between every ingestion task and every silver_promotion task instead of the intended 1:1 pairing already established via TaskFlow argument-passing; removed the redundant edge.
 
