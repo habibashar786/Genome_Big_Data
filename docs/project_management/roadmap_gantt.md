@@ -30,7 +30,7 @@ gantt
     Phase 10 Data Quality             :done, p10, after p9, 2d
 
     section Analytics & ML
-    Phase 11 Analytics                :p11, after p10, 3d
+    Phase 11 Analytics                :active, p11, after p10, 3d
     Phase 12 Machine Learning         :p12, after p11, 4d
     Phase 13 ML Explainability        :p13, after p12, 2d
 
