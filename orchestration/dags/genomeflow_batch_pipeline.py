@@ -221,6 +221,13 @@ def run_data_quality_gate(_clinvar_result: str, _gtex_result: str) -> str:
     return report.overall_status
 
 
+@task(task_id="analytics_views")
+def run_analytics_views(_clinvar_result: str, _gtex_result: str) -> str:
+    from analytics.run_views import main as run_views
+    row_counts = run_views()
+    return f"{len(row_counts)} views materialized"
+
+
 @dag(
     dag_id="genomeflow_batch_pipeline",
     description="GenomeFlow bronze -> silver -> gold -> Spark analytics batch pipeline (Phases 4-8)",
@@ -254,6 +261,7 @@ def genomeflow_batch_pipeline():
         gtex_melt_result = run_gtex_spark_melt(gold_marker)
 
     run_data_quality_gate(clinvar_analytics_result, gtex_melt_result)
+    run_analytics_views(clinvar_analytics_result, gtex_melt_result)
 
 
 
