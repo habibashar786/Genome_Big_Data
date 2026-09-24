@@ -43,16 +43,23 @@ def _get(endpoint: str, params: dict | None = None) -> object:
 
 
 @retry(stop=stop_after_attempt(3), wait=wait_exponential(multiplier=2, min=2, max=30))
-def _post(endpoint: str, body: object) -> object:
+def _post(endpoint: str, body: object, params: dict | None = None) -> object:
     url = f"{settings.cbioportal_api_base_url}/{endpoint}"
-    response = requests.post(url, json=body, headers=_HEADERS, timeout=60)
+    response = requests.post(url, json=body, params=params, headers=_HEADERS, timeout=60)
     response.raise_for_status()
     return response.json()
 
 
 def _resolve_entrez_ids(gene_symbols: tuple[str, ...]) -> dict[str, int]:
-    """Hugo gene symbol -> Entrez gene ID. The mutation API only accepts Entrez IDs."""
-    gene_records = _post("genes/fetch", [{"hugoGeneSymbol": g} for g in gene_symbols])
+    """Hugo gene symbol -> Entrez gene ID. The mutation API only accepts Entrez IDs.
+
+    The API expects a flat array of symbol strings in the body and
+    geneIdType as a query parameter -- not an array of {"hugoGeneSymbol": ...}
+    objects (verified against the live API; the object-array shape returns
+    a 400)."""
+    gene_records = _post(
+        "genes/fetch", list(gene_symbols), params={"geneIdType": "HUGO_GENE_SYMBOL"}
+    )
     resolved = {g["hugoGeneSymbol"]: g["entrezGeneId"] for g in gene_records}
     missing = set(gene_symbols) - set(resolved)
     if missing:
@@ -100,6 +107,12 @@ class CBioPortalMutationIngestor(BaseIngestor):
     def fetch(self) -> pd.DataFrame:
         entrez_by_symbol = _resolve_entrez_ids(settings.cbioportal_gene_panel)
         entrez_ids = list(entrez_by_symbol.values())
+        # The mutations/fetch endpoint returns entrezGeneId only, not a symbol
+        # or nested gene object (verified against the live API) -- invert the
+        # map we already built to attach hugoGeneSymbol at ingestion time,
+        # so bronze carries a real, consistent symbol column rather than
+        # silver/gold having to guess at a response shape.
+        symbol_by_entrez = {v: k for k, v in entrez_by_symbol.items()}
 
         frames: list[pd.DataFrame] = []
         for study_id in settings.cbioportal_study_ids:
@@ -127,6 +140,7 @@ class CBioPortalMutationIngestor(BaseIngestor):
                 continue
             df = pd.DataFrame(records)
             df["study_id"] = study_id
+            df["hugoGeneSymbol"] = df["entrezGeneId"].map(symbol_by_entrez)
             frames.append(df)
 
         if not frames:

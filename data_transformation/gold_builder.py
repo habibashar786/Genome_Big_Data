@@ -94,6 +94,29 @@ def build_dim_gene(ensembl_silver: pd.DataFrame, dim_chromosome: pd.DataFrame) -
     return dim
 
 
+def _dedup_gene_symbol_lookup(dim_gene: pd.DataFrame) -> pd.DataFrame:
+    """dim_gene is keyed by ensembl_gene_id (its natural key) and correctly
+    keeps every real gene, including the 484 gene_symbol values shared by
+    multiple genes in this dataset (mostly non-coding RNA families like
+    Y_RNA, which has 756 rows sharing one symbol -- a real, documented
+    genomics data-quality issue, not a bug: see docs/architecture/data_model.md's
+    gene-symbol-aliasing note). But fact tables here link via gene_symbol
+    (ClinVar/cBioPortal only report symbols, not ensembl_gene_id), and
+    merging directly on a non-unique key fans out every matching row --
+    silently multiplying fact_variant/fact_mutation row counts. This
+    produces a deduped symbol -> gene_key lookup (first match kept) for
+    those merges specifically, so dim_gene itself stays complete while
+    symbol-joined facts stay 1:1."""
+    before = dim_gene["gene_symbol"].duplicated().sum()
+    if before:
+        logger.warning(
+            "%s/%s dim_gene rows share a gene_symbol with another row -- using "
+            "first match only for symbol-based fact joins (fact_variant, "
+            "fact_mutation). dim_gene itself is unaffected.", before, len(dim_gene),
+        )
+    return dim_gene[["gene_key", "gene_symbol"]].drop_duplicates(subset="gene_symbol", keep="first")
+
+
 def build_dim_tissue(gtex_silver: pd.DataFrame) -> pd.DataFrame:
     id_cols = {"ensembl_gene_id_versioned", "ensembl_gene_id", "gene_symbol", "reference_build", "gtex_file_mode"}
     tissue_cols = [c for c in gtex_silver.columns if c not in id_cols]
@@ -159,9 +182,7 @@ def build_fact_variant(clinvar_silver: pd.DataFrame, dim_chromosome: pd.DataFram
     if clinvar_silver.empty:
         return pd.DataFrame()
     fact = clinvar_silver.merge(dim_chromosome, on=["chromosome", "reference_build"], how="left")
-    fact = fact.merge(
-        dim_gene[["gene_key", "gene_symbol"]], on="gene_symbol", how="left"
-    )
+    fact = fact.merge(_dedup_gene_symbol_lookup(dim_gene), on="gene_symbol", how="left")
     fact = fact[[
         "variation_id", "chromosome_key", "gene_key", "position_vcf",
         "ref_allele_vcf", "alt_allele_vcf", "variant_type", "clinical_significance",
@@ -212,7 +233,7 @@ def build_fact_mutation(cbio_mutation: pd.DataFrame, dim_subject: pd.DataFrame, 
     ).merge(
         dim_study[["study_key", "study_id"]], on="study_id", how="left"
     ).merge(
-        dim_gene[["gene_key", "gene_symbol"]], on="gene_symbol", how="left"
+        _dedup_gene_symbol_lookup(dim_gene), on="gene_symbol", how="left"
     )
     fact = fact[["subject_key", "study_key", "gene_key", "proteinChange", "mutationType"]].rename(
         columns={"proteinChange": "protein_change", "mutationType": "mutation_type"}

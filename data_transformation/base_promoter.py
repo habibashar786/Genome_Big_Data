@@ -22,6 +22,7 @@ from __future__ import annotations
 
 import json
 import logging
+import shutil
 from abc import ABC, abstractmethod
 from datetime import datetime, timezone
 from pathlib import Path
@@ -87,6 +88,14 @@ class BaseSilverPromoter(ABC):
 
         promoted_at = datetime.now(timezone.utc)
         silver_dir = settings.silver_root / self.source_name
+        # Partitioned writes (pyarrow's dataset writer) generate uniquely
+        # named files per run and never clear prior ones -- without this,
+        # every rerun of the pipeline silently accumulates duplicate data
+        # on top of the previous run's output. Clearing first makes silver
+        # promotion idempotent: rerunning always reflects only the latest
+        # bronze partition, never a superset of every run ever performed.
+        if silver_dir.exists():
+            shutil.rmtree(silver_dir)
         silver_dir.mkdir(parents=True, exist_ok=True)
 
         if self.partition_columns:

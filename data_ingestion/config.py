@@ -55,14 +55,21 @@ class Settings:
     # per-sample matrix -- the file that actually justifies Spark's melt/pivot at scale
     # (Phase 7); set GTEX_FILE_MODE=full_per_sample to attempt it, memory permitting.
     gtex_file_mode: str = os.getenv("GTEX_FILE_MODE", "median_by_tissue")
+    # Both derived from gtex_bulk_base_url so a single .env override (or the
+    # bucket moving again) only needs to change in one place. GTEX_MEDIAN_TPM_URL
+    # and GTEX_FULL_TPM_URL remain available as full overrides for either file
+    # individually. NOTE: the median-TPM file used to live at the older
+    # gtex_analysis_v8 bucket (storage.googleapis.com/gtex_analysis_v8/rna_seq_data/...),
+    # which returns 404 as of this writing -- GTEx consolidated both files under
+    # adult-gtex/bulk-gex/v8/rna-seq/, confirmed against the live bucket.
     gtex_median_tpm_url: str = os.getenv(
         "GTEX_MEDIAN_TPM_URL",
-        "https://storage.googleapis.com/gtex_analysis_v8/rna_seq_data/"
+        f"{gtex_bulk_base_url}/rna-seq/"
         "GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct.gz",
     )
     gtex_full_tpm_url: str = os.getenv(
         "GTEX_FULL_TPM_URL",
-        "https://storage.googleapis.com/adult-gtex/bulk-gex/v8/rna-seq/"
+        f"{gtex_bulk_base_url}/rna-seq/"
         "GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_tpm.gct.gz",
     )
     log_level: str = os.getenv("GENOMEFLOW_LOG_LEVEL", "INFO")

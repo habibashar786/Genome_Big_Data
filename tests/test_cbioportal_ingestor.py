@@ -54,10 +54,32 @@ def test_clinical_ingestor_handles_a_study_with_no_data(monkeypatch):
 
 def test_resolve_entrez_ids_raises_on_unknown_symbol(monkeypatch):
     monkeypatch.setattr(
-        mod, "_post", lambda endpoint, body: [{"hugoGeneSymbol": "TP53", "entrezGeneId": 7157}]
+        mod, "_post",
+        lambda endpoint, body, params=None: [{"hugoGeneSymbol": "TP53", "entrezGeneId": 7157}],
     )
     with pytest.raises(ValueError, match="did not resolve"):
         mod._resolve_entrez_ids(("TP53", "NOT_A_REAL_GENE"))
+
+
+def test_resolve_entrez_ids_sends_flat_symbol_array_and_geneidtype_param(monkeypatch):
+    """Regression test: the real cBioPortal API expects a flat array of
+    symbol strings in the body and geneIdType as a query param -- an array
+    of {"hugoGeneSymbol": ...} objects returns a 400 (found by actually
+    running this ingestor against the live API)."""
+    captured = {}
+
+    def fake_post(endpoint, body, params=None):
+        captured["endpoint"] = endpoint
+        captured["body"] = body
+        captured["params"] = params
+        return [{"hugoGeneSymbol": "TP53", "entrezGeneId": 7157}]
+
+    monkeypatch.setattr(mod, "_post", fake_post)
+    mod._resolve_entrez_ids(("TP53",))
+
+    assert captured["endpoint"] == "genes/fetch"
+    assert captured["body"] == ["TP53"]
+    assert captured["params"] == {"geneIdType": "HUGO_GENE_SYMBOL"}
 
 
 def test_mutation_ingestor_skips_study_on_http_error(monkeypatch):

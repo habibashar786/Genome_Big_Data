@@ -64,6 +64,51 @@ def test_build_fact_variant_flags_unresolved_gene_symbol():
     assert pd.isna(unresolved["gene_key"])
 
 
+def test_build_fact_variant_does_not_fan_out_on_duplicate_gene_symbol():
+    """Regression test: dim_gene can legitimately contain multiple rows
+    sharing one gene_symbol (e.g. non-coding RNA families like Y_RNA, which
+    has 756 rows sharing a symbol in the real Ensembl data). Merging
+    fact_variant against dim_gene directly on gene_symbol without dedup
+    fans out every matching variant row -- found by running the real
+    pipeline end-to-end, where it silently doubled fact_variant and
+    contributed to an OOM kill during gold_builder.main()."""
+    ensembl = pd.DataFrame({
+        "ensembl_gene_id": ["ENSG1", "ENSG2", "ENSG3"],
+        "gene_symbol": ["Y_RNA", "Y_RNA", "Y_RNA"],  # 3 distinct genes, same symbol
+        "chromosome": ["17", "17", "17"],
+        "reference_build": ["GRCh38"] * 3,
+        "start_position": [100, 200, 300],
+        "end_position": [150, 250, 350],
+        "strand": [-1, -1, -1],
+        "gene_biotype": ["misc_RNA"] * 3,
+    })
+    dim_chr = gb.build_dim_chromosome(ensembl)
+    dim_gene = gb.build_dim_gene(ensembl, dim_chr)
+    assert len(dim_gene) == 3  # dim_gene itself correctly keeps all 3 genes
+
+    clinvar = pd.DataFrame({
+        "variation_id": ["1"],
+        "chromosome": ["17"],
+        "reference_build": ["GRCh38"],
+        "gene_symbol": ["Y_RNA"],
+        "position_vcf": [123],
+        "ref_allele_vcf": ["A"],
+        "alt_allele_vcf": ["G"],
+        "variant_type": ["SNV"],
+        "clinical_significance": ["Pathogenic"],
+        "clin_sig_simple": [1],
+        "review_status": ["reviewed"],
+        "rsid": ["rs1"],
+        "number_submitters": [3],
+    })
+
+    fact = gb.build_fact_variant(clinvar, dim_chr, dim_gene)
+
+    # One input variant row must produce exactly one output row, not one
+    # per matching dim_gene entry.
+    assert len(fact) == 1
+
+
 def test_build_fact_expression_melts_wide_to_long():
     ensembl = _ensembl_silver()
     dim_chr = gb.build_dim_chromosome(ensembl)
