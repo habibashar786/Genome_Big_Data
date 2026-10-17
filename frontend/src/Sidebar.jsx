@@ -2,15 +2,25 @@ import { useEffect, useState } from 'react';
 import { NavLink } from 'react-router-dom';
 import {
   LayoutDashboard, Dna, BarChart3, BrainCircuit, ChartNoAxesCombined,
-  Workflow, FlaskConical, BookOpenText, Compass,
+  Workflow, FlaskConical, BookOpenText, Compass, Database, Microscope, Network, Activity,
 } from 'lucide-react';
 import { useMotionPreferences } from './v2/motionContext';
 import { checkApiHealth, fetchPlatformStatus } from './apiClient';
 
 const V2_UI_ENABLED = import.meta.env.VITE_V2_UI_ENABLED !== 'false';
 
-const NAV = [
-  { to: '/',          icon: V2_UI_ENABLED ? Compass : LayoutDashboard, label: V2_UI_ENABLED ? 'Discover' : 'Overview' },
+const V2_NAV = [
+  { to: '/', icon: Compass, label: 'Discover' },
+  { to: '/data', icon: Database, label: 'Data Atlas' },
+  { to: '/targets', icon: Microscope, label: 'Targets' },
+  { to: '/findings', icon: Network, label: 'Findings' },
+  { to: '/literature', icon: BookOpenText, label: 'Literature' },
+  { to: '/models', icon: BrainCircuit, label: 'Models' },
+  { to: '/operations', icon: Activity, label: 'Operations' },
+];
+
+const LEGACY_NAV = [
+  { to: '/',          icon: LayoutDashboard, label: 'Overview' },
   { to: '/variants',  icon: Dna,             label: 'Variant Explorer' },
   { to: '/expression',icon: BarChart3,        label: 'Expression'       },
   { to: '/predict',   icon: BrainCircuit,    label: 'ML Prediction'    },
@@ -19,6 +29,8 @@ const NAV = [
   { to: '/pipeline',  icon: Workflow,        label: 'Pipeline Status'  },
   { to: '/about',     icon: FlaskConical,    label: 'About'            },
 ];
+
+const NAV = V2_UI_ENABLED ? V2_NAV : LEGACY_NAV;
 
 export default function Sidebar() {
   const { mode, setMode } = useMotionPreferences();

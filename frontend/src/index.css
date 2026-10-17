@@ -198,6 +198,25 @@ code, pre, .mono { font-family: "Cascadia Code", "SFMono-Regular", Consolas, mon
   display: flex;
   flex-direction: column;
 }
+
+/* V2.1 workspace route foundation */
+.workspace-hub { min-height: 100vh; padding: clamp(28px, 5vw, 72px); background: radial-gradient(circle at 85% 5%, rgba(56, 189, 248, .1), transparent 28%); }
+.workspace-hero { display: grid; grid-template-columns: auto minmax(0, 760px); gap: 20px; align-items: start; max-width: 1040px; }
+.workspace-icon { display: grid; place-items: center; width: 58px; height: 58px; color: var(--accent-primary); background: var(--accent-glow); border: 1px solid var(--border-accent); border-radius: 18px; }
+.workspace-eyebrow { margin: 0 0 8px; color: var(--accent-primary); font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.workspace-hero h1 { margin: 0; color: var(--text-primary); font-size: clamp(38px, 6vw, 72px); line-height: 1; letter-spacing: -.045em; }
+.workspace-hero > div > p:last-child { max-width: 720px; margin: 18px 0 0; color: var(--text-secondary); font-size: clamp(16px, 2vw, 20px); line-height: 1.65; }
+.workspace-panel { display: flex; justify-content: space-between; gap: 32px; max-width: 1040px; margin-top: 56px; padding: 28px; background: color-mix(in srgb, var(--bg-card) 88%, transparent); border: 1px solid var(--border); border-radius: 18px; }
+.workspace-panel h2 { margin: 0; color: var(--text-primary); font-size: 24px; }
+.workspace-panel > div > p:last-child { max-width: 620px; margin: 10px 0 0; color: var(--text-secondary); line-height: 1.6; }
+.workspace-actions { display: flex; flex-wrap: wrap; gap: 10px; align-content: flex-start; flex-shrink: 0; }
+.workspace-actions a { padding: 10px 14px; color: var(--bg-base); background: var(--accent-primary); border-radius: 8px; font-size: 13px; font-weight: 700; text-decoration: none; }
+.workspace-actions a:hover { filter: brightness(1.08); transform: translateY(-1px); }
+.workspace-capabilities { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; max-width: 1040px; margin-top: 16px; }
+.workspace-capabilities article { min-height: 150px; padding: 22px; background: var(--bg-card); border: 1px solid var(--border); border-radius: 14px; }
+.workspace-capabilities span { color: var(--accent-primary); font-family: monospace; font-size: 12px; }
+.workspace-capabilities h3 { margin: 24px 0 8px; color: var(--text-primary); font-size: 16px; }
+.workspace-capabilities p { margin: 0; color: var(--text-muted); font-size: 13px; line-height: 1.5; }
 .page-header {
   padding: 28px 36px 0;
   border-bottom: 1px solid var(--border);
@@ -544,10 +563,18 @@ html[data-motion='static'] *, html[data-motion='static'] *::before, html[data-mo
 }
 @media (max-width: 768px) {
   :root { --sidebar-w: 0px; }
-  .sidebar { display: none; }
-  .main-content { margin-left: 0; width: 100%; }
+  .sidebar { display: block; inset: auto 0 0; width: 100%; height: auto; border: 1px solid var(--border); border-width: 1px 0 0; overflow-x: auto; }
+  .sidebar-logo, .sidebar-footer, .nav-section-label { display: none; }
+  .sidebar-nav { display: flex; width: max-content; min-width: 100%; padding: 8px; }
+  .nav-item { flex-direction: column; min-width: 76px; gap: 4px; padding: 7px 9px; font-size: 10px; white-space: nowrap; }
+  .main-content { margin-left: 0; width: 100%; padding-bottom: 72px; }
   .page-body { padding: 16px; }
   .page-header { padding: 16px 16px 0; }
   .v2-hero { min-height: auto; padding: 42px 20px 30px; gap: 18px; }.v2-hero h1 { font-size: clamp(38px, 12vw, 54px); }.v2-search { grid-template-columns: auto 1fr; }.v2-search button { grid-column: 1 / -1; justify-content: center; }.scientific-scene { max-width: 410px; }.v2-section { padding: 42px 20px; }.v2-section-heading { display: block; }.v2-section-heading > p { margin-top: 10px; text-align: left; }.v2-trust-strip { padding-inline: 20px; }
   .provenance-content dl { grid-template-columns: 1fr; }
+  .workspace-hub { padding: 28px 18px; }
+  .workspace-hero { grid-template-columns: 1fr; }
+  .workspace-panel { display: block; margin-top: 36px; padding: 20px; }
+  .workspace-actions { margin-top: 20px; }
+  .workspace-capabilities { grid-template-columns: 1fr; }
 }

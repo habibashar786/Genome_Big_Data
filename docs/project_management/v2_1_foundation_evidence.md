@@ -27,10 +27,23 @@ No API contract, scientific value, dataset, model or promotion state changed.
 | New component semantics | Text labels accompany all colors/icons |
 | Rollback | Restore commit `950f5ed` or disable V2 with `VITE_V2_UI_ENABLED=false` |
 
+## Slice 2: information architecture
+
+Status: complete
+
+- Added stable routes for Data Atlas, Targets, Findings, Literature, Models and
+  Operations.
+- Reorganized V2 navigation around the scientific workflow while preserving all
+  V1 routes as compatibility destinations.
+- Each new workspace states its scope and maturity, then links only to existing
+  live tools. Planned literature and synthesis integrations are not represented
+  as live data.
+- Added compact, horizontally scrollable bottom navigation for small screens.
+
+Verification: Oxlint passed, Vitest passed (6/6), production build passed, and
+`git diff --check` passed.
+
 ## Next V2.1 slice
 
-Build the responsive information architecture and route placeholders for Data
-Atlas, Targets, Findings, Literature, Models and Operations. Preserve current
-routes through intentional redirects or compatibility links; do not expose
-empty literature or synthesis features as implemented.
-
+Connect Data Atlas to the live dataset inventory and add explicit loading,
+empty, degraded, and unavailable states using the existing API contracts.
