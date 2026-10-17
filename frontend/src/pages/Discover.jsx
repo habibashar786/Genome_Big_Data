@@ -3,7 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import { motion } from 'motion/react';
 import { ArrowRight, BookOpenText, Database, Dna, Search, ShieldCheck, Sparkles } from 'lucide-react';
 import ScientificScene from '../v2/ScientificScene';
-import { EvidenceBadge, EmptyEvidenceState, MetricWithSource } from '../v2/EvidenceComponents';
+import { EvidenceBadge, EmptyEvidenceState, LimitationPanel, MetricWithSource } from '../v2/EvidenceComponents';
 
 const WORKFLOWS = [
   { icon: Dna, title: 'Explore a target', text: 'Connect variants, tissue expression, model evidence and provenance.', gene: 'TP53' },
@@ -66,9 +66,9 @@ export default function Discover() {
           <MetricWithSource label="Tissue expression" value="Available by gene" state="observed" source="Live gold-backed expression API" freshness="Resolved at request time">Release and lineage remain visible with results.</MetricWithSource>
           <MetricWithSource label="Model output" value="Research only" state="predicted" source="Persisted model and evaluation artifacts" freshness="Promotion blocked">A prediction is not clinical or causal evidence.</MetricWithSource>
         </div>
+        <LimitationPanel title="Research boundary">GenomeFlow organizes public genomic evidence and exploratory model output. It does not provide diagnosis, treatment, efficacy, safety or autonomous target-validation decisions.</LimitationPanel>
         <EmptyEvidenceState title="Literature intelligence is not active yet">PubMed, arXiv and Semantic Scholar content will appear only after source, attribution, deduplication and provenance gates pass.</EmptyEvidenceState>
       </section>
     </div>
   );
 }
-

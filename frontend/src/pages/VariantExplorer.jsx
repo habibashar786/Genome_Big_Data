@@ -2,6 +2,7 @@ import { useState, useMemo, useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { Search, Filter, ChevronUp, ChevronDown, Database } from 'lucide-react';
 import { searchVariantsLive } from '../apiClient';
+import { ProvenanceDrawer } from '../v2/EvidenceComponents';
 
 function sigBadge(sig) {
   if (!sig) return 'badge-default';
@@ -111,7 +112,7 @@ export default function VariantExplorer() {
       </div>
 
       <div className="page-body">
-        {provenance && <div className="alert alert-warn"><Database size={16} /> Source: {provenance.source_artifact} · lineage: {provenance.lineage_recorded_at_utc || 'not recorded'} · {provenance.disclaimer}</div>}
+        {provenance && <ProvenanceDrawer source={provenance.source_name} artifact={provenance.source_artifact} release={provenance.source_release || provenance.genome_build} run={provenance.pipeline_run_id || provenance.lineage_recorded_at_utc} timestamp={provenance.lineage_recorded_at_utc} disclaimer={provenance.disclaimer} />}
         {loadError && <div className="alert alert-warn"><Database size={16} /> {loadError} No curated or mock variant panel is substituted.</div>}
         {/* Summary badges */}
         <div style={{ display: 'flex', gap: 12, marginBottom: 20, flexWrap: 'wrap' }}>

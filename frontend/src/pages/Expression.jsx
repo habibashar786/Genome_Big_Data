@@ -5,6 +5,7 @@ import {
 } from 'recharts';
 import { Database } from 'lucide-react';
 import { fetchTissueExpressionLive } from '../apiClient';
+import { ProvenanceDrawer } from '../v2/EvidenceComponents';
 
 const GENES = ['TP53', 'BRCA1', 'BRCA2', 'EGFR', 'KRAS', 'PIK3CA', 'PTEN', 'MYC', 'RB1', 'BRAF', 'ERBB2'];
 
@@ -82,7 +83,7 @@ export default function Expression() {
       </div>
 
       <div className="page-body">
-        {provenance && <div className="alert alert-warn"><Database size={16} /> Source: {provenance.source_artifact} · lineage: {provenance.lineage_recorded_at_utc || 'not recorded'} · {provenance.disclaimer}</div>}
+        {provenance && <ProvenanceDrawer source={provenance.source_name} artifact={provenance.source_artifact} release={provenance.source_release || provenance.genome_build} run={provenance.pipeline_run_id || provenance.lineage_recorded_at_utc} timestamp={provenance.lineage_recorded_at_utc} disclaimer={provenance.disclaimer} />}
         {loadError && <div className="alert alert-warn"><Database size={16} /> {loadError}</div>}
         {/* Controls */}
         <div style={{ display: 'flex', gap: 16, marginBottom: 24, flexWrap: 'wrap', alignItems: 'flex-end' }}>

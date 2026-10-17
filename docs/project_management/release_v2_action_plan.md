@@ -320,6 +320,11 @@ The UI/UX implementation sequence, scientific-motion policy, technology
 decisions and first controlled development ticket are defined in
 `v2_ui_ux_implementation_plan.md`.
 
+V2.1 slice 1 is complete: shared provenance, freshness, limitation and conflict
+components are implemented and verified. Evidence is recorded in
+`v2_1_foundation_evidence.md`. Navigation and route architecture remain the
+next bounded slice.
+
 ## 11. Decision record
 
 The plan is ready for implementation when the user approves:

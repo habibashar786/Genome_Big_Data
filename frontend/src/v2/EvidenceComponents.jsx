@@ -1,4 +1,4 @@
-import { AlertTriangle, BookOpen, BrainCircuit, CircleDashed, Database, FlaskConical, GitBranch, ShieldAlert } from 'lucide-react';
+import { AlertTriangle, BookOpen, BrainCircuit, ChevronDown, CircleDashed, Clock3, Database, FlaskConical, GitBranch, ShieldAlert } from 'lucide-react';
 
 const STATE_META = {
   observed: { label: 'Observed', icon: Database },
@@ -41,6 +41,37 @@ export function ProvenanceSummary({ source, release, run, status = 'observed' })
   );
 }
 
+export function FreshnessBadge({ timestamp, state = 'current' }) {
+  const label = state === 'stale' ? 'Stale' : state === 'unknown' ? 'Freshness unknown' : 'Current';
+  return <span className={`freshness-badge freshness-${state}`}><Clock3 size={12} aria-hidden="true" />{label}{timestamp ? ` · ${timestamp}` : ''}</span>;
+}
+
+export function ProvenanceDrawer({ source, artifact, release, run, timestamp, disclaimer }) {
+  return (
+    <details className="provenance-drawer">
+      <summary><span><Database size={15} aria-hidden="true" /> Evidence provenance</span><ChevronDown size={15} className="provenance-chevron" aria-hidden="true" /></summary>
+      <div className="provenance-content">
+        <dl>
+          <div><dt>Source</dt><dd>{source || 'Not recorded'}</dd></div>
+          <div><dt>Artifact</dt><dd className="mono">{artifact || 'Not recorded'}</dd></div>
+          <div><dt>Release</dt><dd>{release || 'Not recorded'}</dd></div>
+          <div><dt>Run / lineage</dt><dd className="mono">{run || 'Not recorded'}</dd></div>
+        </dl>
+        <FreshnessBadge timestamp={timestamp} state={timestamp ? 'current' : 'unknown'} />
+        {disclaimer && <p className="provenance-disclaimer">{disclaimer}</p>}
+      </div>
+    </details>
+  );
+}
+
+export function LimitationPanel({ title = 'Limitations', children }) {
+  return <aside className="limitation-panel"><ShieldAlert size={18} aria-hidden="true" /><div><strong>{title}</strong><p>{children}</p></div></aside>;
+}
+
+export function ConflictPanel({ title = 'Conflicting evidence', children }) {
+  return <aside className="conflict-panel"><GitBranch size={18} aria-hidden="true" /><div><strong>{title}</strong><p>{children}</p></div></aside>;
+}
+
 export function EmptyEvidenceState({ title, children }) {
   return (
     <div className="v2-empty" role="status">
@@ -49,4 +80,3 @@ export function EmptyEvidenceState({ title, children }) {
     </div>
   );
 }
-
