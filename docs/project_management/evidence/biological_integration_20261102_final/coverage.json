@@ -1,0 +1,15 @@
+{
+  "requested_variants": 102,
+  "variants_with_frequencies": 35,
+  "frequency_observations": 393,
+  "variants_with_pathways": 98,
+  "pathway_membership_edges": 301,
+  "variants_with_source_failures": 45,
+  "Ensembl_release": {
+    "releases": [
+      116
+    ]
+  },
+  "Reactome_release": "98",
+  "browser_download_matches_api": true
+}

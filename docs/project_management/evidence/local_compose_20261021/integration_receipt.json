@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-21",
+  "local_portal": "http://localhost:3000",
+  "requirements_reconciled": 38,
+  "frontend_tests": 34,
+  "api_inventory_tests": 23,
+  "proxy_smoke_checks": 9,
+  "source_checkpoint": ".tools/checkpoints/genomeflow-source-20261021T190036435692Z.zip",
+  "source_checkpoint_sha256": "5fa69ada9a09e02ee0eb2e6f911b33359ecf55c86dbc20a1bb6a628f1e666c11",
+  "source_files_verified": 236,
+  "runtime_project_scope_sha256": "9928ff82b29b4401c805041b202f1b0c3264fc61c95532ebc3445339b1f9098b",
+  "scope_matches_running_api": true,
+  "image_ids": [
+    "/genomeflow_api sha256:305dbddd6f851fb4cced1cec28aaae0321dc5b93d2e9f3a049a47ccb28a3df45",
+    "/genomeflow_frontend sha256:03fff628f7edd4ffa145c28d672ad6d99aa4b7418cfc55cfffe57f9ce9d8398b"
+  ],
+  "full_local_acceptance": false,
+  "git_release_commit": "pending deliberate review",
+  "cloud_deployment": false
+}

@@ -1,0 +1,10 @@
+{
+  "status": "captured",
+  "manifest_sha256": "e2686298b9d84d095b15c903006deb680638e7d07d21bfeea2ed167e7c36d312",
+  "coverage": {
+    "first": 0,
+    "evenly_spaced_sample": 200,
+    "baseline_variants": 102,
+    "total": 301
+  }
+}

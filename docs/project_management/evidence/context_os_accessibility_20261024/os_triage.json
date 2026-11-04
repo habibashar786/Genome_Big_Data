@@ -1,0 +1,4818 @@
+{
+  "api_before": {
+    "file": "api-os-before.sarif.json",
+    "sha256": "890f0062c56aef3880e4663a826319f660504bf06389f97bfb327e5314fad342",
+    "advisories": 68,
+    "packages": 19,
+    "severity": {
+      "LOW": 50,
+      "MEDIUM": 9,
+      "HIGH": 9
+    },
+    "fixed_version_reported": 0,
+    "findings": [
+      {
+        "id": "CVE-2005-2541",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/tar@1.34%2Bdfsg-1.2%2Bdeb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2005-2541?s=debian&n=tar&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2007-5686",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/shadow@1%3A4.13%2Bdfsg1-1%2Bdeb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2007-5686?s=debian&n=shadow&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2010-0928",
+        "affected_version": ">=3.0.11-1~deb12u2",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/openssl@3.0.22-1~deb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2010-0928?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=12&vr=%3E%3D3.0.11-1%7Edeb12u2",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2010-4756",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2010-4756?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2011-3374",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/apt@2.6.1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2011-3374?s=debian&n=apt&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2011-3389",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2011-3389?s=debian&n=gnutls28&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2011-4116",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/perl@5.36.0-7%2Bdeb12u4?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2011-4116?s=debian&n=perl&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2013-4392",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/systemd@252.39-1~deb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2013-4392?s=debian&n=systemd&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2017-18018",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/coreutils@9.1-1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2017-18018?s=debian&n=coreutils&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2018-20796",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2018-20796?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2018-5709",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2018-5709?s=debian&n=krb5&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2018-6829",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/libgcrypt20@1.10.1-3%2Bdeb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2018-6829?s=debian&n=libgcrypt20&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2019-1010022",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2019-1010022?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2019-1010023",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2019-1010023?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2019-1010024",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2019-1010024?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2019-1010025",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2019-1010025?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2019-9192",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2019-9192?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2021-45346",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2021-45346?s=debian&n=sqlite3&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2022-0563",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2022-0563?s=debian&n=util-linux&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2022-27943",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/gcc-12@12.2.0-14%2Bdeb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2022-27943?s=debian&n=gcc-12&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2022-3219",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/gnupg2@2.2.40-1.1%2Bdeb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2022-3219?s=debian&n=gnupg2&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2023-31437",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/systemd@252.39-1~deb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2023-31437?s=debian&n=systemd&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2023-31438",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/systemd@252.39-1~deb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2023-31438?s=debian&n=systemd&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2023-31439",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/systemd@252.39-1~deb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2023-31439?s=debian&n=systemd&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2023-31486",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/perl@5.36.0-7%2Bdeb12u4?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2023-31486?s=debian&n=perl&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2024-2236",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/libgcrypt20@1.10.1-3%2Bdeb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2024-2236?s=debian&n=libgcrypt20&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2024-26458",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2024-26458?s=debian&n=krb5&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2024-26461",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2024-26461?s=debian&n=krb5&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-14104",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-14104?s=debian&n=util-linux&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-27587",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/openssl@3.0.22-1~deb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-27587?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-29088",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-29088?s=debian&n=sqlite3&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-52099",
+        "affected_version": ">=3.40.1-2+deb12u2",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-52099?s=debian&n=sqlite3&ns=debian&t=deb&osn=debian&osv=12&vr=%3E%3D3.40.1-2%2Bdeb12u2",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-5278",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/coreutils@9.1-1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-5278?s=debian&n=coreutils&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-70873",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-70873?s=debian&n=sqlite3&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-102473",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/dash@0.5.12-2?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-102473?s=debian&n=dash&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-102474",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/dash@0.5.12-2?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-102474?s=debian&n=dash&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-11850",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-11850?s=debian&n=krb5&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-53910",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/diffutils@1%3A3.8-4?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-53910?s=debian&n=diffutils&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-56391",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/coreutils@9.1-1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-56391?s=debian&n=coreutils&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-56392",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/coreutils@9.1-1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-56392?s=debian&n=coreutils&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-67693",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-67693?s=debian&n=gnutls28&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-88647",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-88647?s=debian&n=gnutls28&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-88648",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-88648?s=debian&n=gnutls28&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-95184",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-95184?s=debian&n=gnutls28&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-95209",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-95209?s=debian&n=gnutls28&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-95210",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-95210?s=debian&n=gnutls28&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-95818",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.6",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-95818?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-54872",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/openssl@3.0.22-1~deb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.7",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-54872?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-77696",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/openssl@3.0.22-1~deb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.7",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-77696?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-97399",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "3.7",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-97399?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-45582",
+        "affected_version": ">=1.34+dfsg-1.2+deb12u1",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/tar@1.34%2Bdfsg-1.2%2Bdeb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "4.1",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-45582?s=debian&n=tar&ns=debian&t=deb&osn=debian&osv=12&vr=%3E%3D1.34%2Bdfsg-1.2%2Bdeb12u1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-35189",
+        "affected_version": ">0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/openssl@3.0.22-1~deb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "5.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-35189?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-75805",
+        "affected_version": ">0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/openssl@3.0.22-1~deb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "5.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-75805?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-75806",
+        "affected_version": ">0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/openssl@3.0.22-1~deb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "5.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-75806?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-85977",
+        "affected_version": ">0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/libtirpc@1.3.3%2Bds-1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "5.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-85977?s=debian&n=libtirpc&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-15534",
+        "affected_version": ">0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/perl@5.36.0-7%2Bdeb12u4?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "5.7",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-15534?s=debian&n=perl&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-86805",
+        "affected_version": ">0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "6.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-86805?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-85231",
+        "affected_version": ">0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/libtirpc@1.3.3%2Bds-1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "6.5",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-85231?s=debian&n=libtirpc&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-13595",
+        "affected_version": ">0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "6.8",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-13595?s=debian&n=util-linux&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-53613",
+        "affected_version": ">0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "7.0",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-53613?s=debian&n=util-linux&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-78409",
+        "affected_version": ">0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "7.0",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-78409?s=debian&n=util-linux&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-82560",
+        "affected_version": ">0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/perl@5.36.0-7%2Bdeb12u4?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-82560?s=debian&n=perl&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-78410",
+        "affected_version": ">0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "7.8",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-78410?s=debian&n=util-linux&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-78408",
+        "affected_version": ">0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "7.9",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-78408?s=debian&n=util-linux&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-53615",
+        "affected_version": ">0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "8.0",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-53615?s=debian&n=util-linux&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-84782",
+        "affected_version": ">0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/openssl@3.0.22-1~deb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "8.2",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-84782?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-85091",
+        "affected_version": ">0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/zlib@1%3A1.2.13.dfsg-1?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "8.3",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-85091?s=debian&n=zlib&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-76642",
+        "affected_version": ">0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ],
+        "security-severity": "8.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-76642?s=debian&n=util-linux&ns=debian&t=deb&osn=debian&osv=12&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      }
+    ]
+  },
+  "frontend_before": {
+    "file": "frontend-os-before.sarif.json",
+    "sha256": "0359fe7cc7559fc755f647a98287a8e891cad7cc0bb8389f2f348493a8730958",
+    "advisories": 183,
+    "packages": 20,
+    "severity": {
+      "UNSPECIFIED": 17,
+      "LOW": 25,
+      "MEDIUM": 64,
+      "HIGH": 61,
+      "CRITICAL": 16
+    },
+    "fixed_version_reported": 140,
+    "findings": [
+      {
+        "id": "CVE-2026-107891",
+        "affected_version": "<1.2.5-r12",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "1.2.5-r12",
+        "purls": [
+          "pkg:apk/alpine/musl@1.2.5-r9?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-107891?s=alpine&n=musl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.2.5-r12",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-1965_1",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-1965_1?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-1965_2",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-1965_2?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-46675",
+        "affected_version": "<1.6.59-r0",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "1.6.59-r0",
+        "purls": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-46675?s=alpine&n=libpng&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.6.59-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-56131",
+        "affected_version": "<2.8.2-r0",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-56131?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.2-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-56132",
+        "affected_version": "<2.8.2-r0",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-56132?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.2-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-56403",
+        "affected_version": "<2.8.2-r0",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-56403?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.2-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-56404",
+        "affected_version": "<2.8.2-r0",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-56404?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.2-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-56405",
+        "affected_version": "<2.8.2-r0",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-56405?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.2-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-56406",
+        "affected_version": "<2.8.2-r0",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-56406?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.2-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-56407",
+        "affected_version": "<2.8.2-r0",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-56407?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.2-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-56408",
+        "affected_version": "<2.8.2-r0",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-56408?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.2-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-56409",
+        "affected_version": "<2.8.2-r0",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-56409?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.2-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-56410",
+        "affected_version": "<2.8.2-r0",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-56410?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.2-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-56411",
+        "affected_version": "<2.8.2-r0",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-56411?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.2-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-56412",
+        "affected_version": "<2.8.2-r0",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-56412?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.2-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-58055",
+        "affected_version": "<=1.64.0-r0",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/nghttp2@1.64.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-58055?s=alpine&n=nghttp2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D1.64.0-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-9165",
+        "affected_version": "<4.7.1-r0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "4.7.1-r0",
+        "purls": [
+          "pkg:apk/alpine/tiff@4.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "1.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-9165?s=alpine&n=tiff&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C4.7.1-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-34743",
+        "affected_version": "<5.8.3-r0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "5.8.3-r0",
+        "purls": [
+          "pkg:apk/alpine/xz@5.6.3-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "1.7",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-34743?s=alpine&n=xz&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C5.8.3-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-11979",
+        "affected_version": "<=2.13.4-r5",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "1.8",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-11979?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D2.13.4-r5",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-8732",
+        "affected_version": "<=2.13.4-r5",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "1.9",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-8732?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D2.13.4-r5",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-8961",
+        "affected_version": "<4.7.1-r0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "4.7.1-r0",
+        "purls": [
+          "pkg:apk/alpine/tiff@4.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "1.9",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-8961?s=alpine&n=tiff&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C4.7.1-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2024-58251",
+        "affected_version": "<1.37.0-r14",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "1.37.0-r14",
+        "purls": [
+          "pkg:apk/alpine/busybox@1.37.0-r12?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "2.5",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2024-58251?s=alpine&n=busybox&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.37.0-r14",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-6170",
+        "affected_version": "<2.13.9-r0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "2.13.9-r0",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "2.5",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-6170?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.13.9-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-32415",
+        "affected_version": "<2.13.4-r6",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "2.13.4-r6",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "2.9",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-32415?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.13.4-r6",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-24515",
+        "affected_version": "<2.7.4-r0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "2.7.4-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "2.9",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-24515?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.7.4-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-27171",
+        "affected_version": "<1.3.2-r0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "1.3.2-r0",
+        "purls": [
+          "pkg:apk/alpine/zlib@1.3.1-r2?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "2.9",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-27171?s=alpine&n=zlib&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.3.2-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-32778",
+        "affected_version": "<2.7.5-r0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "2.7.5-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "2.9",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-32778?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.7.5-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-41080",
+        "affected_version": "<2.8.1-r0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "2.8.1-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "2.9",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-41080?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.1-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-45186",
+        "affected_version": "<2.8.1-r0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "2.8.1-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "2.9",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-45186?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.1-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-86137",
+        "affected_version": "<=2.13.4-r5",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "2.9",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-86137?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D2.13.4-r5",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-86141",
+        "affected_version": "<=2.13.4-r5",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "2.9",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-86141?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D2.13.4-r5",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-89156",
+        "affected_version": "<10.43-r1",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "10.43-r1",
+        "purls": [
+          "pkg:apk/alpine/pcre2@10.43-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "2.9",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-89156?s=alpine&n=pcre2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C10.43-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-15224",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-15224?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-46394",
+        "affected_version": "<1.37.0-r14",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "1.37.0-r14",
+        "purls": [
+          "pkg:apk/alpine/busybox@1.37.0-r12?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.2",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-46394?s=alpine&n=busybox&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.37.0-r14",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-0989",
+        "affected_version": "<=2.13.4-r5",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.7",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-0989?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D2.13.4-r5",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-42768",
+        "affected_version": "<3.3.7-r1",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "3.3.7-r1",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.7",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-42768?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-42770",
+        "affected_version": "<3.3.7-r1",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "3.3.7-r1",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.7",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-42770?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-54872",
+        "affected_version": "<3.3.7-r2",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "3.3.7-r2",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.7",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-54872?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r2",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-54875",
+        "affected_version": "<3.3.7-r2",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "3.3.7-r2",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.7",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-54875?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r2",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-77696",
+        "affected_version": "<3.3.7-r2",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "3.3.7-r2",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.7",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-77696?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r2",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-89160",
+        "affected_version": "<10.43-r1",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "10.43-r1",
+        "purls": [
+          "pkg:apk/alpine/pcre2@10.43-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "3.7",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-89160?s=alpine&n=pcre2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C10.43-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-69418",
+        "affected_version": "<3.3.6-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "3.3.6-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "4.0",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-69418?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.6-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-32776",
+        "affected_version": "<2.7.5-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "2.7.5-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "4.0",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-32776?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.7.5-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-32777",
+        "affected_version": "<2.7.5-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "2.7.5-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "4.0",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-32777?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.7.5-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-10966",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "4.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-10966?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-48174",
+        "affected_version": "<=1.0.4-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/libavif@1.0.4-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "4.5",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-48174?s=alpine&n=libavif&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D1.0.4-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-48175",
+        "affected_version": "<=1.0.4-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/libavif@1.0.4-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "4.5",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-48175?s=alpine&n=libavif&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D1.0.4-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-22184",
+        "affected_version": "<1.3.2-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "1.3.2-r0",
+        "purls": [
+          "pkg:apk/alpine/zlib@1.3.1-r2?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "4.6",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-22184?s=alpine&n=zlib&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.3.2-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-68160",
+        "affected_version": "<3.3.6-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "3.3.6-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "4.7",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-68160?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.6-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-27456",
+        "affected_version": "<=2.40.4-r1",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/util-linux@2.40.4-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "4.7",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-27456?s=alpine&n=util-linux&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D2.40.4-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-5025",
+        "affected_version": "<8.14.0-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "8.14.0-r0",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "4.8",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-5025?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.0-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-45446",
+        "affected_version": "<3.3.7-r1",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "3.3.7-r1",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "4.8",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-45446?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-6042",
+        "affected_version": "<1.2.5-r10",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "1.2.5-r10",
+        "purls": [
+          "pkg:apk/alpine/musl@1.2.5-r9?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "4.8",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-6042?s=alpine&n=musl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.2.5-r10",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-50219",
+        "affected_version": "<2.8.2-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "2.8.2-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "4.9",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-50219?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.2-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-76957",
+        "affected_version": "<2.8.4-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "2.8.4-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "4.9",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-76957?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.4-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-34757",
+        "affected_version": "<1.6.57-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "1.6.57-r0",
+        "purls": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.1",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-34757?s=alpine&n=libpng&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.6.57-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-10148",
+        "affected_version": "<8.14.1-r2",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "8.14.1-r2",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-10148?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r2",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-14524",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-14524?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-14819",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-14819?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-15079",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-15079?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-22796",
+        "affected_version": "<3.3.6-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "3.3.6-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-22796?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.6-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-23865",
+        "affected_version": "<=2.13.3-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/freetype@2.13.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-23865?s=alpine&n=freetype&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D2.13.3-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-35189",
+        "affected_version": "<3.3.7-r2",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "3.3.7-r2",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-35189?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r2",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-3783",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-3783?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-6429",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-6429?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-7168",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-7168?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-75804",
+        "affected_version": "<3.3.7-r2",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "3.3.7-r2",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-75804?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r2",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-75805",
+        "affected_version": "<3.3.7-r2",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "3.3.7-r2",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-75805?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r2",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-75806",
+        "affected_version": "<3.3.7-r2",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "3.3.7-r2",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-75806?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r2",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-40930",
+        "affected_version": "<1.6.59-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "1.6.59-r0",
+        "purls": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.4",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-40930?s=alpine&n=libpng&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.6.59-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-22795",
+        "affected_version": "<3.3.6-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "3.3.6-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.5",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-22795?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.6-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-4367",
+        "affected_version": "<3.5.19-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "3.5.19-r0",
+        "purls": [
+          "pkg:apk/alpine/libxpm@3.5.17-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.5",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-4367?s=alpine&n=libxpm&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.5.19-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-32414",
+        "affected_version": "<2.13.4-r6",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "2.13.4-r6",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.6",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-32414?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.13.4-r6",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-86144",
+        "affected_version": "<=2.13.4-r5",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.6",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-86144?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D2.13.4-r5",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-89157",
+        "affected_version": "<10.43-r1",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "10.43-r1",
+        "purls": [
+          "pkg:apk/alpine/pcre2@10.43-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.7",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-89157?s=alpine&n=pcre2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C10.43-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-13034",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.9",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-13034?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-15468",
+        "affected_version": "<3.3.6-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "3.3.6-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.9",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-15468?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.6-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-62408",
+        "affected_version": "<1.34.6-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "1.34.6-r0",
+        "purls": [
+          "pkg:apk/alpine/c-ares@1.34.5-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.9",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-62408?s=alpine&n=c-ares&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.34.6-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-66199",
+        "affected_version": "<3.3.6-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "3.3.6-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.9",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-66199?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.6-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-9232",
+        "affected_version": "<3.3.5-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "3.3.5-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.9",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-9232?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.5-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-34085",
+        "affected_version": "<=2.15.0-r1",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/fontconfig@2.15.0-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.9",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-34085?s=alpine&n=fontconfig&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D2.15.0-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-42766",
+        "affected_version": "<3.3.7-r1",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "3.3.7-r1",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.9",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-42766?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-4873",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.9",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-4873?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-6253",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.9",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-6253?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-76956",
+        "affected_version": "<2.8.4-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "2.8.4-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "5.9",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-76956?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.4-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-64505",
+        "affected_version": "<1.6.53-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "1.6.53-r0",
+        "purls": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.1",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-64505?s=alpine&n=libpng&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.6.53-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-64506",
+        "affected_version": "<1.6.53-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "1.6.53-r0",
+        "purls": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.1",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-64506?s=alpine&n=libpng&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.6.53-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-22695",
+        "affected_version": "<1.6.54-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "1.6.54-r0",
+        "purls": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.1",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-22695?s=alpine&n=libpng&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.6.54-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-14017",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.3",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-14017?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-4947",
+        "affected_version": "<8.14.0-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "8.14.0-r0",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.5",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-4947?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.0-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-60876",
+        "affected_version": "<=1.37.0-r13",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/busybox@1.37.0-r12?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.5",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-60876?s=alpine&n=busybox&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D1.37.0-r13",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-9231",
+        "affected_version": "<3.3.5-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "3.3.5-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.5",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-9231?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.5-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-1965",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.5",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-1965?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-3784",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.5",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-3784?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-5545",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.5",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-5545?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-6732",
+        "affected_version": "<2.13.9-r1",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "2.13.9-r1",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.5",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-6732?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.13.9-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-8458",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.5",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-8458?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-89158",
+        "affected_version": "<10.43-r1",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "10.43-r1",
+        "purls": [
+          "pkg:apk/alpine/pcre2@10.43-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.5",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-89158?s=alpine&n=pcre2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C10.43-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-41989",
+        "affected_version": "<=1.10.3-r1",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/libgcrypt@1.10.3-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.7",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-41989?s=alpine&n=libgcrypt&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D1.10.3-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-22801",
+        "affected_version": "<1.6.54-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "1.6.54-r0",
+        "purls": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.8",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-22801?s=alpine&n=libpng&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.6.54-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-25210",
+        "affected_version": "<2.7.4-r0",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "2.7.4-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.9",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-25210?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.7.4-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-86138",
+        "affected_version": "<=2.13.4-r5",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.9",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-86138?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D2.13.4-r5",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-86139",
+        "affected_version": "<=2.13.4-r5",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.9",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-86139?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D2.13.4-r5",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-86142",
+        "affected_version": "<=2.13.4-r5",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.9",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-86142?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D2.13.4-r5",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-86143",
+        "affected_version": "<=2.13.4-r5",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "6.9",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-86143?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D2.13.4-r5",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-64720",
+        "affected_version": "<1.6.53-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "1.6.53-r0",
+        "purls": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.1",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-64720?s=alpine&n=libpng&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.6.53-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-65018",
+        "affected_version": "<1.6.53-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "1.6.53-r0",
+        "purls": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.1",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-65018?s=alpine&n=libpng&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.6.53-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-66293",
+        "affected_version": "<1.6.53-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "1.6.53-r0",
+        "purls": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.1",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-66293?s=alpine&n=libpng&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.6.53-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-9080",
+        "affected_version": "<=8.14.0-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.3",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-9080?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.14.0-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-69419",
+        "affected_version": "<3.3.6-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.6-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.4",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-69419?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.6-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-13608",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.4",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-13608?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-89161",
+        "affected_version": "<10.43-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "10.43-r1",
+        "purls": [
+          "pkg:apk/alpine/pcre2@10.43-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.4",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-89161?s=alpine&n=pcre2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C10.43-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-9547",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.4",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-9547?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-49795",
+        "affected_version": "<2.13.9-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "2.13.9-r0",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-49795?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.13.9-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-5399",
+        "affected_version": "<8.14.1-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "8.14.1-r0",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-5399?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-59375",
+        "affected_version": "<2.7.2-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "2.7.2-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-59375?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.7.2-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-6021",
+        "affected_version": "<2.13.9-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "2.13.9-r0",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-6021?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.13.9-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-69420",
+        "affected_version": "<3.3.6-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.6-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-69420?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.6-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-69421",
+        "affected_version": "<3.3.6-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.6-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-69421?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.6-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-9086",
+        "affected_version": "<8.14.1-r2",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "8.14.1-r2",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-9086?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r2",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-9230",
+        "affected_version": "<3.3.5-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.5-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-9230?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.5-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-12064",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-12064?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-27135",
+        "affected_version": "<1.68.1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "1.68.1",
+        "purls": [
+          "pkg:apk/alpine/nghttp2@1.64.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-27135?s=alpine&n=nghttp2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.68.1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-28388",
+        "affected_version": "<3.3.7-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.7-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-28388?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-28389",
+        "affected_version": "<3.3.7-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.7-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-28389?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-28390",
+        "affected_version": "<3.3.7-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.7-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-28390?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-31790",
+        "affected_version": "<3.3.7-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.7-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-31790?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-33416",
+        "affected_version": "<1.6.56-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "1.6.56-r0",
+        "purls": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-33416?s=alpine&n=libpng&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.6.56-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-33630",
+        "affected_version": "<1.34.8-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "1.34.8-r0",
+        "purls": [
+          "pkg:apk/alpine/c-ares@1.34.5-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-33630?s=alpine&n=c-ares&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.34.8-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-34183",
+        "affected_version": "<3.3.7-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.7-r1",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-34183?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-3805",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-3805?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-45445",
+        "affected_version": "<3.3.7-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.7-r1",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-45445?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-5773",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-5773?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-6276",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-6276?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-63072",
+        "affected_version": "<3.3.7-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.7-r1",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-63072?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-63076",
+        "affected_version": "<3.3.7-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.7-r1",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-63076?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-72897",
+        "affected_version": "<3.3.7-r2",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.7-r2",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-72897?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r2",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-80229",
+        "affected_version": "<=8.14.0-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-80229?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.14.0-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-80230",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-80230?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-80231",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-80231?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-80255",
+        "affected_version": "<=8.14.0-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-80255?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.14.0-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-82208",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-82208?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-84784",
+        "affected_version": "<3.3.7-r2",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.7-r2",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-84784?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r2",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-8932",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-8932?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-9076",
+        "affected_version": "<3.3.7-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.7-r1",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-9076?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-9545",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.5",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-9545?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-103111",
+        "affected_version": "<10.43-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "10.43-r1",
+        "purls": [
+          "pkg:apk/alpine/pcre2@10.43-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.6",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-103111?s=alpine&n=pcre2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C10.43-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-33636",
+        "affected_version": "<1.6.56-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "1.6.56-r0",
+        "purls": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.6",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-33636?s=alpine&n=libpng&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.6.56-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-4775",
+        "affected_version": "<4.7.2-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "4.7.2-r0",
+        "purls": [
+          "pkg:apk/alpine/tiff@4.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "7.8",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-4775?s=alpine&n=tiff&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C4.7.2-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-86140",
+        "affected_version": "<=2.13.4-r5",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "8.0",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-86140?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D2.13.4-r5",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-28387",
+        "affected_version": "<3.3.7-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.7-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "8.1",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-28387?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-40200",
+        "affected_version": "<1.2.5-r11",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "1.2.5-r11",
+        "purls": [
+          "pkg:apk/alpine/musl@1.2.5-r9?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "8.1",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-40200?s=alpine&n=musl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.2.5-r11",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-8286",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "8.1",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-8286?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-92392",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "8.1",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-92392?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-102633",
+        "affected_version": "<2.9.0-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "2.9.0-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "8.2",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-102633?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.9.0-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-82209",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "8.2",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-82209?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-84782",
+        "affected_version": "<3.3.7-r2",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.7-r2",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "8.2",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-84782?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r2",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-86145",
+        "affected_version": "<10.43-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "10.43-r1",
+        "purls": [
+          "pkg:apk/alpine/pcre2@10.43-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "8.2",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-86145?s=alpine&n=pcre2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C10.43-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-25646",
+        "affected_version": "<1.6.55-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "1.6.55-r0",
+        "purls": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "8.3",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-25646?s=alpine&n=libpng&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.6.55-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-77214",
+        "affected_version": "<2.9.0-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "2.9.0-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "8.3",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-77214?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.9.0-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-85091",
+        "affected_version": "<1.3.2-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "1.3.2-r1",
+        "purls": [
+          "pkg:apk/alpine/zlib@1.3.1-r2?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "8.3",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-85091?s=alpine&n=zlib&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.3.2-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-66046",
+        "affected_version": "<2.8.4-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "2.8.4-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "8.7",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-66046?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.4-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-76641",
+        "affected_version": "<2.8.4-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "2.8.4-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "8.7",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-76641?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.4-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-93990",
+        "affected_version": "<2.8.5-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "2.8.5-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "8.7",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-93990?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.8.5-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-15467",
+        "affected_version": "<3.3.6-r0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.6-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "8.8",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-15467?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.6-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-45447",
+        "affected_version": "<3.3.7-r1",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "3.3.7-r1",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "8.8",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-45447?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-49794",
+        "affected_version": "<2.13.9-r0",
+        "cvssV3_severity": "CRITICAL",
+        "fixed_version": "2.13.9-r0",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "9.1",
+        "tags": [
+          "CRITICAL"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-49794?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.13.9-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-49796",
+        "affected_version": "<2.13.9-r0",
+        "cvssV3_severity": "CRITICAL",
+        "fixed_version": "2.13.9-r0",
+        "purls": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "9.1",
+        "tags": [
+          "CRITICAL"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-49796?s=alpine&n=libxml2&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.13.9-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-18924",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "CRITICAL",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "9.1",
+        "tags": [
+          "CRITICAL"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-18924?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-34182",
+        "affected_version": "<3.3.7-r1",
+        "cvssV3_severity": "CRITICAL",
+        "fixed_version": "3.3.7-r1",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "9.1",
+        "tags": [
+          "CRITICAL"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-34182?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-75803",
+        "affected_version": "<3.3.7-r1",
+        "cvssV3_severity": "CRITICAL",
+        "fixed_version": "3.3.7-r1",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "9.1",
+        "tags": [
+          "CRITICAL"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-75803?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-8924",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "CRITICAL",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "9.1",
+        "tags": [
+          "CRITICAL"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-8924?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-8926",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "CRITICAL",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "9.1",
+        "tags": [
+          "CRITICAL"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-8926?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-8927",
+        "affected_version": "<8.14.1-r3",
+        "cvssV3_severity": "CRITICAL",
+        "fixed_version": "8.14.1-r3",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "9.1",
+        "tags": [
+          "CRITICAL"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-8927?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C8.14.1-r3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-111497",
+        "affected_version": "<1.1.1-r0",
+        "cvssV3_severity": "CRITICAL",
+        "fixed_version": "1.1.1-r0",
+        "purls": [
+          "pkg:apk/alpine/brotli@1.1.0-r2?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "9.2",
+        "tags": [
+          "CRITICAL"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-111497?s=alpine&n=brotli&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C1.1.1-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-10536",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "CRITICAL",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "9.8",
+        "tags": [
+          "CRITICAL"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-10536?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-11856",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "CRITICAL",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "9.8",
+        "tags": [
+          "CRITICAL"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-11856?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-19931",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "CRITICAL",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "9.8",
+        "tags": [
+          "CRITICAL"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-19931?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-31789",
+        "affected_version": "<3.3.7-r0",
+        "cvssV3_severity": "CRITICAL",
+        "fixed_version": "3.3.7-r0",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "9.8",
+        "tags": [
+          "CRITICAL"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-31789?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-32767",
+        "affected_version": "<2.7.5-r0",
+        "cvssV3_severity": "CRITICAL",
+        "fixed_version": "2.7.5-r0",
+        "purls": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "9.8",
+        "tags": [
+          "CRITICAL"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-32767?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C2.7.5-r0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-63073",
+        "affected_version": "<3.3.7-r1",
+        "cvssV3_severity": "CRITICAL",
+        "fixed_version": "3.3.7-r1",
+        "purls": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "9.8",
+        "tags": [
+          "CRITICAL"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-63073?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C3.3.7-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-9079",
+        "affected_version": "<=8.12.1-r1",
+        "cvssV3_severity": "CRITICAL",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ],
+        "security-severity": "9.8",
+        "tags": [
+          "CRITICAL"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-9079?s=alpine&n=curl&ns=alpine&t=apk&osn=alpine&osv=3.21&vr=%3C%3D8.12.1-r1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      }
+    ]
+  },
+  "api_final": {
+    "file": "api-os-after.sarif.json",
+    "sha256": "c9f9eaa268e9ba37ca41b57517059cf9a9a4b6190f920a88f32a7dab2efa440c",
+    "advisories": 28,
+    "packages": 13,
+    "severity": {
+      "LOW": 26,
+      "MEDIUM": 1,
+      "HIGH": 1
+    },
+    "fixed_version_reported": 0,
+    "findings": [
+      {
+        "id": "CVE-2005-2541",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/tar@1.35%2Bdfsg-3.1?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2005-2541?s=debian&n=tar&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2007-5686",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/shadow@1%3A4.17.4-2?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2007-5686?s=debian&n=shadow&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2010-0928",
+        "affected_version": ">=3.2.1-3",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/openssl@3.5.7-1~deb13u3?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2010-0928?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=13&vr=%3E%3D3.2.1-3",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2010-4756",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/glibc@2.41-12%2Bdeb13u4?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2010-4756?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2011-3374",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/apt@3.0.3?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2011-3374?s=debian&n=apt&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2011-4116",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/perl@5.40.1-6%2Bdeb13u1?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2011-4116?s=debian&n=perl&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2013-4392",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/systemd@257.13-1~deb13u1?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2013-4392?s=debian&n=systemd&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2017-18018",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/coreutils@9.7-3?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2017-18018?s=debian&n=coreutils&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2018-20796",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/glibc@2.41-12%2Bdeb13u4?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2018-20796?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2019-1010022",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/glibc@2.41-12%2Bdeb13u4?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2019-1010022?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2019-1010023",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/glibc@2.41-12%2Bdeb13u4?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2019-1010023?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2019-1010024",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/glibc@2.41-12%2Bdeb13u4?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2019-1010024?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2019-1010025",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/glibc@2.41-12%2Bdeb13u4?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2019-1010025?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2019-9192",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/glibc@2.41-12%2Bdeb13u4?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2019-9192?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2021-45346",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/sqlite3@3.46.1-7%2Bdeb13u2?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2021-45346?s=debian&n=sqlite3&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2022-0563",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/util-linux@2.41.5-0%2Bdeb13u1?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2022-0563?s=debian&n=util-linux&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2023-31437",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/systemd@257.13-1~deb13u1?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2023-31437?s=debian&n=systemd&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2023-31438",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/systemd@257.13-1~deb13u1?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2023-31438?s=debian&n=systemd&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2023-31439",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/systemd@257.13-1~deb13u1?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2023-31439?s=debian&n=systemd&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-5278",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/coreutils@9.7-3?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-5278?s=debian&n=coreutils&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-70873",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/sqlite3@3.46.1-7%2Bdeb13u2?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-70873?s=debian&n=sqlite3&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-102473",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/dash@0.5.12-12?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-102473?s=debian&n=dash&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-102474",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/dash@0.5.12-12?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-102474?s=debian&n=dash&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-53910",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/diffutils@1%3A3.10-4?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-53910?s=debian&n=diffutils&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-56391",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/coreutils@9.7-3?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-56391?s=debian&n=coreutils&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-56392",
+        "affected_version": ">0",
+        "cvssV3_severity": "LOW",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/coreutils@9.7-3?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "LOW"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-56392?s=debian&n=coreutils&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2025-45582",
+        "affected_version": ">=1.35+dfsg-3.1",
+        "cvssV3_severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/tar@1.35%2Bdfsg-3.1?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "4.1",
+        "tags": [
+          "MEDIUM"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2025-45582?s=debian&n=tar&ns=debian&t=deb&osn=debian&osv=13&vr=%3E%3D1.35%2Bdfsg-3.1",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      },
+      {
+        "id": "CVE-2026-85091",
+        "affected_version": ">0",
+        "cvssV3_severity": "HIGH",
+        "fixed_version": "not fixed",
+        "purls": [
+          "pkg:deb/debian/zlib@1%3A1.3.dfsg%2Breally1.3.1-1?os_distro=trixie&os_name=debian&os_version=13"
+        ],
+        "security-severity": "8.3",
+        "tags": [
+          "HIGH"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-85091?s=debian&n=zlib&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      }
+    ]
+  },
+  "frontend_final": {
+    "file": "frontend-os-release-candidate.sarif.json",
+    "sha256": "419cc51c83c55ac0f4d1835d6ea24d6ec3b03abe885f12c9f906e321554234c6",
+    "advisories": 1,
+    "packages": 1,
+    "severity": {
+      "UNSPECIFIED": 1
+    },
+    "fixed_version_reported": 1,
+    "findings": [
+      {
+        "id": "CVE-2026-107891",
+        "affected_version": "<1.2.6-r6",
+        "cvssV3_severity": "UNSPECIFIED",
+        "fixed_version": "1.2.6-r6",
+        "purls": [
+          "pkg:apk/alpine/musl@1.2.6-r3?os_name=alpine&os_version=3.24"
+        ],
+        "security-severity": "3.1",
+        "tags": [
+          "UNSPECIFIED"
+        ],
+        "source": "https://scout.docker.com/v/CVE-2026-107891?s=alpine&n=musl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.2.6-r6",
+        "reviewer": null,
+        "decision": null,
+        "disposition": "Independent security disposition pending; no suppression applied"
+      }
+    ]
+  }
+}

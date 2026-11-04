@@ -1,0 +1,290 @@
+[
+  {
+    "memory.current": "1324253184\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 12026787\nuser_usec 6344496\nsystem_usec 5682290\nnr_periods 112\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1239191552\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 19895906\nuser_usec 13080049\nsystem_usec 6815857\nnr_periods 166\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1239638016\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 27832702\nuser_usec 19960827\nsystem_usec 7871875\nnr_periods 220\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1239638016\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 36610761\nuser_usec 27773542\nsystem_usec 8837219\nnr_periods 283\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1122877440\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 45351271\nuser_usec 35507178\nsystem_usec 9844092\nnr_periods 341\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1123115008\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 52894382\nuser_usec 42132234\nsystem_usec 10762147\nnr_periods 393\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1122537472\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 60091981\nuser_usec 48394194\nsystem_usec 11697787\nnr_periods 444\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1122603008\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 68188470\nuser_usec 55539599\nsystem_usec 12648870\nnr_periods 499\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1122701312\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 75528914\nuser_usec 62010450\nsystem_usec 13518464\nnr_periods 555\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1122562048\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 83427377\nuser_usec 68905971\nsystem_usec 14521406\nnr_periods 611\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1122820096\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 90866958\nuser_usec 75386909\nsystem_usec 15480049\nnr_periods 665\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1123209216\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 97847160\nuser_usec 81488774\nsystem_usec 16358386\nnr_periods 717\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1123237888\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 105184542\nuser_usec 87832142\nsystem_usec 17352400\nnr_periods 772\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1123471360\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 112517083\nuser_usec 94367212\nsystem_usec 18149870\nnr_periods 821\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1123491840\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 121053776\nuser_usec 101982721\nsystem_usec 19071055\nnr_periods 882\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1123192832\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 129103820\nuser_usec 109063089\nsystem_usec 20040731\nnr_periods 934\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1123377152\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 136113045\nuser_usec 115220430\nsystem_usec 20892615\nnr_periods 987\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1123794944\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 143142568\nuser_usec 121435810\nsystem_usec 21706757\nnr_periods 1038\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1132687360\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 150858364\nuser_usec 128220719\nsystem_usec 22637644\nnr_periods 1095\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1123659776\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 158231359\nuser_usec 134720367\nsystem_usec 23510991\nnr_periods 1145\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1123663872\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 166391980\nuser_usec 141864675\nsystem_usec 24527305\nnr_periods 1205\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1124126720\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 173170008\nuser_usec 147845805\nsystem_usec 25324203\nnr_periods 1256\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1123729408\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 180362199\nuser_usec 154130196\nsystem_usec 26232003\nnr_periods 1307\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1123639296\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 188520959\nuser_usec 161292757\nsystem_usec 27228201\nnr_periods 1362\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1123979264\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 195480020\nuser_usec 167503500\nsystem_usec 27976519\nnr_periods 1413\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1123749888\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 203134401\nuser_usec 174233592\nsystem_usec 28900808\nnr_periods 1467\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1124184064\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 211255788\nuser_usec 181332231\nsystem_usec 29923557\nnr_periods 1522\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1124024320\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 218640415\nuser_usec 187821958\nsystem_usec 30818457\nnr_periods 1573\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1124093952\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 226575018\nuser_usec 194819267\nsystem_usec 31755750\nnr_periods 1631\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1124048896\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 233770588\nuser_usec 201230589\nsystem_usec 32539999\nnr_periods 1684\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1124261888\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 240523176\nuser_usec 207098204\nsystem_usec 33424972\nnr_periods 1736\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1124143104\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 249280830\nuser_usec 214770248\nsystem_usec 34510582\nnr_periods 1797\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1124835328\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 255926532\nuser_usec 220595926\nsystem_usec 35330606\nnr_periods 1844\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1123794944\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 263383360\nuser_usec 227242691\nsystem_usec 36140668\nnr_periods 1897\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1124065280\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 271157886\nuser_usec 234158840\nsystem_usec 36999045\nnr_periods 1952\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1124290560\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 277780489\nuser_usec 240014145\nsystem_usec 37766343\nnr_periods 2001\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1124069376\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 285449045\nuser_usec 246691345\nsystem_usec 38757699\nnr_periods 2056\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1123942400\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 294281199\nuser_usec 254489653\nsystem_usec 39791545\nnr_periods 2121\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1124065280\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 302352583\nuser_usec 261632459\nsystem_usec 40720124\nnr_periods 2177\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1124151296\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 309872095\nuser_usec 268277060\nsystem_usec 41595035\nnr_periods 2229\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1124388864\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 317091445\nuser_usec 274542162\nsystem_usec 42549283\nnr_periods 2282\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1118973952\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 326040865\nuser_usec 282447669\nsystem_usec 43593196\nnr_periods 2345\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1119035392\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 335239684\nuser_usec 290580692\nsystem_usec 44658992\nnr_periods 2411\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1119158272\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 344854392\nuser_usec 299136224\nsystem_usec 45718167\nnr_periods 2478\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1119203328\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 355559002\nuser_usec 308537451\nsystem_usec 47021551\nnr_periods 2552\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1119105024\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 364317409\nuser_usec 316079471\nsystem_usec 48237937\nnr_periods 2616\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1119027200\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 373900515\nuser_usec 324625988\nsystem_usec 49274526\nnr_periods 2686\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  },
+  {
+    "memory.current": "1119043584\n",
+    "memory.peak": "1338171392\n",
+    "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+    "cpu.stat": "usage_usec 384098865\nuser_usec 333647944\nsystem_usec 50450920\nnr_periods 2762\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+  }
+]

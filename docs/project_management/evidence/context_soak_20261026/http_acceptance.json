@@ -1,0 +1,5 @@
+{
+  "assertions_passed": true,
+  "responses": 24,
+  "verification": "offline assertions over captured raw responses; no added traffic during soak"
+}

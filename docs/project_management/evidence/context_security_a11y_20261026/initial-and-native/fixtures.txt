@@ -1,0 +1,5 @@
+[{"case": "haplotype", "status": 200, "equal": true, "body_sha256": "a12cda35541b36f7b4503d57bffad33ab6af2aa8b5bd7886db31becfa48bda58"}, {"case": "included", "status": 200, "equal": true, "body_sha256": "b255552729da4c3853b157f3a62643d61119e4b445193c65bca3ab3b49f91746"}, {"case": "empty", "status": 200, "equal": true, "body_sha256": "47fe0e6711519f1ee2b5a26c7b83527581656a6cbf63505165a0eda645d7ffda"}, {"case": "conflict", "status": 200, "equal": true, "body_sha256": "55e21c2bb27826a673fd4fa922ac0a15f0c3157cfaaba2c5ba78a2ecd4d8604e"}, {"case": "multi_locus", "status": 200, "equal": true, "body_sha256": "47fe0e6711519f1ee2b5a26c7b83527581656a6cbf63505165a0eda645d7ffda"}, {"case": "paginated", "status": 200, "equal": true, "body_sha256": "405424af06e4cb8c5fbd278fa56720c8580b1c1fc724f6fc8c012304ee1410f8"}, {"case": "next_page", "status": 200, "equal": true, "body_sha256": "abf2aa1ffbd2edb39c8df5f69d7aed6c6d3df237b479558e5edda178db6bea79"}]
+
+STDERR:
+ Container genomeflow-context-security-20261026-runner-run-0853c34b7d4c Creating 
+ Container genomeflow-context-security-20261026-runner-run-0853c34b7d4c Created 

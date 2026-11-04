@@ -1,0 +1,9 @@
+{
+  "Name": "docker-desktop",
+  "OperatingSystem": "Docker Desktop",
+  "KernelVersion": "6.6.87.2-microsoft-standard-WSL2",
+  "NCPU": 18,
+  "MemTotal": 16535703552,
+  "ServerVersion": "29.8.2",
+  "CgroupVersion": "2"
+}

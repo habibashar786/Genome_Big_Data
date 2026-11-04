@@ -1,0 +1,13 @@
+{
+  "args": [
+    "docker",
+    "compose",
+    "-p",
+    "genomeflow-context-security-final-20261026",
+    "-f",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\context-security-a11y-20261026-final\\compose.json",
+    "logs",
+    "--no-color"
+  ],
+  "returncode": 0
+}

@@ -1,0 +1,27 @@
+{
+  "relationship_entries": 191,
+  "variants": 182,
+  "distinct_old_ids": 30,
+  "chronology_counts": {
+    "source_updated_on_or_after_retirement": 133,
+    "source_updated_before_retirement": 58
+  },
+  "entries_with_local_targets": 86,
+  "entries_with_recorded_bound_overlap": 86,
+  "entries_matching_pending_gene_token": 0,
+  "new_gene_links": 0,
+  "quality_status": "fail",
+  "quality_counts": {
+    "pass": 11,
+    "warn": 1,
+    "fail": 1
+  },
+  "input_sha256": {
+    ".tools\\identity-423-20261031\\remaining_adjudication.csv": "fd00faa9ed1ea2b2155ad2dfce2f290f9a2e09cbf0676437ffc01c2119bf9759",
+    ".tools\\population-shapes-20261024\\annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+    ".tools\\identity-followup-20261031\\gene_link_candidate\\dim_gene.parquet": "fff6208a2592fc54df7d49dd480e5a5f16b53a5e06450486bcbb2fb6ac235f9f",
+    ".tools\\identity-followup-20261031\\gene_link_candidate\\variant_gene_audit.parquet": "523833e9af82cb3d21a8578315979800755f26aa3cb5ad4cc64dea9f42cf6a56",
+    ".tools\\identity-followup-20261031\\reference_receipt.json": "7661f16094e8dafcfd43f623ce6c4235fd1e3d3672dcdaff5e2be8df6222b217"
+  },
+  "limitation": "Source updated date does not date each annotation. Bound overlap is geometric context, not identity/effect proof. Current replacement/reference chronology remains explicit."
+}

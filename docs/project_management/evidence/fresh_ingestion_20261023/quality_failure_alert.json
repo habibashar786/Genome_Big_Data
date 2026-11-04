@@ -1,0 +1,18 @@
+{
+  "delivery": "local_file",
+  "events": [
+    {
+      "id": "01f1f3cfd9c61cc944bad0d4f336d48543b21992e9559547e4098a60678d2289",
+      "dag_id": "genomeflow_local_fresh_daily_v1",
+      "run_id": "scheduled__2026-10-23T00:00:00+00:00",
+      "task_id": "quality",
+      "attempt": 1,
+      "event": "failure",
+      "error_type": "RuntimeError",
+      "created_utc": "2026-10-23T09:55:18.733964+00:00",
+      "delivery": "local_file",
+      "action": "Inspect the task log in local Airflow; reconcile source/manifest before retrying."
+    }
+  ],
+  "count": 1
+}

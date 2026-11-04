@@ -1,0 +1,86 @@
+data_lake_backup_restore passed
+2026-10-21 22:41:13,746 | INFO | EnsemblSilverPromoter | Reading bronze: C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\bronze\ensembl\ingestion_date=2026-09-24\ensembl.parquet
+2026-10-21 22:41:13,958 | INFO | EnsemblSilverPromoter | Promoted ensembl: 78733 rows in -> 78733 rows out (0 duplicates dropped)
+silver_ensembl passed
+2026-10-21 22:41:13,979 | INFO | ClinVarSilverPromoter | Reading bronze: C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\bronze\clinvar\ingestion_date=2026-09-24\clinvar.parquet
+2026-10-21 22:41:15,550 | INFO | ClinVarSilverPromoter | Promoted clinvar: 300000 rows in -> 299936 rows out (64 duplicates dropped)
+silver_clinvar passed
+2026-10-21 22:41:15,613 | INFO | CBioPortalClinicalSilverPromoter | Reading bronze: C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\bronze\cbioportal_clinical\ingestion_date=2026-09-24\cbioportal_clinical.parquet
+2026-10-21 22:41:15,766 | INFO | CBioPortalClinicalSilverPromoter | Promoted cbioportal_clinical: 71571 rows in -> 71571 rows out (0 duplicates dropped)
+silver_cbioportal_clinical passed
+2026-10-21 22:41:15,795 | INFO | CBioPortalMutationSilverPromoter | Reading bronze: C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\bronze\cbioportal_mutation\ingestion_date=2026-09-24\cbioportal_mutation.parquet
+2026-10-21 22:41:15,850 | INFO | CBioPortalMutationSilverPromoter | Promoted cbioportal_mutation: 2209 rows in -> 2200 rows out (9 duplicates dropped)
+silver_cbioportal_mutation passed
+2026-10-21 22:41:15,866 | INFO | GTExSilverPromoter | Reading bronze: C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\bronze\gtex_expression\ingestion_date=2026-09-24\gtex_expression.parquet
+2026-10-21 22:41:16,528 | INFO | GTExSilverPromoter | Promoted gtex_expression: 56200 rows in -> 56200 rows out (0 duplicates dropped)
+silver_gtex_expression passed
+2026-10-21 22:41:18,345 | INFO | gold_builder | Wrote gold.dim_chromosome: 25 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\gold\dim_chromosome.parquet
+2026-10-21 22:41:18,459 | INFO | gold_builder | Wrote gold.dim_gene: 78733 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\gold\dim_gene.parquet
+2026-10-21 22:41:18,466 | INFO | gold_builder | Wrote gold.dim_tissue: 54 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\gold\dim_tissue.parquet
+2026-10-21 22:41:18,471 | INFO | gold_builder | Wrote gold.dim_study: 3 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\gold\dim_study.parquet
+2026-10-21 22:41:18,484 | INFO | gold_builder | Wrote gold.dim_subject: 2235 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\gold\dim_subject.parquet
+2026-10-21 22:41:18,801 | WARNING | gold_builder | 36907/78733 dim_gene rows share a gene_symbol with another row -- using first match only for symbol-based fact joins (fact_variant, fact_mutation). dim_gene itself is unaffected.
+2026-10-21 22:41:18,975 | INFO | gold_builder | 14016/299936 fact_variant rows have no gene_key (gene_symbol did not resolve against dim_gene) -- see sample_queries.sql #5
+2026-10-21 22:41:21,330 | WARNING | gold_builder | 36907/78733 dim_gene rows share a gene_symbol with another row -- using first match only for symbol-based fact joins (fact_variant, fact_mutation). dim_gene itself is unaffected.
+2026-10-21 22:41:21,966 | INFO | gold_builder | Wrote gold.fact_variant: 299936 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\gold\fact_variant.parquet
+2026-10-21 22:41:22,889 | INFO | gold_builder | Wrote gold.fact_expression: 3034800 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\gold\fact_expression.parquet
+2026-10-21 22:41:22,898 | INFO | gold_builder | Wrote gold.fact_mutation: 2200 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\gold\fact_mutation.parquet
+2026-10-21 22:41:22,941 | INFO | gold_builder | Wrote gold.fact_clinical_observation: 61860 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\gold\fact_clinical_observation.parquet
+gold_build passed
+2026-10-21 22:41:24,108 | INFO | data_quality.run_checks | [PASS] reference_build_consistency (ensembl): All 78733 rows are GRCh38
+2026-10-21 22:41:24,108 | INFO | data_quality.run_checks | [PASS] reference_build_consistency (clinvar): All 299936 rows are GRCh38
+2026-10-21 22:41:24,108 | INFO | data_quality.run_checks | [PASS] reference_build_consistency (gtex_expression): All 56200 rows are GRCh38
+2026-10-21 22:41:24,108 | INFO | data_quality.run_checks | [PASS] reference_build_consistency (gold.dim_chromosome): All 25 rows are GRCh38
+2026-10-21 22:41:24,108 | WARNING | data_quality.run_checks | [WARN] gene_key_resolution (gold.fact_variant): 4.67% of fact_variant rows have no gene_key (source identifier did not resolve against dim_gene). Diagnostic: 14016 ClinVar rows have non-empty symbols absent from dim_gene; they require an auditable cross-reference review and are not auto-aliased.
+2026-10-21 22:41:24,108 | WARNING | data_quality.run_checks | [WARN] gene_key_resolution (gold.fact_expression): 2.82% of fact_expression rows have no gene_key (source identifier did not resolve against dim_gene). Diagnostic: 1584 GTEx Ensembl IDs are absent from dim_gene; they require reference-release reconciliation and are not auto-mapped.
+2026-10-21 22:41:24,109 | INFO | data_quality.run_checks | [PASS] silver_drop_rate (cbioportal_clinical): cbioportal_clinical: dropped 0.00% of rows promoting bronze -> silver (71571 in -> 71571 out)
+2026-10-21 22:41:24,109 | INFO | data_quality.run_checks | [PASS] silver_drop_rate (cbioportal_mutation): cbioportal_mutation: dropped 0.41% of rows promoting bronze -> silver (2209 in -> 2200 out)
+2026-10-21 22:41:24,109 | INFO | data_quality.run_checks | [PASS] silver_drop_rate (clinvar): clinvar: dropped 0.02% of rows promoting bronze -> silver (300000 in -> 299936 out)
+2026-10-21 22:41:24,109 | INFO | data_quality.run_checks | [PASS] silver_drop_rate (ensembl): ensembl: dropped 0.00% of rows promoting bronze -> silver (78733 in -> 78733 out)
+2026-10-21 22:41:24,109 | INFO | data_quality.run_checks | [PASS] silver_drop_rate (gtex_expression): gtex_expression: dropped 0.00% of rows promoting bronze -> silver (56200 in -> 56200 out)
+2026-10-21 22:41:24,109 | INFO | data_quality.run_checks | Data quality report written to C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\data_quality_reports\latest_report.json -- overall status: WARN
+data_quality_gate passed
+2026-10-21 22:41:24,117 | INFO | analytics | Loaded gold.dim_chromosome into sqlite (25 rows)
+2026-10-21 22:41:24,406 | INFO | analytics | Loaded gold.dim_gene into sqlite (78733 rows)
+2026-10-21 22:41:24,414 | INFO | analytics | Loaded gold.dim_tissue into sqlite (54 rows)
+2026-10-21 22:41:24,419 | INFO | analytics | Loaded gold.dim_study into sqlite (3 rows)
+2026-10-21 22:41:24,434 | INFO | analytics | Loaded gold.dim_subject into sqlite (2235 rows)
+2026-10-21 22:41:26,070 | INFO | analytics | Loaded gold.fact_variant into sqlite (299936 rows)
+2026-10-21 22:41:30,718 | INFO | analytics | Loaded gold.fact_expression into sqlite (3034800 rows)
+2026-10-21 22:41:30,727 | INFO | analytics | Loaded gold.fact_mutation into sqlite (2200 rows)
+2026-10-21 22:41:30,823 | INFO | analytics | Loaded gold.fact_clinical_observation into sqlite (61860 rows)
+2026-10-21 22:41:34,792 | INFO | analytics.run_views | Wrote analytics.gene_cross_fact_rollup: 41826 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\gold\analytics\gene_cross_fact_rollup.parquet
+2026-10-21 22:41:34,829 | INFO | analytics.run_views | Wrote analytics.survival_by_mutation_status: 11 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\gold\analytics\survival_by_mutation_status.parquet
+2026-10-21 22:41:37,199 | INFO | analytics.run_views | Wrote analytics.tissue_expression_profile: 54 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\gold\analytics\tissue_expression_profile.parquet
+2026-10-21 22:41:37,208 | INFO | analytics.run_views | Wrote analytics.study_cohort_summary: 3 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\gold\analytics\study_cohort_summary.parquet
+2026-10-21 22:41:37,411 | INFO | analytics.run_views | Wrote analytics.chromosome_variant_density: 25 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\gold\analytics\chromosome_variant_density.parquet
+2026-10-21 22:41:37,463 | INFO | analytics.run_views | Wrote analytics.cross_study_driver_gene_comparison: 30 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\gold\analytics\cross_study_driver_gene_comparison.parquet
+2026-10-21 22:41:37,552 | INFO | analytics.run_views | Wrote analytics.clinical_attribute_coverage: 99 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\gold\analytics\clinical_attribute_coverage.parquet
+2026-10-21 22:41:41,696 | INFO | analytics.run_views | Wrote analytics.tissue_specificity_index: 40685 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-3\replay\gold\analytics\tissue_specificity_index.parquet
+2026-10-21 22:41:41,745 | INFO | analytics.run_views | Phase 11 analytics complete: 8 views materialized
+analytics_views passed
+2026-10-21 22:41:41,838 | INFO | ml_run_pipeline | Starting GenomeFlow Phase 12 Machine Learning Pipeline...
+C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.venv-win\Lib\site-packages\sklearn\impute\_base.py:647: UserWarning: Skipping features without any observed values: ['expr_TP53' 'expr_BRCA1' 'expr_BRCA2' 'expr_EGFR' 'expr_KRAS'
+ 'expr_PIK3CA' 'expr_PTEN' 'expr_MYC' 'expr_RB1' 'expr_BRAF' 'expr_ERBB2']. At least one non-missing value is needed for imputation with strategy='median'.
+  warnings.warn(
+Traceback (most recent call last):
+  File "C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\scripts\local_pipeline_recovery.py", line 42, in stage
+    result = fn()
+             ^^^^
+  File "C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\scripts\local_pipeline_recovery.py", line 131, in train
+    path = run_ml_pipeline(gold_dir=replay/'gold', output_dir=replay/'gold/ml_models')
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\ml\run_pipeline.py", line 90, in run_ml_pipeline
+    X, y, feature_names = create_feature_matrix(df_subj, df_mut, df_expr)
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\ml\feature_engineering.py", line 162, in create_feature_matrix
+    dataset[expr_cols] = imputer.fit_transform(dataset[expr_cols])
+    ~~~~~~~^^^^^^^^^^^
+  File "C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.venv-win\Lib\site-packages\pandas\core\frame.py", line 4310, in __setitem__
+    self._setitem_array(key, value)
+  File "C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.venv-win\Lib\site-packages\pandas\core\frame.py", line 4361, in _setitem_array
+    self._iset_not_inplace(key, value)
+  File "C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.venv-win\Lib\site-packages\pandas\core\frame.py", line 4388, in _iset_not_inplace
+    raise ValueError("Columns must be same length as key")
+ValueError: Columns must be same length as key
+{"passed": false, "live_data_unchanged": true}

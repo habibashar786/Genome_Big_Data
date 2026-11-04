@@ -1,0 +1,17 @@
+{
+  "annotations": {
+    "rows_checked": 49981,
+    "groups_checked": 49981,
+    "zero_copy_groups": 49981,
+    "positions_equal": true
+  },
+  "relationships": {
+    "rows_checked": 508451,
+    "groups_checked": 49870,
+    "zero_copy_groups": 49870,
+    "positions_equal": true
+  },
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "scope": "Full-population row selection equivalence; no biological interpretation or new gate credit"
+}

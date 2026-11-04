@@ -1,0 +1,75 @@
+															4068 region Source context result
+																4069 status
+																	4070 text Gate blocked · Independent approval pending
+																	4071 text VariationID
+																	4072 text 3572
+																	4073 text . Showing
+																	4074 text 51
+																	4075 text –
+																	4076 text 100
+																	4077 text of
+																	4078 text 137
+																	4079 text source relationships.
+																4080 text Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.
+																4081 list
+																	4082 term VariationID
+																		4083 text VariationID
+																	4084 text 3572
+																	4085 term Record shape
+																		4086 text Record shape
+																	4087 text ClassifiedRecord/SimpleAllele
+																	4088 term Coordinate review
+																		4089 text Coordinate review
+																	4090 text exact_outer_bounds
+																	4091 term Review snapshot
+																		4092 text Review snapshot
+																	4093 text dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6
+																4094 text 137
+																4095 text source relationships; showing
+																4096 text 51
+																4097 text –
+																4098 text 100
+																4099 text .
+																4100 region Source relationship table
+																	4101 table Source relationships · effects unassessed
+																		4102 text Source relationships · effects unassessed
+																		4103 row
+																			4104 column header SOURCE ENTITY
+																			4105 column header ENTITY TYPE
+																			4106 column header RELATIONSHIP
+																			4107 column header CONTEXT
+																			4108 column header IDENTITY REVIEW
+																			4109 column header EFFECTS
+																		4110 row
+																			4111 item WBP1L · GeneID 54838
+																			4112 item protein-coding
+																			4113 item calculated: genes overlapped by variant
+																			4114 item ClassifiedRecord/SimpleAllele
+																			4115 item identified
+																			4116 item unassessed
+																		4117 row
+																			4118 item ACTR1A · GeneID 10121
+																			4119 item protein-coding
+																			4120 item calculated: genes overlapped by variant
+																			4121 item ClassifiedRecord/SimpleAllele
+																			4122 item identified
+																			4123 item unassessed
+																		4124 row
+																			4125 item ARL3 · GeneID 403
+																			4126 item protein-coding
+																			4127 item calculated: genes overlapped by variant
+																			4128 item ClassifiedRecord/SimpleAllele
+																			4129 item identified
+																			4130 item unassessed
+																		4131 row
+																			4132 item AS3MT · GeneID 57412
+																			4133 item protein-coding
+																			4134 item calculated: genes overlapped by variant
+																			4135 item ClassifiedRecord/SimpleAllele
+																			4136 item identified
+																			4137 item unassessed
+																		4138 row
+																			4139 item ATP5MK · GeneID 84833
+																			4140 item protein-coding
+																			4141 item calculated: genes overlapped by variant
+																			4142 item ClassifiedRecord/SimpleAllele

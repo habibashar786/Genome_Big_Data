@@ -23,7 +23,7 @@ no-op), not a bug to work around here.
 
 from __future__ import annotations
 
-from datetime import datetime, timedelta
+from datetime import datetime, timezone
 
 from airflow.decorators import dag, task
 
@@ -62,7 +62,7 @@ def replay_clinvar_events() -> str:
     dag_id="genomeflow_streaming_demo",
     description="Manually-triggered demo: replay ClinVar silver rows through the Phase 8 Kafka producer",
     schedule=None,
-    start_date=datetime(2026, 1, 1),
+    start_date=datetime(2026, 1, 1, tzinfo=timezone.utc),
     catchup=False,
     default_args=DEFAULT_ARGS,
     tags=["genomeflow", "streaming", "phase9", "demo"],

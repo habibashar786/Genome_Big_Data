@@ -1,0 +1,13 @@
+{
+  "checked": 64,
+  "failures": [
+    {
+      "ratio": 1,
+      "required": 3,
+      "text": "From genomic evidence to reviewable target hypotheses."
+    }
+  ],
+  "minimum": 1,
+  "route": "/",
+  "skipped": 0
+}

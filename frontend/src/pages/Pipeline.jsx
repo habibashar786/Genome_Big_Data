@@ -77,11 +77,11 @@ export default function Pipeline() {
         </div>
         <div style={{ display: 'flex', gap: 12, marginBottom: 24, flexWrap: 'wrap' }}>
           {[
-            { label: 'Last Run',     value: '57.5s',   color: 'var(--accent-primary)' },
-            { label: 'Records In',   value: '284,391', color: 'var(--accent-purple)'  },
-            { label: 'Records Gold', value: '8,532',   color: 'var(--accent-green)'   },
-            { label: 'DQ Checks',    value: '3 / 3 ✅', color: 'var(--accent-amber)'  },
-            { label: 'Tests',        value: platform?.verification?.python_tests || 'checking…', color: 'var(--accent-green)' },
+            { label: 'Example Run · Fixture',     value: '57.5s',   color: 'var(--accent-primary)' },
+            { label: 'Records In · Fixture',   value: '284,391', color: 'var(--accent-purple)'  },
+            { label: 'Records Gold · Fixture', value: '8,532',   color: 'var(--accent-green)'   },
+            { label: 'DQ Checks · Fixture',    value: '3 / 3 ✅', color: 'var(--accent-amber)'  },
+            { label: 'Current Test Evidence', value: 'Not available', color: 'var(--text-muted)' },
           ].map(p => (
             <div key={p.label} className="card" style={{ flex: '0 0 auto', padding: '12px 20px' }}>
               <div style={{ fontSize: 11, color: 'var(--text-muted)', textTransform: 'uppercase', letterSpacing: '0.5px' }}>{p.label}</div>
@@ -94,7 +94,7 @@ export default function Pipeline() {
           {/* DAG task list */}
           <div className="card">
             <div className="section-header">
-              <div className="section-title">⚙️ Airflow DAG Tasks</div>
+              <div className="section-title">⚙️ Example Airflow DAG Tasks · Fixture</div>
               <span className="badge badge-success">genomeflow_batch_pipeline</span>
             </div>
 
@@ -167,7 +167,7 @@ export default function Pipeline() {
                 { cat: 'Storage',        items: ['Parquet (Delta-style)', 'PostgreSQL (optional)'] },
                 { cat: 'ML',             items: ['scikit-learn', 'SHAP', 'joblib'] },
                 { cat: 'API',            items: ['FastAPI', 'Pydantic v2', 'CORS'] },
-                { cat: 'Quality',        items: ['Pydantic checks', '94 local tests', '2 container DAGs'] },
+                { cat: 'Quality',        items: ['Pydantic checks', 'See recorded verification evidence'] },
               ].map(row => (
                 <div key={row.cat} style={{ display: 'flex', gap: 10, marginBottom: 8, alignItems: 'flex-start' }}>
                   <span style={{ fontSize: 11, fontWeight: 600, color: 'var(--text-muted)', width: 88, flexShrink: 0, textTransform: 'uppercase', letterSpacing: '0.5px', paddingTop: 2 }}>{row.cat}</span>

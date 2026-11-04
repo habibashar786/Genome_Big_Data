@@ -53,6 +53,8 @@ def test_build_fact_variant_flags_unresolved_gene_symbol():
         "review_status": ["reviewed", "reviewed"],
         "rsid": ["rs1", "rs2"],
         "number_submitters": [3, 1],
+        "phenotype_list": ["Source condition|not provided", None],
+        "allele_frequency": [0, None],
     })
 
     fact = gb.build_fact_variant(clinvar, dim_chr, dim_gene)
@@ -62,6 +64,9 @@ def test_build_fact_variant_flags_unresolved_gene_symbol():
     unresolved = fact[fact["variation_id"] == "2"].iloc[0]
     assert resolved["gene_key"] == dim_gene.loc[dim_gene["gene_symbol"] == "TP53", "gene_key"].iloc[0]
     assert pd.isna(unresolved["gene_key"])
+    assert resolved["phenotype_list"] == "Source condition|not provided"
+    assert resolved["allele_frequency"] == 0
+    assert pd.isna(unresolved["phenotype_list"])
 
 
 def test_build_fact_variant_does_not_fan_out_on_duplicate_gene_symbol():

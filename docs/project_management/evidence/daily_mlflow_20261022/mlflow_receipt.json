@@ -1,0 +1,18 @@
+{
+  "run_id": "3e2921b8108d429b904eb03462c35b07",
+  "experiment_id": "2",
+  "airflow_run_id": "scheduled__2026-10-22T00:00:00+00:00",
+  "status": "FINISHED",
+  "artifact_hashes": {
+    "survival_classifier.joblib": "6fcf74933dbd3a7f1859b055ebc34b0ab9e29054bc2faee2f78daec09f4f0488",
+    "_model_metadata.json": "272ff8f0a5037183fc55271b4b9159a25cbc1deaea5f078fa76ecddd05549353",
+    "evaluation_report.json": "1931a5a506cc55a07112e377ba1408ae0022cdc8dbb56f172a2caa6543e15d7f",
+    "explanation_background.csv": "d3e666f9d05e28ee77b961babd2ea639a968f487420fc808bf0bb2ffca009033",
+    "shap_summary.json": "53864679d4ebe45e6f5467527b5b32cf32cd0b13289990ce1e7363c2b815e6df",
+    "run_manifest.json": "bab99424c6828ecdb04fe3bf70a8a1d8d6e7b4583fd9cc8468a3e29f1f1a1adf"
+  },
+  "roc_auc": 0.7084646394368501,
+  "artifact_round_trip_verified": true,
+  "model_promoted": false,
+  "reused_tracking_identity": false
+}

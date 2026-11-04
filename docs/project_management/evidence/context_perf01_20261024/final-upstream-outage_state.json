@@ -1,0 +1,650 @@
+[
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 502,
+    "ms": 8.933817967772484,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:08 GMT"
+      ],
+      [
+        "Content-Type",
+        "text/html"
+      ],
+      [
+        "Content-Length",
+        "150"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 150,
+    "body_sha256": "61b30d408583991fd69f3dec694e154cb652471e663328ad9c8482c9021ab5db",
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/15592",
+    "status": 502,
+    "ms": 1.2626349925994873,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:08 GMT"
+      ],
+      [
+        "Content-Type",
+        "text/html"
+      ],
+      [
+        "Content-Length",
+        "150"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 150,
+    "body_sha256": "61b30d408583991fd69f3dec694e154cb652471e663328ad9c8482c9021ab5db",
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/2374",
+    "status": 502,
+    "ms": 0.9450280340388417,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:08 GMT"
+      ],
+      [
+        "Content-Type",
+        "text/html"
+      ],
+      [
+        "Content-Length",
+        "150"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 150,
+    "body_sha256": "61b30d408583991fd69f3dec694e154cb652471e663328ad9c8482c9021ab5db",
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/6978",
+    "status": 502,
+    "ms": 1.1863959953188896,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:08 GMT"
+      ],
+      [
+        "Content-Type",
+        "text/html"
+      ],
+      [
+        "Content-Length",
+        "150"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 150,
+    "body_sha256": "61b30d408583991fd69f3dec694e154cb652471e663328ad9c8482c9021ab5db",
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 502,
+    "ms": 1.1049800086766481,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:08 GMT"
+      ],
+      [
+        "Content-Type",
+        "text/html"
+      ],
+      [
+        "Content-Length",
+        "150"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 150,
+    "body_sha256": "61b30d408583991fd69f3dec694e154cb652471e663328ad9c8482c9021ab5db",
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/15592",
+    "status": 502,
+    "ms": 0.9653710294514894,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:08 GMT"
+      ],
+      [
+        "Content-Type",
+        "text/html"
+      ],
+      [
+        "Content-Length",
+        "150"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 150,
+    "body_sha256": "61b30d408583991fd69f3dec694e154cb652471e663328ad9c8482c9021ab5db",
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/2374",
+    "status": 502,
+    "ms": 1.0071370052173734,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:08 GMT"
+      ],
+      [
+        "Content-Type",
+        "text/html"
+      ],
+      [
+        "Content-Length",
+        "150"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 150,
+    "body_sha256": "61b30d408583991fd69f3dec694e154cb652471e663328ad9c8482c9021ab5db",
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/6978",
+    "status": 502,
+    "ms": 0.9128890233114362,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:08 GMT"
+      ],
+      [
+        "Content-Type",
+        "text/html"
+      ],
+      [
+        "Content-Length",
+        "150"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 150,
+    "body_sha256": "61b30d408583991fd69f3dec694e154cb652471e663328ad9c8482c9021ab5db",
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 502,
+    "ms": 1.0520360665395856,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:08 GMT"
+      ],
+      [
+        "Content-Type",
+        "text/html"
+      ],
+      [
+        "Content-Length",
+        "150"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 150,
+    "body_sha256": "61b30d408583991fd69f3dec694e154cb652471e663328ad9c8482c9021ab5db",
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/15592",
+    "status": 502,
+    "ms": 0.7439310429617763,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:08 GMT"
+      ],
+      [
+        "Content-Type",
+        "text/html"
+      ],
+      [
+        "Content-Length",
+        "150"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 150,
+    "body_sha256": "61b30d408583991fd69f3dec694e154cb652471e663328ad9c8482c9021ab5db",
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/2374",
+    "status": 502,
+    "ms": 0.6769920000806451,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:08 GMT"
+      ],
+      [
+        "Content-Type",
+        "text/html"
+      ],
+      [
+        "Content-Length",
+        "150"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 150,
+    "body_sha256": "61b30d408583991fd69f3dec694e154cb652471e663328ad9c8482c9021ab5db",
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/6978",
+    "status": 502,
+    "ms": 0.6385389715433121,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:08 GMT"
+      ],
+      [
+        "Content-Type",
+        "text/html"
+      ],
+      [
+        "Content-Length",
+        "150"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 150,
+    "body_sha256": "61b30d408583991fd69f3dec694e154cb652471e663328ad9c8482c9021ab5db",
+    "body": "<html>\r\n<head><title>502 Bad Gateway</title></head>\r\n<body>\r\n<center><h1>502 Bad Gateway</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n"
+  }
+]

@@ -1,0 +1,5 @@
+{"negative_cases": 11, "passed": true, "external_release_ready": false}
+
+STDERR:
+ Container genomeflow-context-background-security-20261026-fixed-runner-run-f2c788b5fd3f Creating 
+ Container genomeflow-context-background-security-20261026-fixed-runner-run-f2c788b5fd3f Created 

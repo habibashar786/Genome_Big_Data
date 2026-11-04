@@ -1,0 +1,2957 @@
+{
+  "date_local": "2026-10-24",
+  "validation": {
+    "population": {
+      "population_sha256": "d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f",
+      "fact_sha256": "c651f80520dd072b7175de4370e5c636551c1c1263884c80cce520306f3a71af",
+      "count": 49981,
+      "batch_size": 200,
+      "policy_sha256": "5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c"
+    },
+    "captured_variants": 49981,
+    "relationships": 508451,
+    "capture_states": {
+      "captured": 49870,
+      "source_empty": 111
+    },
+    "identity_states": {
+      "identified": 506937,
+      "conflict": 1267,
+      "missing": 247
+    },
+    "entity_types": {
+      "biological-region": 302703,
+      "protein-coding": 143592,
+      "ncRNA": 51210,
+      "snoRNA": 5397,
+      "other": 2530,
+      "tRNA": 1616,
+      "snRNA": 450,
+      "pseudo": 434,
+      "missing": 247,
+      "rRNA": 239,
+      "unknown": 33
+    },
+    "relationship_vocabulary": [
+      {
+        "source": "submitted",
+        "relationship_type": "within single gene",
+        "count": 39690,
+        "scientific_allowlist_approved": false
+      },
+      {
+        "source": "submitted",
+        "relationship_type": "within multiple genes by overlap",
+        "count": 5957,
+        "scientific_allowlist_approved": false
+      },
+      {
+        "source": "calculated",
+        "relationship_type": "within multiple genes by overlap",
+        "count": 7067,
+        "scientific_allowlist_approved": false
+      },
+      {
+        "source": "calculated",
+        "relationship_type": "genes overlapped by variant",
+        "count": 453936,
+        "scientific_allowlist_approved": false
+      },
+      {
+        "source": "submitted",
+        "relationship_type": "genes overlapped by variant",
+        "count": 155,
+        "scientific_allowlist_approved": false
+      },
+      {
+        "source": "submitted",
+        "relationship_type": "near gene, upstream",
+        "count": 245,
+        "scientific_allowlist_approved": false
+      },
+      {
+        "source": "submitted",
+        "relationship_type": "asserted, but not computed",
+        "count": 48,
+        "scientific_allowlist_approved": false
+      },
+      {
+        "source": "calculated",
+        "relationship_type": "within single gene",
+        "count": 1274,
+        "scientific_allowlist_approved": false
+      },
+      {
+        "source": "submitted",
+        "relationship_type": "near gene, downstream",
+        "count": 79,
+        "scientific_allowlist_approved": false
+      }
+    ],
+    "duplicate_source_entries": 0,
+    "record_shapes": {
+      "ClassifiedRecord/SimpleAllele": 49857,
+      "IncludedRecord/SimpleAllele": 123,
+      "ClassifiedRecord/Haplotype": 1
+    },
+    "coordinate_states": {
+      "exact_start_stop": 46894,
+      "exact_outer_bounds": 83,
+      "exact_inner_bounds": 2948,
+      "exact_display_bounds": 36,
+      "chromosome_conflict": 19,
+      "component_locations_only": 1
+    },
+    "identity_reason_counts": {
+      "symbol_conflict": 1245,
+      "chromosome_conflict": 7,
+      "geneid_absent_pinned_reference": 247,
+      "hgnc_conflict": 16
+    },
+    "source_acceptance": "pending; release, coordinate and vocabulary review required",
+    "coordinate_review_count": 3068,
+    "release_alignment_review_count": 49981,
+    "gate_blocked": true,
+    "scientific_approval": false,
+    "artifacts": {
+      "annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+      "relationships.parquet": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1"
+    }
+  },
+  "hgnc_investigation_counts": {
+    "previous_hgnc_symbol_candidate": 622,
+    "current_hgnc_symbol": 311,
+    "no_unique_hgnc_geneid_record": 271,
+    "symbol_not_matched_in_hgnc": 289,
+    "alias_only_not_accepted": 21
+  },
+  "hgnc_reference_sha256": "12363916be36f8f6f91879b0faade4eeaac973722de7136ec61329b77f2c2f91",
+  "history": {
+    "source_url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/gene_history.gz",
+    "retrieved_utc": "2026-10-23T21:53:40.446015+00:00",
+    "last_modified": "Fri, 23 Oct 2026 08:55:24 GMT",
+    "compressed_sha256": "71fd28c314995363e49ceb6dd7e321892a20e915726a8c3b46a740f8e992bcc3",
+    "relationships_sha256": "01dd630a995be778817621f7b4051389b97bb6e03f7044dff3e84e82fceb34da",
+    "requested_ids": [
+      "100127889",
+      "100130863",
+      "100506023",
+      "100996634",
+      "101927655",
+      "101929165",
+      "102724660",
+      "103344718",
+      "10638",
+      "106783496",
+      "107986730",
+      "10896",
+      "113743974",
+      "113748411",
+      "114299",
+      "124904106",
+      "128966744",
+      "26148",
+      "284083",
+      "285464",
+      "286223",
+      "348738",
+      "3653",
+      "387638",
+      "388289",
+      "388813",
+      "392490",
+      "401052",
+      "441123",
+      "6248",
+      "642477",
+      "643314",
+      "645261",
+      "645840",
+      "653602",
+      "728127",
+      "729574",
+      "83935",
+      "84953"
+    ],
+    "matched_ids": 39,
+    "not_in_history": [],
+    "records": [
+      {
+        "#tax_id": "9606",
+        "GeneID": "104472715",
+        "Discontinued_GeneID": "3653",
+        "Discontinued_Symbol": "IPW",
+        "Discontinue_Date": "20260527"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "84301",
+        "Discontinued_GeneID": "6248",
+        "Discontinued_Symbol": "RSC1A1",
+        "Discontinue_Date": "20261022"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "-",
+        "Discontinued_GeneID": "10638",
+        "Discontinued_Symbol": "SPHAR",
+        "Discontinue_Date": "20190807"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "-",
+        "Discontinued_GeneID": "10896",
+        "Discontinued_Symbol": "OCLM",
+        "Discontinue_Date": "20191117"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "84458",
+        "Discontinued_GeneID": "26148",
+        "Discontinued_Symbol": "C10orf12",
+        "Discontinue_Date": "20161018"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "143872",
+        "Discontinued_GeneID": "83935",
+        "Discontinued_Symbol": "TMEM133",
+        "Discontinue_Date": "20171118"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "9645",
+        "Discontinued_GeneID": "84953",
+        "Discontinued_Symbol": "MICALCL",
+        "Discontinue_Date": "20210324"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "445815",
+        "Discontinued_GeneID": "114299",
+        "Discontinued_Symbol": "PALM2",
+        "Discontinue_Date": "20190510"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "5414",
+        "Discontinued_GeneID": "284083",
+        "Discontinued_Symbol": "C17orf47",
+        "Discontinue_Date": "20190226"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "-",
+        "Discontinued_GeneID": "285464",
+        "Discontinued_Symbol": "CRIPAK",
+        "Discontinue_Date": "20190702"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "1903",
+        "Discontinued_GeneID": "286223",
+        "Discontinued_Symbol": "C9orf47",
+        "Discontinue_Date": "20210813"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "6241",
+        "Discontinued_GeneID": "348738",
+        "Discontinued_Symbol": "C2orf48",
+        "Discontinue_Date": "20190824"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "10529",
+        "Discontinued_GeneID": "387638",
+        "Discontinued_Symbol": "C10orf113",
+        "Discontinue_Date": "20200109"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "463",
+        "Discontinued_GeneID": "388289",
+        "Discontinued_Symbol": "C16orf47",
+        "Discontinue_Date": "20190719"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "64092",
+        "Discontinued_GeneID": "388813",
+        "Discontinued_Symbol": "LOC388813",
+        "Discontinue_Date": "20210817"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "340527",
+        "Discontinued_GeneID": "392490",
+        "Discontinued_Symbol": "FLJ44635",
+        "Discontinue_Date": "20210610"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "-",
+        "Discontinued_GeneID": "401052",
+        "Discontinued_Symbol": "LOC401052",
+        "Discontinue_Date": "20170722"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "107105278",
+        "Discontinued_GeneID": "441123",
+        "Discontinued_Symbol": "LINC00266-3",
+        "Discontinue_Date": "20220108"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "503638",
+        "Discontinued_GeneID": "642477",
+        "Discontinued_Symbol": "LINC01296",
+        "Discontinue_Date": "20180408"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "23499",
+        "Discontinued_GeneID": "643314",
+        "Discontinued_Symbol": "KIAA0754",
+        "Discontinue_Date": "20211118"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "117751736",
+        "Discontinued_GeneID": "645261",
+        "Discontinued_Symbol": "LOC645261",
+        "Discontinue_Date": "20260324"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "114112",
+        "Discontinued_GeneID": "645840",
+        "Discontinued_Symbol": "TXNRD3NB",
+        "Discontinue_Date": "20190405"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "151354",
+        "Discontinued_GeneID": "653602",
+        "Discontinued_Symbol": "LOC653602",
+        "Discontinue_Date": "20161209"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "653234",
+        "Discontinued_GeneID": "728127",
+        "Discontinued_Symbol": "AGAP10",
+        "Discontinue_Date": "20150403"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "-",
+        "Discontinued_GeneID": "729574",
+        "Discontinued_Symbol": "FAM231AP",
+        "Discontinue_Date": "20180518"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "387707",
+        "Discontinued_GeneID": "100127889",
+        "Discontinued_Symbol": "C10orf131",
+        "Discontinue_Date": "20170228"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "100533646",
+        "Discontinued_GeneID": "100130863",
+        "Discontinued_Symbol": "ZNF840P",
+        "Discontinue_Date": "20151229"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "101928673",
+        "Discontinued_GeneID": "100506023",
+        "Discontinued_Symbol": "LOC100506023",
+        "Discontinue_Date": "20260224"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "221262",
+        "Discontinued_GeneID": "100996634",
+        "Discontinued_Symbol": "C6orf183",
+        "Discontinue_Date": "20171202"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "-",
+        "Discontinued_GeneID": "101927655",
+        "Discontinued_Symbol": "ZASP",
+        "Discontinue_Date": "20210609"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "-",
+        "Discontinued_GeneID": "101929165",
+        "Discontinued_Symbol": "LOC101929165",
+        "Discontinue_Date": "20220223"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "125775236",
+        "Discontinued_GeneID": "102724660",
+        "Discontinued_Symbol": "HILPDA-AS1",
+        "Discontinue_Date": "20240213"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "-",
+        "Discontinued_GeneID": "103344718",
+        "Discontinued_Symbol": "HOTS",
+        "Discontinue_Date": "20200620"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "127882498",
+        "Discontinued_GeneID": "106783496",
+        "Discontinued_Symbol": "LOC106783496",
+        "Discontinue_Date": "20230601"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "124901799",
+        "Discontinued_GeneID": "107986730",
+        "Discontinued_Symbol": "CICP24",
+        "Discontinue_Date": "20231115"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "127882528",
+        "Discontinued_GeneID": "113743974",
+        "Discontinued_Symbol": "LOC113743974",
+        "Discontinue_Date": "20230615"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "127882532",
+        "Discontinued_GeneID": "113748411",
+        "Discontinued_Symbol": "LOC113748411",
+        "Discontinue_Date": "20230616"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "-",
+        "Discontinued_GeneID": "124904106",
+        "Discontinued_Symbol": "LOC124904106",
+        "Discontinue_Date": "20260522"
+      },
+      {
+        "#tax_id": "9606",
+        "GeneID": "150763",
+        "Discontinued_GeneID": "128966744",
+        "Discontinued_Symbol": "LOC128966744",
+        "Discontinue_Date": "20260915"
+      }
+    ],
+    "replacement_applied": false,
+    "scientific_approval": false,
+    "limitation": "Current history compared to pinned prior reference; replacement GeneID is a review candidate, not expression or effect equivalence"
+  },
+  "new_missing_ids_not_in_history_query": [],
+  "prior_packet": "../context_deployment_20261024/scientific_evidence_packet.json",
+  "prior_packet_sha256": "887e1e72f5eb851e1fcdff592bceecdde738b5112102a029e2e2521ff39cd836",
+  "migration_boundary": "New relationship context, reasons and reference evidence fields passed full isolated v1-to-v2 migration/backfill and v1 rollback. Production migration, service compatibility and scientific activation remain unapproved.",
+  "source_batch_receipt_sha256": {
+    "batch_000000.json": "a53fbc105660c3aea0b8726e019e48abd8edb3c74af86286f0d9c7032e545dad",
+    "batch_000200.json": "d1ccdee208992c3eb8b7990366a4a99eed870376d683e84743d5123b407910bd",
+    "batch_000400.json": "5fdd10caf6b91cb2f7062595e78ec030bc342740561fabc3216acd197ded2504",
+    "batch_000600.json": "90ecfaa19a6ee0be4e2f0b9fe231fe2334f5cab6c8ae3adb93dba8b5898dd9e7",
+    "batch_000800.json": "0b2a20c235b1288653b9c64a6ac5886e10c3ce1efda29138c173566f29de7ccb",
+    "batch_001000.json": "c19b6a63aa1c0f39060e8b71399991bb7a2e5d32211726b245ec68df089ecd40",
+    "batch_001200.json": "d4320fe97ba410e73f8267aab65b1ede92f620379fb90961246a405f8f6e45d4",
+    "batch_001400.json": "e4e0699cb4cd5733814f88aee6dfc15f222dd4715a909674a377a4bb17bcaa3f",
+    "batch_001600.json": "df96c7e2e14d13b1a80544beeda67a4f2b0029373fcd9489c59164c9ab1e4c38",
+    "batch_001800.json": "8c981e7862cbff0daf8bef5785bd4c938912f483bde388d1f1ee7ad4b00c2fda",
+    "batch_002000.json": "827c2c268a93184131c776fec044307942cfc927ead40e4d7ccd65c3091cdfb4",
+    "batch_002200.json": "4e768ece3cf8cc47aa11164c125d3a823ed7345fc7fe32d7e9005e4a2b4bf382",
+    "batch_002400.json": "0f9826ba6f95ae7ed738039f4d44e6c7e67f49900f19bc555aade3c947d6b4ce",
+    "batch_002600.json": "3e0bee778d17f243e95749ff258049167fb7559675479fe6398c03bdf8519808",
+    "batch_002800.json": "b4009000279260ffdfe75dabb07c396e6b0de33931427bc35062707772876a12",
+    "batch_003000.json": "4e7e5ae4339d8304307da9f676fa3a1b4eb72ad35c4f734a13c47681cc6ab976",
+    "batch_003200.json": "e36e03b624dac746e9604f7cbe432ac765432f76e2f40e52c9448c6529ca7cdd",
+    "batch_003400.json": "b3c5c8aa890fa2eb16912208e6cf139078fb7287f74f39bbeb01b56b4771bb72",
+    "batch_003600.json": "c948634c171f96dc00de74593d155211c29c4346d12271f41d5bd751bc8a124e",
+    "batch_003800.json": "1ab427ce07537b587862f019f76d08d80d417e0d82992e3d3731ead0956d5594",
+    "batch_004000.json": "21bf0b7c941c9df29d90f53fde18257cad005e4277f0013d8e7d5bcc8d3ba1d3",
+    "batch_004200.json": "5679bd88d42ef0dfe65f9a21b0b94e21dc57623e61e81a37aada6b15b1724629",
+    "batch_004400.json": "2402324e53592487beccfc36a412619f00db72c73e11d2217eecbd217516c0be",
+    "batch_004600.json": "ad02d308701b63b69a68bd9be23e2c7c79c0583dac1ef616dc83f9ff9c944803",
+    "batch_004800.json": "1ce585c4c74ca2d525305f1e9c341015a38da7b0979a4893c31ee0fe3e078c36",
+    "batch_005000.json": "4593be68510532f49c03b809c879b038b9be4c49e3eccb8e795a7db2fcd09c23",
+    "batch_005200.json": "e9d0f7264aa1ba192e696422148a0a490e0b9842952177438501f0b93928cda9",
+    "batch_005400.json": "1074c5750ba523f93e4079449d31874e66979fa34d3c1e22136f705b8a25fc45",
+    "batch_005600.json": "0e18bf6d7f33335407a25bbf6192b9eb09c4e28e7f7689d86021690daa5dd2f5",
+    "batch_005800.json": "0dd9ff6be356f7ca064b9da2d209fe07b3bf10f6fe0ccba313cfde7aa8458853",
+    "batch_006000.json": "100256ff4946c541b6d16b44e509c0fec5c497994234e6af35021dc93f0bfe93",
+    "batch_006200.json": "27a903300a1599c7daecd857d38ef3c669e801aa0e44b44ac4e44bbec3757578",
+    "batch_006400.json": "9b7edd6c2c3c688891b14f0e562d05e25efa1a3900b71e2cae14986bb0b67629",
+    "batch_006600.json": "40b00d1a265f6d08f0d0efc361d01d509a32f93c58a825a83016e27cec462244",
+    "batch_006800.json": "52715ba28434ffa92f9afcf9bd6a667796f25f234a1a47fc1399f74847dfd95c",
+    "batch_007000.json": "080fefabd23dff44e9367221f41073cd04861e88c502925c8ebf6df583290c4b",
+    "batch_007200.json": "c11609cef6f36a9cb0fcb0d6d2653c6534a5ffac6003495c78024ee57cb5aacc",
+    "batch_007400.json": "8fc75c7e918fb049f08ed77837ffce3a14bb6fe40985bd7bbdb05841f1fac7b9",
+    "batch_007600.json": "d0a3ad534ac2d0cec86a1a38bdc6f47f61de8f879d499601d67ec88eee09417c",
+    "batch_007800.json": "d9cb7a0368b5ec23d50187aaae7fbec941a6de95543f05065980185adacaadba",
+    "batch_008000.json": "f574cc0f56c8a246cf5606324fd683dc15053d7588a243b68a68bc8cb27e055c",
+    "batch_008200.json": "f0da7ee0376cb6eeb77077f1b87cd53d74c7e7a2163fd2346b44496de1937fd7",
+    "batch_008400.json": "4d40d83abf7abb2c57b10bc17ec1335cfdac54813ce804dc496e92aeb0c3ef7e",
+    "batch_008600.json": "2c7f3db922bb396d6da8ce6eb21d0ef3b21d9efe4c4a14002f40644b7cb5817e",
+    "batch_008800.json": "a46449ed0985bedb4ea84fa91509718b275a56decc8658ad391138392cef618b",
+    "batch_009000.json": "fac53ee6c803751e600d9133d5876a04583a0cbbf2dfd98ca17946e0185f63df",
+    "batch_009200.json": "fa679ce7c2e4050c57d31f83380a8861b5527a4f70e7de368e746c724965d4eb",
+    "batch_009400.json": "6395b2b636c2041ff9225c3db7303ee8da24de1b1d27cd6cc479cdb1b601fa10",
+    "batch_009600.json": "9c1851e568fa1673a6dfc02699db8f43e60d0559cf93d1836386ab3c831a6424",
+    "batch_009800.json": "f322815869d6911b7e0a96d14d7fd532f41d6c3338932c772b46d1e393c3373c",
+    "batch_010000.json": "71fe7ce4b0522929630bef2f7cdce19ca56347a275fe663ed6c27af8832ef25f",
+    "batch_010200.json": "fedbac5f16053dccfbc3219c89516e0864a25d17fea95f92b09dd4c46dafa8d7",
+    "batch_010400.json": "bc76b93114543386d8cce3dcab0458dfb4e568dfc80edcd56a6203d35d78f7cc",
+    "batch_010600.json": "294e1223e44b66eded4303117e4503c4f4abbd3fc2ce0b8cac109b328a8bd7dc",
+    "batch_010800.json": "7a4f6ad45cd467fbb19a59a242c8813753880b313f0d7672ab1f6c5784cfa396",
+    "batch_011000.json": "70afa1f139031dbd2aeabd6026fee4a34a8179767f12db6fcd7cc0caa56e8739",
+    "batch_011200.json": "6a70e77df1da315562abd1eeb14d7dd2e51e8e19f5dd6e8ec452120ee938c5b8",
+    "batch_011400.json": "64caffb8628fa0572ed76d7dc377db7032378b90cd9369b18fecaf32dca8ae3c",
+    "batch_011600.json": "1c62865f368d673783c6a46a9c0eef37a5c1f35932338a5452838dd13f529fde",
+    "batch_011800.json": "62a8402e1110287b9cba54b8d16cda54f3d4387bde33fd3cdbdc0a8727541b6d",
+    "batch_012000.json": "d5ab9687eaf4417604d02af8fd1db64d13bdaf3620d1876d36bb60a2ab923c13",
+    "batch_012200.json": "6ae4a84a24b686db649f5f25e17ed75d65156ae1fdb79943b1173b670e03ef82",
+    "batch_012400.json": "1fb3a9fc1ca23892a0105eef5593f844944f8f75f1dd5f285e415e7fda00cb62",
+    "batch_012600.json": "59841f1512bb387f1504368eb15e76edd57367e9a0e8e5812e2e96a8c3512f6b",
+    "batch_012800.json": "e57e777f32747d62652811f39c42cf326dca00c8713338b9fbb0327d9177687b",
+    "batch_013000.json": "014378d784d81f639f05b61bd442ec8f2c4724dab057351973076c6e9f3f60e9",
+    "batch_013200.json": "28ccc0f3c6af77d66ffed506970e0ad9828d90dc1107b6745513320ab1774798",
+    "batch_013400.json": "08ffd65d1bc694ee6ab71584a287422af12e63b4ca841b2b1b84d095a64db96a",
+    "batch_013600.json": "1dde5916b8a322f50a78a65d00ba867b64c183aee6cce451fffaefde8220a994",
+    "batch_013800.json": "962f57669f333a7fb6f1e7715fcaf43c89517128228a76612e2dd15e147e63f4",
+    "batch_014000.json": "98f21dabb9368821d4f15dcd895672a27858db75d928194d3b986db09a96f1dd",
+    "batch_014200.json": "0098cb0e98593b1e2b870bb01f1bed3bba1f3b01459ca18d2c50b82401d7e1ea",
+    "batch_014400.json": "027a31bc5ca8e1900cf5cd08a8e2fe23f5b29dc34017eee142c4fc72503814ad",
+    "batch_014600.json": "ba1e3a7ede005d1eb1b0d5f4ce316eda8ce3575397eb79e049a1ac8f82722412",
+    "batch_014800.json": "f3fbdb1711322fab0e583fa0337bced04e1652f683435d7819956de2d22ba725",
+    "batch_015000.json": "e34ef3848df649b438fc1621bdd0202313b3b85f15e2971a08c37d22ba07196b",
+    "batch_015200.json": "7f3015f8bb5430a750e19e0201453604427609a760867fac3cc6d492d631bda6",
+    "batch_015400.json": "ed627b472b32f8692ed55d4145bb08088b93a659a52f7087dd25589851b31c01",
+    "batch_015600.json": "fad3902cd4be1d05d6f82f98b744699041b9364926e89b4181c452f9c9e5ffe0",
+    "batch_015800.json": "d5ca7922c6651a83544404a04abcdaf7ff6d36b0c314b4efe2838dcef399743a",
+    "batch_016000.json": "a136e66530044f12486831f6e95d4a1ebd3a3af31a143e5a662484845344c580",
+    "batch_016200.json": "517e019ce347aefb4e6f37e3982e0349e456ac9b0d33ec98e9728c0bceeaa3c4",
+    "batch_016400.json": "3e216daf9ca8f0c7b74b761f41acbd3e8f98762e6ab23b65021bf91cfe596121",
+    "batch_016600.json": "ef1491488c4fc51667505180e6d0d74810bf9ef7ba09596a3cee2c7c28a92016",
+    "batch_016800.json": "c7d0c4fdc9968a960046b10e24720c46485a28f13f33a0c4f1ca61a4a84c28ac",
+    "batch_017000.json": "b7fe3bda9479e2cdf6dc83f3f561e1ffe2434be2563e72a7eaa05ccf35d3eaf0",
+    "batch_017200.json": "5e40afed47dc8370ac4a67e87fff3c7adfd22b439cb3f252fd83a7bceb758931",
+    "batch_017400.json": "bd1a15a2dc2fd415f59ed3e22f6771046049e78ddde72137691e2993e486bb20",
+    "batch_017600.json": "9801712de516b227c3f322821933a54f93ba18295c1a430340acfcfc191c3ab3",
+    "batch_017800.json": "20d7c389b41ecb4009d0fff8ba3ac8e9618ad245507227d17e8eae292a0cb830",
+    "batch_018000.json": "189a03f66e1abd99d1ee1dffcd1a67cdd97a922f5a32828596268306e264a239",
+    "batch_018200.json": "d2f3f25dcf435362b122d191652d79b43c34fd3d56252e896915795dd78c08aa",
+    "batch_018400.json": "127d34b2e718ac7e002ce2edb45b59c79d0b75bc1f13ad06d6813e86fe5ad15d",
+    "batch_018600.json": "541ff4c18c485da40ac56ed81c7c825229debdde3b4f25b73d54f3a020c1181c",
+    "batch_018800.json": "83ef61d4b4c6980e555810416fc9b372724e1f482f8d85a38b5f21ccec1dd91e",
+    "batch_019000.json": "11160c08dfb75c6610fed50dd10198879d5d228738df9aff3b27e03536e4c314",
+    "batch_019200.json": "f851cafcb9e62fdd35a4649e188a577585620af4450776e21defcec81b29ca14",
+    "batch_019400.json": "0f9f2aa2d1089ec24e72760ffd224d0c934731a8cb7b9ef99432d5d16a68fa64",
+    "batch_019600.json": "b3701d9a555b0c9c7286385c9d96a3fcdc25d046117f234668df807ad55daac5",
+    "batch_019800.json": "e4f5f4e26c4ee7ee385a3a86175040eebfb8835a24e82a1ad0208dfc72b75c0a",
+    "batch_020000.json": "18868062f6e1f635fb9187d0c230afcdac81a401d0ddd4e46e8bbe80b1e140bf",
+    "batch_020200.json": "c933fd6648df02ecfff8d6b5047cff36041019b2ec756c8c0dc64a5d8ffeeebd",
+    "batch_020400.json": "d7c779b8571398e1cddd11233fd882527f0ed8d28476282fce4b0e32c518d7a5",
+    "batch_020600.json": "1219d7c97ab4cfffaad10b5686a4174969f8923fec12cbeee262274e1cc84a96",
+    "batch_020800.json": "9f46abdd9df1872a87d05ee894c2c0f623c933ab059d5fdc0712dd44f1449346",
+    "batch_021000.json": "784e3bf3776e20572e3152e8f365e12a1a4a5d6743f4e1fcf4f23184ffb7512c",
+    "batch_021200.json": "10bf91ca4ed9ba8544f512587073ce8ed9110406844aeceb681ca8b59263356b",
+    "batch_021400.json": "755ef6b2c276cb065bc7a15688079733bc332714804ea0818b22c1e49f44271c",
+    "batch_021600.json": "0ed6496871f23ecd51b43981445f8ee107050931feb99a62fdbf8a611e82530a",
+    "batch_021800.json": "8d13b8c1472bb1e0b39ed564d838132ba893c67a412dfc8c3cc2656fd1134e2b",
+    "batch_022000.json": "fc4aade6512f1ef3601b694bdfd35c6c8fe987c6bdc2e64672faaf7d8d104b37",
+    "batch_022200.json": "d2834f08de6066bafc397813bd6b753893c9128dff12c8601aca9b38b22db6c4",
+    "batch_022400.json": "bd7821349b5162353a100eeba9b2fcfe7874df5d5d8854ef637143b48aacc084",
+    "batch_022600.json": "3d215f44c83e7ae92fa00cc82d2961170c2bbdd300934af1f596561d626cf5d6",
+    "batch_022800.json": "d6801d1104389a2053c03a72dfacee4906f0c6ba095d139dabcf468a2ca13aeb",
+    "batch_023000.json": "b66b2f30ca5689fb7df66120a8b2e6b482809c0e5a26b1b2d11b705a774da63b",
+    "batch_023200.json": "be2606ff91c78b552a5d44d13fcadaa6765a6b634fb97374b9deb396df80536e",
+    "batch_023400.json": "e0474f5633a5610734ea2eea134f7b565ed47591750273f20857167a4d321d71",
+    "batch_023600.json": "ccbbd570e2b21b1b39b9887c9adde8f3c43cbcd6b5f0491d343127a8e5d6d711",
+    "batch_023800.json": "17644c07799831be6aeec91d2f02dad07514749f2beedc1ba44409357f4b516f",
+    "batch_024000.json": "de82a9d3138546d2aa285612c74b2e9e7c481b519ea9e5cfae13d48a3fe730f3",
+    "batch_024200.json": "0ccdb3847781d8c116e45b56b986b3fadbe765ac1a12509cb6decd458e30f4a7",
+    "batch_024400.json": "2f825bf9d1e0fd247978ab6edb3e22270bc56276e5709fe05e557ca3ff74de5d",
+    "batch_024600.json": "ca9201c95eb77bda9688838bf49b8d6642026017006a8ad3b4f353cf8d076666",
+    "batch_024800.json": "85ca2602f00a029fd77abc6481c52f52c16b9348a9f8e63be349b9297e129bef",
+    "batch_025000.json": "28de6afe24b8344b2fb0a97c9e4b28e78a03d39c3797795e00ca2d536edc75a4",
+    "batch_025200.json": "f2619b1fdf90a9c8be968772d1a6c689d145cdbe0bcc2b530eac0b37a0619046",
+    "batch_025400.json": "b3af8436bcb3713674f655dabfb2dd6ed1bae71e2be1c3197079e19ab839c93f",
+    "batch_025600.json": "9d4dd918419e909b565dbdb0135ad0621e31d7fb1598b08d8d25e0a3b9eb6137",
+    "batch_025800.json": "dd996c34968d7912c79612acaf32ea42342e9789aac1ec80d1d896c59766598c",
+    "batch_026000.json": "c9a25333d32f7e28a2ee6f5ba111db0bb8ed549b4b45affb4bf9063b956299ab",
+    "batch_026200.json": "b57579ac8214febb7ea67f57127e18ad07bdac01aeba30a34d838cbc8223fe81",
+    "batch_026400.json": "90d9de8c3045ae6ce1c673fa5af7920d68d574f8531be991f941b3a88609c522",
+    "batch_026600.json": "aac9cf9f669b08ccd318e0a981d330070d36ac78880e33d90bb505dbd388ee18",
+    "batch_026800.json": "3d894c4dcfbf7980c4135568567f2fb1d48d08ec4180c17def509cea3ea45204",
+    "batch_027000.json": "aa03caedb0da128a87bb79b7bedb8c4875fd378ed3cd361465c25b304baeb682",
+    "batch_027200.json": "2b6e7fd728720ddacb298695204713191684bbdc506a693872c48ddbf98a9efd",
+    "batch_027400.json": "d59bd9e4d4cc526da863d6f42d1023e0617d1fed1addc7f3ace60bd6c1665af8",
+    "batch_027600.json": "1bdd6403e57032d4aec3fd618b1ec19d38327c94e9cb622fe5a0cef2aa06296b",
+    "batch_027800.json": "915e0d76d0b975caa1c1c0e8a5e9ff0cc4a0f3001e3228d37f253c8707ef82fc",
+    "batch_028000.json": "2e39f0edfc9637b584217bc460094b2f3215583035a77a9618851afa03c565ec",
+    "batch_028200.json": "110d5bba94b9c52c20b3b1510756ad4f5a3fd52ff73304ab0804c12b1e570878",
+    "batch_028400.json": "deacf0a1f8120f67e5f9025e414461f6d0d57f3a3c549791ab5019cd6cb1a2a6",
+    "batch_028600.json": "ca0c18fbd2e00641e13bb43a1b02eb160d93b778b3f05a98779f7c08b73314a8",
+    "batch_028800.json": "47fe2dae37cdb3463084d2940cb10eebb3c6fba1b77ced691151f2abad64b188",
+    "batch_029000.json": "e3186afbe8d300953e4caf9c3f24dcd744d836015cff26c93822647736ca9534",
+    "batch_029200.json": "90407577e33dc6560a5f9eeaeee3c6b15e448adebe11ebe29f2fdafecb165bfa",
+    "batch_029400.json": "f036f8fe4efa4d2b1fb5c7c41e20b64d869a477a765ee4d1b7d9a57d7f9fc44d",
+    "batch_029600.json": "91cacc88d4b96bafa660b2b37599b5bd284410c7833bdac05f7b1548d22e9b1d",
+    "batch_029800.json": "9876b2cbd356f91ce4f334596231a17bb9e9ee9183693742753234629203997e",
+    "batch_030000.json": "99becf4d7ea58777b631cb8b0c95351030bbc5a218265c4543690153c892059c",
+    "batch_030200.json": "ac96aee956770aabf1c2f986b5819bc4c2c188cd71b9b4b35a4a686cd28c71a8",
+    "batch_030400.json": "3e231ad0f50aa6f0eeabe91c1f2641636b8f160b19c6052267daf552606b5be4",
+    "batch_030600.json": "d5455666bc739ff4ba2f38ac507f0c2b5d6c7bb7c8575b6b1abe746f8e6a1a9c",
+    "batch_030800.json": "c8747297062d29bff5b13ad0a96d33757a4590b15d949935ca37b65173ce739c",
+    "batch_031000.json": "2980d389f79ce5a390d4a9a304989c2329fe3c883cb25efc19dbe79ddea46cbc",
+    "batch_031200.json": "198e8cfe39061bf3b8be18642418e5174fe49dd506fd5fe770ea7de6bd764245",
+    "batch_031400.json": "eb9da48062ae004628e79f00e488312001ff99cba54823ec71e93838ed3d26b8",
+    "batch_031600.json": "b2ec11573cb536b37169c133c6f7faec676f93844a17f6d4cf78db6d4788bfa3",
+    "batch_031800.json": "6ba9d751cce52d9d117970f5284953a3df64cf1ccedb366e73547706332c266f",
+    "batch_032000.json": "0d9fdca9ee508771e2c247080aa3c8a8b5651d7bd0360da747fd0f6e80d15248",
+    "batch_032200.json": "84b3c2006a875a317feb71f73515c6e8e358cd0eb1129bfb9f26b555f19c6344",
+    "batch_032400.json": "d4426393746898651b5bd1d3ea9337644478a4f5bb47e75f5e373a51120878b0",
+    "batch_032600.json": "1de9068a7f09b86ce07eaac782d2c6143efc402f8c24214f50f76601a23dc006",
+    "batch_032800.json": "fc567faa9d0595f9342eea90c447a02707ac60fed33c36b45aa28c8d3bd24633",
+    "batch_033000.json": "ecea984ebdee715ae13a5296ff62d67fcb614eba8835b54fc00670e615dcb789",
+    "batch_033200.json": "b8c032281e2ebd901df50825adadfacfa358159e09dd9c629d82f44fdc338e71",
+    "batch_033400.json": "7eaefb9593fb17b8b6f362942442b7cb09f624a1dc5fe171471a5cb756f0a35e",
+    "batch_033600.json": "16fa68472e6ef592d94658f1e637bf1fabe2e6eb8b21b24687c2ecb7a9ae73ec",
+    "batch_033800.json": "ca570416e9eda9af321d08c2b4383f229607b221b8eab164f3fe9ad506851c83",
+    "batch_034000.json": "69533c394edb92c6530334680e76e4c518be72619cb77623e51b22db38ec328d",
+    "batch_034200.json": "fe3a3c9aa81289a9fb8783815a5d45544324b65b14757c82a24e42806775c08f",
+    "batch_034400.json": "1452835253b32331d55280138723ac0bd0431c617c54fef40dc9210741fe7e05",
+    "batch_034600.json": "b0632a480586f24285fd6bead1ceb824ae9c34faa360f8f3db1bf11bd4d54f0d",
+    "batch_034800.json": "60406c75493d97a08cf545a7d5cbf7ff8cf5981c8a3621c269bf09b1fa21d3f3",
+    "batch_035000.json": "2d948d6dff3f9ead1232ea14a2ab90ad88fde9d2add892a61e1ae6c4fbfd0ff4",
+    "batch_035200.json": "c911f81f977104d4cef5802b37a00522b2aa893824c7de9074167a09434c3895",
+    "batch_035400.json": "bac8a873eae167411dbae2e19703066f2e72a3736937faa0abf29cb9b41ff7d3",
+    "batch_035600.json": "2243b43b6dd91f76f7fdcddba941b1e1b9603b7c8153272a3bbde925d89653d4",
+    "batch_035800.json": "668fbb73792e7caf68be929b534b70e2e6cf3b628bbd342e9a8c20655017f891",
+    "batch_036000.json": "6607a26d27e8c890eb4cf60e504424c05ae6931911fd5ac442e23e58aa0fed6e",
+    "batch_036200.json": "c65815624627984bc9049370e7c004ffbd09ce26370ba5ed4a24628fd1581d20",
+    "batch_036400.json": "233d23c4d07d157aed296da18d4271a53e773ae3497ca4af7cb1958482ad78e9",
+    "batch_036600.json": "0fa3979f3ef417b2c53eef672fe41f00054254268083897d9e6f3d49946e1056",
+    "batch_036800.json": "6ac70ed2cbc58b3fa7340ab955ae908a944498cf86da4c3ed9cb49924e17fff9",
+    "batch_037000.json": "ec9148ea37f8b8067e4e5f02b16c624348fcfbf38b0e683f8512b9055952fd40",
+    "batch_037200.json": "df14c3d71ab95aa5ed89fdf0341ac2cf0496ad648502b5a04c9a670fe2161ff7",
+    "batch_037400.json": "32ab447921119e401c73d7877c591426be8e1f3eba7161b4aeb18621c134ef68",
+    "batch_037600.json": "b93b637ab1a24ec25a07e0c7d84d316cd55f0f4b72dd8229636cc8d3f768ac04",
+    "batch_037800.json": "d63d30fca9253fde81d123982021271b5e394e5312b21211385b0667d2d83b8f",
+    "batch_038000.json": "c35e801324e3d7c0dbab1d71d36a0359ea5e3f5cf2d0bf61fec88c237a48bdcd",
+    "batch_038200.json": "835d79b3c77f820501a713aae248090389c91a9cc1a763949020e76bd9694fc6",
+    "batch_038400.json": "e9f331cb9ece68f7ea628a60f50976fe163625def0ef137cadead90ce048ea9d",
+    "batch_038600.json": "66aa7ec31f71bacd71298b287e3efa043a435334486f2de57f7c9e3c2463fa41",
+    "batch_038800.json": "9ecf6a0810a5e57e0196c8bb3b05e47bf62da2d1bda4954ed534339b5d080a3c",
+    "batch_039000.json": "b75b62a796b7bccc8b4608eb20251babdc42fffac65ded3659e3cba243bc9481",
+    "batch_039200.json": "9f04cc93a4b9f52a774f49b9a79da28d364859d2093f0e7926851c6baeaacca2",
+    "batch_039400.json": "c28e086cc9c05f47adb46ad12d3de5d8e6b192297062a6628ea567b0794755e3",
+    "batch_039600.json": "2c65159d249fba89b801eed513ea3f020947069b5ab318028c92ab317cf82269",
+    "batch_039800.json": "763711dc016c439cb4168934d2321755d0b9afd0d3717b6a2c5e5e770f52c95c",
+    "batch_040000.json": "90e36c6a205818ae5e92a363c7fef5abaecb6b5b6414a50a064eba41e89b173a",
+    "batch_040200.json": "2a734c58bb7dc00456b95fdf12cb116ed2531552df3be75a05127ae918c5327a",
+    "batch_040400.json": "c2c05198237411e6615a7234dffadbbefb53bf4dd2d19b68c0e9ef004121690e",
+    "batch_040600.json": "40a834842dbfb4ffecc7c5cc82f854271f97c84cde99a54c661e1248e16d3cb2",
+    "batch_040800.json": "de79171c9f42f83f563710996d40a10cb05b46c7a5170e63505549926f023983",
+    "batch_041000.json": "671a8b934d7fe13f85c6f95bbbf8782b4373b4f36eb6687a50d6ab6d6ab91d2f",
+    "batch_041200.json": "0927062bf72333a010d92d2af5f184587d77eefbe7b374cbbb38333e755074ff",
+    "batch_041400.json": "f0d438ca5f513886d2f30c28d13f591d33fe65345edabe873fdc5d5c057f235b",
+    "batch_041600.json": "3eca195292646cb44a7d6511a5a0684ed36623f2339b16ad7912a871329e525d",
+    "batch_041800.json": "de553e621207136948f2d7e76fdf329747732a21b3a77e187c680eaca7f3e676",
+    "batch_042000.json": "4f36acd3127957492f3ae8fe18501b594a2ba3b71ebc58b05282ac0530d7e04f",
+    "batch_042200.json": "fc86354eebfcce4dc8c8a323bd4852877f2468887b46945564653ee4b84a4bbc",
+    "batch_042400.json": "eb4c8c7464078772f53a471ce86bd1568ea781965b66693cee09ca21ed208bcc",
+    "batch_042600.json": "bae29c9eab70b617c1dee7b7a4a8ec2aeda9e960c4549ad62a0b4463e311dc96",
+    "batch_042800.json": "540ca67f494b7a4126f8fc0ebc9e1d95e522fcb32400a7def256323abf78af38",
+    "batch_043000.json": "83e0b6f95f7381082c7ea5dbc0036cbc165a074c4a9e9e58b902301f45e26921",
+    "batch_043200.json": "069c9d4059da71ae4c3e9b4cebdc9732d6d8baa1ae9bddbfacd9114da4469459",
+    "batch_043400.json": "4a5cea332fdea37ec5be0bfdd5b3a5dce88953d5124058341cb5e47fa7e1e5a0",
+    "batch_043600.json": "e88fd0c64aa2d8bd2d7371a8dc82c5b228905bf7c0dc0ae2c0c528b794bce26f",
+    "batch_043800.json": "0d8f168687e4102b2406e01298b01f7f28ca6bd71f1b69b874e680d8d7c0b46f",
+    "batch_044000.json": "d6bcb91cf7b4c22b264c0c6c03bafe4f5e1f4a9ae744a26ff9ae582f75aeb97c",
+    "batch_044200.json": "f47f88e4e5d7951cb29bbb797558bf2917dbd8fb1205b8f4f0f7344eaac3ead3",
+    "batch_044400.json": "9aac3c656a19b64c8063af81517a6d448082fecbbfa8c9510879ce1f2560e988",
+    "batch_044600.json": "9ddc538051615d2a191bade827feca965e98de88fe8b95a2071d97b62aeffd90",
+    "batch_044800.json": "ae5b695b4127b5745ae7470af8a4bc64a42141a83f994c7d0d5ed089a81146fc",
+    "batch_045000.json": "183235e8c38ed18e17c501cf92a83dbe608b88e4c8c86aec6b835389eb4641a8",
+    "batch_045200.json": "1ccf4f842983973ec8b5501ea9e470415959a9bd59809d303f7020d6ec325d83",
+    "batch_045400.json": "60613277abb7d58e2a15fa03d371d85549a66c5c72da19bde0f8df70c4984575",
+    "batch_045600.json": "2583305d24745008c5fbe2b6695f6cf7429ec6a8f0b48a1ea18d26b6c530e6fc",
+    "batch_045800.json": "459228a4cbbadb1b558a603a92b24fc8f0e0dbed5cb22a9917e8cd09a5605740",
+    "batch_046000.json": "bf4f0c8e3a0de1eec0da3615a8821e5f53c455a8dda09af4a4dabb8c583da5f5",
+    "batch_046200.json": "0701353bcedfdb2bc3af8e33b7bb1d7516123350fbafee1f616664c745c7c72c",
+    "batch_046400.json": "384459cfbbc2d981b0d6a948906c8fd6c2bc85abcb61ac80cdf2f624b943d61d",
+    "batch_046600.json": "2f8f85ec661ad27b435364c4db691108fc54e820350495506755089bfec5f783",
+    "batch_046800.json": "3a8531a7ca542f92f474506f5dfb9182a24b13ef0dd1498bad564aa3146b0d63",
+    "batch_047000.json": "cc785266c12afbbd4d422a681a3f35d49a0d865d1647542dcc714b908d432034",
+    "batch_047200.json": "1bf3d0348aa40c833a15b129d3888acd7a6bab16d4953db87db27e6f2f3b4460",
+    "batch_047400.json": "f1cd8dc40ad3376c2dcd060fec4b1125f846bbd8e6299ec8afb29ef475149e49",
+    "batch_047600.json": "cf90af9f1a3fff36db16f056a19b4f818d192f5cb68a4d5dad56f619e57a75d2",
+    "batch_047800.json": "6075e4ef03460048a9aec8cfd475bb475ddd33bac6af955a9599f69e2abdd37f",
+    "batch_048000.json": "c9827e535a73a1d398f2c7732062c8bf839c93cf48b9b9e3799bafe52ea4b6d5",
+    "batch_048200.json": "04b68a22ecd0efa06473f28f6deb56a4bd91562a6f4daed7f0145442633de5f0",
+    "batch_048400.json": "636bc60a11fe7f42b2307bd3d7d46c444ff15f9464ca1f93542e3d42ef6ffd4f",
+    "batch_048600.json": "83b1a3627ab51ff839da33f6dc1f425da993959343829b1e7f35f5006d70553d",
+    "batch_048800.json": "ce681a59ca498126aa9c852fcd4d433fc57f11e6d73edc6b251c8bc93a5008fd",
+    "batch_049000.json": "dabbc7a15a4d5bcd323f0699dbf85ba657438062ab194f55b80dfc7a27e47e71",
+    "batch_049200.json": "30f79ef9a62571c80c7d217d38f095fefffcd6502d01b5b6bf7580d192b9e460",
+    "batch_049400.json": "9b8b81da0e172143847b1cbcde765af776cca89c8adabd435f8c75ae968881a1",
+    "batch_049600.json": "9a0130854c653da2830d970f9d8cacd46c4bcbc478a042fc9c3e23e029a2adbf",
+    "batch_049800.json": "47a18a09099f409e34347168759ab25585633d61ae8ac18f17316a002516a40c"
+  },
+  "artifact_sha256": {
+    "annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+    "relationships.parquet": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1",
+    "population.json": "b959f90de11482a34c05d02c809b5f13733ad28766af41bcf6c22d243cde8aff",
+    "validation_summary.json": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6",
+    "identity_investigation.csv": "e48aa34f6e6650dd545711abf6aec03453abb0d3573452d3c8113ed60cb1384c",
+    "variant_scientific_queue.csv": "6957a3188550f5ff1d8da50648500d446c96657013fe2d71fef9212bdd57c8a0",
+    "coordinate_investigation.csv": "5d27bb21d5c85527a8fa55641c0ad7258a2e282ab965c19ea279ebaacbdd9e45"
+  },
+  "review_decisions": {
+    "SCI-01": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-02": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-03": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-04": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-05": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-06": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    }
+  },
+  "bounded_identity_examples": [
+    {
+      "variant_key": 5889,
+      "source_ordinal": 1,
+      "raw_attributes": "{\"Symbol\": \"SLC22A18\", \"FullName\": \"solute carrier family 22 member 18\", \"GeneID\": \"5002\", \"HGNC_ID\": \"HGNC:10964\", \"Source\": \"submitted\", \"RelationshipType\": \"within single gene\"}",
+      "identity_status": "conflict",
+      "entity_type": "protein-coding",
+      "exact_entity_id": null,
+      "reference_sha256": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd",
+      "effect_status": "unassessed",
+      "quality_credit": false,
+      "relationship_context": "{\"scope\": \"ClassifiedRecord/SimpleAllele\", \"component_ordinal\": null}",
+      "identity_reasons": "symbol_conflict",
+      "reference_evidence": "{\"#tax_id\": \"9606\", \"Symbol\": \"SLC67A1\", \"chromosome\": \"11\", \"dbXrefs\": \"MIM:602631|HGNC:HGNC:10964|Ensembl:ENSG00000110628|AllianceGenome:HGNC:10964\", \"type_of_gene\": \"protein-coding\"}",
+      "hgnc_investigation": "previous_hgnc_symbol_candidate",
+      "variation_id": "6978"
+    },
+    {
+      "variant_key": 46783,
+      "source_ordinal": 1,
+      "raw_attributes": "{\"Symbol\": \"MT-TV\", \"FullName\": \"mitochondrially encoded tRNA valine\", \"GeneID\": \"4577\", \"HGNC_ID\": \"HGNC:7500\", \"Source\": \"submitted\", \"RelationshipType\": \"within single gene\"}",
+      "identity_status": "conflict",
+      "entity_type": "tRNA",
+      "exact_entity_id": null,
+      "reference_sha256": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd",
+      "effect_status": "unassessed",
+      "quality_credit": false,
+      "relationship_context": "{\"scope\": \"ClassifiedRecord/SimpleAllele\", \"component_ordinal\": null}",
+      "identity_reasons": "symbol_conflict",
+      "reference_evidence": "{\"#tax_id\": \"9606\", \"Symbol\": \"TRNV\", \"chromosome\": \"MT\", \"dbXrefs\": \"MIM:590105|HGNC:HGNC:7500|AllianceGenome:HGNC:7500\", \"type_of_gene\": \"tRNA\"}",
+      "hgnc_investigation": "current_hgnc_symbol",
+      "variation_id": "9548"
+    },
+    {
+      "variant_key": 46784,
+      "source_ordinal": 1,
+      "raw_attributes": "{\"Symbol\": \"MT-TV\", \"FullName\": \"mitochondrially encoded tRNA valine\", \"GeneID\": \"4577\", \"HGNC_ID\": \"HGNC:7500\", \"Source\": \"submitted\", \"RelationshipType\": \"within single gene\"}",
+      "identity_status": "conflict",
+      "entity_type": "tRNA",
+      "exact_entity_id": null,
+      "reference_sha256": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd",
+      "effect_status": "unassessed",
+      "quality_credit": false,
+      "relationship_context": "{\"scope\": \"ClassifiedRecord/SimpleAllele\", \"component_ordinal\": null}",
+      "identity_reasons": "symbol_conflict",
+      "reference_evidence": "{\"#tax_id\": \"9606\", \"Symbol\": \"TRNV\", \"chromosome\": \"MT\", \"dbXrefs\": \"MIM:590105|HGNC:HGNC:7500|AllianceGenome:HGNC:7500\", \"type_of_gene\": \"tRNA\"}",
+      "hgnc_investigation": "current_hgnc_symbol",
+      "variation_id": "9549"
+    },
+    {
+      "variant_key": 6206,
+      "source_ordinal": 39,
+      "raw_attributes": "{\"Symbol\": \"HOTS\", \"FullName\": \"H19 opposite tumor suppressor\", \"GeneID\": \"103344718\", \"Source\": \"calculated\", \"RelationshipType\": \"genes overlapped by variant\"}",
+      "identity_status": "missing",
+      "entity_type": null,
+      "exact_entity_id": null,
+      "reference_sha256": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd",
+      "effect_status": "unassessed",
+      "quality_credit": false,
+      "relationship_context": "{\"scope\": \"ClassifiedRecord/SimpleAllele\", \"component_ordinal\": null}",
+      "identity_reasons": "geneid_absent_pinned_reference",
+      "reference_evidence": null,
+      "hgnc_investigation": "no_unique_hgnc_geneid_record",
+      "variation_id": "14445"
+    },
+    {
+      "variant_key": 4175,
+      "source_ordinal": 2,
+      "raw_attributes": "{\"Symbol\": \"LOC102723439\", \"FullName\": \"uncharacterized LOC102723439\", \"GeneID\": \"102723439\", \"Source\": \"calculated\", \"RelationshipType\": \"within multiple genes by overlap\"}",
+      "identity_status": "conflict",
+      "entity_type": "ncRNA",
+      "exact_entity_id": null,
+      "reference_sha256": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd",
+      "effect_status": "unassessed",
+      "quality_credit": false,
+      "relationship_context": "{\"scope\": \"ClassifiedRecord/SimpleAllele\", \"component_ordinal\": null}",
+      "identity_reasons": "symbol_conflict",
+      "reference_evidence": "{\"#tax_id\": \"9606\", \"Symbol\": \"ADK-AS1\", \"chromosome\": \"10\", \"dbXrefs\": \"HGNC:HGNC:58381|AllianceGenome:HGNC:58381\", \"type_of_gene\": \"ncRNA\"}",
+      "hgnc_investigation": "symbol_not_matched_in_hgnc",
+      "variation_id": "29604"
+    },
+    {
+      "variant_key": 4294,
+      "source_ordinal": 1,
+      "raw_attributes": "{\"Symbol\": \"AGAP10\", \"FullName\": \"ArfGAP with GTPase domain, ankyrin repeat and PH domain 10\", \"GeneID\": \"728127\", \"Source\": \"calculated\", \"RelationshipType\": \"genes overlapped by variant\"}",
+      "identity_status": "missing",
+      "entity_type": null,
+      "exact_entity_id": null,
+      "reference_sha256": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd",
+      "effect_status": "unassessed",
+      "quality_credit": false,
+      "relationship_context": "{\"scope\": \"ClassifiedRecord/SimpleAllele\", \"component_ordinal\": null}",
+      "identity_reasons": "geneid_absent_pinned_reference",
+      "reference_evidence": null,
+      "hgnc_investigation": "no_unique_hgnc_geneid_record",
+      "variation_id": "31951"
+    },
+    {
+      "variant_key": 17486,
+      "source_ordinal": 4,
+      "raw_attributes": "{\"Symbol\": \"C16orf92\", \"FullName\": \"chromosome 16 open reading frame 92\", \"GeneID\": \"146378\", \"HGNC_ID\": \"HGNC:26346\", \"Source\": \"calculated\", \"RelationshipType\": \"genes overlapped by variant\"}",
+      "identity_status": "conflict",
+      "entity_type": "protein-coding",
+      "exact_entity_id": null,
+      "reference_sha256": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd",
+      "effect_status": "unassessed",
+      "quality_credit": false,
+      "relationship_context": "{\"scope\": \"ClassifiedRecord/SimpleAllele\", \"component_ordinal\": null}",
+      "identity_reasons": "symbol_conflict",
+      "reference_evidence": "{\"#tax_id\": \"9606\", \"Symbol\": \"FIMP1\", \"chromosome\": \"16\", \"dbXrefs\": \"MIM:618911|HGNC:HGNC:26346|Ensembl:ENSG00000167194|AllianceGenome:HGNC:26346\", \"type_of_gene\": \"protein-coding\"}",
+      "hgnc_investigation": "previous_hgnc_symbol_candidate",
+      "variation_id": "31956"
+    },
+    {
+      "variant_key": 1681,
+      "source_ordinal": 7,
+      "raw_attributes": "{\"Symbol\": \"CH17-408M7.1\", \"FullName\": \"uncharacterized LOC102724558\", \"GeneID\": \"100288805\", \"Source\": \"calculated\", \"RelationshipType\": \"genes overlapped by variant\"}",
+      "identity_status": "conflict",
+      "entity_type": "pseudo",
+      "exact_entity_id": null,
+      "reference_sha256": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd",
+      "effect_status": "unassessed",
+      "quality_credit": false,
+      "relationship_context": "{\"scope\": \"ClassifiedRecord/SimpleAllele\", \"component_ordinal\": null}",
+      "identity_reasons": "symbol_conflict",
+      "reference_evidence": "{\"#tax_id\": \"9606\", \"Symbol\": \"HYDIN2\", \"chromosome\": \"1\", \"dbXrefs\": \"MIM:610813|HGNC:HGNC:33129|AllianceGenome:HGNC:33129\", \"type_of_gene\": \"pseudo\"}",
+      "hgnc_investigation": "symbol_not_matched_in_hgnc",
+      "variation_id": "32153"
+    },
+    {
+      "variant_key": 32107,
+      "source_ordinal": 22,
+      "raw_attributes": "{\"Symbol\": \"LL22NC03-63E9.3\", \"FullName\": \"uncharacterized LOC648691\", \"GeneID\": \"648691\", \"Source\": \"calculated\", \"RelationshipType\": \"genes overlapped by variant\"}",
+      "identity_status": "conflict",
+      "entity_type": "ncRNA",
+      "exact_entity_id": null,
+      "reference_sha256": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd",
+      "effect_status": "unassessed",
+      "quality_credit": false,
+      "relationship_context": "{\"scope\": \"ClassifiedRecord/SimpleAllele\", \"component_ordinal\": null}",
+      "identity_reasons": "symbol_conflict",
+      "reference_evidence": "{\"#tax_id\": \"9606\", \"Symbol\": \"PRAME-AS\", \"chromosome\": \"22\", \"dbXrefs\": \"HGNC:HGNC:58774|Ensembl:ENSG00000220891|AllianceGenome:HGNC:58774\", \"type_of_gene\": \"ncRNA\"}",
+      "hgnc_investigation": "alias_only_not_accepted",
+      "variation_id": "32689"
+    },
+    {
+      "variant_key": 38075,
+      "source_ordinal": 6,
+      "raw_attributes": "{\"Symbol\": \"SMN-AS1\", \"FullName\": \"survival motor neuron- antisense 1\", \"GeneID\": \"130453475\", \"Source\": \"calculated\", \"RelationshipType\": \"genes overlapped by variant\"}",
+      "identity_status": "conflict",
+      "entity_type": "ncRNA",
+      "exact_entity_id": null,
+      "reference_sha256": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd",
+      "effect_status": "unassessed",
+      "quality_credit": false,
+      "relationship_context": "{\"scope\": \"ClassifiedRecord/SimpleAllele\", \"component_ordinal\": null}",
+      "identity_reasons": "symbol_conflict",
+      "reference_evidence": "{\"#tax_id\": \"9606\", \"Symbol\": \"SMN1-AS1\", \"chromosome\": \"5\", \"dbXrefs\": \"HGNC:HGNC:58151|Ensembl:ENSG00000285204|AllianceGenome:HGNC:58151\", \"type_of_gene\": \"ncRNA\"}",
+      "hgnc_investigation": "alias_only_not_accepted",
+      "variation_id": "57058"
+    }
+  ],
+  "legacy_gate_blocked": true,
+  "replacement_applied": false,
+  "independent_scientific_approval": false,
+  "multi_locus_investigation": {
+    "source_sha256": {
+      ".tools\\airflow-fresh-20261023-v8\\runs\\94f1d592a7787780\\data_lake\\bronze\\clinvar\\ingestion_date=2026-10-23\\clinvar.parquet": "219ea22f518f31ec756be89128bbff0c82b08381d616e1bca6fc727d5760fa81"
+    },
+    "records": [
+      {
+        "variation_id": "10355",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "1290449",
+            "stop": "1290449",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "1290449",
+            "stop": "1290449",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "1290449",
+            "stop": "1290449",
+            "display_start": "1290449",
+            "display_stop": "1290449",
+            "variantLength": "1",
+            "positionVCF": "1290449",
+            "referenceAlleleVCF": "G",
+            "alternateAlleleVCF": "A"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "1290449",
+            "stop": "1290449",
+            "display_start": "1290449",
+            "display_stop": "1290449",
+            "variantLength": "1",
+            "positionVCF": "1290449",
+            "referenceAlleleVCF": "G",
+            "alternateAlleleVCF": "A"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "2374",
+        "source_loci": [
+          {
+            "chromosome": "9",
+            "start": "12891379",
+            "stop": "12891380",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "20",
+            "start": "4720489",
+            "stop": "4720490",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "20",
+            "Accession": "NC_000020.11",
+            "start": "4720489",
+            "stop": "4720490",
+            "display_start": "4720489",
+            "display_stop": "4720490"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "9",
+            "Accession": "NC_000009.12",
+            "start": "12891379",
+            "stop": "12891380",
+            "display_start": "12891379",
+            "display_stop": "12891380",
+            "variantLength": "2"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "29994",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "640842",
+            "stop": "640842",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "640842",
+            "stop": "640842",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "640842",
+            "stop": "640842",
+            "display_start": "640842",
+            "display_stop": "640842",
+            "variantLength": "1",
+            "positionVCF": "640842",
+            "referenceAlleleVCF": "G",
+            "alternateAlleleVCF": "C"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "640842",
+            "stop": "640842",
+            "display_start": "640842",
+            "display_stop": "640842",
+            "variantLength": "1",
+            "positionVCF": "640842",
+            "referenceAlleleVCF": "G",
+            "alternateAlleleVCF": "C"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "29995",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "640843",
+            "stop": "640843",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "640843",
+            "stop": "640843",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "640843",
+            "stop": "640843",
+            "display_start": "640843",
+            "display_stop": "640843",
+            "variantLength": "1",
+            "positionVCF": "640843",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "A"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "640843",
+            "stop": "640843",
+            "display_start": "640843",
+            "display_stop": "640843",
+            "variantLength": "1",
+            "positionVCF": "640843",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "A"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "36773",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "634619",
+            "stop": "634619",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "634619",
+            "stop": "634619",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "634619",
+            "stop": "634619",
+            "display_start": "634619",
+            "display_stop": "634619",
+            "variantLength": "1",
+            "positionVCF": "634619",
+            "referenceAlleleVCF": "G",
+            "alternateAlleleVCF": "T"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "634619",
+            "stop": "634619",
+            "display_start": "634619",
+            "display_stop": "634619",
+            "variantLength": "1",
+            "positionVCF": "634619",
+            "referenceAlleleVCF": "G",
+            "alternateAlleleVCF": "T"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "36774",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "634687",
+            "stop": "634687",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "634687",
+            "stop": "634687",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "634687",
+            "stop": "634687",
+            "display_start": "634687",
+            "display_stop": "634687",
+            "variantLength": "1",
+            "positionVCF": "634687",
+            "referenceAlleleVCF": "A",
+            "alternateAlleleVCF": "G"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "634687",
+            "stop": "634687",
+            "display_start": "634687",
+            "display_stop": "634687",
+            "variantLength": "1",
+            "positionVCF": "634687",
+            "referenceAlleleVCF": "A",
+            "alternateAlleleVCF": "G"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "36775",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "634740",
+            "stop": "634740",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "634740",
+            "stop": "634740",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "634740",
+            "stop": "634740",
+            "display_start": "634740",
+            "display_stop": "634740",
+            "variantLength": "1",
+            "positionVCF": "634740",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "A"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "634740",
+            "stop": "634740",
+            "display_start": "634740",
+            "display_stop": "634740",
+            "variantLength": "1",
+            "positionVCF": "634740",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "A"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "36776",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "630960",
+            "stop": "630960",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "630960",
+            "stop": "630960",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "630960",
+            "stop": "630960",
+            "display_start": "630960",
+            "display_stop": "630960",
+            "variantLength": "1",
+            "positionVCF": "630960",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "T"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "630960",
+            "stop": "630960",
+            "display_start": "630960",
+            "display_stop": "630960",
+            "variantLength": "1",
+            "positionVCF": "630960",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "T"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "9872",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "641037",
+            "stop": "641037",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "641037",
+            "stop": "641037",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "641037",
+            "stop": "641037",
+            "display_start": "641037",
+            "display_stop": "641037",
+            "variantLength": "1",
+            "positionVCF": "641037",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "T"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "641037",
+            "stop": "641037",
+            "display_start": "641037",
+            "display_stop": "641037",
+            "variantLength": "1",
+            "positionVCF": "641037",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "T"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "9873",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "641051",
+            "stop": "641051",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "641051",
+            "stop": "641051",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "641051",
+            "stop": "641051",
+            "display_start": "641051",
+            "display_stop": "641051",
+            "variantLength": "1",
+            "positionVCF": "641051",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "G"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "641051",
+            "stop": "641051",
+            "display_start": "641051",
+            "display_stop": "641051",
+            "variantLength": "1",
+            "positionVCF": "641051",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "G"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "9875",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "634734",
+            "stop": "634734",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "634734",
+            "stop": "634734",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "634734",
+            "stop": "634734",
+            "display_start": "634734",
+            "display_stop": "634734",
+            "variantLength": "1",
+            "positionVCF": "634734",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "G"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "634734",
+            "stop": "634734",
+            "display_start": "634734",
+            "display_stop": "634734",
+            "variantLength": "1",
+            "positionVCF": "634734",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "G"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "9876",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "634798",
+            "stop": "634798",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "634798",
+            "stop": "634798",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "634798",
+            "stop": "634798",
+            "display_start": "634798",
+            "display_stop": "634798",
+            "variantLength": "1",
+            "positionVCF": "634798",
+            "referenceAlleleVCF": "G",
+            "alternateAlleleVCF": "T"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "634798",
+            "stop": "634798",
+            "display_start": "634798",
+            "display_stop": "634798",
+            "variantLength": "1",
+            "positionVCF": "634798",
+            "referenceAlleleVCF": "G",
+            "alternateAlleleVCF": "T"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "9877",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "631077",
+            "stop": "631077",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "631077",
+            "stop": "631077",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "631077",
+            "stop": "631077",
+            "display_start": "631077",
+            "display_stop": "631077",
+            "variantLength": "1",
+            "positionVCF": "631076",
+            "referenceAlleleVCF": "CG",
+            "alternateAlleleVCF": "C"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "631077",
+            "stop": "631077",
+            "display_start": "631077",
+            "display_stop": "631077",
+            "variantLength": "1",
+            "positionVCF": "631076",
+            "referenceAlleleVCF": "CG",
+            "alternateAlleleVCF": "C"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "9878",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "640851",
+            "stop": "640851",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "640851",
+            "stop": "640851",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "640851",
+            "stop": "640851",
+            "display_start": "640851",
+            "display_stop": "640851",
+            "variantLength": "1",
+            "positionVCF": "640851",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "T"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "640851",
+            "stop": "640851",
+            "display_start": "640851",
+            "display_stop": "640851",
+            "variantLength": "1",
+            "positionVCF": "640851",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "T"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "9879",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "640836",
+            "stop": "640836",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "640836",
+            "stop": "640836",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "640836",
+            "stop": "640836",
+            "display_start": "640836",
+            "display_stop": "640836",
+            "variantLength": "1",
+            "positionVCF": "640836",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "T"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "640836",
+            "stop": "640836",
+            "display_start": "640836",
+            "display_stop": "640836",
+            "variantLength": "1",
+            "positionVCF": "640836",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "T"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "9880",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "644479",
+            "stop": "644480",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "644479",
+            "stop": "644480",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "644479",
+            "stop": "644480",
+            "display_start": "644479",
+            "display_stop": "644480",
+            "variantLength": "1",
+            "positionVCF": "644479",
+            "referenceAlleleVCF": "T",
+            "alternateAlleleVCF": "TC"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "644479",
+            "stop": "644480",
+            "display_start": "644479",
+            "display_stop": "644480",
+            "variantLength": "1",
+            "positionVCF": "644479",
+            "referenceAlleleVCF": "T",
+            "alternateAlleleVCF": "TC"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "9881",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "634689",
+            "stop": "634690",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "634689",
+            "stop": "634690",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "634689",
+            "stop": "634690",
+            "display_start": "634689",
+            "display_stop": "634690",
+            "variantLength": "2",
+            "positionVCF": "634689",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "CAG"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "634689",
+            "stop": "634690",
+            "display_start": "634689",
+            "display_stop": "634690",
+            "variantLength": "2",
+            "positionVCF": "634689",
+            "referenceAlleleVCF": "C",
+            "alternateAlleleVCF": "CAG"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "9882",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "634644",
+            "stop": "634644",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "634644",
+            "stop": "634644",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "634644",
+            "stop": "634644",
+            "display_start": "634644",
+            "display_stop": "634644",
+            "variantLength": "1",
+            "positionVCF": "634644",
+            "referenceAlleleVCF": "G",
+            "alternateAlleleVCF": "T"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "634644",
+            "stop": "634644",
+            "display_start": "634644",
+            "display_stop": "634644",
+            "variantLength": "1",
+            "positionVCF": "634644",
+            "referenceAlleleVCF": "G",
+            "alternateAlleleVCF": "T"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      },
+      {
+        "variation_id": "9883",
+        "source_loci": [
+          {
+            "chromosome": "X",
+            "start": "644634",
+            "stop": "644634",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          },
+          {
+            "chromosome": "Y",
+            "start": "644634",
+            "stop": "644634",
+            "coordinate_match_on_same_chromosome": "exact_start_stop"
+          }
+        ],
+        "xml_locations": [
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "forDisplay": "true",
+            "AssemblyStatus": "current",
+            "Chr": "X",
+            "Accession": "NC_000023.11",
+            "start": "644634",
+            "stop": "644634",
+            "display_start": "644634",
+            "display_stop": "644634",
+            "variantLength": "1",
+            "positionVCF": "644634",
+            "referenceAlleleVCF": "T",
+            "alternateAlleleVCF": "C"
+          },
+          {
+            "Assembly": "GRCh38",
+            "AssemblyAccessionVersion": "GCF_000001405.38",
+            "AssemblyStatus": "current",
+            "Chr": "Y",
+            "Accession": "NC_000024.10",
+            "start": "644634",
+            "stop": "644634",
+            "display_start": "644634",
+            "display_stop": "644634",
+            "variantLength": "1",
+            "positionVCF": "644634",
+            "referenceAlleleVCF": "T",
+            "alternateAlleleVCF": "C"
+          }
+        ],
+        "status": "multiple_source_loci_review",
+        "preferred_locus": null,
+        "independent_approval": false
+      }
+    ],
+    "multi_locus_variants": 19,
+    "source_rows_retained": 38,
+    "all_loci_exact_start_stop": 19,
+    "limitation": "The original first-source-row diagnostic can label additional XML chromosomes as conflicts. All source loci are now retained here; this does not approve choosing or collapsing a locus.",
+    "gate_blocked": true
+  },
+  "multi_locus_artifact_sha256": "f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5",
+  "refined_coordinate_review_states": {
+    "exact_start_stop": 46894,
+    "exact_outer_bounds": 83,
+    "exact_inner_bounds": 2948,
+    "exact_display_bounds": 36,
+    "component_locations_only": 1,
+    "multiple_source_loci_review": 19
+  },
+  "refinement_boundary": "Original full-pass coordinate diagnostics retained unchanged; 19 flags were re-investigated against all 38 source rows. Companion multi-locus evidence supersedes their conflict interpretation; no preferred locus selected.",
+  "pre_refinement_packet_sha256": "5b97e4bc63d2b5721ba9b2264b2a376685e67fc4f23dea6510c2dca195f5aa16",
+  "context_migration_rehearsal": {
+    "database": "genomeflow_context_review_20261024",
+    "v1_annotations": 49981,
+    "v1_relationships": 508299,
+    "v2_annotations": 49981,
+    "v2_relationships": 508451,
+    "migration": "committed",
+    "backfill": "committed",
+    "field_roundtrip": "all relationship columns equal",
+    "exact_population_verified": true,
+    "interrupted_import_rollback": true,
+    "negative_checks_passed": [
+      "unknown_scope",
+      "component_parent_conflation",
+      "wrong_component_id",
+      "missing_reference",
+      "identity_reason_loss"
+    ],
+    "reference_linkage": "All new-run nonmissing evidence JSON matched the pinned reference by raw GeneID; missing IDs verified absent",
+    "rollback": "committed; v1 schema, rows and fingerprints restored",
+    "baseline_fingerprint": {
+      "run_manifest": "d885093b7d00a4a1b98ca6e495c6eb02",
+      "variant_annotation": "2bb2c610a1873d32fce3ebc8af5efdbd",
+      "relationship": "19260f7a1ae88e6a8f83a1e7beaf7c7c",
+      "columns": "relationship|run_id|text|NO|\nrelationship|variant_key|bigint|NO|\nrelationship|source_ordinal|integer|NO|\nrelationship|raw_attributes|jsonb|NO|\nrelationship|identity_status|text|NO|\nrelationship|entity_type|text|YES|\nrelationship|exact_entity_id|text|YES|\nrelationship|reference_sha256|text|YES|\nrelationship|effect_status|text|NO|'unassessed'::text\nrelationship|quality_credit|boolean|NO|false\nrun_manifest|run_id|text|NO|\nrun_manifest|population_sha256|text|NO|\nrun_manifest|contract_sha256|text|NO|\nrun_manifest|expected_variants|integer|NO|\nvariant_annotation|run_id|text|NO|\nvariant_annotation|variant_key|bigint|NO|\nvariant_annotation|variation_id|text|NO|\nvariant_annotation|accession|text|NO|\nvariant_annotation|accession_version|integer|NO|\nvariant_annotation|raw_xml_sha256|text|NO|\nvariant_annotation|source_entry_count|integer|NO|\nvariant_annotation|capture_status|text|NO|\nvariant_annotation|provenance|jsonb|NO|"
+    },
+    "restored_fingerprint": {
+      "run_manifest": "d885093b7d00a4a1b98ca6e495c6eb02",
+      "variant_annotation": "2bb2c610a1873d32fce3ebc8af5efdbd",
+      "relationship": "19260f7a1ae88e6a8f83a1e7beaf7c7c",
+      "columns": "relationship|run_id|text|NO|\nrelationship|variant_key|bigint|NO|\nrelationship|source_ordinal|integer|NO|\nrelationship|raw_attributes|jsonb|NO|\nrelationship|identity_status|text|NO|\nrelationship|entity_type|text|YES|\nrelationship|exact_entity_id|text|YES|\nrelationship|reference_sha256|text|YES|\nrelationship|effect_status|text|NO|'unassessed'::text\nrelationship|quality_credit|boolean|NO|false\nrun_manifest|run_id|text|NO|\nrun_manifest|population_sha256|text|NO|\nrun_manifest|contract_sha256|text|NO|\nrun_manifest|expected_variants|integer|NO|\nvariant_annotation|run_id|text|NO|\nvariant_annotation|variant_key|bigint|NO|\nvariant_annotation|variation_id|text|NO|\nvariant_annotation|accession|text|NO|\nvariant_annotation|accession_version|integer|NO|\nvariant_annotation|raw_xml_sha256|text|NO|\nvariant_annotation|source_entry_count|integer|NO|\nvariant_annotation|capture_status|text|NO|\nvariant_annotation|provenance|jsonb|NO|"
+    },
+    "gate_blocked": true,
+    "scientific_approval": false,
+    "input_artifacts": {
+      ".tools\\population-xml-20261024\\annotations.parquet": "35274a8502075012a0147aa8a7f4101493729b7e29905e3260ae96f50ea72962",
+      ".tools\\population-xml-20261024\\relationships.parquet": "01dd630a995be778817621f7b4051389b97bb6e03f7044dff3e84e82fceb34da",
+      ".tools\\population-xml-20261024\\validation_summary.json": "85abb7c82ee8a81f8872852c39386d81e2a7d32c68627aa442d01ae39c4393ae",
+      ".tools\\population-shapes-20261024\\annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+      ".tools\\population-shapes-20261024\\relationships.parquet": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1",
+      ".tools\\population-shapes-20261024\\validation_summary.json": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    "migration_sha256": "35a84f5c85cf017e9524fd19cd94b0b93a39ea323f7a2b3808669a208aaaf58e",
+    "boundary": "Dedicated v1/v2 review database; not a production migration or full platform recovery"
+  },
+  "post_rollback_verification": {
+    "isolated": {
+      "runs": [
+        "legacy-v1"
+      ],
+      "relationships": 508299,
+      "extended_columns": 0,
+      "context_functions": 0
+    },
+    "fresh_schedules": [
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v1",
+        "is_paused": true
+      },
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v2",
+        "is_paused": true
+      },
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v3",
+        "is_paused": true
+      },
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v4",
+        "is_paused": true
+      },
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v5",
+        "is_paused": true
+      },
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v6",
+        "is_paused": true
+      },
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v7",
+        "is_paused": true
+      },
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v8",
+        "is_paused": true
+      },
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v9",
+        "is_paused": true
+      }
+    ]
+  },
+  "live_file_verification": {
+    "files_checked": 100,
+    "changed_files": []
+  },
+  "qa": {
+    "focused_tests_passed": 93,
+    "junit_sha256": "8e36df62889f20a52bcdbb5febc8e163cb705adc484eae994c9e4e7cff321754",
+    "findings": [
+      "Reference GeneID was a lookup index omitted from stored JSON. Every v2 evidence object was independently checked against the pinned reference by raw GeneID; original fields preserved.",
+      "Initial bulk validation exceeded 120 seconds. Query was cancelled in the isolated database; uncommitted backfill rolled back. Aborted rows were vacuumed, bulk statistics refreshed and session work memory bounded before successful retry.",
+      "SET command output interfered with the resume guard. Output parsing fixed and regression-tested; v1-only recovery guard remained enforced."
+    ]
+  },
+  "gate_blocked": true,
+  "consumer_compatibility": {
+    "analytics": {
+      "gene_cross_fact_rollup": {
+        "rows": 41826,
+        "before_sha256": "3b04b31286c7b56534af76ee0f60726d8f77aadd74b81bd74e9c69ec14cac1e9",
+        "after_sha256": "3b04b31286c7b56534af76ee0f60726d8f77aadd74b81bd74e9c69ec14cac1e9"
+      },
+      "survival_by_mutation_status": {
+        "rows": 12,
+        "before_sha256": "9840f5f457a8ca608b6934a01ff898c8a2647728d86cbd22bfdf37531b5b786b",
+        "after_sha256": "9840f5f457a8ca608b6934a01ff898c8a2647728d86cbd22bfdf37531b5b786b"
+      },
+      "tissue_expression_profile": {
+        "rows": 54,
+        "before_sha256": "cc688d8fe0101b877a40da67f2d72712877e2c8265c3781abd79d41155681379",
+        "after_sha256": "cc688d8fe0101b877a40da67f2d72712877e2c8265c3781abd79d41155681379"
+      },
+      "study_cohort_summary": {
+        "rows": 3,
+        "before_sha256": "14e6af95030c1999faf1a92318ab5c6e22c7bd9d9f77924f6877fc862f8e58c6",
+        "after_sha256": "14e6af95030c1999faf1a92318ab5c6e22c7bd9d9f77924f6877fc862f8e58c6"
+      },
+      "chromosome_variant_density": {
+        "rows": 25,
+        "before_sha256": "346fa13b9882fa40d8fca035c79b9db680a8752314f02809cc3910b1ee602039",
+        "after_sha256": "346fa13b9882fa40d8fca035c79b9db680a8752314f02809cc3910b1ee602039"
+      },
+      "cross_study_driver_gene_comparison": {
+        "rows": 33,
+        "before_sha256": "8d4e8e7e2b147d9d0dbed7d1196fdc1afadb4eb11e82938d117c495b6b9903e1",
+        "after_sha256": "8d4e8e7e2b147d9d0dbed7d1196fdc1afadb4eb11e82938d117c495b6b9903e1"
+      },
+      "clinical_attribute_coverage": {
+        "rows": 99,
+        "before_sha256": "58ab6d8923bfc2b8a2662e424617d6d9c8ea3b6d37c7ee47658dffb223cfccb0",
+        "after_sha256": "58ab6d8923bfc2b8a2662e424617d6d9c8ea3b6d37c7ee47658dffb223cfccb0"
+      },
+      "tissue_specificity_index": {
+        "rows": 40685,
+        "before_sha256": "de0f6e24855f3bf8d2fc28dffc9d077bc9cec307e74c701549ec7deaa19eef6a",
+        "after_sha256": "de0f6e24855f3bf8d2fc28dffc9d077bc9cec307e74c701549ec7deaa19eef6a"
+      }
+    },
+    "ml_features": {
+      "shape": [
+        1742,
+        24
+      ],
+      "features": [
+        "age_at_diagnosis",
+        "mutation_count",
+        "mut_TP53",
+        "mut_BRCA1",
+        "mut_BRCA2",
+        "mut_EGFR",
+        "mut_KRAS",
+        "mut_PIK3CA",
+        "mut_PTEN",
+        "mut_MYC",
+        "mut_RB1",
+        "mut_BRAF",
+        "mut_ERBB2",
+        "expr_rsem_TP53",
+        "expr_rsem_BRCA1",
+        "expr_rsem_BRCA2",
+        "expr_rsem_EGFR",
+        "expr_rsem_KRAS",
+        "expr_rsem_PIK3CA",
+        "expr_rsem_PTEN",
+        "expr_rsem_MYC",
+        "expr_rsem_RB1",
+        "expr_rsem_BRAF",
+        "expr_rsem_ERBB2"
+      ],
+      "X_sha256": "3817d34c9b1c35734ac59ffc8143efa647e7a4c1159c7608efcdd6f8af1dacf0",
+      "y_sha256": "b4cd76f8d07bbd6a7745a575b629431c386779288c8aa3f47a8c77ee0a8b6034",
+      "input_contract": {
+        "profile": "multiomic",
+        "subjects_input": 2235,
+        "subjects_used": 1742,
+        "excluded_missing_or_unknown_outcome": 56,
+        "expression_used": true,
+        "expression_unit": "RSEM_normalized",
+        "excluded_missing_patient_expression": 437,
+        "age_source": "age",
+        "mutation_gene_unresolved_rows": 0,
+        "limitations": [
+          "Research-only observed outcome classification, not time-to-event survival or clinical prognosis.",
+          "Mutation counts reflect the ingested panel/records, not a complete genome-wide burden.",
+          "Cross-study identity, ascertainment and held-out study validation require scientific review."
+        ]
+      }
+    },
+    "legacy_api_equal": true,
+    "literal_filter_passed": true,
+    "review_api_cases": {
+      "haplotype": "39353",
+      "included": "15592",
+      "empty": "2374",
+      "conflict": "6978",
+      "multi_locus": "2374",
+      "paginated": "3572"
+    },
+    "fixture_sha256": "8368245e0d64ed79dd0666b53dfb3079eaaa73a65a1120d8df189326b596ff09",
+    "review_api_schema": "context-review-v1",
+    "source_artifacts": {
+      "validation_summary.json": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6",
+      "annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+      "relationships.parquet": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1",
+      "multi_locus_investigation.json": "f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5"
+    },
+    "gate_blocked": true,
+    "training_executed": false,
+    "boundary": "Read-only in-memory consumer comparison on isolated Gold copy; no accepted pipeline run or model fitting"
+  },
+  "consumer_qa": {
+    "python_tests_passed": 40,
+    "frontend_tests_passed": 46,
+    "lint": "passed",
+    "default_build": "passed",
+    "opt_in_review_build": "passed",
+    "automated_accessibility": "jsdom axe; contrast disabled",
+    "manual_browser_screen_reader_review": "not performed",
+    "junit_sha256": "1369064145560dd0dd2d29617c38731616c47c371f33318cc9e741384b6b2a85",
+    "frontend_report_sha256": "72c93f3e02ecc37e9a34de310d8dc24b04481c4cf1697a4818328dc57d03a259",
+    "scope": "Existing consumer invariance and opt-in prototype compatibility only; no scientific interpretation or production deployment approval"
+  },
+  "current_live_verification": {
+    "files_checked": 100,
+    "changed_files": [],
+    "fresh_schedules": [
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v1",
+        "is_paused": true
+      },
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v2",
+        "is_paused": true
+      },
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v3",
+        "is_paused": true
+      },
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v4",
+        "is_paused": true
+      },
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v5",
+        "is_paused": true
+      },
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v6",
+        "is_paused": true
+      },
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v7",
+        "is_paused": true
+      },
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v8",
+        "is_paused": true
+      },
+      {
+        "dag_id": "genomeflow_local_fresh_daily_v9",
+        "is_paused": true
+      }
+    ]
+  },
+  "consumer_enablement": {
+    "api": "Disabled unless an explicit review directory and manifest SHA-256 are configured",
+    "ui": "VITE_CONTEXT_REVIEW_ENABLED must explicitly equal true; default disabled",
+    "deployed": false,
+    "scientific_gate_activated": false
+  },
+  "browser_integration": {
+    "transport": "Real in-app browser -> loopback Vite 5184 proxy -> loopback Uvicorn/FastAPI 8094 -> hash-pinned review Parquet",
+    "mocks": false,
+    "production_deployment": false,
+    "database_reader": false,
+    "summary": {
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+      "finalDesktop": {
+        "scope": "context",
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "violations": 0,
+        "incomplete": 0
+      },
+      "keyboard": {
+        "skipLink": {
+          "activeId": "main-content",
+          "hash": "#main-content"
+        },
+        "focus": {
+          "outline": "rgb(125, 211, 252) solid 1.65289px",
+          "tag": "BUTTON",
+          "text": "Inspect source context"
+        },
+        "scrollBefore": 0,
+        "scrollAfter": {
+          "focused": true,
+          "outline": "rgb(125, 211, 252) solid 1.65289px",
+          "scrollLeft": 133.05784606933594
+        }
+      },
+      "actualService": true,
+      "mockResponses": false,
+      "reviewedCases": [
+        {
+          "name": "haplotype",
+          "id": "39353",
+          "text": "Gate blocked \u00c2\u00b7 Independent approval pending\n\nSource relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\n\nVariationID\n39353\nRecord shape\nClassifiedRecord/Haplotype\nCoordinate review\ncomponent_locations_only\nReview snapshot\ndd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\n\nComponent 1: VariationID 39353 \u00c2\u00b7 AlleleID 47951\n\n1 source relationships; showing 1\u00e2\u20ac\u201c1.\n\nSource relationships \u00c2\u00b7 effects unassessed\nSOURCE ENTITY\tENTITY TYPE\tRELATIONSHIP\tCONTEXT\tIDENTITY REVIEW\tEFFECTS\nCYP2C19 \u00c2\u00b7 GeneID 1557\tprotein-coding\tsubmitted: within single gene\tClassifiedRecord/Haplotype/SimpleAllele \u00c2\u00b7 Component 1\tidentified\tunassessed\nPrevious context page\nNext context page"
+        },
+        {
+          "name": "included",
+          "id": "15592",
+          "text": "Gate blocked \u00c2\u00b7 Independent approval pending\n\nSource relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\n\nVariationID\n15592\nRecord shape\nIncludedRecord/SimpleAllele\nCoordinate review\nexact_start_stop\nReview snapshot\ndd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\n\n3 source relationships; showing 1\u00e2\u20ac\u201c3.\n\nSource relationships \u00c2\u00b7 effects unassessed\nSOURCE ENTITY\tENTITY TYPE\tRELATIONSHIP\tCONTEXT\tIDENTITY REVIEW\tEFFECTS\nHBB \u00c2\u00b7 GeneID 3043\tprotein-coding\tsubmitted: within multiple genes by overlap\tIncludedRecord/SimpleAllele\tidentified\tunassessed\nLOC106099062 \u00c2\u00b7 GeneID 106099062\tbiological-region\tcalculated: within multiple genes by overlap\tIncludedRecord/SimpleAllele\tidentified\tunassessed\nLOC107133510 \u00c2\u00b7 GeneID 107133510\tbiological-region\tcalculated: within multiple genes by overlap\tIncludedRecord/SimpleAllele\tidentified\tunassessed\nPrevious context page\nNext context page"
+        },
+        {
+          "name": "empty_multi_locus",
+          "id": "2374",
+          "text": "Gate blocked \u00c2\u00b7 Independent approval pending\n\nSource relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\n\nVariationID\n2374\nRecord shape\nClassifiedRecord/SimpleAllele\nCoordinate review\nmultiple_source_loci_review\nReview snapshot\ndd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\n\nMultiple source loci \u00c2\u00b7 no preferred locus selected\n\nChr 9: 12891379\u00e2\u20ac\u201c12891380\n\nChr 20: 4720489\u00e2\u20ac\u201c4720490\n\nSource gene list is empty. This does not establish absence of biological effects."
+        },
+        {
+          "name": "conflict",
+          "id": "6978",
+          "text": "Gate blocked \u00c2\u00b7 Independent approval pending\n\nSource relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\n\nVariationID\n6978\nRecord shape\nClassifiedRecord/SimpleAllele\nCoordinate review\nexact_start_stop\nReview snapshot\ndd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\n\n1 source relationships; showing 1\u00e2\u20ac\u201c1.\n\nSource relationships \u00c2\u00b7 effects unassessed\nSOURCE ENTITY\tENTITY TYPE\tRELATIONSHIP\tCONTEXT\tIDENTITY REVIEW\tEFFECTS\nSLC22A18 \u00c2\u00b7 GeneID 5002\tprotein-coding\tsubmitted: within single gene\tClassifiedRecord/SimpleAllele\tconflict \u00c2\u00b7 symbol_conflict\tunassessed\nPrevious context page\nNext context page"
+        },
+        {
+          "name": "pagination",
+          "id": "3572",
+          "text": "Gate blocked \u00c2\u00b7 Independent approval pending\n\nSource relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\n\nVariationID\n3572\nRecord shape\nClassifiedRecord/SimpleAllele\nCoordinate review\nexact_outer_bounds\nReview snapshot\ndd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\n\n137 source relationships; showing 1\u00e2\u20ac\u201c50.\n\nSource relationships \u00c2\u00b7 effects unassessed\nSOURCE ENTITY\tENTITY TYPE\tRELATIONSHIP\tCONTEXT\tIDENTITY REVIEW\tEFFECTS\nLOC130004644 \u00c2\u00b7 GeneID 130004644\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004645 \u00c2\u00b7 GeneID 130004645\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004646 \u00c2\u00b7 GeneID 130004646\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004647 \u00c2\u00b7 GeneID 130004647\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004648 \u00c2\u00b7 GeneID 130004648\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004649 \u00c2\u00b7 GeneID 130004649\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004650 \u00c2\u00b7 GeneID 130004650\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004651 \u00c2\u00b7 GeneID 130004651\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004652 \u00c2\u00b7 GeneID 130004652\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004653 \u00c2\u00b7 GeneID 130004653\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004654 \u00c2\u00b7 GeneID 130004654\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004655 \u00c2\u00b7 GeneID 130004655\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004656 \u00c2\u00b7 GeneID 130004656\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004657 \u00c2\u00b7 GeneID 130004657\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004658 \u00c2\u00b7 GeneID 130004658\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004659 \u00c2\u00b7 GeneID 130004659\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004660 \u00c2\u00b7 GeneID 130004660\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004661 \u00c2\u00b7 GeneID 130004661\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004662 \u00c2\u00b7 GeneID 130004662\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004663 \u00c2\u00b7 GeneID 130004663\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004664 \u00c2\u00b7 GeneID 130004664\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004665 \u00c2\u00b7 GeneID 130004665\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004666 \u00c2\u00b7 GeneID 130004666\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004667 \u00c2\u00b7 GeneID 130004667\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004668 \u00c2\u00b7 GeneID 130004668\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004669 \u00c2\u00b7 GeneID 130004669\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004670 \u00c2\u00b7 GeneID 130004670\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nMIR1307 \u00c2\u00b7 GeneID 100302174\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nMIR4482 \u00c2\u00b7 GeneID 100616323\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nMIR609 \u00c2\u00b7 GeneID 693194\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nMIR936 \u00c2\u00b7 GeneID 100126326\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nNEURL1 \u00c2\u00b7 GeneID 9148\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nNEURL1-AS1 \u00c2\u00b7 GeneID 102724341\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nNT5C2 \u00c2\u00b7 GeneID 22978\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nPCGF6 \u00c2\u00b7 GeneID 84108\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nPDCD11 \u00c2\u00b7 GeneID 22984\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nRPEL1 \u00c2\u00b7 GeneID 729020\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSFR1 \u00c2\u00b7 GeneID 119392\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSFXN2 \u00c2\u00b7 GeneID 118980\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSH3PXD2A \u00c2\u00b7 GeneID 9644\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSH3PXD2A-AS1 \u00c2\u00b7 GeneID 100505839\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSLC68A1 \u00c2\u00b7 GeneID 79847\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSLK \u00c2\u00b7 GeneID 9748\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSORCS3 \u00c2\u00b7 GeneID 22986\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSORCS3-AS1 \u00c2\u00b7 GeneID 100505890\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSTN1 \u00c2\u00b7 GeneID 79991\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSUFU \u00c2\u00b7 GeneID 51684\tprotein-coding\tsubmitted: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nTAF5 \u00c2\u00b7 GeneID 6877\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nTRIM8 \u00c2\u00b7 GeneID 81603\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nTRIM8-DT \u00c2\u00b7 GeneID 121232369\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nPrevious context page\nNext context page"
+        },
+        {
+          "name": "pagination_page2",
+          "id": "3572",
+          "row_count": 50,
+          "first_changed": true
+        },
+        {
+          "name": "unknown_id",
+          "text": "VariationID is not in this review snapshot. No source context was substituted."
+        },
+        {
+          "name": "actual_api_outage",
+          "text": "Source context review is unavailable. No source context was substituted.",
+          "result_regions": 0
+        },
+        {
+          "name": "same_id_recovery",
+          "id": "39353",
+          "recovered": true
+        }
+      ],
+      "limitations": [
+        "Single available in-app browser; no independent second engine tested",
+        "No native spoken screen-reader test",
+        "Responsive audits retain clipped-table contrast incomplete checks; computed styles recorded separately",
+        "Full-page legacy-table contrast remains incomplete"
+      ]
+    },
+    "audits": {
+      "desktop-haplotype-audit.json": {
+        "scope": "page",
+        "viewport": {
+          "width": 1280,
+          "height": 721
+        },
+        "violations": 0,
+        "incomplete_rules": 1,
+        "incomplete_nodes": 400
+      },
+      "mobile-included-audit.json": {
+        "scope": "context",
+        "viewport": {
+          "width": 390,
+          "height": 845
+        },
+        "violations": 0,
+        "incomplete_rules": 1,
+        "incomplete_nodes": 17
+      },
+      "tablet-haplotype-audit.json": {
+        "scope": "context",
+        "viewport": {
+          "width": 769,
+          "height": 1025
+        },
+        "violations": 0,
+        "incomplete_rules": 1,
+        "incomplete_nodes": 6
+      },
+      "desktop-final-context-audit.json": {
+        "scope": "context",
+        "viewport": {
+          "width": 1280,
+          "height": 900
+        },
+        "violations": 0,
+        "incomplete_rules": 0,
+        "incomplete_nodes": 0
+      }
+    },
+    "observed_requests": 14,
+    "successful_requests": 12,
+    "request_receipt": "browser-requests.json",
+    "cases": "browser-cases.json",
+    "accessibility_standard_tags": [
+      "wcag2a",
+      "wcag2aa",
+      "wcag21aa"
+    ],
+    "scope_note": "Automated browser checks and keyboard/visual observations; no blanket WCAG certification or spoken screen-reader acceptance.",
+    "computed_mobile_contrast": {
+      "receipt": "mobile-computed-contrast.json",
+      "method": "Computed rendered-style bound, not pixel certification"
+    },
+    "qa_fixes": [
+      "44 CSS pixel minimum input/button height and wrapping form",
+      "Wrapping snapshot hash and single-column mobile metadata",
+      "Named keyboard-focusable horizontal table region",
+      "Atomic status announcement with VariationID and pagination range"
+    ],
+    "python_tests_passed": 40,
+    "frontend_tests_passed": 46,
+    "lint": "passed",
+    "default_build": "passed; review disabled",
+    "opt_in_build": "passed; isolated output",
+    "test_harness_excluded_from_both_builds": true,
+    "cleanup": {
+      "stopped_api_pid": 10004,
+      "review_listeners_remaining": 0,
+      "viewport_reset": true,
+      "stopped_vite_pid": 6504,
+      "browser_tab_closed": true
+    },
+    "gate_blocked": true,
+    "scientific_approval": false
+  },
+  "deployment_validation": {
+    "date_local": "2026-10-24",
+    "scope": "Isolated internal Docker nginx/two-worker API candidate; no production rollout",
+    "candidate_image": {
+      "baseline_image": "sha256:717b7976d890f74573c27421cd11859b042a44d77c7492e0609d165dd511d48f",
+      "candidate_image": "sha256:01250f3bfaf08e5ee3dfaea4131820676d2b531711afccd96cb3a1ede024008a"
+    },
+    "runtime_controls": [
+      {
+        "name": "/genomeflow-context-perf01-20261024-api-1",
+        "image": "sha256:01250f3bfaf08e5ee3dfaea4131820676d2b531711afccd96cb3a1ede024008a",
+        "user": "appuser",
+        "command": [
+          "uvicorn",
+          "api.main:app",
+          "--host",
+          "0.0.0.0",
+          "--port",
+          "8000",
+          "--workers",
+          "2",
+          "--no-server-header"
+        ],
+        "readonly_rootfs": true,
+        "security_opt": [
+          "no-new-privileges:true"
+        ],
+        "cap_drop": [
+          "ALL"
+        ],
+        "memory_limit_bytes": 3221225472,
+        "nano_cpus": 4000000000,
+        "privileged": false,
+        "published_ports": {
+          "8000/tcp": null
+        },
+        "mounts": [
+          {
+            "target": "/gold",
+            "writable": false
+          },
+          {
+            "target": "/review",
+            "writable": false
+          }
+        ]
+      },
+      {
+        "name": "/genomeflow-context-perf01-20261024-frontend-1",
+        "image": "sha256:2ece0b752e3413d1b2200c4db2d744794835da11c4ca4ab2c970d7c4c00f539f",
+        "user": "",
+        "command": [
+          "nginx",
+          "-g",
+          "daemon off;"
+        ],
+        "readonly_rootfs": true,
+        "security_opt": [
+          "no-new-privileges:true"
+        ],
+        "cap_drop": null,
+        "memory_limit_bytes": 268435456,
+        "nano_cpus": 1000000000,
+        "privileged": false,
+        "published_ports": {
+          "80/tcp": null
+        },
+        "mounts": [
+          {
+            "target": "/etc/nginx/conf.d/default.conf",
+            "writable": false
+          },
+          {
+            "target": "/usr/share/nginx/html",
+            "writable": false
+          }
+        ]
+      }
+    ],
+    "security_http_acceptance": {
+      "assertions_passed": true,
+      "responses": 24,
+      "gate_blocked": true
+    },
+    "cache_lifecycle": {
+      "original_relationship_sha256": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1",
+      "scientific_approval": false,
+      "gate_blocked": true,
+      "corrupt_copy_sha256": "91f3d029dc1b7119b121e6d5cab89e4fa1912fb183b9fc47dbf4aa9b1dcaaa14",
+      "completed": true,
+      "restored_relationship_sha256": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1",
+      "config_restored": true
+    },
+    "python_tests_passed": 44,
+    "api_fixtures_equal": [
+      {
+        "case": "haplotype",
+        "status": 200,
+        "equal": true,
+        "body_sha256": "a12cda35541b36f7b4503d57bffad33ab6af2aa8b5bd7886db31becfa48bda58"
+      },
+      {
+        "case": "included",
+        "status": 200,
+        "equal": true,
+        "body_sha256": "b255552729da4c3853b157f3a62643d61119e4b445193c65bca3ab3b49f91746"
+      },
+      {
+        "case": "empty",
+        "status": 200,
+        "equal": true,
+        "body_sha256": "47fe0e6711519f1ee2b5a26c7b83527581656a6cbf63505165a0eda645d7ffda"
+      },
+      {
+        "case": "conflict",
+        "status": 200,
+        "equal": true,
+        "body_sha256": "55e21c2bb27826a673fd4fa922ac0a15f0c3157cfaaba2c5ba78a2ecd4d8604e"
+      },
+      {
+        "case": "multi_locus",
+        "status": 200,
+        "equal": true,
+        "body_sha256": "47fe0e6711519f1ee2b5a26c7b83527581656a6cbf63505165a0eda645d7ffda"
+      },
+      {
+        "case": "paginated",
+        "status": 200,
+        "equal": true,
+        "body_sha256": "405424af06e4cb8c5fbd278fa56720c8580b1c1fc724f6fc8c012304ee1410f8"
+      },
+      {
+        "case": "next_page",
+        "status": 200,
+        "equal": true,
+        "body_sha256": "abf2aa1ffbd2edb39c8df5f69d7aed6c6d3df237b479558e5edda178db6bea79"
+      }
+    ],
+    "scans": {
+      "bandit_medium_high_findings": 0,
+      "patched_api_lock_known_advisories": 0,
+      "baseline_api_lock_known_advisories": 38,
+      "frontend_runtime_npm_findings": 0,
+      "full_os_image_scan": "not performed",
+      "independent_penetration_test": "not performed",
+      "current_api_bandit": "No medium/high findings; fresh scan",
+      "dependency_audit_provenance": "Retained prior pinned-package audit; dependency lock hash unchanged"
+    },
+    "performance": {
+      "production-cold": {
+        "requests": 8,
+        "concurrency": 8,
+        "elapsed_s": 1.7217307549435645,
+        "requests_per_second": 4.646487249548044,
+        "p50_ms": 1708.1301070284098,
+        "p95_ms": 1713.4517800295725,
+        "max_ms": 1713.655561907217,
+        "errors": 0,
+        "client_setup_outside_measurement_ms": 0.00015099067240953445,
+        "population_quantile_sample": false,
+        "engineering_guardrails": {
+          "cold_max_under_5000ms": true,
+          "no_errors_or_cross_id_responses": true
+        },
+        "not_a_production_sla_or_capacity_claim": true
+      },
+      "production-warm-1": {
+        "requests": 96,
+        "concurrency": 8,
+        "elapsed_s": 0.4230624489719048,
+        "requests_per_second": 226.91685407979867,
+        "p50_ms": 28.771050972864032,
+        "p95_ms": 49.817773047834635,
+        "max_ms": 117.47677403036505,
+        "errors": 0,
+        "client_setup_outside_measurement_ms": 0.0002580927684903145,
+        "population_quantile_sample": false,
+        "engineering_guardrails": {
+          "warm_p95_under_1000ms": true,
+          "no_errors_or_cross_id_responses": true
+        },
+        "not_a_production_sla_or_capacity_claim": true
+      },
+      "production-population-1": {
+        "requests": 96,
+        "concurrency": 8,
+        "elapsed_s": 0.4046936109662056,
+        "requests_per_second": 237.21649514258476,
+        "p50_ms": 23.043494031298906,
+        "p95_ms": 33.81855506449938,
+        "max_ms": 129.04242193326354,
+        "errors": 0,
+        "client_setup_outside_measurement_ms": 0.0014259712770581245,
+        "population_quantile_sample": true,
+        "engineering_guardrails": {
+          "warm_p95_under_1000ms": true,
+          "no_errors_or_cross_id_responses": true
+        },
+        "not_a_production_sla_or_capacity_claim": true
+      },
+      "production-sustained": {
+        "requests": 960,
+        "concurrency": 8,
+        "elapsed_s": 3.735125006060116,
+        "requests_per_second": 257.01951030887375,
+        "p50_ms": 22.76030194479972,
+        "p95_ms": 79.73174599464983,
+        "max_ms": 252.73386295884848,
+        "errors": 0,
+        "client_setup_outside_measurement_ms": 0.0011860392987728119,
+        "population_quantile_sample": true,
+        "engineering_guardrails": {
+          "warm_p95_under_1000ms": true,
+          "no_errors_or_cross_id_responses": true
+        },
+        "not_a_production_sla_or_capacity_claim": true
+      }
+    },
+    "performance_acceptance": "PERF-01 resolved for isolated engineering qualification; independent release approval pending",
+    "candidate_memory_events": {
+      "low": "0",
+      "high": "0",
+      "max": "0",
+      "oom": "0",
+      "oom_kill": "0",
+      "oom_group_kill": "0"
+    },
+    "candidate_memory_peak_bytes": 1737568256,
+    "required_technical_decision": "Independent intended-host release/SLA/workload qualification; local PERF-01 criterion passed",
+    "production_deployed": false,
+    "gate_blocked": true,
+    "scientific_approval": false,
+    "frontend_tests_passed": 46
+  },
+  "scientific_approval": false,
+  "perf01_resolution": {
+    "status": "resolved_local_engineering_qualification",
+    "independent_release_approval": false,
+    "root_causes": [
+      "Arrow integer gathers copied large buffers; zero-copy contiguous/empty slices now used",
+      "Concurrent default urllib opener initialization built eight HTTPS contexts; initialize once before timed workers"
+    ],
+    "measurement_boundary": "Client initialization recorded separately; API cold loading and all HTTP request work measured; TLS verification retained",
+    "profile_comparison": {
+      "baseline_cpu_profile_total_s": 3.9103490329999997,
+      "final_cpu_profile_total_s": 0.8517562970000002,
+      "same_profiled_responses": 120,
+      "cpu_profile_speedup": 4.590924712588299,
+      "baseline_median_build_ms": 31.45090996986255,
+      "final_median_build_ms": 4.2160735465586185
+    },
+    "performance": {
+      "production-cold": {
+        "requests": 8,
+        "concurrency": 8,
+        "elapsed_s": 1.7217307549435645,
+        "requests_per_second": 4.646487249548044,
+        "p50_ms": 1708.1301070284098,
+        "p95_ms": 1713.4517800295725,
+        "max_ms": 1713.655561907217,
+        "errors": 0,
+        "client_setup_outside_measurement_ms": 0.00015099067240953445,
+        "population_quantile_sample": false,
+        "engineering_guardrails": {
+          "cold_max_under_5000ms": true,
+          "no_errors_or_cross_id_responses": true
+        },
+        "not_a_production_sla_or_capacity_claim": true
+      },
+      "production-warm-1": {
+        "requests": 96,
+        "concurrency": 8,
+        "elapsed_s": 0.4230624489719048,
+        "requests_per_second": 226.91685407979867,
+        "p50_ms": 28.771050972864032,
+        "p95_ms": 49.817773047834635,
+        "max_ms": 117.47677403036505,
+        "errors": 0,
+        "client_setup_outside_measurement_ms": 0.0002580927684903145,
+        "population_quantile_sample": false,
+        "engineering_guardrails": {
+          "warm_p95_under_1000ms": true,
+          "no_errors_or_cross_id_responses": true
+        },
+        "not_a_production_sla_or_capacity_claim": true
+      },
+      "production-population-1": {
+        "requests": 96,
+        "concurrency": 8,
+        "elapsed_s": 0.4046936109662056,
+        "requests_per_second": 237.21649514258476,
+        "p50_ms": 23.043494031298906,
+        "p95_ms": 33.81855506449938,
+        "max_ms": 129.04242193326354,
+        "errors": 0,
+        "client_setup_outside_measurement_ms": 0.0014259712770581245,
+        "population_quantile_sample": true,
+        "engineering_guardrails": {
+          "warm_p95_under_1000ms": true,
+          "no_errors_or_cross_id_responses": true
+        },
+        "not_a_production_sla_or_capacity_claim": true
+      },
+      "production-sustained": {
+        "requests": 960,
+        "concurrency": 8,
+        "elapsed_s": 3.735125006060116,
+        "requests_per_second": 257.01951030887375,
+        "p50_ms": 22.76030194479972,
+        "p95_ms": 79.73174599464983,
+        "max_ms": 252.73386295884848,
+        "errors": 0,
+        "client_setup_outside_measurement_ms": 0.0011860392987728119,
+        "population_quantile_sample": true,
+        "engineering_guardrails": {
+          "warm_p95_under_1000ms": true,
+          "no_errors_or_cross_id_responses": true
+        },
+        "not_a_production_sla_or_capacity_claim": true
+      }
+    },
+    "selection_equivalence": {
+      "annotations": {
+        "rows_checked": 49981,
+        "groups_checked": 49981,
+        "zero_copy_groups": 49981,
+        "positions_equal": true
+      },
+      "relationships": {
+        "rows_checked": 508451,
+        "groups_checked": 49870,
+        "zero_copy_groups": 49870,
+        "positions_equal": true
+      },
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "scope": "Full-population row selection equivalence; no biological interpretation or new gate credit"
+    },
+    "consumer_compatibility": {
+      "analytics": {
+        "gene_cross_fact_rollup": {
+          "rows": 41826,
+          "before_sha256": "3b04b31286c7b56534af76ee0f60726d8f77aadd74b81bd74e9c69ec14cac1e9",
+          "after_sha256": "3b04b31286c7b56534af76ee0f60726d8f77aadd74b81bd74e9c69ec14cac1e9"
+        },
+        "survival_by_mutation_status": {
+          "rows": 12,
+          "before_sha256": "9840f5f457a8ca608b6934a01ff898c8a2647728d86cbd22bfdf37531b5b786b",
+          "after_sha256": "9840f5f457a8ca608b6934a01ff898c8a2647728d86cbd22bfdf37531b5b786b"
+        },
+        "tissue_expression_profile": {
+          "rows": 54,
+          "before_sha256": "cc688d8fe0101b877a40da67f2d72712877e2c8265c3781abd79d41155681379",
+          "after_sha256": "cc688d8fe0101b877a40da67f2d72712877e2c8265c3781abd79d41155681379"
+        },
+        "study_cohort_summary": {
+          "rows": 3,
+          "before_sha256": "14e6af95030c1999faf1a92318ab5c6e22c7bd9d9f77924f6877fc862f8e58c6",
+          "after_sha256": "14e6af95030c1999faf1a92318ab5c6e22c7bd9d9f77924f6877fc862f8e58c6"
+        },
+        "chromosome_variant_density": {
+          "rows": 25,
+          "before_sha256": "346fa13b9882fa40d8fca035c79b9db680a8752314f02809cc3910b1ee602039",
+          "after_sha256": "346fa13b9882fa40d8fca035c79b9db680a8752314f02809cc3910b1ee602039"
+        },
+        "cross_study_driver_gene_comparison": {
+          "rows": 33,
+          "before_sha256": "8d4e8e7e2b147d9d0dbed7d1196fdc1afadb4eb11e82938d117c495b6b9903e1",
+          "after_sha256": "8d4e8e7e2b147d9d0dbed7d1196fdc1afadb4eb11e82938d117c495b6b9903e1"
+        },
+        "clinical_attribute_coverage": {
+          "rows": 99,
+          "before_sha256": "58ab6d8923bfc2b8a2662e424617d6d9c8ea3b6d37c7ee47658dffb223cfccb0",
+          "after_sha256": "58ab6d8923bfc2b8a2662e424617d6d9c8ea3b6d37c7ee47658dffb223cfccb0"
+        },
+        "tissue_specificity_index": {
+          "rows": 40685,
+          "before_sha256": "de0f6e24855f3bf8d2fc28dffc9d077bc9cec307e74c701549ec7deaa19eef6a",
+          "after_sha256": "de0f6e24855f3bf8d2fc28dffc9d077bc9cec307e74c701549ec7deaa19eef6a"
+        }
+      },
+      "ml_features": {
+        "shape": [
+          1742,
+          24
+        ],
+        "features": [
+          "age_at_diagnosis",
+          "mutation_count",
+          "mut_TP53",
+          "mut_BRCA1",
+          "mut_BRCA2",
+          "mut_EGFR",
+          "mut_KRAS",
+          "mut_PIK3CA",
+          "mut_PTEN",
+          "mut_MYC",
+          "mut_RB1",
+          "mut_BRAF",
+          "mut_ERBB2",
+          "expr_rsem_TP53",
+          "expr_rsem_BRCA1",
+          "expr_rsem_BRCA2",
+          "expr_rsem_EGFR",
+          "expr_rsem_KRAS",
+          "expr_rsem_PIK3CA",
+          "expr_rsem_PTEN",
+          "expr_rsem_MYC",
+          "expr_rsem_RB1",
+          "expr_rsem_BRAF",
+          "expr_rsem_ERBB2"
+        ],
+        "X_sha256": "3817d34c9b1c35734ac59ffc8143efa647e7a4c1159c7608efcdd6f8af1dacf0",
+        "y_sha256": "b4cd76f8d07bbd6a7745a575b629431c386779288c8aa3f47a8c77ee0a8b6034",
+        "input_contract": {
+          "profile": "multiomic",
+          "subjects_input": 2235,
+          "subjects_used": 1742,
+          "excluded_missing_or_unknown_outcome": 56,
+          "expression_used": true,
+          "expression_unit": "RSEM_normalized",
+          "excluded_missing_patient_expression": 437,
+          "age_source": "age",
+          "mutation_gene_unresolved_rows": 0,
+          "limitations": [
+            "Research-only observed outcome classification, not time-to-event survival or clinical prognosis.",
+            "Mutation counts reflect the ingested panel/records, not a complete genome-wide burden.",
+            "Cross-study identity, ascertainment and held-out study validation require scientific review."
+          ]
+        }
+      },
+      "legacy_api_equal": true,
+      "literal_filter_passed": true,
+      "review_api_cases": {
+        "haplotype": "39353",
+        "included": "15592",
+        "empty": "2374",
+        "conflict": "6978",
+        "multi_locus": "2374",
+        "paginated": "3572"
+      },
+      "fixture_sha256": "8368245e0d64ed79dd0666b53dfb3079eaaa73a65a1120d8df189326b596ff09",
+      "review_api_schema": "context-review-v1",
+      "source_artifacts": {
+        "validation_summary.json": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6",
+        "annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+        "relationships.parquet": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1",
+        "multi_locus_investigation.json": "f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5"
+      },
+      "gate_blocked": true,
+      "training_executed": false,
+      "boundary": "Read-only in-memory consumer comparison on isolated Gold copy; no accepted pipeline run or model fitting"
+    },
+    "python_tests_passed": 44,
+    "frontend_tests_passed": 46,
+    "http_acceptance": {
+      "assertions_passed": true,
+      "responses": 24,
+      "gate_blocked": true
+    },
+    "cache_lifecycle": {
+      "original_relationship_sha256": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1",
+      "scientific_approval": false,
+      "gate_blocked": true,
+      "corrupt_copy_sha256": "91f3d029dc1b7119b121e6d5cab89e4fa1912fb183b9fc47dbf4aa9b1dcaaa14",
+      "completed": true,
+      "restored_relationship_sha256": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1",
+      "config_restored": true
+    },
+    "bandit_medium_high_findings": 0,
+    "candidate_image": {
+      "baseline_image": "sha256:717b7976d890f74573c27421cd11859b042a44d77c7492e0609d165dd511d48f",
+      "candidate_image": "sha256:01250f3bfaf08e5ee3dfaea4131820676d2b531711afccd96cb3a1ede024008a"
+    },
+    "runtime_controls": [
+      {
+        "name": "/genomeflow-context-perf01-20261024-api-1",
+        "image": "sha256:01250f3bfaf08e5ee3dfaea4131820676d2b531711afccd96cb3a1ede024008a",
+        "user": "appuser",
+        "command": [
+          "uvicorn",
+          "api.main:app",
+          "--host",
+          "0.0.0.0",
+          "--port",
+          "8000",
+          "--workers",
+          "2",
+          "--no-server-header"
+        ],
+        "readonly_rootfs": true,
+        "security_opt": [
+          "no-new-privileges:true"
+        ],
+        "cap_drop": [
+          "ALL"
+        ],
+        "memory_limit_bytes": 3221225472,
+        "nano_cpus": 4000000000,
+        "privileged": false,
+        "published_ports": {
+          "8000/tcp": null
+        },
+        "mounts": [
+          {
+            "target": "/gold",
+            "writable": false
+          },
+          {
+            "target": "/review",
+            "writable": false
+          }
+        ]
+      },
+      {
+        "name": "/genomeflow-context-perf01-20261024-frontend-1",
+        "image": "sha256:2ece0b752e3413d1b2200c4db2d744794835da11c4ca4ab2c970d7c4c00f539f",
+        "user": "",
+        "command": [
+          "nginx",
+          "-g",
+          "daemon off;"
+        ],
+        "readonly_rootfs": true,
+        "security_opt": [
+          "no-new-privileges:true"
+        ],
+        "cap_drop": null,
+        "memory_limit_bytes": 268435456,
+        "nano_cpus": 1000000000,
+        "privileged": false,
+        "published_ports": {
+          "80/tcp": null
+        },
+        "mounts": [
+          {
+            "target": "/etc/nginx/conf.d/default.conf",
+            "writable": false
+          },
+          {
+            "target": "/usr/share/nginx/html",
+            "writable": false
+          }
+        ]
+      }
+    ],
+    "memory_events": {
+      "low": "0",
+      "high": "0",
+      "max": "0",
+      "oom": "0",
+      "oom_kill": "0",
+      "oom_group_kill": "0"
+    },
+    "memory_peak_bytes": 1737568256,
+    "deployment_scope": "Internal isolated Docker; production entrypoint; no active rollout",
+    "release_boundary": "Independent intended-host SLA/resource/soak/security acceptance still required",
+    "gate_blocked": true,
+    "scientific_approval": false
+  }
+}

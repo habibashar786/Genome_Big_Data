@@ -56,9 +56,10 @@ def test_batch_pipeline_has_expected_tasks():
         "silver_promotion.gtex",
         "gold_build",
         "spark_analytics.clinvar_variant_burden", "spark_analytics.gtex_full_melt",
-            "data_quality_gate", "analytics_views",
+        "data_quality_gate", "analytics_views", "ml_pipeline",
     }
     assert set(dag.task_ids) == expected_task_ids
+
 
 
 def test_batch_pipeline_is_manually_triggered():
@@ -135,4 +136,56 @@ def test_analytics_views_depends_on_both_spark_tasks():
     av_task = dag.get_task("analytics_views")
     assert av_task.upstream_task_ids == {
         "spark_analytics.clinvar_variant_burden", "spark_analytics.gtex_full_melt",
+        "data_quality_gate",
     }
+
+
+def test_daily_local_dag_contract():
+    folder = Path(__file__).resolve().parent.parent/'orchestration/local_dags'
+    bag = DagBag(dag_folder=str(folder))
+    assert bag.import_errors == {}
+    dag = bag.get_dag('genomeflow_local_multiomic_daily_v1')
+    assert dag is not None and len(dag.tasks) == 9
+    assert dag.catchup is False and dag.max_active_runs == 1
+    assert dag.get_task('track_model').retries == 2
+    assert dag.get_task('track_model').upstream_task_ids == {'train'}
+    assert dag.get_task('verify_outputs').upstream_task_ids == {'train', 'track_model'}
+    assert dag.timetable.expression == '0 0 * * *'
+
+
+def test_daily_timetable_advances_one_utc_day():
+    from datetime import timedelta
+
+    from airflow.timetables.base import TimeRestriction
+    from airflow.timetables.interval import CronDataIntervalTimetable
+    folder = Path(__file__).resolve().parent.parent/'orchestration/local_dags'
+    dag = DagBag(dag_folder=str(folder)).get_dag('genomeflow_local_multiomic_daily_v1')
+    restriction = TimeRestriction(earliest=dag.start_date, latest=None, catchup=False)
+    timetable = CronDataIntervalTimetable(dag.timetable.expression, timezone=dag.timetable.timezone)
+    first = timetable.next_dagrun_info(last_automated_data_interval=None, restriction=restriction)
+    second = timetable.next_dagrun_info(last_automated_data_interval=first.data_interval, restriction=restriction)
+    assert first.data_interval.end-first.data_interval.start == timedelta(days=1)
+    assert second.run_after-first.run_after == timedelta(days=1)
+    assert second.run_after.hour == 0
+
+
+def test_fresh_daily_sources_retry_and_alert_contract():
+    folder = Path(__file__).resolve().parent.parent/'orchestration/local_dags'
+    dag = DagBag(dag_folder=str(folder)).get_dag('genomeflow_local_fresh_daily_v9')
+    assert dag is not None and len(dag.tasks) == 19 and dag.catchup is False
+    assert dag.max_active_runs == 1
+    assert len(dag.get_task('seal_snapshots').upstream_task_ids) == 9
+    for task in dag.tasks:
+        assert task.on_failure_callback and task.on_retry_callback
+        if task.task_id.startswith('ingest_'):
+            assert task.retries == 2 and task.retry_exponential_backoff
+    assert dag.get_task('verify_outputs').upstream_task_ids == {'train', 'track_model'}
+    assert dag.get_task('ingest_ensembl_archive_reference').upstream_task_ids == {'ingest_ensembl','ingest_gtex_expression'}
+
+
+def test_local_alert_drill_is_bounded_and_paused_by_default():
+    folder = Path(__file__).resolve().parent.parent/'orchestration/local_dags'
+    dag = DagBag(dag_folder=str(folder)).get_dag('genomeflow_local_retry_alert_once_v1')
+    assert set(dag.task_ids) == {'transient', 'permanent'}
+    assert dag.is_paused_upon_creation is True and dag.max_active_runs == 1
+    assert all(task.retries == 1 and task.on_success_callback for task in dag.tasks)

@@ -1,0 +1,16 @@
+{
+  "annotations": {"list": []},
+  "editable": false,
+  "panels": [
+    {"type": "stat", "title": "API target up", "targets": [{"expr": "up{job=\"genomeflow-api\"}", "refId": "A"}], "gridPos": {"h": 8, "w": 8, "x": 0, "y": 0}},
+    {"type": "timeseries", "title": "Requests per second", "targets": [{"expr": "sum by (status) (rate(genomeflow_http_requests_total[5m]))", "legendFormat": "{{status}}", "refId": "A"}], "gridPos": {"h": 8, "w": 8, "x": 8, "y": 0}},
+    {"type": "timeseries", "title": "Average request latency", "targets": [{"expr": "sum(rate(genomeflow_http_request_duration_seconds_total[5m])) / clamp_min(sum(rate(genomeflow_http_requests_total[5m])), 0.001)", "refId": "A"}], "gridPos": {"h": 8, "w": 8, "x": 16, "y": 0}}
+  ],
+  "schemaVersion": 39,
+  "tags": ["genomeflow", "api", "phase-20"],
+  "templating": {"list": []},
+  "time": {"from": "now-1h", "to": "now"},
+  "title": "GenomeFlow API Operations",
+  "uid": "genomeflow-api",
+  "version": 1
+}

@@ -1,0 +1,1519 @@
+[
+  {
+    "variation_id": "57",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "58",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "59",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "60",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 11,
+    "frequency_rows_after": 11,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "61",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 5,
+    "frequency_rows_after": 5,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "65",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 8,
+    "frequency_rows_after": 8,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "66",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 5,
+    "frequency_rows_after": 5,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "67",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 5,
+    "frequency_rows_after": 5,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "68",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 3,
+    "frequency_rows_after": 3,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "69",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [
+      "ensembl"
+    ],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "70",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "71",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 4,
+    "frequency_rows_after": 4,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "72",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 3,
+    "frequency_rows_after": 3,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "73",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 9,
+    "frequency_rows_after": 9,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "74",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 2,
+    "frequency_rows_after": 2,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "75",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 4,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "76",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 16,
+    "frequency_rows_after": 16,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "326",
+    "prior_failed_sources": [
+      "ensembl",
+      "reactome"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [
+      "reactome"
+    ],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 17,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "327",
+    "prior_failed_sources": [
+      "reactome"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [
+      "reactome"
+    ],
+    "new_failed_sources": [],
+    "frequency_rows_before": 2,
+    "frequency_rows_after": 2,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "432",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 41,
+    "frequency_rows_after": 41,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "433",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "435",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 71,
+    "frequency_rows_after": 71,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "437",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 21,
+    "frequency_rows_after": 21,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "642",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 46,
+    "frequency_rows_after": 46,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "643",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 23,
+    "frequency_rows_after": 23,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "644",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [
+      "ensembl"
+    ],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "645",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 2,
+    "frequency_rows_after": 2,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "646",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "647",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "648",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "649",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 5,
+    "frequency_rows_after": 5,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "650",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "651",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 5,
+    "frequency_rows_after": 5,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "653",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "654",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [
+      "ensembl"
+    ],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "655",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [
+      "ensembl"
+    ],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "681",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 6,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "683",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 5,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "684",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 2,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "685",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 6,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "686",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 2,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "687",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 4,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "688",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [
+      "ensembl"
+    ],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "690",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 7,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "691",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [
+      "ensembl"
+    ],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "692",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 4,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "856",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 2,
+    "frequency_rows_after": 2,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "857",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [
+      "ensembl"
+    ],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "858",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "859",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "860",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "861",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "862",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 3,
+    "frequency_rows_after": 3,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "863",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "864",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "889",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 32,
+    "frequency_rows_after": 32,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1019",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1057",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1058",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 2,
+    "frequency_rows_after": 2,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1059",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 4,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1060",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 11,
+    "frequency_rows_after": 11,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1061",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 13,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1062",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [
+      "ensembl"
+    ],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1063",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1064",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 10,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1065",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 2,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1066",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 5,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1067",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 4,
+    "frequency_rows_after": 4,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1094",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1095",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 8,
+    "frequency_rows_after": 8,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1096",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [
+      "ensembl"
+    ],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1098",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [
+      "ensembl"
+    ],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1099",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 16,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1100",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 11,
+    "frequency_rows_after": 11,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1102",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [
+      "ensembl"
+    ],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1103",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [
+      "ensembl"
+    ],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1104",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 1,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1105",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 2,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1106",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 10,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1107",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 2,
+    "frequency_rows_after": 2,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1108",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 11,
+    "frequency_rows_after": 11,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1123",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [
+      "ensembl"
+    ],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1124",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 8,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1125",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1126",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 2,
+    "frequency_rows_after": 2,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1127",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 4,
+    "frequency_rows_after": 4,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1128",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1129",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 5,
+    "frequency_rows_after": 5,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1219",
+    "prior_failed_sources": [
+      "ensembl",
+      "reactome"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl",
+      "reactome"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1220",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1221",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 2,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1239",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 6,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1253",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 21,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1254",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1255",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1256",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 2,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1257",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1258",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 5,
+    "frequency_rows_after": 5,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1259",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 5,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "1284",
+    "prior_failed_sources": [
+      "ensembl"
+    ],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 13,
+    "frequency_values_changed": true,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "3572",
+    "prior_failed_sources": [
+      "reactome"
+    ],
+    "variant_key_state": "invalid_source_key_withdrawn",
+    "previous_variant_key": {
+      "assembly": "GRCh38",
+      "chromosome": "10",
+      "position": -1,
+      "reference": "na",
+      "alternate": "na"
+    },
+    "recovered_sources": [
+      "reactome"
+    ],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 0,
+    "frequency_rows_after": 0,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  },
+  {
+    "variation_id": "6978",
+    "prior_failed_sources": [],
+    "variant_key_state": "unchanged",
+    "previous_variant_key": null,
+    "recovered_sources": [],
+    "still_failed_sources": [],
+    "new_failed_sources": [],
+    "frequency_rows_before": 4,
+    "frequency_rows_after": 4,
+    "frequency_values_changed": false,
+    "prior_observations_preserved": true
+  }
+]

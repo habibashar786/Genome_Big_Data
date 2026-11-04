@@ -1,0 +1,597 @@
+{
+  "summary": {
+    "requests": 8,
+    "concurrency": 8,
+    "elapsed_s": 2.246230110991746,
+    "requests_per_second": 3.5615229093638465,
+    "p50_ms": 2221.009676984977,
+    "p95_ms": 2234.848974039778,
+    "max_ms": 2236.600074917078,
+    "errors": 0,
+    "client_setup_outside_measurement_ms": 0.00013201497495174408,
+    "population_quantile_sample": false,
+    "engineering_guardrails": {
+      "cold_max_under_5000ms": true,
+      "no_errors_or_cross_id_responses": true
+    },
+    "not_a_production_sla_or_capacity_claim": true
+  },
+  "requests": [
+    {
+      "path": "/api/v1/evidence/variant-context/39353",
+      "status": 200,
+      "ms": 2143.2353398995474,
+      "headers": [
+        [
+          "Server",
+          "nginx"
+        ],
+        [
+          "Date",
+          "Sat, 24 Oct 2026 20:27:11 GMT"
+        ],
+        [
+          "Content-Type",
+          "application/json"
+        ],
+        [
+          "Content-Length",
+          "2449"
+        ],
+        [
+          "Connection",
+          "close"
+        ],
+        [
+          "Vary",
+          "Accept-Encoding"
+        ],
+        [
+          "vary",
+          "Origin"
+        ],
+        [
+          "x-request-id",
+          "734779d12bdb4b3d9a23d2f5c9602650"
+        ],
+        [
+          "X-Content-Type-Options",
+          "nosniff"
+        ],
+        [
+          "X-Frame-Options",
+          "DENY"
+        ],
+        [
+          "Referrer-Policy",
+          "no-referrer"
+        ],
+        [
+          "Permissions-Policy",
+          "camera=(), microphone=(), geolocation=()"
+        ],
+        [
+          "Content-Security-Policy",
+          "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+        ],
+        [
+          "Cache-Control",
+          "no-store"
+        ]
+      ],
+      "bytes": 2449,
+      "body_sha256": "a12cda35541b36f7b4503d57bffad33ab6af2aa8b5bd7886db31becfa48bda58",
+      "review_state": {
+        "variation_id": "39353",
+        "offset": 0,
+        "limit": 50,
+        "gate_blocked": true,
+        "scientific_approval": false
+      }
+    },
+    {
+      "path": "/api/v1/evidence/variant-context/15592",
+      "status": 200,
+      "ms": 2236.600074917078,
+      "headers": [
+        [
+          "Server",
+          "nginx"
+        ],
+        [
+          "Date",
+          "Sat, 24 Oct 2026 20:27:11 GMT"
+        ],
+        [
+          "Content-Type",
+          "application/json"
+        ],
+        [
+          "Content-Length",
+          "3215"
+        ],
+        [
+          "Connection",
+          "close"
+        ],
+        [
+          "Vary",
+          "Accept-Encoding"
+        ],
+        [
+          "vary",
+          "Origin"
+        ],
+        [
+          "x-request-id",
+          "b11f57f41f0748fdb92043971849cb40"
+        ],
+        [
+          "X-Content-Type-Options",
+          "nosniff"
+        ],
+        [
+          "X-Frame-Options",
+          "DENY"
+        ],
+        [
+          "Referrer-Policy",
+          "no-referrer"
+        ],
+        [
+          "Permissions-Policy",
+          "camera=(), microphone=(), geolocation=()"
+        ],
+        [
+          "Content-Security-Policy",
+          "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+        ],
+        [
+          "Cache-Control",
+          "no-store"
+        ]
+      ],
+      "bytes": 3215,
+      "body_sha256": "b255552729da4c3853b157f3a62643d61119e4b445193c65bca3ab3b49f91746",
+      "review_state": {
+        "variation_id": "15592",
+        "offset": 0,
+        "limit": 50,
+        "gate_blocked": true,
+        "scientific_approval": false
+      }
+    },
+    {
+      "path": "/api/v1/evidence/variant-context/2374",
+      "status": 200,
+      "ms": 2076.8998119747266,
+      "headers": [
+        [
+          "Server",
+          "nginx"
+        ],
+        [
+          "Date",
+          "Sat, 24 Oct 2026 20:27:11 GMT"
+        ],
+        [
+          "Content-Type",
+          "application/json"
+        ],
+        [
+          "Content-Length",
+          "1374"
+        ],
+        [
+          "Connection",
+          "close"
+        ],
+        [
+          "Vary",
+          "Accept-Encoding"
+        ],
+        [
+          "vary",
+          "Origin"
+        ],
+        [
+          "x-request-id",
+          "33d5e54886f8475196284cafb98afdbb"
+        ],
+        [
+          "X-Content-Type-Options",
+          "nosniff"
+        ],
+        [
+          "X-Frame-Options",
+          "DENY"
+        ],
+        [
+          "Referrer-Policy",
+          "no-referrer"
+        ],
+        [
+          "Permissions-Policy",
+          "camera=(), microphone=(), geolocation=()"
+        ],
+        [
+          "Content-Security-Policy",
+          "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+        ],
+        [
+          "Cache-Control",
+          "no-store"
+        ]
+      ],
+      "bytes": 1374,
+      "body_sha256": "47fe0e6711519f1ee2b5a26c7b83527581656a6cbf63505165a0eda645d7ffda",
+      "review_state": {
+        "variation_id": "2374",
+        "offset": 0,
+        "limit": 50,
+        "gate_blocked": true,
+        "scientific_approval": false
+      }
+    },
+    {
+      "path": "/api/v1/evidence/variant-context/6978",
+      "status": 200,
+      "ms": 2075.136872008443,
+      "headers": [
+        [
+          "Server",
+          "nginx"
+        ],
+        [
+          "Date",
+          "Sat, 24 Oct 2026 20:27:11 GMT"
+        ],
+        [
+          "Content-Type",
+          "application/json"
+        ],
+        [
+          "Content-Length",
+          "1890"
+        ],
+        [
+          "Connection",
+          "close"
+        ],
+        [
+          "Vary",
+          "Accept-Encoding"
+        ],
+        [
+          "vary",
+          "Origin"
+        ],
+        [
+          "x-request-id",
+          "0f4ef0cf99f840119da9bdb08786335e"
+        ],
+        [
+          "X-Content-Type-Options",
+          "nosniff"
+        ],
+        [
+          "X-Frame-Options",
+          "DENY"
+        ],
+        [
+          "Referrer-Policy",
+          "no-referrer"
+        ],
+        [
+          "Permissions-Policy",
+          "camera=(), microphone=(), geolocation=()"
+        ],
+        [
+          "Content-Security-Policy",
+          "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+        ],
+        [
+          "Cache-Control",
+          "no-store"
+        ]
+      ],
+      "bytes": 1890,
+      "body_sha256": "55e21c2bb27826a673fd4fa922ac0a15f0c3157cfaaba2c5ba78a2ecd4d8604e",
+      "review_state": {
+        "variation_id": "6978",
+        "offset": 0,
+        "limit": 50,
+        "gate_blocked": true,
+        "scientific_approval": false
+      }
+    },
+    {
+      "path": "/api/v1/evidence/variant-context/3572?offset=0&limit=200",
+      "status": 200,
+      "ms": 2234.848974039778,
+      "headers": [
+        [
+          "Server",
+          "nginx"
+        ],
+        [
+          "Date",
+          "Sat, 24 Oct 2026 20:27:11 GMT"
+        ],
+        [
+          "Content-Type",
+          "application/json"
+        ],
+        [
+          "Content-Length",
+          "98600"
+        ],
+        [
+          "Connection",
+          "close"
+        ],
+        [
+          "Vary",
+          "Accept-Encoding"
+        ],
+        [
+          "vary",
+          "Origin"
+        ],
+        [
+          "x-request-id",
+          "4db92894ccf141af97011c51a9955517"
+        ],
+        [
+          "X-Content-Type-Options",
+          "nosniff"
+        ],
+        [
+          "X-Frame-Options",
+          "DENY"
+        ],
+        [
+          "Referrer-Policy",
+          "no-referrer"
+        ],
+        [
+          "Permissions-Policy",
+          "camera=(), microphone=(), geolocation=()"
+        ],
+        [
+          "Content-Security-Policy",
+          "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+        ],
+        [
+          "Cache-Control",
+          "no-store"
+        ]
+      ],
+      "bytes": 98600,
+      "body_sha256": "0cbb6788dd462de0eb1743fce6ab790fd887bf1876987fade232848c1f54d733",
+      "review_state": {
+        "variation_id": "3572",
+        "offset": 0,
+        "limit": 200,
+        "gate_blocked": true,
+        "scientific_approval": false
+      }
+    },
+    {
+      "path": "/api/v1/evidence/variant-context/3572?offset=50&limit=50",
+      "status": 200,
+      "ms": 2233.5654250346124,
+      "headers": [
+        [
+          "Server",
+          "nginx"
+        ],
+        [
+          "Date",
+          "Sat, 24 Oct 2026 20:27:11 GMT"
+        ],
+        [
+          "Content-Type",
+          "application/json"
+        ],
+        [
+          "Content-Length",
+          "37049"
+        ],
+        [
+          "Connection",
+          "close"
+        ],
+        [
+          "Vary",
+          "Accept-Encoding"
+        ],
+        [
+          "vary",
+          "Origin"
+        ],
+        [
+          "x-request-id",
+          "a5bfe82bd00648499901546da6652c32"
+        ],
+        [
+          "X-Content-Type-Options",
+          "nosniff"
+        ],
+        [
+          "X-Frame-Options",
+          "DENY"
+        ],
+        [
+          "Referrer-Policy",
+          "no-referrer"
+        ],
+        [
+          "Permissions-Policy",
+          "camera=(), microphone=(), geolocation=()"
+        ],
+        [
+          "Content-Security-Policy",
+          "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+        ],
+        [
+          "Cache-Control",
+          "no-store"
+        ]
+      ],
+      "bytes": 37049,
+      "body_sha256": "abf2aa1ffbd2edb39c8df5f69d7aed6c6d3df237b479558e5edda178db6bea79",
+      "review_state": {
+        "variation_id": "3572",
+        "offset": 50,
+        "limit": 50,
+        "gate_blocked": true,
+        "scientific_approval": false
+      }
+    },
+    {
+      "path": "/api/v1/evidence/variant-context/39353",
+      "status": 200,
+      "ms": 2222.2583680413663,
+      "headers": [
+        [
+          "Server",
+          "nginx"
+        ],
+        [
+          "Date",
+          "Sat, 24 Oct 2026 20:27:11 GMT"
+        ],
+        [
+          "Content-Type",
+          "application/json"
+        ],
+        [
+          "Content-Length",
+          "2449"
+        ],
+        [
+          "Connection",
+          "close"
+        ],
+        [
+          "Vary",
+          "Accept-Encoding"
+        ],
+        [
+          "vary",
+          "Origin"
+        ],
+        [
+          "x-request-id",
+          "0eb7d009fa414af78fbf8b29edacef5b"
+        ],
+        [
+          "X-Content-Type-Options",
+          "nosniff"
+        ],
+        [
+          "X-Frame-Options",
+          "DENY"
+        ],
+        [
+          "Referrer-Policy",
+          "no-referrer"
+        ],
+        [
+          "Permissions-Policy",
+          "camera=(), microphone=(), geolocation=()"
+        ],
+        [
+          "Content-Security-Policy",
+          "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+        ],
+        [
+          "Cache-Control",
+          "no-store"
+        ]
+      ],
+      "bytes": 2449,
+      "body_sha256": "a12cda35541b36f7b4503d57bffad33ab6af2aa8b5bd7886db31becfa48bda58",
+      "review_state": {
+        "variation_id": "39353",
+        "offset": 0,
+        "limit": 50,
+        "gate_blocked": true,
+        "scientific_approval": false
+      }
+    },
+    {
+      "path": "/api/v1/evidence/variant-context/15592",
+      "status": 200,
+      "ms": 2219.7609859285876,
+      "headers": [
+        [
+          "Server",
+          "nginx"
+        ],
+        [
+          "Date",
+          "Sat, 24 Oct 2026 20:27:11 GMT"
+        ],
+        [
+          "Content-Type",
+          "application/json"
+        ],
+        [
+          "Content-Length",
+          "3215"
+        ],
+        [
+          "Connection",
+          "close"
+        ],
+        [
+          "Vary",
+          "Accept-Encoding"
+        ],
+        [
+          "vary",
+          "Origin"
+        ],
+        [
+          "x-request-id",
+          "f60dcde247834077a6b689106f075b0f"
+        ],
+        [
+          "X-Content-Type-Options",
+          "nosniff"
+        ],
+        [
+          "X-Frame-Options",
+          "DENY"
+        ],
+        [
+          "Referrer-Policy",
+          "no-referrer"
+        ],
+        [
+          "Permissions-Policy",
+          "camera=(), microphone=(), geolocation=()"
+        ],
+        [
+          "Content-Security-Policy",
+          "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+        ],
+        [
+          "Cache-Control",
+          "no-store"
+        ]
+      ],
+      "bytes": 3215,
+      "body_sha256": "b255552729da4c3853b157f3a62643d61119e4b445193c65bca3ab3b49f91746",
+      "review_state": {
+        "variation_id": "15592",
+        "offset": 0,
+        "limit": 50,
+        "gate_blocked": true,
+        "scientific_approval": false
+      }
+    }
+  ]
+}

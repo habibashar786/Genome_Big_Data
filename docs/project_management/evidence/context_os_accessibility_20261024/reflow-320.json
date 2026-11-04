@@ -1,0 +1,34 @@
+{
+  "contextOverflow": false,
+  "controls": [
+    {
+      "disabled": false,
+      "height": 43.9953498840332,
+      "name": "Review VariationID",
+      "width": 233.23861694335935
+    },
+    {
+      "disabled": false,
+      "height": 43.9953498840332,
+      "name": "Inspect source context",
+      "width": 233.23861694335935
+    },
+    {
+      "disabled": true,
+      "height": 43.9953498840332,
+      "name": "Previous context page",
+      "width": 164.3594970703125
+    },
+    {
+      "disabled": true,
+      "height": 43.9953498840332,
+      "name": "Next context page",
+      "width": 142.3037109375
+    }
+  ],
+  "pageOverflow": false,
+  "viewport": {
+    "height": 900,
+    "width": 321
+  }
+}

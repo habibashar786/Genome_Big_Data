@@ -1,0 +1,20 @@
+{
+  "date_local": "2026-10-25",
+  "timezone": "Asia/Riyadh",
+  "native_edge_verified_cases": [
+    "39353 haplotype blocked; component relation/effects unassessed",
+    "15592 IncludedRecord result displayed",
+    "3572 page two showing 51-100 of 137"
+  ],
+  "narrator_launch": "Running according to native app inventory; protected window has higher Windows integrity than the helper",
+  "user_observation_verbatim": "inspct source context was syaing but bock and pending status for 15592, and vaiation id 3572 showing 51-100 of 137  didnt listen it,",
+  "interpretation": "Button label heard; blocked/pending and record/page-range announcements not heard. Do not mark listening validation passed.",
+  "finding": "Observed DOM lifecycle: populated live region inserted on result and focused pagination control removed during fetch; causal contribution to missed speech requires native retest",
+  "repair": "Persistent visible polite atomic status, result metadata in its text, described-by association, stable aria-disabled pagination buttons during fetch",
+  "post_fix_unit_tests_passed": 49,
+  "post_fix_native_listening_accepted": false,
+  "retest_blocker": "Computer Use stopped for this turn because it could not determine the current browser URL on Windows confidently enough to enforce policy",
+  "further_ui_input_attempted_after_stop": false,
+  "native_windows_cleanup": "UI close/exit deferred to user after Computer Use safety stop; no shell workaround",
+  "independent_acceptance": null
+}

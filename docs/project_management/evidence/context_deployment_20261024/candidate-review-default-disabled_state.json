@@ -1,0 +1,746 @@
+[
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 503,
+    "ms": 58.98683599662036,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "87"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "63d1276f8de44a13850ff87a86cda719"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 87,
+    "body_sha256": "39e027bbd46c0afc9dc1b5e6b267f6f7c6e7070750f03c245af7b8275332ed9e",
+    "body": "{\"detail\":\"Source context review is disabled pending explicit snapshot configuration.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/15592",
+    "status": 503,
+    "ms": 11.671896965708584,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "87"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "080018d70a36480fbc5731b9f1f92886"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 87,
+    "body_sha256": "39e027bbd46c0afc9dc1b5e6b267f6f7c6e7070750f03c245af7b8275332ed9e",
+    "body": "{\"detail\":\"Source context review is disabled pending explicit snapshot configuration.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/2374",
+    "status": 503,
+    "ms": 3.730105992872268,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "87"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "c18514b7228e4818b45845133e582eab"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 87,
+    "body_sha256": "39e027bbd46c0afc9dc1b5e6b267f6f7c6e7070750f03c245af7b8275332ed9e",
+    "body": "{\"detail\":\"Source context review is disabled pending explicit snapshot configuration.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/6978",
+    "status": 503,
+    "ms": 3.5401629866100848,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "87"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "ed29214bc5f0443bb72f4c9b9acfd100"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 87,
+    "body_sha256": "39e027bbd46c0afc9dc1b5e6b267f6f7c6e7070750f03c245af7b8275332ed9e",
+    "body": "{\"detail\":\"Source context review is disabled pending explicit snapshot configuration.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 503,
+    "ms": 3.5431099822744727,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "87"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "2644bdadc9d146c49758c69bda36ddd9"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 87,
+    "body_sha256": "39e027bbd46c0afc9dc1b5e6b267f6f7c6e7070750f03c245af7b8275332ed9e",
+    "body": "{\"detail\":\"Source context review is disabled pending explicit snapshot configuration.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/15592",
+    "status": 503,
+    "ms": 3.60932300100103,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "87"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "4e97c643118a4a50bb4d1977c075ec94"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 87,
+    "body_sha256": "39e027bbd46c0afc9dc1b5e6b267f6f7c6e7070750f03c245af7b8275332ed9e",
+    "body": "{\"detail\":\"Source context review is disabled pending explicit snapshot configuration.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/2374",
+    "status": 503,
+    "ms": 2.607494010590017,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "87"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "2f7bccc68af846d7b88f9e3545cfc31f"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 87,
+    "body_sha256": "39e027bbd46c0afc9dc1b5e6b267f6f7c6e7070750f03c245af7b8275332ed9e",
+    "body": "{\"detail\":\"Source context review is disabled pending explicit snapshot configuration.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/6978",
+    "status": 503,
+    "ms": 3.171988995745778,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "87"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "76a959fc6dc34f02b718af2552c7dfa1"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 87,
+    "body_sha256": "39e027bbd46c0afc9dc1b5e6b267f6f7c6e7070750f03c245af7b8275332ed9e",
+    "body": "{\"detail\":\"Source context review is disabled pending explicit snapshot configuration.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 503,
+    "ms": 4.619386978447437,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "87"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "c512f94d3ad046a6b36a9d6b10f7cf78"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 87,
+    "body_sha256": "39e027bbd46c0afc9dc1b5e6b267f6f7c6e7070750f03c245af7b8275332ed9e",
+    "body": "{\"detail\":\"Source context review is disabled pending explicit snapshot configuration.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/15592",
+    "status": 503,
+    "ms": 4.080863960552961,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "87"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "83e8de5635a44f0795e5a65bcfebabe5"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 87,
+    "body_sha256": "39e027bbd46c0afc9dc1b5e6b267f6f7c6e7070750f03c245af7b8275332ed9e",
+    "body": "{\"detail\":\"Source context review is disabled pending explicit snapshot configuration.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/2374",
+    "status": 503,
+    "ms": 2.9915489722043276,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "87"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "62d8ff1ebba94ac7b53e65e15f1cbd6a"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 87,
+    "body_sha256": "39e027bbd46c0afc9dc1b5e6b267f6f7c6e7070750f03c245af7b8275332ed9e",
+    "body": "{\"detail\":\"Source context review is disabled pending explicit snapshot configuration.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/6978",
+    "status": 503,
+    "ms": 2.590754011180252,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "87"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "032859228c6d4022a8fec46d74c7667a"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 87,
+    "body_sha256": "39e027bbd46c0afc9dc1b5e6b267f6f7c6e7070750f03c245af7b8275332ed9e",
+    "body": "{\"detail\":\"Source context review is disabled pending explicit snapshot configuration.\"}"
+  }
+]

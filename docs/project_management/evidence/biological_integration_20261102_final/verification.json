@@ -1,0 +1,63 @@
+{
+  "date": "2026-11-02",
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "checks": {
+    "backend": "45 focused tests passed",
+    "frontend": "36 focused tests passed, including exact API-derived biological graph and full JSON export",
+    "build": "pass",
+    "lint": "exit 0, existing pagination ref warnings",
+    "api_integration": "frequency parity, supplemental bad-pin rejection, disable/restore with base graph invariance, raw source hashes verified",
+    "browser": "population table, keyboard pathway selection, source provenance, complete graph download equal to API payload",
+    "current_normalizer_reproduction": "all 393 observations reproduced from raw responses",
+    "rendered_audit": {
+      "violations": 0,
+      "incomplete_rule_groups": 1
+    }
+  },
+  "retained_source_serving_policy_pins_unchanged": 24,
+  "coverage": {
+    "requested_variants": 102,
+    "variants_with_frequencies": 35,
+    "frequency_observations": 393,
+    "variants_with_pathways": 98,
+    "pathway_membership_edges": 301,
+    "variants_with_source_failures": 45,
+    "Ensembl_release": {
+      "releases": [
+        116
+      ]
+    },
+    "Reactome_release": "98",
+    "browser_download_matches_api": true
+  },
+  "code_sha256": {
+    "api/config.py": "1cae46eb966fc08b2889a9e9322d5b7cb4adf95a71d845b03962bcbf4e0bbc81",
+    "api/biological_evidence.py": "03c717fa79e0b156eb3698f7c48cb8a0af53d1f756f71b78735f30a1368c0567",
+    "api/variant_annotations.py": "1eda23d1b65fac0dc96ff5d0c37f05471bb3529e9970ad6e1c6c87f022f95015",
+    "api/evidence_graph.py": "75d7b5c15e1927b1e17c3ea9637bc3fe0dc8df69eaf8dca20ae872247326f87d",
+    "data_ingestion/biological_evidence.py": "5c005910056d476cc5d233042c49e5881139e1e8bbd9e387351dfc1ead89ae1d",
+    "scripts/fetch_biological_evidence.py": "30bb8011047a6cd95f5354f3fd363f6064fe02863438fdf3735e1f792ea67b47",
+    "scripts/verify_biological_integration.py": "5fb4ecf9a7e95f58b7c0ee1a8edc5d5c354e5f59e767cbf92b52e7730bfdc900",
+    "scripts/run_browser_review_api.py": "4e42ff3cb4432480ffc5147f18a3ec60cf07866e49fa6d68252ed83ac4b36afe",
+    "contracts/biological_evidence_candidate.json": "98333f5b40d18d967260af94ccd535967458eefd17ecac231e9a13f9df8fdbf4",
+    "frontend/src/pages/EvidenceGraph.jsx": "724c6a5708b91548337967bfd60801e3e22c535360eac7fa194d8017ee754178",
+    "frontend/src/pages/VariantExplorer.jsx": "95f977d449aff206cd24f7f4292b08eb8619d89dad891376e3b4f4bef8119303",
+    "frontend/src/evidenceData.js": "4bc44cc1907fad5d4bca94850e3d22ebdb93096f5f303a737102661ee5eaaf2f",
+    "frontend/src/v2/FrequencyEvidence.jsx": "3a53d7680c4495b191dd08294d00902a20cfe51e86df0db7de3cdaf61fa88f78",
+    "frontend/src/v2/FrequencyEvidence.css": "6915b38a4b15f06f453638630dac65848388e74c5c73e10fd020d3d1f0026f7c",
+    "tests/test_biological_evidence.py": "46f97eab4f15443a119e039d474e53ac5114a25ee80a3260566f68c033bd1bcc",
+    "frontend/src/pages/BiologicalGraph.integration.test.jsx": "b4dbb50a93f412a5120bfb3ec462b58ea9ae7730ec8595469f69392545f57811",
+    "frontend/src/v2/FrequencyEvidence.test.jsx": "46fb79cdf20f22675aa1da14141439559c0f4935def2f269fc660ac43365565b"
+  },
+  "artifact_sha256": {
+    "acquisition-manifest.json": "b4651783995d8099f679e27be18b74511db28e701f147754f3677e253e0726e1",
+    "biological-graph.png": "f1ee87232be3782f6eca0f5f8c9e6c882dbf853273f9101ef54c1e5670450cff",
+    "browser-graph-download-1108.json": "52b39e0cb20fbf8c5517e434d3beaa4403ddd785f92ab10be7c3b68ed19fa69e",
+    "coverage.json": "4ca20a90c91e019d5567d3ad5ab47839808574bee1bb2f3f217bfe9bdee2d8a9",
+    "graph-1108.json": "1c28ed0b3f296de83874860c1c829843405569e9e76aa2ec1f3dfd450c46cc03",
+    "integration.json": "b6dc4c540753feb466de6d1b494733586d9f6c39faea51edf95d0faf6aed0e57",
+    "rendered-browser-audit.json": "4aab2b8bbfd09da956bbeba0aa6c9491af30680d795c1c9fc6910c7f52e720ee",
+    "variants-agl.json": "bd01fe57d1ca52750d4f61db4b9502551a9d38455b4509bbd3c82ae7657c980f"
+  }
+}

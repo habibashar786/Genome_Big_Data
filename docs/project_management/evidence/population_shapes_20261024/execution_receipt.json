@@ -1,0 +1,30 @@
+{
+  "tests_passed": 88,
+  "junit_sha256": "3cc19de88f011d65484769a0f94327b4660ba96bd40ed678bbea04a29bc3478b",
+  "artifact_sha256": {
+    "scripts/validate_population_xml.py": "1ad03c225273fb7cb1ccb67889d48880b5e6467d75d9818d13e00f11f66ac8ac",
+    "scripts/investigate_gene_history.py": "e22ea0073446ef6905281e372140cd780217f71291fb3a1f6edde5acf8ed29ce",
+    "scripts/investigate_multi_locus.py": "09cb1d8ccb753af641dba6ac1b5f03187ad3b9bea93e6dadad150fbc2619a266",
+    "scripts/build_shapes_review.py": "47daed8200f06db80cc2e1b6f265371e4ea1eba42b47d33b6025a73b6addcd18",
+    "contracts/source_annotation_shapes_policy.draft.json": "5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c",
+    "tests/test_population_xml.py": "644a59cf68a06d8135050960d325610c561a04dff606d7d1975cd4badab1d496",
+    "docs/project_management/included_haplotype_gap_review_20261024.md": "a38287adf9f5e2bf5c5aa2ba928809823a62cd6228f7916180d9098ec57b1a58"
+  },
+  "packet_sha256": "0631a3a50342c52fbc08ca63ed21127274ed537682b2d3e44c1ff05913150aa9",
+  "legacy_gate_blocked": true,
+  "fresh_schedules_paused": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "scientific_approval": false,
+  "clinical_or_effect_claims_approved": false,
+  "coordinate_refinement": "19 initial chromosome flags superseded by the companion all-source-locus investigation; full-pass original artifacts preserved",
+  "sql_migration_for_new_columns": false
+}

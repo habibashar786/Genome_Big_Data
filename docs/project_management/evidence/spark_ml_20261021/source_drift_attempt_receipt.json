@@ -1,0 +1,312 @@
+{
+  "started_utc": "2026-10-21T20:02:50.823086+00:00",
+  "scope": "Offline existing Bronze replay; no fresh upstream ingestion, promotion or live-volume replacement",
+  "code_head": "78daa6bc03bbd977d1dcb7ff30a2a655b65c9d38",
+  "working_tree_dirty": true,
+  "stages": [
+    {
+      "name": "data_lake_backup_restore",
+      "status": "passed",
+      "seconds": 28.687,
+      "result": {
+        "files": 97,
+        "bytes": 117426210,
+        "archive_sha256": "86fe2dcc15f599383423647976970b413ac5f1bffb4e186eddde3a0537e8ddd9",
+        "byte_exact_restore": true,
+        "corruption_detected_and_repaired": true
+      }
+    },
+    {
+      "name": "silver_ensembl",
+      "status": "passed",
+      "seconds": 0.379,
+      "result": {
+        "source_name": "ensembl",
+        "promoted_at_utc": "2026-10-21T20:03:24.763371+00:00",
+        "source_bronze_path": "/workspace/.tools/spark-ml-20261021-verified/replay/bronze/ensembl/ingestion_date=2026-09-24/ensembl.parquet",
+        "rows_in": 78733,
+        "rows_after_transform": 78733,
+        "rows_dropped_as_duplicates": 0,
+        "rows_out": 78733,
+        "partition_columns": [
+          "chromosome"
+        ],
+        "dedup_subset": [
+          "ensembl_gene_id"
+        ]
+      }
+    },
+    {
+      "name": "silver_clinvar",
+      "status": "passed",
+      "seconds": 3.813,
+      "result": {
+        "source_name": "clinvar",
+        "promoted_at_utc": "2026-10-21T20:03:25.665418+00:00",
+        "source_bronze_path": "/workspace/.tools/spark-ml-20261021-verified/replay/bronze/clinvar/ingestion_date=2026-09-24/clinvar.parquet",
+        "rows_in": 300000,
+        "rows_after_transform": 300000,
+        "rows_dropped_as_duplicates": 64,
+        "rows_out": 299936,
+        "partition_columns": [
+          "chromosome",
+          "reference_build"
+        ],
+        "dedup_subset": [
+          "variation_id"
+        ]
+      }
+    },
+    {
+      "name": "silver_cbioportal_clinical",
+      "status": "passed",
+      "seconds": 0.208,
+      "result": {
+        "source_name": "cbioportal_clinical",
+        "promoted_at_utc": "2026-10-21T20:03:28.926324+00:00",
+        "source_bronze_path": "/workspace/.tools/spark-ml-20261021-verified/replay/bronze/cbioportal_clinical/ingestion_date=2026-09-24/cbioportal_clinical.parquet",
+        "rows_in": 71571,
+        "rows_after_transform": 71571,
+        "rows_dropped_as_duplicates": 0,
+        "rows_out": 71571,
+        "partition_columns": [
+          "study_id"
+        ],
+        "dedup_subset": [
+          "patientId",
+          "clinicalAttributeId",
+          "study_id"
+        ]
+      }
+    },
+    {
+      "name": "silver_cbioportal_mutation",
+      "status": "passed",
+      "seconds": 0.189,
+      "result": {
+        "source_name": "cbioportal_mutation",
+        "promoted_at_utc": "2026-10-21T20:03:29.121690+00:00",
+        "source_bronze_path": "/workspace/.tools/spark-ml-20261021-verified/replay/bronze/cbioportal_mutation/ingestion_date=2026-09-24/cbioportal_mutation.parquet",
+        "rows_in": 2209,
+        "rows_after_transform": 2209,
+        "rows_dropped_as_duplicates": 9,
+        "rows_out": 2200,
+        "partition_columns": [
+          "study_id"
+        ],
+        "dedup_subset": [
+          "patientId",
+          "entrezGeneId",
+          "proteinChange"
+        ]
+      }
+    },
+    {
+      "name": "silver_gtex_expression",
+      "status": "passed",
+      "seconds": 1.66,
+      "result": {
+        "source_name": "gtex_expression",
+        "promoted_at_utc": "2026-10-21T20:03:29.557177+00:00",
+        "source_bronze_path": "/workspace/.tools/spark-ml-20261021-verified/replay/bronze/gtex_expression/ingestion_date=2026-09-24/gtex_expression.parquet",
+        "rows_in": 56200,
+        "rows_after_transform": 56200,
+        "rows_dropped_as_duplicates": 0,
+        "rows_out": 56200,
+        "partition_columns": [
+          "gtex_file_mode"
+        ],
+        "dedup_subset": [
+          "ensembl_gene_id"
+        ]
+      }
+    },
+    {
+      "name": "gold_build",
+      "status": "passed",
+      "seconds": 7.123,
+      "result": {
+        "dim_chromosome": 25,
+        "dim_gene": 78733,
+        "dim_study": 3,
+        "dim_subject": 2235,
+        "dim_tissue": 54,
+        "fact_clinical_observation": 61860,
+        "fact_expression": 3034800,
+        "fact_mutation": 2200,
+        "fact_variant": 299936
+      }
+    },
+    {
+      "name": "spark_clinvar_analytics",
+      "status": "passed",
+      "seconds": 32.416,
+      "result": {
+        "input_rows": 299936,
+        "aggregate_rows": 12935,
+        "totals_reconcile": true
+      }
+    },
+    {
+      "name": "data_quality_gate",
+      "status": "passed",
+      "seconds": 3.139,
+      "result": {
+        "checks": [
+          {
+            "check_name": "reference_build_consistency",
+            "status": "pass",
+            "details": "All 78733 rows are GRCh38",
+            "actual_value": 0,
+            "threshold": null,
+            "source": "ensembl"
+          },
+          {
+            "check_name": "reference_build_consistency",
+            "status": "pass",
+            "details": "All 299936 rows are GRCh38",
+            "actual_value": 0,
+            "threshold": null,
+            "source": "clinvar"
+          },
+          {
+            "check_name": "reference_build_consistency",
+            "status": "pass",
+            "details": "All 56200 rows are GRCh38",
+            "actual_value": 0,
+            "threshold": null,
+            "source": "gtex_expression"
+          },
+          {
+            "check_name": "reference_build_consistency",
+            "status": "pass",
+            "details": "All 25 rows are GRCh38",
+            "actual_value": 0,
+            "threshold": 0,
+            "source": "gold.dim_chromosome"
+          },
+          {
+            "check_name": "gene_key_resolution",
+            "status": "warn",
+            "details": "4.67% of fact_variant rows have no gene_key (source identifier did not resolve against dim_gene). Diagnostic: 14016 ClinVar rows have non-empty symbols absent from dim_gene; they require an auditable cross-reference review and are not auto-aliased.",
+            "actual_value": 4.67,
+            "threshold": 5.0,
+            "source": "gold.fact_variant"
+          },
+          {
+            "check_name": "gene_key_resolution",
+            "status": "warn",
+            "details": "2.82% of fact_expression rows have no gene_key (source identifier did not resolve against dim_gene). Diagnostic: 1584 GTEx Ensembl IDs are absent from dim_gene; they require reference-release reconciliation and are not auto-mapped.",
+            "actual_value": 2.82,
+            "threshold": 5.0,
+            "source": "gold.fact_expression"
+          },
+          {
+            "check_name": "silver_drop_rate",
+            "status": "pass",
+            "details": "cbioportal_clinical: dropped 0.00% of rows promoting bronze -> silver (71571 in -> 71571 out)",
+            "actual_value": 0.0,
+            "threshold": 25.0,
+            "source": "cbioportal_clinical"
+          },
+          {
+            "check_name": "silver_drop_rate",
+            "status": "pass",
+            "details": "cbioportal_mutation: dropped 0.41% of rows promoting bronze -> silver (2209 in -> 2200 out)",
+            "actual_value": 0.41,
+            "threshold": 25.0,
+            "source": "cbioportal_mutation"
+          },
+          {
+            "check_name": "silver_drop_rate",
+            "status": "pass",
+            "details": "clinvar: dropped 0.02% of rows promoting bronze -> silver (300000 in -> 299936 out)",
+            "actual_value": 0.02,
+            "threshold": 25.0,
+            "source": "clinvar"
+          },
+          {
+            "check_name": "silver_drop_rate",
+            "status": "pass",
+            "details": "ensembl: dropped 0.00% of rows promoting bronze -> silver (78733 in -> 78733 out)",
+            "actual_value": 0.0,
+            "threshold": 25.0,
+            "source": "ensembl"
+          },
+          {
+            "check_name": "silver_drop_rate",
+            "status": "pass",
+            "details": "gtex_expression: dropped 0.00% of rows promoting bronze -> silver (56200 in -> 56200 out)",
+            "actual_value": 0.0,
+            "threshold": 25.0,
+            "source": "gtex_expression"
+          }
+        ]
+      }
+    },
+    {
+      "name": "analytics_views",
+      "status": "passed",
+      "seconds": 18.649,
+      "result": {
+        "gene_cross_fact_rollup": 41826,
+        "survival_by_mutation_status": 11,
+        "tissue_expression_profile": 54,
+        "study_cohort_summary": 3,
+        "chromosome_variant_density": 25,
+        "cross_study_driver_gene_comparison": 30,
+        "clinical_attribute_coverage": 99,
+        "tissue_specificity_index": 40685
+      }
+    },
+    {
+      "name": "ml_training_and_inference",
+      "status": "passed",
+      "seconds": 6.246,
+      "result": {
+        "subjects": 2235,
+        "mutations": 2200,
+        "expression": 3034800,
+        "synthetic_fallback": false,
+        "sample_probabilities": [
+          0.37740518616922275,
+          0.3102018908403141,
+          0.5150227733637469
+        ],
+        "roc_auc": 0.7425143479121314,
+        "promotion_status": "research_only_not_promoted",
+        "input_contract": {
+          "profile": "clinical_mutation",
+          "subjects_input": 2235,
+          "subjects_used": 2179,
+          "excluded_missing_or_unknown_outcome": 56,
+          "expression_used": false,
+          "age_source": "age",
+          "mutation_gene_unresolved_rows": 0,
+          "limitations": [
+            "Research-only observed outcome classification, not time-to-event survival or clinical prognosis.",
+            "Mutation counts reflect the ingested panel/records, not a complete genome-wide burden.",
+            "Cross-study identity, ascertainment and held-out study validation require scientific review."
+          ]
+        },
+        "local_explanations": [
+          {
+            "method": "SHAP",
+            "status": "available"
+          },
+          {
+            "method": "LIME",
+            "status": "available"
+          }
+        ],
+        "limitations": "Clinical/mutation research profile only; multiomic needs subject-linked expression and independent scientific review."
+      }
+    }
+  ],
+  "input_profile": "clinical_mutation",
+  "source_sha256": "0d5cdde574d7dafb9200cc781bbe8ec1083882638f5f4619f91ded8b8dc76656",
+  "live_data_unchanged": true,
+  "source_unchanged_during_run": false,
+  "completed_utc": "2026-10-21T20:04:41.722722+00:00",
+  "passed": false
+}

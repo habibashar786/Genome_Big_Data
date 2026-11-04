@@ -1,0 +1,12 @@
+{
+  "decision_date": "2026-11-01",
+  "authority": "user instruction in project chat",
+  "milestone": "research review dataset and UI/export engineering candidate",
+  "engineering_authorized": true,
+  "unresolved_records": "retain visibly with separate acceptance gates and complete population accounting",
+  "independent_reviewer": null,
+  "scientific_approval": false,
+  "scientific_status": "pending_reviewer",
+  "release_activation_authorized": false,
+  "scope": "Prepare and verify engineering candidate; scientific decisions remain unsigned."
+}

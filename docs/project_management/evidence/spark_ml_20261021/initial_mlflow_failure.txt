@@ -1,0 +1,37 @@
+ Container genomeflow-pipeline-run-dcae89c0abb6 Creating
+ Container genomeflow-pipeline-run-dcae89c0abb6 Created
+........................................................................ [ 65%]
+..........F...........................                                   [100%]
+=================================== FAILURES ===================================
+____________________ test_mlops_logging_local_tracking_uri _____________________
+
+sample_ml_data = (   subject_key  age_at_diagnosis   os_status
+0     SUBJ_000         56.236204  1:DECEASED
+1     SUBJ_001         73.5...     EGFR  15.264061
+119    SUBJ_029        KRAS   5.628162
+
+[120 rows x 3 columns], ['TP53', 'BRCA1', 'EGFR', 'KRAS'])
+tmp_path = PosixPath('/workspace/.tools/pytest-linux-spark-ml-final/test_mlops_logging_local_track0')
+
+>   ???
+E   assert None is not None
+
+/mnt/c/Users/ashar/Documents/rpa_claude_desktop/Genome_Big_Data/tests/test_mlops.py:92: AssertionError
+----------------------------- Captured stderr call -----------------------------
+2026/10/21 20:00:40 INFO mlflow.store.db.utils: Creating initial MLflow database tables...
+2026/10/21 20:00:40 INFO mlflow.store.db.utils: Updating database tables
+2026/10/21 20:00:55 INFO mlflow.tracking.fluent: Experiment with name 'test-genomeflow-experiment' does not exist. Creating a new experiment.
+------------------------------ Captured log call -------------------------------
+INFO     mlflow.store.db.utils:utils.py:88 Creating initial MLflow database tables...
+INFO     mlflow.store.db.utils:utils.py:295 Updating database tables
+INFO     mlflow.tracking.fluent:fluent.py:210 Experiment with name 'test-genomeflow-experiment' does not exist. Creating a new experiment.
+WARNING  ml.model_trainer:model_trainer.py:361 MLflow logging skipped/failed (is tracking server running?): The saved sklearn model references untrusted types. If you are sure loading these types is safe, set the 'skops_trusted_types' parameter when calling 'log_model' or 'save_model' to the list of trusted types. Root error: Untrusted types found in the file: ['numpy.dtype'].
+=============================== warnings summary ===============================
+tests/test_mlops.py::test_mlops_logging_local_tracking_uri
+  /opt/venv/lib/python3.12/site-packages/mlflow/store/tracking/sqlalchemy_store.py:327: SADeprecationWarning: The ``noload`` loader strategy is deprecated and will be removed in a future release.  This option produces incorrect results by returning ``None`` for related items. (deprecated since: 2.1)
+    sqlalchemy.orm.configure_mappers()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/test_mlops.py::test_mlops_logging_local_tracking_uri - assert No...
+1 failed, 109 passed, 1 warning in 66.19s (0:01:06)

@@ -1,0 +1,35 @@
+{
+  "date_local": "2026-10-24",
+  "status": "awaiting_independent_review",
+  "approval_target": "contracts/source_annotation_shapes_policy.draft.json",
+  "artifacts_sha256": {
+    "docs/project_management/evidence/context_perf01_20261024/scientific_evidence_packet.json": "d3cd0d0abe70c3a7addd0c3e3c38daca82fb8804237e1fef9fcfba159210779c",
+    "docs/project_management/evidence/context_perf01_20261024/execution_receipt.json": "fc86a499e3047592a4f63c6bcf2677f09ee346b7bc3d7cd3076f8964a54ab381",
+    "contracts/source_annotation_shapes_policy.draft.json": "5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c",
+    "contracts/source_annotation_policy.draft.json": "a1e79af54d144dde3ca19db5c08911c321e80047102458e4c0400ea52443d33a",
+    "contracts/gene_reconciliation_policy.json": "d6ade2f127857b80ca867fea6a2752090d7acab618f47d348a4ba1f9faaa2278",
+    "data_modeling/source_annotation_review.sql": "44d1982d976fa139da7e7402c852c191e267e8943e80ba37a4d6280c38b50043",
+    "data_modeling/source_annotation_context_review.sql": "35a84f5c85cf017e9524fd19cd94b0b93a39ea323f7a2b3808669a208aaaf58e",
+    ".tools/population-shapes-20261024/validation_summary.json": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6",
+    ".tools/population-shapes-20261024/annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+    ".tools/population-shapes-20261024/relationships.parquet": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1",
+    ".tools/population-shapes-20261024/variant_scientific_queue.csv": "6957a3188550f5ff1d8da50648500d446c96657013fe2d71fef9212bdd57c8a0",
+    ".tools/population-shapes-20261024/identity_investigation.csv": "e48aa34f6e6650dd545711abf6aec03453abb0d3573452d3c8113ed60cb1384c",
+    ".tools/population-shapes-20261024/coordinate_investigation.csv": "5d27bb21d5c85527a8fa55641c0ad7258a2e282ab965c19ea279ebaacbdd9e45",
+    ".tools/population-shapes-20261024/multi_locus_investigation.json": "f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5",
+    "docs/project_management/evidence/context_cleanup_20261024/preservation_manifest.json": "297ed1ca05471dfd609807eadbc29213936fdc24103aae02d1dbc4e8b81d9bf4"
+  },
+  "population": {
+    "population_sha256": "d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f",
+    "fact_sha256": "c651f80520dd072b7175de4370e5c636551c1c1263884c80cce520306f3a71af",
+    "count": 49981,
+    "batch_size": 200,
+    "policy_sha256": "5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c"
+  },
+  "population_policy_pin_role": "Proposed shape-extended source contract, not the active legacy policy",
+  "active_policy_sha256": "d6ade2f127857b80ca867fea6a2752090d7acab618f47d348a4ba1f9faaa2278",
+  "proposed_contract_sha256": "5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c",
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "handoff_sha256": "f55f43e556550ad1e237951cf644f6be08ea6eef880b508e670f5ab6e5c4c5b2"
+}

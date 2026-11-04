@@ -1,0 +1,438 @@
+{
+  "url": "http://127.0.0.1:5184/evidence-graph?variation_id=1108",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36",
+  "viewport": {
+    "width": 1440,
+    "height": 1000
+  },
+  "scope": "app",
+  "context_result": null,
+  "context_requests": [],
+  "violations": [],
+  "incomplete": [
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<text x=\"625\" y=\"286\" text-anchor=\"middle\" fill=\"#dbeafe\" font-size=\"12\">within single gene<title>within single gene</title></text>",
+          "target": [
+            "text[x=\"625\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<text x=\"542.5\" y=\"383.4278579257493\" text-anchor=\"middle\" fill=\"#dbeafe\" font-size=\"12\">gene product participat\u2026<title>gene product participates in pathway</title></text>",
+          "target": [
+            "text[y=\"383.4278579257493\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "bgOverlap",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it is overlapped by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<text x=\"542.5\" y=\"188.57214207425068\" text-anchor=\"middle\" fill=\"#dbeafe\" font-size=\"12\">gene product participat\u2026<title>gene product participates in pathway</title></text>",
+          "target": [
+            "text[y=\"188.57214207425068\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it is overlapped by another element"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "bold",
+                "messageKey": "shortTextContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<text y=\"4\" text-anchor=\"middle\" fill=\"#101827\" font-weight=\"700\">V</text>",
+          "target": [
+            ".variant > text[y=\"4\"][fill=\"#101827\"][font-weight=\"700\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "imgNode",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<svg viewBox=\"0 0 920 600\" aria-label=\"Variant and source evidence network\" role=\"group\" style=\"width: 100%; min-width: 650px;\">",
+                  "target": [
+                    "svg[viewBox=\"0 0 920 600\"]"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<text y=\"55\" text-anchor=\"middle\" fill=\"#f1f5f9\" font-size=\"12\">ClinVar 1108</text>",
+          "target": [
+            "text[y=\"55\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "bold",
+                "messageKey": "shortTextContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<text y=\"4\" text-anchor=\"middle\" fill=\"#101827\" font-weight=\"700\">E</text>",
+          "target": [
+            ".source_entity > text[y=\"4\"][fill=\"#101827\"][font-weight=\"700\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "imgNode",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<svg viewBox=\"0 0 920 600\" aria-label=\"Variant and source evidence network\" role=\"group\" style=\"width: 100%; min-width: 650px;\">",
+                  "target": [
+                    "svg[viewBox=\"0 0 920 600\"]"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<text y=\"43\" text-anchor=\"middle\" fill=\"#f1f5f9\" font-size=\"12\">AGL</text>",
+          "target": [
+            ".source_entity > text[y=\"43\"][fill=\"#f1f5f9\"][font-size=\"12\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "bold",
+                "messageKey": "shortTextContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<text y=\"4\" text-anchor=\"middle\" fill=\"#101827\" font-weight=\"700\">K</text>",
+          "target": [
+            ".pathway:nth-child(10) > text[y=\"4\"][fill=\"#101827\"][font-weight=\"700\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "imgNode",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<svg viewBox=\"0 0 920 600\" aria-label=\"Variant and source evidence network\" role=\"group\" style=\"width: 100%; min-width: 650px;\">",
+                  "target": [
+                    "svg[viewBox=\"0 0 920 600\"]"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<text y=\"43\" text-anchor=\"middle\" fill=\"#f1f5f9\" font-size=\"12\">Neutrophil degranulation</text>",
+          "target": [
+            ".pathway:nth-child(10) > text[y=\"43\"][fill=\"#f1f5f9\"][font-size=\"12\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "12.0pt (16px)",
+                "fontWeight": "bold",
+                "messageKey": "shortTextContent",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<text y=\"4\" text-anchor=\"middle\" fill=\"#101827\" font-weight=\"700\">K</text>",
+          "target": [
+            ".pathway:nth-child(11) > text[y=\"4\"][fill=\"#101827\"][font-weight=\"700\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content"
+        },
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "9.0pt (12px)",
+                "fontWeight": "normal",
+                "messageKey": "imgNode",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<svg viewBox=\"0 0 920 600\" aria-label=\"Variant and source evidence network\" role=\"group\" style=\"width: 100%; min-width: 650px;\">",
+                  "target": [
+                    "svg[viewBox=\"0 0 920 600\"]"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<text y=\"43\" text-anchor=\"middle\" fill=\"#f1f5f9\" font-size=\"12\">Glycogen breakdown (glyc\u2026</text>",
+          "target": [
+            ".pathway:nth-child(11) > text[y=\"43\"][fill=\"#f1f5f9\"][font-size=\"12\"]"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node"
+        }
+      ]
+    }
+  ],
+  "passes": [
+    {
+      "id": "aria-allowed-attr",
+      "nodes": 13
+    },
+    {
+      "id": "aria-command-name",
+      "nodes": 4
+    },
+    {
+      "id": "aria-conditional-attr",
+      "nodes": 13
+    },
+    {
+      "id": "aria-deprecated-role",
+      "nodes": 8
+    },
+    {
+      "id": "aria-hidden-focus",
+      "nodes": 8
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "nodes": 13
+    },
+    {
+      "id": "aria-required-attr",
+      "nodes": 8
+    },
+    {
+      "id": "aria-roles",
+      "nodes": 8
+    },
+    {
+      "id": "aria-valid-attr-value",
+      "nodes": 13
+    },
+    {
+      "id": "aria-valid-attr",
+      "nodes": 13
+    },
+    {
+      "id": "avoid-inline-spacing",
+      "nodes": 3
+    },
+    {
+      "id": "button-name",
+      "nodes": 6
+    },
+    {
+      "id": "color-contrast",
+      "nodes": 161
+    },
+    {
+      "id": "form-field-multiple-labels",
+      "nodes": 3
+    },
+    {
+      "id": "label",
+      "nodes": 1
+    },
+    {
+      "id": "link-in-text-block",
+      "nodes": 1
+    },
+    {
+      "id": "link-name",
+      "nodes": 21
+    },
+    {
+      "id": "list",
+      "nodes": 2
+    },
+    {
+      "id": "listitem",
+      "nodes": 2
+    },
+    {
+      "id": "nested-interactive",
+      "nodes": 36
+    },
+    {
+      "id": "select-name",
+      "nodes": 2
+    },
+    {
+      "id": "summary-name",
+      "nodes": 16
+    },
+    {
+      "id": "td-headers-attr",
+      "nodes": 1
+    },
+    {
+      "id": "th-has-data-cells",
+      "nodes": 1
+    }
+  ],
+  "gate_blocked": true,
+  "scientific_approval": false
+}

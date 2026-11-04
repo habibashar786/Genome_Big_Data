@@ -1,0 +1,12 @@
+# Local-only preview from the accepted scheduled artifact in baseline 4892e9b.
+services:
+  api:
+    environment:
+      GENOMEFLOW_RESEARCH_MODEL_DIR: /app/research_model
+    volumes:
+      - type: bind
+        source: ./.tools/airflow-multiomic-20261021/runs/3c1f5ccac6647665/data_lake/gold/ml_models
+        target: /app/research_model
+        read_only: true
+        bind:
+          create_host_path: false

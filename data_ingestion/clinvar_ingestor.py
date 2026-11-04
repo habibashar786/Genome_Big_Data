@@ -113,7 +113,9 @@ class ClinVarIngestor(BaseIngestor):
         if max_rows is not None:
             df = df.head(max_rows)
 
-        df = df[list(_RENAME_MAP)].rename(columns=_RENAME_MAP)
+        optional = {'GeneID': 'ncbi_gene_ids', 'HGNC_ID': 'hgnc_ids', 'Start': 'start_grch38', 'Stop': 'stop_grch38'}
+        available = {name: target for name, target in optional.items() if name in df.columns}
+        df = df[[*list(_RENAME_MAP), *available]].rename(columns={**_RENAME_MAP, **available})
         return df.reset_index(drop=True)
 
 

@@ -1,0 +1,14 @@
+{
+  "scope": "isolated candidate only; not published or independently approved",
+  "candidate_links": [],
+  "candidate_unresolved_variants": 2894,
+  "candidate_unresolved_percent": 5.79020027610492,
+  "checks": {
+    "pass": 11,
+    "warn": 1,
+    "fail": 1
+  },
+  "overall_status": "fail",
+  "scientific_approval": false,
+  "active_gate_changed": false
+}

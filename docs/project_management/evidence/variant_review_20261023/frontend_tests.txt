@@ -1,0 +1,14 @@
+
+> frontend@0.0.0 test
+> vitest run --reporter=dot
+
+
+ RUN  v5.0.5 C:/Users/ashar/Documents/rpa_claude_desktop/Genome_Big_Data/frontend
+
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+····································
+
+ Test Files  10 passed (10)
+      Tests  36 passed (36)
+   Start at  15:17:59
+   Duration  9.52s (environment 56%, import 24%, tests 19%, transform 1%)

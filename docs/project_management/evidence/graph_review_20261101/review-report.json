@@ -1,0 +1,100 @@
+{
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "browser": "real in-app Chromium; fresh correctly bound tab resolved access; native Chrome attempt was stopped before page interaction",
+  "checks": [
+    "Tab input to Inspect and Download",
+    "Enter submission and JSON download",
+    "Space pagination: focus retained while loading and after response",
+    "Export HTTP 503: accessible error and no substituted file",
+    "Source HTTP 503: stale results and download control removed",
+    "Restored query: Enter retry succeeds and error clears",
+    "Recovered download reaches disk and matches retained expected export",
+    "Findings opens dedicated graph",
+    "Variant link preselects and loads graph",
+    "Keyboard node selection and conflict locator",
+    "Source phenotype reaches actual variant table",
+    "Desktop and narrow viewport inspected; temporary viewport override reset before completion"
+  ],
+  "downloads": [
+    {
+      "variation_id": "3572",
+      "relationships": 137,
+      "sha256": "b3310b3671fb81f3f2d5e706eebfb68a0fa64279637b7c6d4701b281ff36ac30",
+      "matches_expected_export": true
+    },
+    {
+      "variation_id": "6978",
+      "relationships": 1,
+      "sha256": "046c0b5624fa5f277859e3217b6e2c90a1ed8f455c7327882dd1afc272bd66a1",
+      "matches_expected_export": true
+    }
+  ],
+  "audits": {
+    "keyboard": {
+      "file": "browser-audit-1793561181587365700.json",
+      "events": 26,
+      "trusted_keydowns": 4
+    },
+    "app": {
+      "file": "browser-audit-1793561056458080600.json",
+      "violations": 0,
+      "incomplete_rule_groups": 1
+    },
+    "context": {
+      "file": "browser-audit-1793560885360033900.json",
+      "violations": 0,
+      "incomplete_rule_groups": 0
+    },
+    "context_keyboard": {
+      "file": "browser-audit-1793560961098128200.json",
+      "events": 70,
+      "trusted_keydowns": 12
+    }
+  },
+  "retained_and_serving_pins_unchanged": true,
+  "pin_count": 24,
+  "limitations": [
+    "Graph compares recorded source context with pinned identity reference; broader biological knowledge graph and effect contradiction assessment remain unconnected/unassessed",
+    "SVG contrast remains an axe incomplete rule group; native screen-reader listening not performed",
+    "Temporary local-only candidate preview is running for user review; no production activation"
+  ],
+  "verification": {
+    "python": "39 passed",
+    "frontend": "39 passed in 6 files",
+    "build": "pass",
+    "lint": "exit 0; existing pagination ref warnings"
+  },
+  "code_sha256": {
+    "api/variant_annotations.py": "c3f4db829fcc07040c8a9373974067e7165c5f15a86da8427c215bb08310097f",
+    "api/evidence_graph.py": "a5e76b7e8481e75b7009b237820f00c2e63a0f1774a3f2ac74e965f9f7fa1ac5",
+    "api/routers/variants.py": "04197d81b4075c748576367d36ed6bc8c311a5d0a5ffc364d229299c9a36876a",
+    "api/routers/evidence.py": "cd0462c6b52814d956eeba9437b8a1b4edb1e2d9d7cb787a677e6128dbc0b58c",
+    "data_transformation/gold_builder.py": "68b007242e729afe1db681cf171a4a204e0f523f85527a5802b1e9705a8caa7a",
+    "frontend/src/pages/EvidenceGraph.jsx": "5add070653d03ff499b316aef0c6332401b63f4f4161c364bf6a8992e862e755",
+    "frontend/src/pages/EvidenceGraph.css": "05a96ee569c30794d2b109e4c4c8385ef529ce325aa903bf4518820965b3524c",
+    "frontend/src/pages/EvidenceGraph.test.jsx": "3d11a3a49ccbe72a0549713fec8efa8f82bfd93368e4d2432edc098c1e0ccb92",
+    "frontend/src/pages/VariantExplorer.jsx": "48eca68d7ad7a893ad0b6000a64da00deda1fca554ee52c85c44061f47bedfd7",
+    "frontend/src/v2/ContextReview.jsx": "1c608292b37f532ab4006688e75b35592a0c516342a9f2ee83e27c1cc340bef1",
+    "frontend/src/App.jsx": "61e0f995470c360d1a56e87073a393d95d3599ee4f03a7ebd5634d234a213d68",
+    "frontend/src/pages/WorkspaceHub.jsx": "f5ab4f636656af0fb5ce433deca404e60b0f18e64fdcd20a1f7731b4cf753303",
+    "frontend/src/evidenceData.js": "603d53cc95af0666d32fbc17065cf64f0c519adeaf12eccfd17bc4a30047527a",
+    "scripts/run_browser_review_api.py": "30b600b54fc86bb179fb72de1bed9e2c39613384d8554b9d990b7680b3fac0a5",
+    "tests/test_variant_annotations.py": "fc93ac8d0fa22ec5e0286006fbf3bf33a4711bf230e87bc37f436e5c0b4980cc",
+    "tests/test_context_api.py": "09aa0355dcaa7caec8c31d21557b5932105022734fa3267b28e3795e7d0298dc",
+    "tests/test_gold_builder.py": "a0215d505fa56f4fdce4b26b55e40f5ce073f340837b7e8a993433b7f4fee40b"
+  },
+  "artifact_sha256": {
+    "browser-app-audit.json": "7ca7a654a81d029f588cef7d26cdcadec654372628a7e76343b94912e8352dbf",
+    "browser-context-audit.json": "bb1f78e290dbed2ba906ca552df0c473294435cd10251d149901eee08a3f6115",
+    "browser-context-keyboard-replay.json": "fc4bb137ba1835a209a7ddb62d374668b79b37c5a37e3103bc9e6072adf67c57",
+    "browser-download-3572.json": "b3310b3671fb81f3f2d5e706eebfb68a0fa64279637b7c6d4701b281ff36ac30",
+    "browser-download-6978.json": "046c0b5624fa5f277859e3217b6e2c90a1ed8f455c7327882dd1afc272bd66a1",
+    "browser-keyboard-replay.json": "65b4a5efe666331ff7fde03ef6658b04126fd96b5895bdb94fe2502117b5799e",
+    "graph-3572.json": "a21f6bff65a8b906f2e52929d94398ff9f6d7ed5fce3f145787d813917f83a9a",
+    "graph-57.json": "4a14b4707a32bbaecb6502522863df5f92a8ee237f6ec92ef9259649138279f3",
+    "graph-6978.json": "e36515485767981a64774c87457ebebfe9ba2a7101c233c1db63cfa5a94fa5da",
+    "graph-browser.png": "bfca1772d519e934d4a6fa17953fc63b9d65278e334fb4349b8a819b0a61015e",
+    "variant-annotations.json": "bade8d6482b3a9e72af2da65fca2dbde095895d00b9327da8af8a5079775701c"
+  }
+}

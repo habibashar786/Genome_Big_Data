@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://genomeflow.local/schemas/gene-cross-reference/v1",
+  "title": "GenomeFlow Gene Cross-Reference Review Record",
+  "type": "object",
+  "required": ["source_identifier", "identifier_type", "proposed_ensembl_gene_id", "reference_source", "reference_version", "reviewer", "decision", "decision_date"],
+  "properties": {
+    "source_identifier": {"type": "string", "minLength": 1},
+    "identifier_type": {"enum": ["gene_symbol", "ensembl_gene_id"]},
+    "proposed_ensembl_gene_id": {"type": "string", "pattern": "^ENSG[0-9]{11}$"},
+    "reference_source": {"type": "string", "minLength": 1},
+    "reference_version": {"type": "string", "minLength": 1},
+    "reviewer": {"type": "string", "minLength": 1},
+    "decision": {"enum": ["approved", "rejected", "needs_review"]},
+    "decision_date": {"type": "string", "format": "date"},
+    "notes": {"type": "string"}
+  }
+}

@@ -1,0 +1,95 @@
+[
+  {
+    "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+    "status": 200,
+    "duration_ms": 59.700000047683716,
+    "variation_id": "39353",
+    "offset": 0,
+    "relationships_returned": 1,
+    "gate_blocked": true,
+    "scientific_approval": false,
+    "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+  },
+  {
+    "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+    "status": 200,
+    "duration_ms": 76.19999992847443,
+    "variation_id": "39353",
+    "offset": 0,
+    "relationships_returned": 1,
+    "gate_blocked": true,
+    "scientific_approval": false,
+    "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+  },
+  {
+    "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/15592?offset=0&limit=50",
+    "status": 200,
+    "duration_ms": 14.199999928474426,
+    "variation_id": "15592",
+    "offset": 0,
+    "relationships_returned": 3,
+    "gate_blocked": true,
+    "scientific_approval": false,
+    "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+  },
+  {
+    "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/2374?offset=0&limit=50",
+    "status": 200,
+    "duration_ms": 15.399999976158142,
+    "variation_id": "2374",
+    "offset": 0,
+    "relationships_returned": 0,
+    "gate_blocked": true,
+    "scientific_approval": false,
+    "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+  },
+  {
+    "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/6978?offset=0&limit=50",
+    "status": 200,
+    "duration_ms": 16.5,
+    "variation_id": "6978",
+    "offset": 0,
+    "relationships_returned": 1,
+    "gate_blocked": true,
+    "scientific_approval": false,
+    "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+  },
+  {
+    "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=0&limit=50",
+    "status": 200,
+    "duration_ms": 20.600000023841858,
+    "variation_id": "3572",
+    "offset": 0,
+    "relationships_returned": 50,
+    "gate_blocked": true,
+    "scientific_approval": false,
+    "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+  },
+  {
+    "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=50&limit=50",
+    "status": 200,
+    "duration_ms": 19.600000023841858,
+    "variation_id": "3572",
+    "offset": 50,
+    "relationships_returned": 50,
+    "gate_blocked": true,
+    "scientific_approval": false,
+    "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+  },
+  {
+    "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/999999999999?offset=0&limit=50",
+    "status": 404,
+    "duration_ms": 12.899999976158142
+  },
+  {
+    "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/15592?offset=0&limit=50",
+    "status": 200,
+    "duration_ms": 15.800000071525574,
+    "variation_id": "15592",
+    "offset": 0,
+    "relationships_returned": 3,
+    "gate_blocked": true,
+    "scientific_approval": false,
+    "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+  }
+]

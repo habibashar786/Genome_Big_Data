@@ -1,0 +1,15 @@
+{
+  "args": [
+    "docker",
+    "run",
+    "--rm",
+    "--user",
+    "0:0",
+    "--entrypoint",
+    "sh",
+    "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "-c",
+    "apt-get update && apt-get -s upgrade && apt-cache policy zlib1g libc6 libssl3t64 && dpkg-query -W"
+  ],
+  "returncode": 0
+}

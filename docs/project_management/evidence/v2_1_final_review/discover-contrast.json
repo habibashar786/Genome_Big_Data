@@ -1,0 +1,31 @@
+{
+  "scan": {
+    "checked": 64,
+    "failures": [],
+    "minimum": 5.85,
+    "route": "/",
+    "skipped": 0
+  },
+  "labels": [
+    {
+      "ancestorFilters": [
+        "none",
+        "none"
+      ],
+      "background": "rgb(6, 15, 23)",
+      "foreground": "rgb(143, 168, 184)",
+      "text": "Illustrative DNA"
+    },
+    {
+      "ancestorFilters": [
+        "none",
+        "none"
+      ],
+      "background": "rgb(6, 15, 23)",
+      "foreground": "rgb(143, 168, 184)",
+      "text": "Cell context"
+    }
+  ],
+  "correction": "background-clip:text gradient stops evaluated as foreground, not background",
+  "secondBrowser": "Unavailable: no connected second browser"
+}

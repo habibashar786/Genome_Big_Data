@@ -50,6 +50,9 @@ def load_gold_into_sqlite() -> sqlite3.Connection:
         df = pd.read_parquet(path)
         df.to_sql(table, conn, index=False)
         logger.info("Loaded gold.%s into sqlite (%s rows)", table, len(df))
+    bridge = settings.gold_root/'bridge_variant_gene.parquet'
+    if bridge.exists():
+        pd.read_parquet(bridge).to_sql('bridge_variant_gene', conn, index=False)
     return conn
 
 
@@ -58,19 +61,32 @@ def load_gold_into_sqlite() -> sqlite3.Connection:
 #    The project's first view joining all three fact tables.
 # ---------------------------------------------------------------------------
 def gene_cross_fact_rollup(conn: sqlite3.Connection) -> pd.DataFrame:
-    sql = """
-    SELECT
-        g.gene_symbol,
-        COUNT(DISTINCT v.variant_key) AS variant_count,
-        COUNT(DISTINCT CASE WHEN v.clinical_significance LIKE '%pathogenic%'
-                             THEN v.variant_key END) AS pathogenic_variant_count,
-        COUNT(DISTINCT m.subject_key) AS mutated_subject_count,
-        ROUND(AVG(e.tpm_value), 3) AS mean_tpm_across_tissues
-    FROM dim_gene g
-    LEFT JOIN fact_variant v ON v.gene_key = g.gene_key
-    LEFT JOIN fact_mutation m ON m.gene_key = g.gene_key
-    LEFT JOIN fact_expression e ON e.gene_key = g.gene_key
-    GROUP BY g.gene_symbol
+    has_bridge = conn.execute("SELECT 1 FROM sqlite_master WHERE name='bridge_variant_gene'").fetchone()
+    variant_links = 'bridge_variant_gene' if has_bridge else 'fact_variant'
+    sql = f"""
+    WITH variants AS (
+        SELECT g.gene_symbol, COUNT(DISTINCT v.variant_key) AS variant_count,
+               COUNT(DISTINCT CASE WHEN v.clinical_significance LIKE '%pathogenic%'
+                                   THEN v.variant_key END) AS pathogenic_variant_count
+        FROM fact_variant v JOIN {variant_links} l ON l.variant_key=v.variant_key JOIN dim_gene g ON g.gene_key=l.gene_key
+        GROUP BY g.gene_symbol
+    ), mutations AS (
+        SELECT g.gene_symbol, COUNT(DISTINCT m.subject_key) AS mutated_subject_count
+        FROM fact_mutation m JOIN dim_gene g ON g.gene_key = m.gene_key
+        GROUP BY g.gene_symbol
+    ), expression AS (
+        SELECT g.gene_symbol, ROUND(AVG(e.tpm_value), 3) AS mean_tpm_across_tissues
+        FROM fact_expression e JOIN dim_gene g ON g.gene_key = e.gene_key
+        GROUP BY g.gene_symbol
+    )
+    SELECT g.gene_symbol, COALESCE(v.variant_count, 0) AS variant_count,
+           COALESCE(v.pathogenic_variant_count, 0) AS pathogenic_variant_count,
+           COALESCE(m.mutated_subject_count, 0) AS mutated_subject_count,
+           e.mean_tpm_across_tissues
+    FROM (SELECT DISTINCT gene_symbol FROM dim_gene) g
+    LEFT JOIN variants v ON v.gene_symbol = g.gene_symbol
+    LEFT JOIN mutations m ON m.gene_symbol = g.gene_symbol
+    LEFT JOIN expression e ON e.gene_symbol = g.gene_symbol
     ORDER BY variant_count DESC, mutated_subject_count DESC
     """
     return pd.read_sql(sql, conn)

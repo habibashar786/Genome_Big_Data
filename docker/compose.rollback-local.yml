@@ -1,0 +1,14 @@
+# Use from repository root with both -f arguments; do not delete volumes.
+# Requires the preserved local pre-local-20261021 images.
+services:
+  api:
+    image: genomeflow-api:pre-local-20261021
+    pull_policy: never
+    user: "1001:1001"
+    working_dir: /app
+    environment:
+      PATH: /opt/venv/bin:/usr/local/bin:/usr/bin:/bin
+    entrypoint: ["/opt/venv/bin/uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000", "--workers", "2"]
+  frontend:
+    image: genomeflow-frontend:pre-local-20261021
+    pull_policy: never

@@ -1,0 +1,83 @@
+{
+  "status": "unsigned_template",
+  "review_bundle_sha256": "a05eae4e7eec8852b57066a163e0888bc1309402f5855a327e8d87516c7ac032",
+  "scientific_packet_sha256": "d3cd0d0abe70c3a7addd0c3e3c38daca82fb8804237e1fef9fcfba159210779c",
+  "proposed_contract_sha256": "5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c",
+  "allowed_decisions": [
+    "approve",
+    "reject",
+    "revise"
+  ],
+  "instructions": "Complete a new independent review record; do not edit sealed evidence. Approval must specify exact scope/restrictions and artifact binding. No runtime activation is automatic.",
+  "decisions": {
+    "SCI-01": {
+      "question": "Completeness, identity, applicability and effects separation; source-empty treatment",
+      "reviewer": null,
+      "independence_attestation": null,
+      "decision": null,
+      "date": null,
+      "rationale": null,
+      "approved_scope_and_restrictions": null,
+      "evidence_ids": [],
+      "requested_revisions": []
+    },
+    "SCI-02": {
+      "question": "Relationship vocabulary/labels; IncludedRecord and component/parent semantics",
+      "reviewer": null,
+      "independence_attestation": null,
+      "decision": null,
+      "date": null,
+      "rationale": null,
+      "approved_scope_and_restrictions": null,
+      "evidence_ids": [],
+      "requested_revisions": []
+    },
+    "SCI-03": {
+      "question": "Eligible entities and identity/replacement adjudication by consumer",
+      "reviewer": null,
+      "independence_attestation": null,
+      "decision": null,
+      "date": null,
+      "rationale": null,
+      "approved_scope_and_restrictions": null,
+      "evidence_ids": [],
+      "requested_revisions": []
+    },
+    "SCI-04": {
+      "question": "Chronology, bounds, multiple loci and haplotype location treatment",
+      "reviewer": null,
+      "independence_attestation": null,
+      "decision": null,
+      "date": null,
+      "rationale": null,
+      "approved_scope_and_restrictions": null,
+      "evidence_ids": [],
+      "requested_revisions": []
+    },
+    "SCI-05": {
+      "question": "Populations, denominators, missingness/callability and subject-level ML",
+      "reviewer": null,
+      "independence_attestation": null,
+      "decision": null,
+      "date": null,
+      "rationale": null,
+      "approved_scope_and_restrictions": null,
+      "evidence_ids": [],
+      "requested_revisions": []
+    },
+    "SCI-06": {
+      "question": "Explicit successor-gate transition/activation scope and restrictions",
+      "reviewer": null,
+      "independence_attestation": null,
+      "decision": null,
+      "date": null,
+      "rationale": null,
+      "approved_scope_and_restrictions": null,
+      "evidence_ids": [],
+      "requested_revisions": []
+    }
+  },
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "runtime_activation_authorized": false
+}

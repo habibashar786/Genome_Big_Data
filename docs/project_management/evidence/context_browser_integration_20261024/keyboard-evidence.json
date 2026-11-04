@@ -1,0 +1,18 @@
+{
+  "skipLink": {
+    "activeId": "main-content",
+    "hash": "#main-content"
+  },
+  "focus": {
+    "outline": "rgb(125, 211, 252) solid 1.65289px",
+    "tag": "BUTTON",
+    "text": "Inspect source context"
+  },
+  "scrollBefore": 0,
+  "scrollAfter": {
+    "focused": true,
+    "outline": "rgb(125, 211, 252) solid 1.65289px",
+    "scrollLeft": 133.05784606933594
+  },
+  "status": "Gate blocked · Independent approval pending; VariationID and pagination exposed in status region"
+}

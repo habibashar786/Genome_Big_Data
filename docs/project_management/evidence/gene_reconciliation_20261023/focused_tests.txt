@@ -1,0 +1,4 @@
+ Container genomeflow-pipeline-run-6c11d6584827 Creating
+ Container genomeflow-pipeline-run-6c11d6584827 Created
+.........................................                                [100%]
+41 passed in 9.30s

@@ -1,0 +1,522 @@
+[
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 200,
+    "ms": 1124.4245549896732,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Mon, 26 Oct 2026 18:27:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "2449"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "1afd683dfa0a475199a19235f2694a22"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 2449,
+    "body_sha256": "a12cda35541b36f7b4503d57bffad33ab6af2aa8b5bd7886db31becfa48bda58"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/15592",
+    "status": 200,
+    "ms": 1129.4046989642084,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Mon, 26 Oct 2026 18:27:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "3215"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "6805a4744d69407eb8f0c26b9661ea44"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 3215,
+    "body_sha256": "b255552729da4c3853b157f3a62643d61119e4b445193c65bca3ab3b49f91746"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/2374",
+    "status": 200,
+    "ms": 1124.735496006906,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Mon, 26 Oct 2026 18:27:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "1374"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "ae4428ae50ad4bb983d85231442c88e2"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 1374,
+    "body_sha256": "47fe0e6711519f1ee2b5a26c7b83527581656a6cbf63505165a0eda645d7ffda"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/6978",
+    "status": 200,
+    "ms": 1130.2314889617264,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Mon, 26 Oct 2026 18:27:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "1890"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "642660ed55d24875a6c971391b505594"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 1890,
+    "body_sha256": "55e21c2bb27826a673fd4fa922ac0a15f0c3157cfaaba2c5ba78a2ecd4d8604e"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/3572?offset=0&limit=200",
+    "status": 200,
+    "ms": 1126.9647399894893,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Mon, 26 Oct 2026 18:27:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "98600"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "10494ac64340435ba705ca4b7b62d0f5"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 98600,
+    "body_sha256": "0cbb6788dd462de0eb1743fce6ab790fd887bf1876987fade232848c1f54d733"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/3572?offset=50&limit=50",
+    "status": 200,
+    "ms": 1123.3629029011354,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Mon, 26 Oct 2026 18:27:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "37049"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "f7bc2b7dbf4641b1af26d34f9f5e2f7c"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 37049,
+    "body_sha256": "abf2aa1ffbd2edb39c8df5f69d7aed6c6d3df237b479558e5edda178db6bea79"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 200,
+    "ms": 1121.4117630152032,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Mon, 26 Oct 2026 18:27:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "2449"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "d59921d66afe41559d61bec61490ef81"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 2449,
+    "body_sha256": "a12cda35541b36f7b4503d57bffad33ab6af2aa8b5bd7886db31becfa48bda58"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/15592",
+    "status": 200,
+    "ms": 1128.2956450013444,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Mon, 26 Oct 2026 18:27:42 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "3215"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "5db9b60c84c74caf95cc5e163d537e89"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 3215,
+    "body_sha256": "b255552729da4c3853b157f3a62643d61119e4b445193c65bca3ab3b49f91746"
+  }
+]

@@ -1,0 +1,16 @@
+{
+  "variants": 49981,
+  "bridge_rows": 48199,
+  "unresolved_variants": 2937,
+  "unresolved_pct": 5.876232968528041,
+  "scalar_null": 3102,
+  "audit_methods": {
+    "exact_unique_current_symbol": 48174,
+    "non_gene_annotation": 2432,
+    "unresolved_symbol": 1300,
+    "ambiguous_current_symbol": 51,
+    "hgnc_exact_reference": 27,
+    "chromosome_conflict": 1
+  },
+  "hgnc_rows": 27
+}

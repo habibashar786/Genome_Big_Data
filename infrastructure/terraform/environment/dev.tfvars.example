@@ -1,0 +1,5 @@
+# Copy to dev.tfvars. Do not commit account IDs, credentials, or secrets.
+aws_region = "eu-central-1"
+environment = "dev"
+api_image = "123456789012.dkr.ecr.eu-central-1.amazonaws.com/genomeflow-api:immutable-tag"
+frontend_image = "123456789012.dkr.ecr.eu-central-1.amazonaws.com/genomeflow-frontend:immutable-tag"

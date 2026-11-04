@@ -1,0 +1,40 @@
+groups:
+  - name: genomeflow-api
+    rules:
+      - alert: GenomeFlowAPIDown
+        expr: up{job="genomeflow-api"} == 0
+        for: 2m
+        labels:
+          severity: critical
+          service: genomeflow-api
+        annotations:
+          summary: GenomeFlow API metrics target is unavailable
+          description: Prometheus has been unable to scrape the API for two minutes.
+
+      - alert: GenomeFlowAPIHighErrorRatio
+        expr: |
+          sum(rate(genomeflow_http_requests_total{status=~"5.."}[5m]))
+          /
+          clamp_min(sum(rate(genomeflow_http_requests_total[5m])), 0.001)
+          > 0.05
+        for: 10m
+        labels:
+          severity: warning
+          service: genomeflow-api
+        annotations:
+          summary: GenomeFlow API has a sustained 5xx ratio above 5%
+          description: Investigate structured API logs and correlate using X-Request-ID.
+
+      - alert: GenomeFlowAPIHighAverageLatency
+        expr: |
+          sum(rate(genomeflow_http_request_duration_seconds_total[5m]))
+          /
+          clamp_min(sum(rate(genomeflow_http_requests_total[5m])), 0.001)
+          > 2
+        for: 10m
+        labels:
+          severity: warning
+          service: genomeflow-api
+        annotations:
+          summary: GenomeFlow API average latency exceeds two seconds
+          description: Demo threshold only; replace it after measuring a deployed workload baseline.

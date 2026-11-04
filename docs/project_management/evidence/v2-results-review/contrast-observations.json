@@ -1,0 +1,55 @@
+[
+  {
+    "checked": 87,
+    "failures": [],
+    "minimum": 6.18,
+    "route": "/data",
+    "skipped": 8
+  },
+  {
+    "checked": 41,
+    "failures": [],
+    "minimum": 6.69,
+    "route": "/predict",
+    "skipped": 1
+  },
+  {
+    "checked": 62,
+    "failures": [],
+    "minimum": 5.58,
+    "route": "/predict",
+    "skipped": 1
+  },
+  {
+    "checked": 66,
+    "failures": [
+      {
+        "ratio": 3.63,
+        "required": 4.5,
+        "text": "Submitted inputs"
+      },
+      {
+        "ratio": 2.35,
+        "required": 4.5,
+        "text": "🧮 SHAP tree values"
+      }
+    ],
+    "minimum": 2.35,
+    "route": "/predict",
+    "skipped": 1
+  },
+  {
+    "checked": 66,
+    "failures": [],
+    "minimum": 6.38,
+    "route": "/predict",
+    "skipped": 1
+  },
+  {
+    "checked": 67,
+    "failures": [],
+    "minimum": 6.38,
+    "route": "/predict",
+    "skipped": 1
+  }
+]

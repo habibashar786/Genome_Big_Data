@@ -25,6 +25,16 @@ from analytics.views import (
 )
 
 
+def test_rollup_expression_not_weighted_by_other_fact_multiplicity(conn):
+    # A second gene identity sharing a symbol has expression but no variants.
+    # Raw cross-fact joins overweight the identity with multiple variants.
+    conn.execute("INSERT INTO dim_gene SELECT 3, 'ENSG3', 'BRCA1', 2, 100, 300, 1, 'protein_coding'")
+    conn.execute("INSERT INTO fact_expression VALUES (5, 3, 1, 90.0, 'median_by_tissue')")
+    result = gene_cross_fact_rollup(conn).set_index('gene_symbol').loc['BRCA1']
+    assert result['variant_count'] == 2
+    assert result['mean_tpm_across_tissues'] == 40.0
+
+
 @pytest.fixture
 def conn():
     """A small, hand-built star schema in SQLite -- enough rows to
@@ -151,5 +161,13 @@ def test_tissue_specificity_index_flags_variable_expression(conn):
 
 def test_view_registry_has_all_eight_views():
     assert len(VIEW_REGISTRY) == 8
-    for name, fn in VIEW_REGISTRY.items():
+    for fn in VIEW_REGISTRY.values():
         assert callable(fn)
+
+
+def test_rollup_counts_each_variant_once_for_every_audited_gene(conn):
+    conn.execute('CREATE TABLE bridge_variant_gene AS SELECT variant_key,gene_key FROM fact_variant')
+    conn.execute('INSERT INTO bridge_variant_gene VALUES (1,2)')
+    result=gene_cross_fact_rollup(conn).set_index('gene_symbol')
+    assert result.loc['BRCA1','variant_count']==2
+    assert result.loc['TP53','variant_count']==2

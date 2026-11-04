@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "created_at_utc": "2026-10-21T21:22:18.109116+00:00",
+  "code_revision": "unrecorded",
+  "model_type": "random_forest",
+  "trained_at_utc": "2026-10-21T21:22:15.605360+00:00",
+  "dataset_context": {
+    "profile": "multiomic",
+    "subjects_input": 2235,
+    "subjects_used": 1742,
+    "excluded_missing_or_unknown_outcome": 56,
+    "expression_used": true,
+    "expression_unit": "RSEM_normalized",
+    "excluded_missing_patient_expression": 437,
+    "age_source": "age",
+    "mutation_gene_unresolved_rows": 0,
+    "limitations": [
+      "Research-only observed outcome classification, not time-to-event survival or clinical prognosis.",
+      "Mutation counts reflect the ingested panel/records, not a complete genome-wide burden.",
+      "Cross-study identity, ascertainment and held-out study validation require scientific review."
+    ],
+    "synthetic_data": false,
+    "gold_input_sha256": {
+      "dim_subject.parquet": "46ef144b63783df893edfd8acbde7c01abd4d6b628697af82d51326d2bb1d8a7",
+      "dim_gene.parquet": "6cc3df038b8d2eeed9a2761bce6d1efce7c3bd467052a897c3aedaa489749c55",
+      "fact_mutation.parquet": "f2a2ada0c6e69bf5b88757459d5dfee63a8631c9727a2bcd7efc7c2e14cb79a4",
+      "fact_expression.parquet": "3f87225d6a86574dad24883fbbc513b12da6485c18f86451ae7b4dc471417f6a",
+      "fact_subject_expression.parquet": "3255653ecd195a2a5884d29b20c608d1b26d20c34e8a217d8f4934319c595dab",
+      "fact_subject_mutation.parquet": "bf4a897689cb56d93f41b1b8534c4bef6dcdd7362a5898951c0cd78cf92c5191"
+    }
+  },
+  "random_seed": 42,
+  "cv_folds": 5,
+  "evaluation_type": "stratified_out_of_fold",
+  "claim_level": "exploratory_research_only",
+  "artifacts": {
+    "model": {
+      "path": ".tools/airflow-multiomic-20261021/runs/3c1f5ccac6647665/data_lake/gold/ml_models/survival_classifier.joblib",
+      "sha256": "6fcf74933dbd3a7f1859b055ebc34b0ab9e29054bc2faee2f78daec09f4f0488"
+    },
+    "metadata": {
+      "path": ".tools/airflow-multiomic-20261021/runs/3c1f5ccac6647665/data_lake/gold/ml_models/_model_metadata.json",
+      "sha256": "738390eb4d96f6b04cc122b2c486c01604577e4b5c3f39af4e13b2cab9556680"
+    },
+    "evaluation": {
+      "path": ".tools/airflow-multiomic-20261021/runs/3c1f5ccac6647665/data_lake/gold/ml_models/evaluation_report.json",
+      "sha256": "1931a5a506cc55a07112e377ba1408ae0022cdc8dbb56f172a2caa6543e15d7f"
+    },
+    "xai_background": {
+      "path": ".tools/airflow-multiomic-20261021/runs/3c1f5ccac6647665/data_lake/gold/ml_models/explanation_background.csv",
+      "sha256": "d3e666f9d05e28ee77b961babd2ea639a968f487420fc808bf0bb2ffca009033"
+    },
+    "shap": {
+      "path": ".tools/airflow-multiomic-20261021/runs/3c1f5ccac6647665/data_lake/gold/ml_models/shap_summary.json",
+      "sha256": "22ef31b8f9100645eaf3eba6ae4eed4941e40ed0aa81b2ca5878a7c9a504b5b0"
+    },
+    "source_registry": {
+      "path": "contracts/data_source_registry.json",
+      "sha256": "e8073253aeeb19b47e5255072abc18c8e108fd5af1439a19653acf9a135581a4"
+    },
+    "requirements": {
+      "path": "requirements.txt",
+      "sha256": "a19df9b7d4e52d5fea0aa41d9ea4553b1a2ac5b51b4e08ca5ae01ce2ee2cada6"
+    }
+  },
+  "reproducibility_status": "recorded",
+  "promotion_status": "research_only_not_promoted",
+  "promotion_blockers": [
+    "Locked split/holdout registration and independent source-release review have not been recorded.",
+    "Independent scientific and clinical review has not been recorded."
+  ]
+}

@@ -1,0 +1,15 @@
+
+STDERR:
+ Container genomeflow-context-keyboard-security-20261026-runner-run-110566a528bb Creating 
+ Container genomeflow-context-keyboard-security-20261026-runner-run-110566a528bb Created 
+Traceback (most recent call last):
+  File "/app/scripts/check_context_local_security.py", line 60, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "/app/scripts/check_context_local_security.py", line 38, in main
+    checked(request('/api/v1/knowledge/query',method='POST',headers={'Content-Type':'application/json'},body='{'),422)
+  File "/app/scripts/check_context_local_security.py", line 31, in checked
+    assert row['status']==expected, row
+           ^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: {'path': '/api/v1/knowledge/query', 'method': 'POST', 'status': 404, 'headers': {'Server': 'nginx', 'Date': 'Mon, 26 Oct 2026 18:56:34 GMT', 'Content-Type': 'application/json', 'Content-Length': '22', 'Connection': 'keep-alive', 'vary': 'Origin', 'x-request-id': 'bff0aba2ee0a49ccad8da88004624192', 'X-Content-Type-Options': 'nosniff', 'X-Frame-Options': 'DENY', 'Referrer-Policy': 'no-referrer', 'Permissions-Policy': 'camera=(), microphone=(), geolocation=()', 'Content-Security-Policy': "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'", 'Cache-Control': 'no-store'}, 'body_bytes': 22, 'body_sample': '{"detail":"Not Found"}', 'expected_status': 422}
+

@@ -1,0 +1,38 @@
+{
+  "baseline_parent": "4892e9bfe8a4e0bfd7f4b9b3a9f266597fb26683",
+  "date_local": "2026-10-22",
+  "python_spark_tests_passed": 129,
+  "dag_assertions_passed": 10,
+  "frontend_tests_passed": 36,
+  "rsem_http_checks_passed": 14,
+  "existing_serving_checks_passed": 9,
+  "frontend_lint": "passed",
+  "focused_ruff": "passed",
+  "api_pip_check": "passed",
+  "api_image": "sha256:b08379ab839d681e46d79ddc1d5ebbda95cad19fa2f69201846c637df5fcc4e1",
+  "frontend_image": "sha256:2ece0b752e3413d1b2200c4db2d744794835da11c4ca4ab2c970d7c4c00f539f",
+  "preview_model_sha256": "6fcf74933dbd3a7f1859b055ebc34b0ab9e29054bc2faee2f78daec09f4f0488",
+  "model_promoted": false,
+  "default_model_replaced": false,
+  "full_project_acceptance": false,
+  "browser": "in-app browser only; narrow viewport 472px",
+  "second_browser": "pending",
+  "native_screen_reader": "pending",
+  "browser_checks": [
+    "RSEM clears TPM values",
+    "blank full-panel rejection",
+    "synthetic-input real inference",
+    "SHAP available",
+    "LIME available",
+    "selected evaluation and accepted SHA",
+    "narrow viewport layout",
+    "link contrast corrected",
+    "evaluation Unicode corrected"
+  ],
+  "link_colors": {
+    "foreground": "#38bdf8",
+    "background": "#131b2e",
+    "contrast_ratio": 8.01,
+    "verification": "Computed styles read from the rendered result link and containing card"
+  }
+}

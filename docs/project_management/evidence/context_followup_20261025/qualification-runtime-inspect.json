@@ -1,0 +1,611 @@
+[
+    {
+        "Id": "d231da45420ae1a6a8d6d9316f540bc29c4a224c66752528f2ac96d375761fcf",
+        "Created": "2026-10-25T18:06:05.73730579Z",
+        "Path": "uvicorn",
+        "Args": [
+            "api.main:app",
+            "--no-server-header",
+            "--host",
+            "0.0.0.0",
+            "--port",
+            "8000",
+            "--workers",
+            "2",
+            "--log-level",
+            "info"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 2515504,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-10-25T18:06:06.699567825Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-10-25T18:14:44.506317243Z",
+                        "End": "2026-10-25T18:14:44.818590296Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-10-25T18:15:14.626870071Z",
+                        "End": "2026-10-25T18:15:14.90291011Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-10-25T18:15:44.716126353Z",
+                        "End": "2026-10-25T18:15:45.02001181Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-10-25T18:16:14.832215997Z",
+                        "End": "2026-10-25T18:16:15.1435457Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    },
+                    {
+                        "Start": "2026-10-25T18:16:44.951107501Z",
+                        "End": "2026-10-25T18:16:45.247763311Z",
+                        "ExitCode": 0,
+                        "Output": ""
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:40b0ac6cfc9f9b50d94f098dc101d452d6e0091112b4503f3400cb560d2c4834",
+        "ResolvConfPath": "/var/lib/docker/containers/d231da45420ae1a6a8d6d9316f540bc29c4a224c66752528f2ac96d375761fcf/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/d231da45420ae1a6a8d6d9316f540bc29c4a224c66752528f2ac96d375761fcf/hostname",
+        "HostsPath": "/var/lib/docker/containers/d231da45420ae1a6a8d6d9316f540bc29c4a224c66752528f2ac96d375761fcf/hosts",
+        "LogPath": "",
+        "Name": "/genomeflow-context-followup-20261025-api-1",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": [
+                "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\population-shapes-20261024:/review:ro",
+                "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\airflow-fresh-20261023-v8\\runs\\94f1d592a7787780\\data_lake\\gold:/gold:ro"
+            ],
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "local",
+                "Config": {}
+            },
+            "NetworkMode": "genomeflow-context-followup-20261025_default",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": [
+                "ALL"
+            ],
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": true,
+            "SecurityOpt": [
+                "no-new-privileges:true"
+            ],
+            "Tmpfs": {
+                "/tmp": ""
+            },
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 3221225472,
+            "NanoCpus": 4000000000,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 6442450944,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [
+            {
+                "Type": "bind",
+                "Source": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\airflow-fresh-20261023-v8\\runs\\94f1d592a7787780\\data_lake\\gold",
+                "Destination": "/gold",
+                "Mode": "ro",
+                "RW": false,
+                "Propagation": "rprivate"
+            },
+            {
+                "Type": "bind",
+                "Source": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\population-shapes-20261024",
+                "Destination": "/review",
+                "Mode": "ro",
+                "RW": false,
+                "Propagation": "rprivate"
+            }
+        ],
+        "Config": {
+            "Hostname": "d231da45420a",
+            "Domainname": "",
+            "User": "appuser",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "8000/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "GENOMEFLOW_ENABLE_API_DOCS=false",
+                "GENOMEFLOW_CONTEXT_REVIEW_LOCUS_SHA256=f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5",
+                "OMP_NUM_THREADS=2",
+                "OPENBLAS_NUM_THREADS=1",
+                "PYTHONPATH=/app",
+                "GENOMEFLOW_TRUSTED_HOSTS=[\"127.0.0.1\",\"localhost\",\"api\"]",
+                "ARROW_IO_THREADS=2",
+                "MKL_NUM_THREADS=1",
+                "GENOMEFLOW_MODEL_DIR=/unconfigured-model",
+                "GENOMEFLOW_CONTEXT_REVIEW_DIR=/review",
+                "GENOMEFLOW_GOLD_ROOT=/gold",
+                "GENOMEFLOW_CONTEXT_REVIEW_MANIFEST_SHA256=dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6",
+                "GENOMEFLOW_ANALYTICS_ROOT=/unconfigured-analytics",
+                "GENOMEFLOW_CORS_ORIGINS=[\"http://127.0.0.1:5194\"]",
+                "PATH=/opt/venv/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.15",
+                "PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a",
+                "PYTHONDONTWRITEBYTECODE=1",
+                "PYTHONUNBUFFERED=1",
+                "GENOMEFLOW_LOG_LEVEL=INFO",
+                "GENOMEFLOW_DATA_LAKE_ROOT=/app/data_lake"
+            ],
+            "Cmd": [
+                "uvicorn",
+                "api.main:app",
+                "--no-server-header",
+                "--host",
+                "0.0.0.0",
+                "--port",
+                "8000",
+                "--workers",
+                "2",
+                "--log-level",
+                "info"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8000/health')\" || exit 1"
+                ],
+                "Interval": 30000000000,
+                "Timeout": 10000000000,
+                "StartPeriod": 20000000000,
+                "Retries": 3
+            },
+            "Image": "genomeflow-context-api:cold-review-20261025",
+            "Volumes": null,
+            "WorkingDir": "/app",
+            "Entrypoint": null,
+            "Labels": {
+                "com.docker.compose.config-hash": "9677e25a16eb05ee45d85093dccf1ec540afb886d02c630176c4e7af63d79fa3",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "",
+                "com.docker.compose.image": "sha256:d1e08b86bf6f2ff645c0db69d3addb0812cf4fc5720c2f592813fa792bc3ebbc",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "genomeflow-context-followup-20261025",
+                "com.docker.compose.project.config_files": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\context-followup-20261025\\compose.json",
+                "com.docker.compose.project.working_dir": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\context-followup-20261025",
+                "com.docker.compose.replace": "api-1",
+                "com.docker.compose.service": "api",
+                "com.docker.compose.version": "5.6.0"
+            }
+        },
+        "NetworkSettings": {
+            "SandboxID": "783a08bfc0dc48ce1c62fcf821957f6e96f74b2c32b3597bf445243503cd7acc",
+            "SandboxKey": "/var/run/docker/netns/783a08bfc0dc",
+            "Ports": {
+                "8000/tcp": null
+            },
+            "Networks": {
+                "genomeflow-context-followup-20261025_default": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "genomeflow-context-followup-20261025-api-1",
+                        "api"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "c41c0534844c3aac6f05541d2045ba971231d7fb9bf11ebc8ade363815015ddc",
+                    "EndpointID": "99a57118b81a5f58fd4c2d13ba8faf28ea8a95541e06a97af3fb20949e3d48c4",
+                    "Gateway": "",
+                    "IPAddress": "172.20.0.2",
+                    "MacAddress": "ca:50:00:76:af:ef",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "genomeflow-context-followup-20261025-api-1",
+                        "api",
+                        "d231da45420a"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:d1e08b86bf6f2ff645c0db69d3addb0812cf4fc5720c2f592813fa792bc3ebbc",
+            "size": 3713,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    },
+    {
+        "Id": "87cc2d449a0ade8340f10fba4ce2b23c346f91978a367c8b10601161c8468acd",
+        "Created": "2026-10-25T18:01:31.036709759Z",
+        "Path": "/docker-entrypoint.sh",
+        "Args": [
+            "nginx",
+            "-g",
+            "daemon off;"
+        ],
+        "State": {
+            "Status": "running",
+            "Running": true,
+            "Paused": false,
+            "Restarting": false,
+            "OOMKilled": false,
+            "Dead": false,
+            "Pid": 2503237,
+            "ExitCode": 0,
+            "Error": "",
+            "StartedAt": "2026-10-25T18:01:31.861070063Z",
+            "FinishedAt": "0001-01-01T00:00:00Z",
+            "Health": {
+                "Status": "healthy",
+                "FailingStreak": 0,
+                "Log": [
+                    {
+                        "Start": "2026-10-25T18:14:33.102239398Z",
+                        "End": "2026-10-25T18:14:33.136266602Z",
+                        "ExitCode": 0,
+                        "Output": "2\n"
+                    },
+                    {
+                        "Start": "2026-10-25T18:15:02.943811816Z",
+                        "End": "2026-10-25T18:15:02.978991748Z",
+                        "ExitCode": 0,
+                        "Output": "2\n"
+                    },
+                    {
+                        "Start": "2026-10-25T18:15:32.792980045Z",
+                        "End": "2026-10-25T18:15:32.830000572Z",
+                        "ExitCode": 0,
+                        "Output": "2\n"
+                    },
+                    {
+                        "Start": "2026-10-25T18:16:02.642545391Z",
+                        "End": "2026-10-25T18:16:02.680818319Z",
+                        "ExitCode": 0,
+                        "Output": "2\n"
+                    },
+                    {
+                        "Start": "2026-10-25T18:16:32.488473404Z",
+                        "End": "2026-10-25T18:16:32.527084323Z",
+                        "ExitCode": 0,
+                        "Output": "2\n"
+                    }
+                ]
+            }
+        },
+        "Image": "sha256:cafd201332153c9d2ab12b817e39ac988a386e0bffcd62d1c84c2fc46e21c497",
+        "ResolvConfPath": "/var/lib/docker/containers/87cc2d449a0ade8340f10fba4ce2b23c346f91978a367c8b10601161c8468acd/resolv.conf",
+        "HostnamePath": "/var/lib/docker/containers/87cc2d449a0ade8340f10fba4ce2b23c346f91978a367c8b10601161c8468acd/hostname",
+        "HostsPath": "/var/lib/docker/containers/87cc2d449a0ade8340f10fba4ce2b23c346f91978a367c8b10601161c8468acd/hosts",
+        "LogPath": "",
+        "Name": "/genomeflow-context-followup-20261025-frontend-1",
+        "RestartCount": 0,
+        "Driver": "overlayfs",
+        "Platform": "linux",
+        "MountLabel": "",
+        "ProcessLabel": "",
+        "AppArmorProfile": "",
+        "ExecIDs": null,
+        "HostConfig": {
+            "Binds": null,
+            "ContainerIDFile": "",
+            "LogConfig": {
+                "Type": "local",
+                "Config": {}
+            },
+            "NetworkMode": "genomeflow-context-followup-20261025_default",
+            "PortBindings": {},
+            "RestartPolicy": {
+                "Name": "no",
+                "MaximumRetryCount": 0
+            },
+            "AutoRemove": false,
+            "VolumeDriver": "",
+            "VolumesFrom": null,
+            "ConsoleSize": [
+                0,
+                0
+            ],
+            "CapAdd": null,
+            "CapDrop": null,
+            "CgroupnsMode": "private",
+            "Dns": null,
+            "DnsOptions": null,
+            "DnsSearch": null,
+            "ExtraHosts": [],
+            "GroupAdd": null,
+            "IpcMode": "private",
+            "Cgroup": "",
+            "Links": null,
+            "OomScoreAdj": 0,
+            "PidMode": "",
+            "Privileged": false,
+            "PublishAllPorts": false,
+            "ReadonlyRootfs": true,
+            "SecurityOpt": [
+                "no-new-privileges:true"
+            ],
+            "Tmpfs": {
+                "/tmp": "",
+                "/var/cache/nginx": "",
+                "/var/run": ""
+            },
+            "UTSMode": "",
+            "UsernsMode": "",
+            "ShmSize": 67108864,
+            "Runtime": "runc",
+            "Isolation": "",
+            "CpuShares": 0,
+            "Memory": 268435456,
+            "NanoCpus": 1000000000,
+            "CgroupParent": "",
+            "BlkioWeight": 0,
+            "BlkioWeightDevice": null,
+            "BlkioDeviceReadBps": null,
+            "BlkioDeviceWriteBps": null,
+            "BlkioDeviceReadIOps": null,
+            "BlkioDeviceWriteIOps": null,
+            "CpuPeriod": 0,
+            "CpuQuota": 0,
+            "CpuRealtimePeriod": 0,
+            "CpuRealtimeRuntime": 0,
+            "CpusetCpus": "",
+            "CpusetMems": "",
+            "Devices": null,
+            "DeviceCgroupRules": null,
+            "DeviceRequests": null,
+            "MemoryReservation": 0,
+            "MemorySwap": 536870912,
+            "MemorySwappiness": null,
+            "OomKillDisable": null,
+            "PidsLimit": null,
+            "Ulimits": null,
+            "CpuCount": 0,
+            "CpuPercent": 0,
+            "IOMaximumIOps": 0,
+            "IOMaximumBandwidth": 0,
+            "MaskedPaths": [
+                "/proc/acpi",
+                "/proc/asound",
+                "/proc/interrupts",
+                "/proc/kcore",
+                "/proc/keys",
+                "/proc/latency_stats",
+                "/proc/sched_debug",
+                "/proc/scsi",
+                "/proc/timer_list",
+                "/proc/timer_stats",
+                "/sys/devices/virtual/powercap",
+                "/sys/firmware"
+            ],
+            "ReadonlyPaths": [
+                "/proc/bus",
+                "/proc/fs",
+                "/proc/irq",
+                "/proc/sys",
+                "/proc/sysrq-trigger"
+            ]
+        },
+        "Storage": {
+            "RootFS": {
+                "Snapshot": {
+                    "Name": "overlayfs"
+                }
+            }
+        },
+        "Mounts": [],
+        "Config": {
+            "Hostname": "87cc2d449a0a",
+            "Domainname": "",
+            "User": "",
+            "AttachStdin": false,
+            "AttachStdout": true,
+            "AttachStderr": true,
+            "ExposedPorts": {
+                "80/tcp": {}
+            },
+            "Tty": false,
+            "OpenStdin": false,
+            "StdinOnce": false,
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NGINX_VERSION=1.30.6",
+                "PKG_RELEASE=1",
+                "DYNPKG_RELEASE=1",
+                "NJS_VERSION=1.0.2",
+                "NJS_RELEASE=1",
+                "ACME_VERSION=0.4.1"
+            ],
+            "Cmd": [
+                "nginx",
+                "-g",
+                "daemon off;"
+            ],
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "wget -qO- http://127.0.0.1:80/ | grep -c \"GenomeFlow\" || exit 1"
+                ],
+                "Interval": 30000000000,
+                "Timeout": 5000000000,
+                "StartPeriod": 10000000000,
+                "Retries": 3
+            },
+            "Image": "genomeflow-context-frontend:followup-20261025",
+            "Volumes": null,
+            "WorkingDir": "/",
+            "Entrypoint": [
+                "/docker-entrypoint.sh"
+            ],
+            "Labels": {
+                "com.docker.compose.config-hash": "8411a933b679a619b6fe61bbb3ab7aaa24758f3e84725e4d04fa20819a57b924",
+                "com.docker.compose.container-number": "1",
+                "com.docker.compose.depends_on": "api:service_started:false",
+                "com.docker.compose.image": "sha256:fe88bde685255670d7922797922dd60f7bc818fb20e224aa468d4b6910240ee5",
+                "com.docker.compose.oneoff": "False",
+                "com.docker.compose.project": "genomeflow-context-followup-20261025",
+                "com.docker.compose.project.config_files": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\context-followup-20261025\\compose.json",
+                "com.docker.compose.project.working_dir": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\context-followup-20261025",
+                "com.docker.compose.replace": "frontend-1",
+                "com.docker.compose.service": "frontend",
+                "com.docker.compose.version": "5.6.0",
+                "maintainer": "NGINX Docker Maintainers \u003cdocker-maint@nginx.com\u003e"
+            },
+            "StopSignal": "SIGQUIT"
+        },
+        "NetworkSettings": {
+            "SandboxID": "f5afd9a2b984ae620ef8608ac3d46ac4a1b7a04620156da65856f47d69e2387b",
+            "SandboxKey": "/var/run/docker/netns/f5afd9a2b984",
+            "Ports": {
+                "80/tcp": null
+            },
+            "Networks": {
+                "genomeflow-context-followup-20261025_default": {
+                    "IPAMConfig": null,
+                    "Links": null,
+                    "Aliases": [
+                        "genomeflow-context-followup-20261025-frontend-1",
+                        "frontend"
+                    ],
+                    "DriverOpts": null,
+                    "GwPriority": 0,
+                    "NetworkID": "c41c0534844c3aac6f05541d2045ba971231d7fb9bf11ebc8ade363815015ddc",
+                    "EndpointID": "92e0910f81fcf917888c4668acc21111b5c922a9171005fd8aa191a15c1b0728",
+                    "Gateway": "",
+                    "IPAddress": "172.20.0.3",
+                    "MacAddress": "de:ed:61:8c:f5:04",
+                    "IPPrefixLen": 16,
+                    "IPv6Gateway": "",
+                    "GlobalIPv6Address": "",
+                    "GlobalIPv6PrefixLen": 0,
+                    "DNSNames": [
+                        "genomeflow-context-followup-20261025-frontend-1",
+                        "frontend",
+                        "87cc2d449a0a"
+                    ]
+                }
+            }
+        },
+        "ImageManifestDescriptor": {
+            "mediaType": "application/vnd.oci.image.manifest.v1+json",
+            "digest": "sha256:fe88bde685255670d7922797922dd60f7bc818fb20e224aa468d4b6910240ee5",
+            "size": 2567,
+            "platform": {
+                "architecture": "amd64",
+                "os": "linux"
+            }
+        }
+    }
+]

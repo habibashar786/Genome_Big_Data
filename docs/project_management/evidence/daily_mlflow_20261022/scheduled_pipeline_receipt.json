@@ -1,0 +1,163 @@
+{
+  "run_id": "scheduled__2026-10-22T00:00:00+00:00",
+  "run_type": "scheduled",
+  "source_sha256": "7a47042022a2f3e49bb36b7dffc91fbeb27246038d47b05f875870889aa1ae07",
+  "source_unchanged": true,
+  "live_data_unchanged": true,
+  "cached_inputs_unchanged": true,
+  "training": {
+    "features": 24,
+    "subjects": 1742,
+    "explanations": [
+      {
+        "method": "SHAP",
+        "status": "available"
+      },
+      {
+        "method": "LIME",
+        "status": "available"
+      }
+    ],
+    "input_contract": {
+      "profile": "multiomic",
+      "age_source": "age",
+      "limitations": [
+        "Research-only observed outcome classification, not time-to-event survival or clinical prognosis.",
+        "Mutation counts reflect the ingested panel/records, not a complete genome-wide burden.",
+        "Cross-study identity, ascertainment and held-out study validation require scientific review."
+      ],
+      "subjects_used": 1742,
+      "subjects_input": 2235,
+      "expression_unit": "RSEM_normalized",
+      "expression_used": true,
+      "mutation_gene_unresolved_rows": 0,
+      "excluded_missing_or_unknown_outcome": 56,
+      "excluded_missing_patient_expression": 437
+    },
+    "sample_probabilities": [
+      0.3013800855140897,
+      0.3919307977235656,
+      0.32015490732677926
+    ]
+  },
+  "oof_roc_auc": 0.7084646394368501,
+  "model_sha256": "6fcf74933dbd3a7f1859b055ebc34b0ab9e29054bc2faee2f78daec09f4f0488",
+  "promotion_status": "research_only_not_promoted",
+  "expression_source": {
+    "retrieved_utc": "2026-10-21T21:08:02.332356+00:00",
+    "genes": [
+      "TP53",
+      "BRCA1",
+      "BRCA2",
+      "EGFR",
+      "KRAS",
+      "PIK3CA",
+      "PTEN",
+      "MYC",
+      "RB1",
+      "BRAF",
+      "ERBB2"
+    ],
+    "unit": "RSEM_normalized",
+    "sources": [
+      {
+        "study_id": "brca_tcga_pan_can_atlas_2018",
+        "profile": {
+          "molecularProfileId": "brca_tcga_pan_can_atlas_2018_rna_seq_v2_mrna",
+          "studyId": "brca_tcga_pan_can_atlas_2018",
+          "molecularAlterationType": "MRNA_EXPRESSION",
+          "datatype": "CONTINUOUS",
+          "name": "mRNA Expression, RSEM (Batch normalized from Illumina HiSeq_RNASeqV2)",
+          "description": "mRNA Expression, RSEM (Batch normalized from Illumina HiSeq_RNASeqV2)",
+          "showProfileInAnalysisTab": false,
+          "patientLevel": false
+        },
+        "retrieved_rows": 11902,
+        "raw_sha256": "d1c774e4112c1ac454a1cae8e88440f8b22a80b87d7ae9a708e06b93d8ee571c",
+        "license_url": "https://raw.githubusercontent.com/cBioPortal/datahub/master/public/brca_tcga_pan_can_atlas_2018/LICENSE",
+        "mutation_rows": 956,
+        "mutation_profile_id": "brca_tcga_pan_can_atlas_2018_mutations",
+        "license_sha256": "a290da9a9b7f53084667f3b21cc3b4fce4168f917994e7516a02dd0e44385d38",
+        "terms_decision": "Bounded local research; cite TCGA/cBioPortal. No dataset redistribution authorized."
+      },
+      {
+        "study_id": "luad_tcga_pan_can_atlas_2018",
+        "profile": {
+          "molecularProfileId": "luad_tcga_pan_can_atlas_2018_rna_seq_v2_mrna",
+          "studyId": "luad_tcga_pan_can_atlas_2018",
+          "molecularAlterationType": "MRNA_EXPRESSION",
+          "datatype": "CONTINUOUS",
+          "name": "mRNA Expression, RSEM (Batch normalized from Illumina HiSeq_RNASeqV2)",
+          "description": "mRNA Expression, RSEM (Batch normalized from Illumina HiSeq_RNASeqV2)",
+          "showProfileInAnalysisTab": false,
+          "patientLevel": false
+        },
+        "retrieved_rows": 5610,
+        "raw_sha256": "65c4379735202e640c60865ff802600da4fb72df815b1b614092cf9b835a3125",
+        "license_url": "https://raw.githubusercontent.com/cBioPortal/datahub/master/public/luad_tcga_pan_can_atlas_2018/LICENSE",
+        "mutation_rows": 763,
+        "mutation_profile_id": "luad_tcga_pan_can_atlas_2018_mutations",
+        "license_sha256": "a290da9a9b7f53084667f3b21cc3b4fce4168f917994e7516a02dd0e44385d38",
+        "terms_decision": "Bounded local research; cite TCGA/cBioPortal. No dataset redistribution authorized."
+      },
+      {
+        "study_id": "gbm_tcga_pan_can_atlas_2018",
+        "profile": {
+          "molecularProfileId": "gbm_tcga_pan_can_atlas_2018_rna_seq_v2_mrna",
+          "studyId": "gbm_tcga_pan_can_atlas_2018",
+          "molecularAlterationType": "MRNA_EXPRESSION",
+          "datatype": "CONTINUOUS",
+          "name": "mRNA Expression, RSEM (Batch normalized from Illumina HiSeq_RNASeqV2)",
+          "description": "mRNA Expression, RSEM (Batch normalized from Illumina HiSeq_RNASeqV2)",
+          "showProfileInAnalysisTab": false,
+          "patientLevel": false
+        },
+        "retrieved_rows": 1760,
+        "raw_sha256": "0c5763de23e73930263235d0f437f04594eeea1302694b1f2b5682f61d47eafc",
+        "license_url": "https://raw.githubusercontent.com/cBioPortal/datahub/master/public/gbm_tcga_pan_can_atlas_2018/LICENSE",
+        "mutation_rows": 531,
+        "mutation_profile_id": "gbm_tcga_pan_can_atlas_2018_mutations",
+        "license_sha256": "a290da9a9b7f53084667f3b21cc3b4fce4168f917994e7516a02dd0e44385d38",
+        "terms_decision": "Bounded local research; cite TCGA/cBioPortal. No dataset redistribution authorized."
+      }
+    ],
+    "rows": 19272,
+    "api_base": "https://www.cbioportal.org/api",
+    "expression_sha256": "dcc62deff177b32d68d0d3aec274df33d216b51b3c6289aee50844313bae0ebd",
+    "mutations_sha256": "3abab1ec327f416e82e9a3b1561e4630c81c45de9aa0a1f7b77a2e8152d26b5e",
+    "references": [
+      "https://docs.cbioportal.org/user-guide/faq/",
+      "https://docs.cbioportal.org/web-api-and-clients/"
+    ],
+    "snapshot_limitation": "Expression retrieved now; existing clinical/mutation Bronze snapshot is dated September 24. Cross-release review remains required."
+  },
+  "sample_selection": {
+    "input_rows": 19272,
+    "selected_rows": 19173,
+    "unmatched_subject_rows": 0,
+    "excluded_non_primary_or_unsequenced_rows": 99,
+    "subjects": 1743,
+    "unit": "RSEM_normalized",
+    "sample_policy": "Sequenced Primary Solid Tumor; lexicographically first sample ID per study/patient; no averaging across samples",
+    "matched_mutation_rows": 1870,
+    "mutation_query_genes": [
+      "TP53",
+      "BRCA1",
+      "BRCA2",
+      "EGFR",
+      "KRAS",
+      "PIK3CA",
+      "PTEN",
+      "MYC",
+      "RB1",
+      "BRAF",
+      "ERBB2"
+    ]
+  },
+  "limitations": [
+    "Cached five-source Bronze replay, plus newly retrieved patient expression; not fresh download of all sources.",
+    "Clinical/mutation and expression snapshots differ in retrieval date; study-release and held-out research review remain open.",
+    "Bounded 11-gene RSEM research classifier; no clinical promotion or time-to-event validation."
+  ],
+  "schedule_control": "Daily 00:00 UTC, catchup disabled, max_active_runs=1; required MLflow tracking"
+}

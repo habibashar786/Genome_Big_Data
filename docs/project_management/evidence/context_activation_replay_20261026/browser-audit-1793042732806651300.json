@@ -1,0 +1,32 @@
+{
+  "kind": "activation-replay",
+  "version": "activation-replay-v3",
+  "time_origin": 1793042730274.4,
+  "url": "http://127.0.0.1:5184/",
+  "events": [
+    {
+      "kind": "state",
+      "ms": 725.6000000238419,
+      "wall_time_ms": 1793042731000,
+      "trusted": null,
+      "target": null,
+      "related": null,
+      "active": {
+        "node": 1,
+        "tag": "BODY",
+        "name": "Accessibility audit scope Full pageGenomeFlow applicationSource context reviewRun browser accessibil",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": false,
+      "visibility": "hidden",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    }
+  ],
+  "context_requests": [],
+  "gate_blocked": true,
+  "scientific_approval": false
+}

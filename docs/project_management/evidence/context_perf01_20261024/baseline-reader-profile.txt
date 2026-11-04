@@ -1,0 +1,58 @@
+         1091841 function calls (1077721 primitive calls) in 3.910 seconds
+
+   Ordered by: cumulative time
+   List reduced from 323 to 50 due to restriction <50>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      120    0.038    0.000    3.893    0.032 /app/api/context_review.py:98(build_context_review)
+     1800    0.006    0.000    3.367    0.002 /opt/venv/lib/python3.12/site-packages/pandas/core/indexing.py:1192(__getitem__)
+     1800    0.005    0.000    3.294    0.002 /opt/venv/lib/python3.12/site-packages/pandas/core/indexing.py:1740(_getitem_axis)
+      240    0.000    0.000    3.182    0.013 /opt/venv/lib/python3.12/site-packages/pandas/core/indexing.py:1717(_get_list_axis)
+      240    0.006    0.000    3.182    0.013 /opt/venv/lib/python3.12/site-packages/pandas/core/generic.py:3998(take)
+      240    0.002    0.000    3.166    0.013 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/managers.py:1065(take)
+      240    0.015    0.000    3.143    0.013 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/managers.py:813(reindex_indexer)
+     2400    0.024    0.000    3.105    0.001 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/blocks.py:995(take_nd)
+     2400    0.015    0.000    3.060    0.001 /opt/venv/lib/python3.12/site-packages/pandas/core/array_algos/take.py:57(take_nd)
+     2400    0.054    0.000    3.039    0.001 /opt/venv/lib/python3.12/site-packages/pandas/core/arrays/arrow/array.py:1625(take)
+     2400    2.893    0.001    2.897    0.001 /opt/venv/lib/python3.12/site-packages/pyarrow/compute.py:468(take)
+      120    0.001    0.000    0.324    0.003 /opt/venv/lib/python3.12/site-packages/pandas/core/frame.py:2125(to_dict)
+      120    0.036    0.000    0.323    0.003 /opt/venv/lib/python3.12/site-packages/pandas/core/methods/to_dict.py:97(to_dict)
+      120    0.001    0.000    0.148    0.001 /opt/venv/lib/python3.12/site-packages/pandas/core/frame.py:1591(itertuples)
+      120    0.000    0.000    0.138    0.001 {method 'extend' of 'list' objects}
+     1560    0.002    0.000    0.138    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/frame.py:1660(<genexpr>)
+     1440    0.004    0.000    0.114    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/indexing.py:1710(_getitem_tuple)
+     1800    0.002    0.000    0.111    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/frame.py:4292(_ixs)
+      120    0.004    0.000    0.086    0.001 /opt/venv/lib/python3.12/site-packages/pandas/core/frame.py:8130(sort_values)
+     1440    0.009    0.000    0.083    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/indexing.py:1058(_getitem_lowerdim)
+    16860    0.011    0.000    0.073    0.000 /usr/local/lib/python3.12/json/__init__.py:299(loads)
+     5580    0.050    0.000    0.069    0.000 /opt/venv/lib/python3.12/site-packages/pydantic/main.py:746(model_validate)
+    75660    0.067    0.000    0.069    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/arrays/arrow/array.py:875(__iter__)
+    16860    0.020    0.000    0.057    0.000 /usr/local/lib/python3.12/json/decoder.py:333(decode)
+223200/223080    0.040    0.000    0.056    0.000 {built-in method builtins.isinstance}
+     3840    0.010    0.000    0.047    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/arrays/arrow/array.py:481(_from_pyarrow_array)
+     1680    0.003    0.000    0.046    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/frame.py:4956(_box_col_values)
+     4080    0.027    0.000    0.046    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/arrays/arrow/array.py:778(__getitem__)
+     3840    0.022    0.000    0.038    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/arrays/arrow/array.py:366(__init__)
+      120    0.001    0.000    0.036    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/generic.py:6548(copy)
+      120    0.004    0.000    0.035    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/managers.py:1153(fast_xs)
+      840    0.003    0.000    0.035    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/generic.py:6179(__getattr__)
+     5480    0.034    0.000    0.034    0.000 {method 'reduce' of 'numpy.ufunc' objects}
+    66960    0.028    0.000    0.034    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/dtypes/cast.py:186(maybe_box_native)
+      120    0.001    0.000    0.033    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/managers.py:739(copy)
+      240    0.001    0.000    0.033    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/generic.py:6309(dtypes)
+      120    0.003    0.000    0.031    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/managers.py:399(apply)
+     2380    0.004    0.000    0.029    0.000 {method 'max' of 'numpy.ndarray' objects}
+      240    0.003    0.000    0.027    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/series.py:369(__init__)
+      120    0.002    0.000    0.026    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/generic.py:1719(_get_label_or_level_values)
+     1440    0.003    0.000    0.026    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/indexing.py:984(_validate_tuple_indexer)
+      240    0.002    0.000    0.026    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/frame.py:4337(__getitem__)
+     2380    0.002    0.000    0.025    0.000 /opt/venv/lib/python3.12/site-packages/numpy/_core/_methods.py:39(_amax)
+     1440    0.002    0.000    0.024    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/blocks.py:639(copy)
+     7680    0.013    0.000    0.024    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/dtypes/dtypes.py:2213(__eq__)
+     1680    0.011    0.000    0.024    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/managers.py:1226(iget)
+      240    0.000    0.000    0.022    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/frame.py:4968(_get_item)
+     4680    0.004    0.000    0.022    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/common.py:105(is_bool_indexer)
+     1680    0.003    0.000    0.022    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/indexes/base.py:5384(__getitem__)
+52940/39180    0.017    0.000    0.022    0.000 {built-in method builtins.len}
+
+

@@ -1,0 +1,92 @@
+{
+  "checks": [
+    {
+      "check_name": "reference_build_consistency",
+      "status": "pass",
+      "details": "All 78733 rows are GRCh38",
+      "actual_value": 0,
+      "threshold": null,
+      "source": "ensembl"
+    },
+    {
+      "check_name": "reference_build_consistency",
+      "status": "pass",
+      "details": "All 49981 rows are GRCh38",
+      "actual_value": 0,
+      "threshold": null,
+      "source": "clinvar"
+    },
+    {
+      "check_name": "reference_build_consistency",
+      "status": "pass",
+      "details": "All 56200 rows are GRCh38",
+      "actual_value": 0,
+      "threshold": null,
+      "source": "gtex_expression"
+    },
+    {
+      "check_name": "reference_build_consistency",
+      "status": "pass",
+      "details": "All 25 rows are GRCh38",
+      "actual_value": 0,
+      "threshold": 0,
+      "source": "gold.dim_chromosome"
+    },
+    {
+      "check_name": "gene_key_resolution",
+      "status": "fail",
+      "details": "6.19% of fact_variant rows have no gene_key (source identifier did not resolve against dim_gene). Diagnostic: 3093 ClinVar rows have non-empty symbols absent from dim_gene; they require an auditable cross-reference review and are not auto-aliased.",
+      "actual_value": 6.19,
+      "threshold": 5.0,
+      "source": "gold.fact_variant"
+    },
+    {
+      "check_name": "gene_key_resolution",
+      "status": "warn",
+      "details": "2.82% of fact_expression rows have no gene_key (source identifier did not resolve against dim_gene). Diagnostic: 1584 GTEx Ensembl IDs are absent from dim_gene; they require reference-release reconciliation and are not auto-mapped.",
+      "actual_value": 2.82,
+      "threshold": 5.0,
+      "source": "gold.fact_expression"
+    },
+    {
+      "check_name": "silver_drop_rate",
+      "status": "pass",
+      "details": "cbioportal_clinical: dropped 0.00% of rows promoting bronze -> silver (71571 in -> 71571 out)",
+      "actual_value": 0.0,
+      "threshold": 25.0,
+      "source": "cbioportal_clinical"
+    },
+    {
+      "check_name": "silver_drop_rate",
+      "status": "pass",
+      "details": "cbioportal_mutation: dropped 0.40% of rows promoting bronze -> silver (2250 in -> 2241 out)",
+      "actual_value": 0.4,
+      "threshold": 25.0,
+      "source": "cbioportal_mutation"
+    },
+    {
+      "check_name": "silver_drop_rate",
+      "status": "pass",
+      "details": "clinvar: dropped 0.04% of rows promoting bronze -> silver (50000 in -> 49981 out)",
+      "actual_value": 0.04,
+      "threshold": 25.0,
+      "source": "clinvar"
+    },
+    {
+      "check_name": "silver_drop_rate",
+      "status": "pass",
+      "details": "ensembl: dropped 0.00% of rows promoting bronze -> silver (78733 in -> 78733 out)",
+      "actual_value": 0.0,
+      "threshold": 25.0,
+      "source": "ensembl"
+    },
+    {
+      "check_name": "silver_drop_rate",
+      "status": "pass",
+      "details": "gtex_expression: dropped 0.00% of rows promoting bronze -> silver (56200 in -> 56200 out)",
+      "actual_value": 0.0,
+      "threshold": 25.0,
+      "source": "gtex_expression"
+    }
+  ]
+}

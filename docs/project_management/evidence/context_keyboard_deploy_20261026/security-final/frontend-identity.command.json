@@ -1,0 +1,17 @@
+{
+  "args": [
+    "docker",
+    "compose",
+    "-p",
+    "genomeflow-context-keyboard-security-final-20261026",
+    "-f",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\context-keyboard-deploy-security-20261026-final\\compose.json",
+    "exec",
+    "-T",
+    "frontend",
+    "sh",
+    "-c",
+    "id; cat /proc/1/status"
+  ],
+  "returncode": 0
+}

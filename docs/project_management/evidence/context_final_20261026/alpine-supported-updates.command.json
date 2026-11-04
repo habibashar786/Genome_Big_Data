@@ -1,0 +1,15 @@
+{
+  "args": [
+    "docker",
+    "run",
+    "--rm",
+    "--user",
+    "0:0",
+    "--entrypoint",
+    "sh",
+    "sha256:a23597647d12861a5521720c84ea1470cd04c8837d50c7059ff0f500384cd33f",
+    "-c",
+    "apk update && apk version -l \"<\" && apk policy musl"
+  ],
+  "returncode": 0
+}

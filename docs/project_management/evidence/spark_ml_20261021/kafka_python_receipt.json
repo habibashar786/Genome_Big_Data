@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "transport": "kafka-python against actual Compose broker",
+  "production_handlers": [
+    "schema validation",
+    "_flush/Bronze writer",
+    "send_to_dlq",
+    "significance flip and state save/load"
+  ],
+  "sent": 3,
+  "bronze_rows": 2,
+  "dlq_rows": 1,
+  "pathogenic_flip_detected": true,
+  "topics": [
+    "acceptance_python_66ae3d8e2d04",
+    "acceptance_python_dlq_66ae3d8e2d04"
+  ],
+  "limitations": "Bounded handler harness; long-running loops, crash/offset recovery and broker-volume restore remain untested."
+}

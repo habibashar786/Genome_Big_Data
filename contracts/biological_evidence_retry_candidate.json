@@ -1,0 +1,41 @@
+{
+  "version": "biological-context-v3-retry-expansion-candidate",
+  "effective": false,
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "sources": {
+    "Ensembl": {
+      "endpoint": "https://rest.ensembl.org/variation/human/{rsid}?pops=1;content-type=application/json",
+      "release_endpoint": "https://rest.ensembl.org/info/data?content-type=application/json",
+      "use": "Alternate-allele population observations after exact GRCh38 forward-strand locus and minimally trimmed allele agreement",
+      "limitations": "No repeat left alignment, liftover, rsID redirect acceptance, inferred denominators, global pooled frequency or clinical conclusions. Population dataset release remains null when the endpoint does not provide it."
+    },
+    "Reactome": {
+      "endpoint": "https://reactome.org/ContentService/data/mapping/Ensembl/{ensembl_gene_id}/pathways",
+      "release_endpoint": "https://reactome.org/ContentService/data/database/version",
+      "license": "CC0 data; https://reactome.org/license",
+      "use": "Human pathway membership through exact Ensembl cross-references on technically identified protein-coding source entities",
+      "limitations": "Membership is gene-product context, not evidence that the variant changes a pathway. Unresolved entities are not projected. Inferred and disease annotations remain source labelled."
+    }
+  },
+  "acquisition": {
+    "initial_scope": "301-variant parent plus 200 centered, evenly spaced retained-record positions; exact union and scheme recorded in manifest",
+    "max_variants": 1100,
+    "max_pathway_entity_candidates_per_variant": 5,
+    "no_network_reads_in_serving_api": true,
+    "source_bytes_urls_hashes_retrieval_and_releases_required": true,
+    "unknown_or_unqueried_is_not_negative_evidence": true,
+    "max_workers": 4,
+    "max_attempts_per_url": 2,
+    "reuse": "Hash-verified raw successes may be reused only for identical source releases and the same retained population/context; original retrieval timestamps preserved",
+    "sampling_claim": "Systematic coverage expansion, not a statistically representative cohort"
+  },
+  "consumer_rules": {
+    "review_graph_and_exports": "Engineering context only, preserving source and discrepancy states",
+    "frequencies": "Retain each population/allele observation and its count/denominator missingness; do not average or silently pick a cohort",
+    "discrepancies": "Reject mismatched assembly/locus/allele or ambiguous mappings; retain conflicting within-population rows and flag them; cross-population variation alone is not a contradiction",
+    "scientific_release_alignment": "Pending independent review; report provider release separately from population dataset release",
+    "gene_bridge_training_and_effects": "No new bridge writes, model features or functional/clinical effect claims authorized"
+  },
+  "activation": "Existing independent scientific, consumer/migration and release decisions remain required; no automatic activation"
+}

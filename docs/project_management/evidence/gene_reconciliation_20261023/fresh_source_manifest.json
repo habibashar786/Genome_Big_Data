@@ -1,0 +1,97 @@
+{
+  "run_id": "scheduled__2026-10-23T00:00:00+00:00",
+  "mode": "fresh_bounded_live_fetch",
+  "sources": [
+    {
+      "source": "ensembl",
+      "retrieval_started_utc": "2026-10-23T10:26:31.646219+00:00",
+      "retrieved_utc": "2026-10-23T10:28:05.497087+00:00",
+      "mode": "live_fetch",
+      "hashes": {
+        "ingestion_date=2026-10-23/ensembl.parquet": "eaf7a313de527d72155a3b97ccd35684d33e1fc9ddd71eaac7556cd440840c93"
+      },
+      "rows": 78733,
+      "endpoint": "https://rest.ensembl.org",
+      "scope": "configured reference/studies/panel"
+    },
+    {
+      "source": "clinvar",
+      "retrieval_started_utc": "2026-10-23T10:28:06.409145+00:00",
+      "retrieved_utc": "2026-10-23T10:28:12.211992+00:00",
+      "mode": "live_fetch",
+      "hashes": {
+        "ingestion_date=2026-10-23/clinvar.parquet": "07828dce89b3c4e42d96cca7aaf6192deaf177bc8b642dd6696bb4537a43ef9b"
+      },
+      "rows": 50000,
+      "endpoint": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz",
+      "scope": "50000 GRCh38 rows"
+    },
+    {
+      "source": "cbioportal_clinical",
+      "retrieval_started_utc": "2026-10-23T10:28:13.571223+00:00",
+      "retrieved_utc": "2026-10-23T10:28:19.191944+00:00",
+      "mode": "live_fetch",
+      "hashes": {
+        "ingestion_date=2026-10-23/cbioportal_clinical.parquet": "ddde5d217516ec74eb21fae2aa8c5067c93378483e2f48d6c1e6643006cd8de6"
+      },
+      "rows": 71571,
+      "endpoint": "https://www.cbioportal.org/api",
+      "scope": "configured reference/studies/panel"
+    },
+    {
+      "source": "cbioportal_mutation",
+      "retrieval_started_utc": "2026-10-23T10:28:20.193944+00:00",
+      "retrieved_utc": "2026-10-23T10:28:24.503695+00:00",
+      "mode": "live_fetch",
+      "hashes": {
+        "ingestion_date=2026-10-23/cbioportal_mutation.parquet": "5881b534a978b2ca9d8446ccf51d984626fe067407d2550995487ae9ddfed4b2"
+      },
+      "rows": 2250,
+      "endpoint": "https://www.cbioportal.org/api",
+      "scope": "configured reference/studies/panel"
+    },
+    {
+      "source": "gtex_expression",
+      "retrieval_started_utc": "2026-10-23T10:28:31.940287+00:00",
+      "retrieved_utc": "2026-10-23T10:28:35.467409+00:00",
+      "mode": "live_fetch",
+      "hashes": {
+        "ingestion_date=2026-10-23/gtex_expression.parquet": "19290851556c541da380e02a99cc6e57d160fe670dd0d1f3a2b1c459736378e8"
+      },
+      "rows": 56200,
+      "endpoint": "https://storage.googleapis.com/adult-gtex/bulk-gex/v8/rna-seq/GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct.gz",
+      "scope": "GTEx v8 tissue medians"
+    },
+    {
+      "source": "cbioportal_expression",
+      "retrieval_started_utc": "2026-10-23T10:28:36.587409+00:00",
+      "retrieved_utc": "2026-10-23T10:28:47.433150+00:00",
+      "mode": "live_fetch",
+      "hashes": {
+        "brca_tcga_pan_can_atlas_2018.json": "d1c774e4112c1ac454a1cae8e88440f8b22a80b87d7ae9a708e06b93d8ee571c",
+        "expression.parquet": "628c6b65097bd0443f9483b3727c19fcd8c0b91e5ea408335c89fddd211cae67",
+        "gbm_tcga_pan_can_atlas_2018.json": "0c5763de23e73930263235d0f437f04594eeea1302694b1f2b5682f61d47eafc",
+        "luad_tcga_pan_can_atlas_2018.json": "65c4379735202e640c60865ff802600da4fb72df815b1b614092cf9b835a3125",
+        "manifest.json": "e289ba7174a4a1241bf75a3d3e6d5926b8d9434625523b76d4fafd4457bda983",
+        "mutations.parquet": "5881b534a978b2ca9d8446ccf51d984626fe067407d2550995487ae9ddfed4b2"
+      },
+      "rows": 19272,
+      "endpoint": "https://www.cbioportal.org/api",
+      "unit": "RSEM_normalized"
+    },
+    {
+      "source": "hgnc_reference",
+      "retrieval_started_utc": "2026-10-23T10:28:25.350879+00:00",
+      "retrieved_utc": "2026-10-23T10:28:30.802209+00:00",
+      "mode": "live_fetch",
+      "hashes": {
+        "hgnc_complete_set.tsv": "12363916be36f8f6f91879b0faade4eeaac973722de7136ec61329b77f2c2f91",
+        "manifest.json": "6b0e933635839e04200fdf3e46ab98815c10d13fb1f8c2af50e6d7196ebb5fb4"
+      },
+      "rows": 45277,
+      "endpoint": "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt",
+      "reference_sha256": "12363916be36f8f6f91879b0faade4eeaac973722de7136ec61329b77f2c2f91"
+    }
+  ],
+  "cross_release_review": "required; retrieval date does not establish upstream release equivalence"
+}

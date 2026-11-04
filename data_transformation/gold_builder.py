@@ -21,6 +21,8 @@ queryable via sample_queries.sql's query #5.
 from __future__ import annotations
 
 import logging
+import os
+from pathlib import Path
 
 import pandas as pd
 
@@ -143,14 +145,15 @@ def build_dim_subject(cbio_clinical: pd.DataFrame) -> pd.DataFrame:
             "subject_key", "subject_id", "source_system", "sex", "age",
             "os_status", "os_months", "cancer_stage",
         ])
-    subjects = cbio_clinical[["patientId"]].drop_duplicates().rename(columns={"patientId": "subject_id"})
+    identity = ["study_id", "patientId"] if "study_id" in cbio_clinical else ["patientId"]
+    subjects = cbio_clinical[identity].drop_duplicates().rename(columns={"patientId": "subject_id"})
     subjects["source_system"] = "cBioPortal"
 
     pivoted = cbio_clinical[cbio_clinical["clinicalAttributeId"].isin(_PIVOT_ATTRS)].pivot_table(
-        index="patientId", columns="clinicalAttributeId", values="value", aggfunc="first"
+        index=identity, columns="clinicalAttributeId", values="value", aggfunc="first"
     ).rename(columns=_PIVOT_ATTRS).reset_index().rename(columns={"patientId": "subject_id"})
 
-    dim = subjects.merge(pivoted, on="subject_id", how="left")
+    dim = subjects.merge(pivoted, on=[c.replace("patientId", "subject_id") for c in identity], how="left", validate="one_to_one")
     for col in ("age", "sex", "os_status", "os_months", "cancer_stage"):
         if col not in dim.columns:
             dim[col] = None
@@ -187,7 +190,7 @@ def build_fact_variant(clinvar_silver: pd.DataFrame, dim_chromosome: pd.DataFram
         "variation_id", "chromosome_key", "gene_key", "position_vcf",
         "ref_allele_vcf", "alt_allele_vcf", "variant_type", "clinical_significance",
         "clin_sig_simple", "review_status", "rsid", "number_submitters",
-    ]].reset_index(drop=True)
+    ] + [name for name in ("phenotype_list", "allele_frequency") if name in fact]].reset_index(drop=True)
     fact.insert(0, "variant_key", fact.index + 1)
 
     unresolved = fact["gene_key"].isna().sum()
@@ -228,8 +231,10 @@ def build_fact_mutation(cbio_mutation: pd.DataFrame, dim_subject: pd.DataFrame, 
     df = cbio_mutation.copy()
     df["gene_symbol"] = _extract_gene_symbol(df)
 
+    subject_cols = ["subject_key", "subject_id"] + (["study_id"] if "study_id" in dim_subject else [])
     fact = df.merge(
-        dim_subject[["subject_key", "subject_id"]], left_on="patientId", right_on="subject_id", how="left"
+        dim_subject[subject_cols], left_on=["patientId"] + (["study_id"] if "study_id" in dim_subject else []),
+        right_on=["subject_id"] + (["study_id"] if "study_id" in dim_subject else []), how="left", validate="many_to_one"
     ).merge(
         dim_study[["study_key", "study_id"]], on="study_id", how="left"
     ).merge(
@@ -246,8 +251,10 @@ def build_fact_clinical_observation(cbio_clinical: pd.DataFrame, dim_subject: pd
     if cbio_clinical.empty:
         return pd.DataFrame()
     remaining = cbio_clinical[~cbio_clinical["clinicalAttributeId"].isin(_PIVOT_ATTRS)]
+    subject_cols = ["subject_key", "subject_id"] + (["study_id"] if "study_id" in dim_subject else [])
     fact = remaining.merge(
-        dim_subject[["subject_key", "subject_id"]], left_on="patientId", right_on="subject_id", how="left"
+        dim_subject[subject_cols], left_on=["patientId"] + (["study_id"] if "study_id" in dim_subject else []),
+        right_on=["subject_id"] + (["study_id"] if "study_id" in dim_subject else []), how="left", validate="many_to_one"
     ).merge(dim_study[["study_key", "study_id"]], on="study_id", how="left")
     fact = fact[["subject_key", "study_key", "clinicalAttributeId", "value"]].rename(
         columns={"clinicalAttributeId": "clinical_attribute_id"}
@@ -279,6 +286,62 @@ def main() -> None:
         _write_gold(df, name)
 
     fact_variant = build_fact_variant(clinvar, dim_chromosome, dim_gene)
+    reference_dir = os.getenv('GENOMEFLOW_RECONCILE_REFERENCE_DIR')
+    if reference_dir:
+        from data_transformation.gene_reconciliation import (
+            expression_review,
+            load_reference,
+            reconcile_variants,
+        )
+        reference, manifest = load_reference(Path(reference_dir))
+        fact_variant, bridge, audit = reconcile_variants(fact_variant, clinvar, dim_gene, reference, manifest)
+        ncbi_dir=os.getenv('GENOMEFLOW_NCBI_REFERENCE_DIR')
+        if ncbi_dir:
+            from data_transformation.ncbi_reconciliation import (
+                load_reference as load_ncbi,
+            )
+            from data_transformation.ncbi_reconciliation import refine
+            ncbi_reference,ncbi_manifest=load_ncbi(Path(ncbi_dir))
+            fact_variant,bridge,audit=refine(fact_variant,bridge,audit,dim_gene,ncbi_reference,ncbi_manifest,clinvar)
+        _write_gold(bridge, 'bridge_variant_gene')
+        _write_gold(audit, 'variant_gene_audit')
+        from data_transformation.structural_reconciliation import (
+            archive_review,
+            structural_candidates,
+        )
+        queue=expression_review(gtex,dim_gene)
+        archive_dir=os.getenv('GENOMEFLOW_ENSEMBL_ARCHIVE_DIR')
+        if archive_dir:
+            queue=archive_review(queue,Path(archive_dir),dim_gene)
+        _write_gold(queue,'expression_identifier_review')
+        candidates,structural_audit=structural_candidates(fact_variant,clinvar,dim_gene)
+        _write_gold(candidates,'variant_interval_gene_candidate')
+        if ncbi_dir:
+            from data_transformation.ncbi_reconciliation import (
+                structural_review_buckets,
+            )
+            structural_audit=structural_review_buckets(structural_audit,audit)
+        _write_gold(structural_audit,'variant_structural_review')
+        if os.getenv('GENOMEFLOW_APPLICABILITY_REVIEW')=='true':
+            from data_transformation.annotation_applicability import (
+                build_review,
+                validate_review,
+            )
+            tables=build_review(fact_variant,audit,dim_gene,clinvar,ncbi_reference,ncbi_manifest)
+            validate_review(fact_variant,audit,dim_gene,*tables)
+            for name,frame in zip(('variant_description_review','variant_source_gene_mention','variant_entity_annotation','variant_applicability_review'),tables):
+                _write_gold(frame,name)
+            if os.getenv('GENOMEFLOW_STRUCTURAL_EFFECT_REVIEW')=='true':
+                from data_transformation.structural_effect_review import (
+                    build_effect_review,
+                    validate_effect_review,
+                )
+                geometry,effects=build_effect_review(fact_variant,dim_gene,clinvar,candidates,structural_audit,ncbi_manifest['retrieved_utc'][:10])
+                validate_effect_review(fact_variant,dim_gene,clinvar,candidates,structural_audit,geometry,effects)
+                _write_gold(geometry,'variant_gene_structural_geometry')
+                _write_gold(effects,'variant_structural_effect_review')
+
+
     fact_expression = build_fact_expression(gtex, dim_gene, dim_tissue)
     fact_mutation = build_fact_mutation(cbio_mutation, dim_subject, dim_study, dim_gene)
     fact_clinical_observation = build_fact_clinical_observation(cbio_clinical, dim_subject, dim_study)

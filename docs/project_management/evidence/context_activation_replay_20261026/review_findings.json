@@ -1,0 +1,31 @@
+{
+  "A11Y-COMBINED-01": {
+    "status": "investigating; narrowed mechanism",
+    "finding": "Focus reset to Skip preceded the next Tab by 19.298s; next Tab moved Skip to Discover. This replay does not demonstrate a table-to-pagination Tab-order defect.",
+    "reset_after_result_ms": 458,
+    "actor": "not established"
+  },
+  "A11Y-COMBINED-02": {
+    "status": "open",
+    "finding": "Extra page advance from prior run remains unexplained. Current replay left the review route for Discover before controlled pagination replay; no clean negative reproduction claimed."
+  },
+  "TOOL-TARGET-01": {
+    "status": "observed and locally recovered",
+    "finding": "Initial screenshot showed a separate training-lab page while UIA described GenomeFlow. No input was sent to that surface. Explicit activation of returned Edge window restored matching screenshot/URL/tree. Earlier events cannot be causally attributed from this observation alone."
+  },
+  "diagnostic_changes": [
+    "wall-clock and performance timestamps",
+    "activation and keyup events",
+    "page-wide focus transitions",
+    "request start/end timing",
+    "versioned recorder",
+    "automatic local snapshots",
+    "recorded native action intervals"
+  ],
+  "followup": "v3 additionally records all app-link/button activations, app key events and window focus/visibility. Syntax checked and version captured in local snapshots; no controlled native action replay on v3 yet.",
+  "coordination": "Requested a two-minute idle keyboard/mouse interval. No availability reply received during this run. Further dependent native input was not issued while waiting.",
+  "runtime_application_changed": false,
+  "combined_acceptance": false,
+  "gate_blocked": true,
+  "computer_use_safety_stop_this_run": false
+}

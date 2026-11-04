@@ -1,0 +1,156 @@
+{
+  "services": {
+    "api": {
+      "image": "sha256:01250f3bfaf08e5ee3dfaea4131820676d2b531711afccd96cb3a1ede024008a",
+      "command": [
+        "uvicorn",
+        "scripts.profile_context_review:app",
+        "--host",
+        "0.0.0.0",
+        "--port",
+        "8000",
+        "--workers",
+        "2",
+        "--no-server-header"
+      ],
+      "environment": {
+        "GENOMEFLOW_CONTEXT_REVIEW_DIR": "/review",
+        "GENOMEFLOW_CONTEXT_REVIEW_MANIFEST_SHA256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6",
+        "GENOMEFLOW_CONTEXT_REVIEW_LOCUS_SHA256": "f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5",
+        "GENOMEFLOW_GOLD_ROOT": "/gold",
+        "GENOMEFLOW_ANALYTICS_ROOT": "/unconfigured-analytics",
+        "GENOMEFLOW_MODEL_DIR": "/unconfigured-model",
+        "GENOMEFLOW_ENABLE_API_DOCS": "false",
+        "GENOMEFLOW_TRUSTED_HOSTS": "[\"127.0.0.1\",\"localhost\",\"api\"]",
+        "GENOMEFLOW_CORS_ORIGINS": "[\"http://127.0.0.1:5194\"]"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\context-deployment-20261024\\snapshot",
+          "target": "/review",
+          "read_only": true
+        },
+        {
+          "type": "bind",
+          "source": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\context-consumers-20261024-final\\gold",
+          "target": "/gold",
+          "read_only": true
+        },
+        {
+          "type": "bind",
+          "source": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\scripts\\profile_context_review.py",
+          "target": "/app/scripts/profile_context_review.py",
+          "read_only": true
+        },
+        {
+          "type": "bind",
+          "source": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\context-perf01-20261024",
+          "target": "/perf-evidence"
+        }
+      ],
+      "read_only": true,
+      "tmpfs": [
+        "/tmp"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "cap_drop": [
+        "ALL"
+      ],
+      "mem_limit": "3g",
+      "cpus": 4
+    },
+    "frontend": {
+      "image": "sha256:2ece0b752e3413d1b2200c4db2d744794835da11c4ca4ab2c970d7c4c00f539f",
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\browser-context-review-20261024\\enabled-build",
+          "target": "/usr/share/nginx/html",
+          "read_only": true
+        },
+        {
+          "type": "bind",
+          "source": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\docker\\nginx.conf",
+          "target": "/etc/nginx/conf.d/default.conf",
+          "read_only": true
+        }
+      ],
+      "depends_on": [
+        "api"
+      ],
+      "read_only": true,
+      "tmpfs": [
+        "/var/cache/nginx",
+        "/var/run",
+        "/tmp"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "mem_limit": "256m",
+      "cpus": 1
+    },
+    "runner": {
+      "image": "sha256:b08379ab839d681e46d79ddc1d5ebbda95cad19fa2f69201846c637df5fcc4e1",
+      "profiles": [
+        "validation"
+      ],
+      "entrypoint": [
+        "python",
+        "-m",
+        "scripts.validate_context_perf01"
+      ],
+      "environment": {
+        "GENOMEFLOW_REVIEW_OUTPUT": "/evidence",
+        "GENOMEFLOW_REVIEW_BASE": "http://frontend",
+        "GENOMEFLOW_REVIEW_API": "http://api:8000"
+      },
+      "volumes": [
+        {
+          "type": "bind",
+          "source": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\scripts\\validate_context_deployment.py",
+          "target": "/app/scripts/validate_context_deployment.py",
+          "read_only": true
+        },
+        {
+          "type": "bind",
+          "source": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\context-perf01-20261024",
+          "target": "/evidence"
+        },
+        {
+          "type": "bind",
+          "source": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\scripts\\validate_context_perf01.py",
+          "target": "/app/scripts/validate_context_perf01.py",
+          "read_only": true
+        },
+        {
+          "type": "bind",
+          "source": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\scripts\\profile_context_client.py",
+          "target": "/app/scripts/profile_context_client.py",
+          "read_only": true
+        }
+      ],
+      "user": "0:0",
+      "read_only": true,
+      "tmpfs": [
+        "/tmp"
+      ],
+      "cap_drop": [
+        "ALL"
+      ],
+      "security_opt": [
+        "no-new-privileges:true"
+      ],
+      "cpus": 1,
+      "mem_limit": "256m"
+    }
+  },
+  "networks": {
+    "default": {
+      "internal": true
+    }
+  }
+}

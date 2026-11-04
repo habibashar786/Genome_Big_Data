@@ -1,0 +1,25 @@
+{
+  "status": "technical_review_complete_release_acceptance_pending",
+  "artifact_sha256": {
+    "contracts/source_annotation_policy.draft.json": "a1e79af54d144dde3ca19db5c08911c321e80047102458e4c0400ea52443d33a",
+    "docs/data_governance/source_annotation_contract_review.md": "1932d6fda371c429ca24b482adad1d255882cd298e4ce70308d9fcac6aa60352",
+    "docs/project_management/source_annotation_technical_review.md": "de0b6bc58222881fdc69ff0e1b82247610f683bf40142ad38e2720fe3042e99b",
+    "data_modeling/source_annotation_review.sql": "44d1982d976fa139da7e7402c852c191e267e8943e80ba37a4d6280c38b50043",
+    "scripts/review_source_annotation_sql.py": "d95a9693f9d0b2b5fd613c8ec4d4b7ee9446c85aebdf5f9b58a0e919cc2ee4b0"
+  },
+  "tests_passed": 67,
+  "junit_sha256": "00cc6725ae1e8f5e4262387e6e4f8fff3c8eb482298851008b36b7144d6b338c",
+  "sql_drill": "passed; transaction rolled back; schema absent",
+  "active_policy_sha256": "d6ade2f127857b80ca867fea6a2752090d7acab618f47d348a4ba1f9faaa2278",
+  "scientific_decisions": {
+    "SCI-01": "pending",
+    "SCI-02": "pending",
+    "SCI-03": "pending",
+    "SCI-04": "pending",
+    "SCI-05": "pending",
+    "SCI-06": "pending"
+  },
+  "legacy_gate_blocked": true,
+  "fresh_pipeline_rerun": false,
+  "prior_receipt": "contract_review_receipt.json; superseded draft hashes retained"
+}

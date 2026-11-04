@@ -1,0 +1,61 @@
+{
+  "kind": "activation-replay",
+  "version": "activation-replay-v3",
+  "time_origin": 1793043329518.4,
+  "url": "http://127.0.0.1:5184/variants",
+  "events": [
+    {
+      "kind": "state",
+      "ms": 488.59999990463257,
+      "wall_time_ms": 1793043330007,
+      "trusted": null,
+      "target": null,
+      "related": null,
+      "active": {
+        "node": 1,
+        "tag": "BODY",
+        "name": "Accessibility audit scope Full pageGenomeFlow applicationSource context reviewRun browser accessibil",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "focusin",
+      "ms": 579.6999999284744,
+      "wall_time_ms": 1793043330098,
+      "trusted": true,
+      "detail": 0,
+      "target": {
+        "node": 2,
+        "tag": "MAIN",
+        "name": "Loading workspace\u2026",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": null,
+      "active": {
+        "node": 2,
+        "tag": "MAIN",
+        "name": "Loading workspace\u2026",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    }
+  ],
+  "context_requests": [],
+  "gate_blocked": true,
+  "scientific_approval": false
+}

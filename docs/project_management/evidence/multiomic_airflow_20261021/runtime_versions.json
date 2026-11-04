@@ -1,0 +1,14 @@
+{
+  "packages": {
+    "apache-airflow": "3.3.2",
+    "pyspark": "3.5.9",
+    "shap": "0.53.0",
+    "lime": "0.2.0.1",
+    "numpy": "2.5.3",
+    "pandas": "3.0.5",
+    "pyarrow": "25.0.1",
+    "scikit-learn": "1.9.1"
+  },
+  "pip_check": "No broken requirements found.\n",
+  "java": "openjdk version \"17.0.20.1\" 2026-08-18\nOpenJDK Runtime Environment (build 17.0.20.1+1-1-deb12u1-Debian)\nOpenJDK 64-Bit Server VM (build 17.0.20.1+1-1-deb12u1-Debian, mixed mode, sharing)\n"
+}

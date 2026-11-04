@@ -9,8 +9,8 @@ from __future__ import annotations
 
 import logging
 
-from data_ingestion.config import settings
 from analytics.views import VIEW_REGISTRY, load_gold_into_sqlite
+from data_ingestion.config import settings
 
 logging.basicConfig(level=settings.log_level, format="%(asctime)s | %(levelname)s | %(name)s | %(message)s")
 logger = logging.getLogger("analytics.run_views")

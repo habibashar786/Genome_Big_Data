@@ -1,0 +1,19 @@
+{
+  "starting_variants": 423,
+  "starting_entries": 531,
+  "additional_resolved_entries": 0,
+  "remaining_variants": 423,
+  "remaining_entries": 531,
+  "history_entries_with_local_target_candidates": 86,
+  "dispositions": {
+    "unresolved_source_reference_disagreement": 284,
+    "explicit_history_replacement_requires_chronology_review": 191,
+    "retired_without_replacement": 56
+  },
+  "gene_links_applied": 0,
+  "scientific_approval": false,
+  "hgnc_sha256": "12363916be36f8f6f91879b0faade4eeaac973722de7136ec61329b77f2c2f91",
+  "history_review_sha256": "9ad2a28428137bdc3b995f5018bb2588d98a8a7f226faac3b24f6c27ca8e0dba",
+  "prior_candidate_sha256": "55d74ea657ab310101134104bd30d6d0ce849b16bb36f411795ed6d1db7021e7",
+  "candidate_sha256": "55d74ea657ab310101134104bd30d6d0ce849b16bb36f411795ed6d1db7021e7"
+}

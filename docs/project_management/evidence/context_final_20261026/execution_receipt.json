@@ -1,0 +1,24 @@
+{
+  "artifact_sha256": {
+    "alpine-supported-updates.command.json": "5469c173f2d84ae13b9256944f026dc14c19422665ee950fe3b1df4e41d68487",
+    "alpine-supported-updates.txt": "6ae2288f959f2bc07ee336702769b2db1b59b3069b3220b2046458a3281ec240",
+    "api-full.sarif.json": "765df53c3afa616501a756a08f0590d7ee32425e996d66ef5e5aed6e69f6a2cb",
+    "compose.json": "332881c81d87579e7c70e99fdfbc2d56d3b0acdf47fe8a72ab2528831b601278",
+    "debian-supported-updates.command.json": "7840912bfedcea965a05a06776e5ac369b53f22b92fffc402fadf4923e06638a",
+    "debian-supported-updates.txt": "ff46a42dc372447d6e2ddec725c675a38aedc1773a1ba654168a6fe0717a7026",
+    "decision_record.template.json": "a1b1a767346b4e86149c1df071965501cba3f012f515ac69dee7213c3dc02eb1",
+    "frontend-full.sarif.json": "419cc51c83c55ac0f4d1835d6ea24d6ec3b03abe885f12c9f906e321554234c6",
+    "interruption.json": "a474a4807bbf5e616d19a632f15f6510232d07b6cf788931174578c122ad987c",
+    "isolation_verification.json": "58df4363882fffdcf6fa4fba256067ea5a0ec9204a53eacc61723ac2452a048b",
+    "live-before.json": "3a31dd3a9410d333b05a0a35d15bf96352fcd21601d1c163480ced50c4ae1bfd",
+    "scientific_evidence_packet.json": "ba97863fa904398ad7eb1291d60b8a60f9aefb309368df378d9a2e110a296e12",
+    "start.txt": "c51e2cdc4c25856372bdcb3d70d75bc7b511a8226e3c7137921d7bf0bc0e1168"
+  },
+  "report_sha256": {
+    "docs\\project_management\\context_final_review_20261026.md": "1e5689a5af6e0b2f6b98bbd50c65af6730efef0331731b1fb7349db9a2efb630"
+  },
+  "script_sha256": {
+    "scripts/qualify_context_final_20261026.py": "c332d91567c5874c8ce002ecc3af632d773a5c5895d5829783c4058a395e4ba5",
+    "scripts/seal_context_interruption_20261026.py": "052a68fc6ad75a11bb9af668365ab813b9804bae27217a48cf8774ca189ddc7a"
+  }
+}

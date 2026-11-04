@@ -1,0 +1,15 @@
+{
+  "initial_failures": [
+    {
+      "timestamp": "2026-10-22T19:04:26.356961Z",
+      "try_number": 1,
+      "error": "API request to endpoint /api/2.0/mlflow/experiments/get-by-name failed with error code 403 != 200. Response body: 'Invalid Host header - possible DNS rebinding attack detected'"
+    },
+    {
+      "timestamp": "2026-10-22T19:04:59.820038Z",
+      "try_number": 2,
+      "error": "API request to endpoint /api/2.0/mlflow/experiments/get-by-name failed with error code 403 != 200. Response body: 'Invalid Host header - possible DNS rebinding attack detected'"
+    }
+  ],
+  "correction": "Explicit localhost and mlflow:5000 allowed hosts; host-header validation stays enabled"
+}

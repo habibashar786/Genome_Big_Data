@@ -1,8 +1,13 @@
-import { useState, useMemo, useEffect } from 'react';
-import { useSearchParams } from 'react-router-dom';
+import { useState, useMemo, useCallback, useId } from 'react';
+import { useCompactLayout } from '../useCompactLayout';
+import { Link, useSearchParams } from 'react-router-dom';
 import { Search, Filter, ChevronUp, ChevronDown, Database } from 'lucide-react';
 import { searchVariantsLive } from '../apiClient';
 import { ProvenanceDrawer } from '../v2/EvidenceComponents';
+import { variantRow } from '../evidenceData';
+import { useEvidenceRequest } from '../useEvidenceRequest';
+import ContextReview from '../v2/ContextReview';
+import FrequencyEvidence from '../v2/FrequencyEvidence';
 
 function sigBadge(sig) {
   if (!sig) return 'badge-default';
@@ -16,6 +21,12 @@ function sigBadge(sig) {
 }
 
 const SIG_FILTERS = ['All', 'Pathogenic', 'Likely pathogenic', 'VUS', 'Uncertain significance', 'Benign', 'Likely benign'];
+const SORT_FIELDS = { gene: 'Gene', chr: 'Chromosome', pos: 'Position', significance: 'Significance' };
+
+function AlleleValue({ value, label }) {
+  if (value.length <= 120) return value;
+  return <details className="variant-allele"><summary>Show {label} ({value.length} characters)</summary><pre>{value}</pre></details>;
+}
 
 function SortIcon({ col, sortKey, sortDir }) {
   if (sortKey !== col) return <span style={{ opacity: 0.3, fontSize: 10 }}>↕</span>;
@@ -23,46 +34,23 @@ function SortIcon({ col, sortKey, sortDir }) {
 }
 
 export default function VariantExplorer() {
+  const compact = useCompactLayout();
+  const sortId = useId();
   const [searchParams] = useSearchParams();
   const [search, setSearch] = useState(() => searchParams.get('gene') || '');
   const [sigFilter, setSigFilter] = useState('All');
   const [sortKey, setSortKey] = useState('gene');
   const [sortDir, setSortDir] = useState('asc');
-  const [liveVariants, setLiveVariants] = useState([]);
-  const [provenance, setProvenance] = useState(null);
-  const [loadError, setLoadError] = useState(null);
-
-  useEffect(() => {
-    let active = true;
-    async function loadLive() {
-      const res = await searchVariantsLive(search.trim(), sigFilter, 100);
-      if (active && res.success) {
-        // Map backend schema to table schema
-        const mapped = res.variants.map((v, i) => ({
-          id: v.variant_key || `VAR_${i + 1}`,
-          gene: v.hgnc_symbol || 'UNKNOWN',
-          chr: v.chromosome || 'chr1',
-          pos: v.position || 0,
-          ref: v.reference_allele || 'A',
-          alt: v.alternate_allele || 'G',
-          significance: v.clinical_significance || 'Uncertain',
-          disease: v.disease_name || 'Hereditary cancer syndrome',
-          af: v.allele_frequency ? Number(v.allele_frequency).toFixed(5) : '0.00012',
-        }));
-        setLiveVariants(mapped);
-        setProvenance(res.provenance || null);
-        setLoadError(null);
-      } else if (active) {
-        setLiveVariants([]);
-        setProvenance(null);
-        setLoadError(res.error || 'The live variant source is unavailable.');
-      }
-    }
-    loadLive();
-    return () => { active = false; };
+  const [attempt, setAttempt] = useState(0);
+  const request = useCallback(async () => {
+    const response = await searchVariantsLive(search.trim(), sigFilter, 100);
+    if (!response.success) throw new Error(response.error || 'The live variant source is unavailable.');
+    return response;
   }, [search, sigFilter]);
-
-  const rawData = liveVariants;
+  const state = useEvidenceRequest(JSON.stringify([search, sigFilter, attempt]), request);
+  const loadError = state.error;
+  const provenance = state.data?.provenance;
+  const rawData = useMemo(() => (state.data?.variants || []).map(variantRow), [state.data]);
 
   const filtered = useMemo(() => {
     let data = rawData;
@@ -92,7 +80,7 @@ export default function VariantExplorer() {
   }
 
   const pathCount = rawData.filter(v => v.significance === 'Pathogenic').length;
-  const vusCount  = rawData.filter(v => v.significance.includes('uncertain') || v.significance === 'VUS').length;
+  const vusCount  = rawData.filter(v => v.significance.toLowerCase().includes('uncertain') || v.significance === 'VUS').length;
 
   return (
     <div className="page-enter">
@@ -100,22 +88,24 @@ export default function VariantExplorer() {
         <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', flexWrap: 'wrap', gap: 12 }}>
           <div>
             <h1>Variant Explorer</h1>
-            <p>ClinVar pathogenicity classifications · GRCh38 · {filtered.length} variants in view</p>
+            <p>ClinVar pathogenicity classifications · GRCh38 · {state.loading ? 'Loading evidence…' : loadError ? 'Evidence unavailable' : `${filtered.length} variants in view`}</p>
           </div>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8, background: 'rgba(56, 189, 248, 0.1)', padding: '6px 14px', borderRadius: 20, border: '1px solid rgba(56, 189, 248, 0.25)' }}>
             <Database size={13} color="#38bdf8" />
             <span style={{ fontSize: 12, fontWeight: 600, color: '#38bdf8' }}>
-              {provenance?.mode === 'gold' ? `Gold table · ${provenance.source_name}` : 'Live source unavailable'}
+              {state.loading ? 'Loading live source…' : provenance?.mode === 'gold' ? `Gold table · ${provenance.source_name}` : 'Live source unavailable'}
             </span>
           </div>
         </div>
       </div>
 
       <div className="page-body">
-        {provenance && <ProvenanceDrawer source={provenance.source_name} artifact={provenance.source_artifact} release={provenance.source_release || provenance.genome_build} run={provenance.pipeline_run_id || provenance.lineage_recorded_at_utc} timestamp={provenance.lineage_recorded_at_utc} disclaimer={provenance.disclaimer} />}
-        {loadError && <div className="alert alert-warn"><Database size={16} /> {loadError} No curated or mock variant panel is substituted.</div>}
+        {import.meta.env.VITE_CONTEXT_REVIEW_ENABLED === 'true' && <ContextReview />}
+        {provenance && <ProvenanceDrawer source={provenance.source_name} artifact={provenance.source_artifact} release={provenance.source_release} referenceBuild={provenance.reference_build || provenance.genome_build} run={provenance.pipeline_run_id} timestamp={provenance.lineage_recorded_at_utc} disclaimer={provenance.disclaimer} />}
+        <p className="v2-source">Counts summarize up to 100 returned rows. Phenotypes are source-reported ClinVar text, including any source missingness labels. Population-specific frequencies are supplied by a separately pinned biological supplement when exact alleles match. Missing or unqueried frequency is not zero.</p>
+        {loadError && <div className="alert alert-warn" role="alert"><Database size={16} /> {loadError} No curated or mock variant panel is substituted. <button className="btn btn-secondary" onClick={() => setAttempt(value => value + 1)}>Retry variants</button></div>}
         {/* Summary badges */}
-        <div style={{ display: 'flex', gap: 12, marginBottom: 20, flexWrap: 'wrap' }}>
+        {!state.loading && !loadError && <div style={{ display: 'flex', gap: 12, marginBottom: 20, flexWrap: 'wrap' }}>
           <div className="card" style={{ flex: '0 0 auto', padding: '14px 20px', display: 'flex', alignItems: 'center', gap: 12 }}>
             <span style={{ fontSize: 20 }}>⚠️</span>
             <div>
@@ -134,12 +124,12 @@ export default function VariantExplorer() {
             <span style={{ fontSize: 20 }}>✅</span>
             <div>
               <div style={{ fontSize: 22, fontWeight: 800, color: 'var(--accent-green)' }}>
-                {rawData.filter(v => v.significance.includes('Benign')).length}
+                {rawData.filter(v => v.significance.toLowerCase().includes('benign')).length}
               </div>
               <div style={{ fontSize: 11, color: 'var(--text-muted)' }}>Benign / Likely benign</div>
             </div>
           </div>
-        </div>
+        </div>}
 
         <div className="card">
           {/* Controls */}
@@ -149,7 +139,8 @@ export default function VariantExplorer() {
               <input
                 className="input-field"
                 style={{ paddingLeft: 32 }}
-                placeholder="Search gene, chr, significance…"
+                aria-label="Search variants by gene"
+                placeholder="Search gene…"
                 value={search}
                 onChange={e => setSearch(e.target.value)}
               />
@@ -170,17 +161,38 @@ export default function VariantExplorer() {
             </div>
           </div>
 
-          <div style={{ overflowX: 'auto' }}>
+          {compact && <div className="variant-sort-controls">
+            <label htmlFor={sortId}>Sort variants by</label>
+            <select id={sortId} className="input-field" value={sortKey} onChange={event => { setSortKey(event.target.value); setSortDir('asc'); }}>
+              {Object.entries(SORT_FIELDS).map(([key, label]) => <option key={key} value={key}>{label}</option>)}
+            </select>
+            <button type="button" className="btn btn-secondary" onClick={() => setSortDir(value => value === 'asc' ? 'desc' : 'asc')}>Order: {sortDir === 'asc' ? 'ascending' : 'descending'}</button>
+          </div>}
+          {compact ? <ul className="context-review-cards variant-card-list" aria-label="Variant results" aria-busy={state.loading}>
+            {filtered.map(v => <li key={v.id}>
+              <h3>{v.gene}</h3>
+              {v.variationId && <Link to={`/evidence-graph?variation_id=${encodeURIComponent(v.variationId)}`}>Inspect evidence for ClinVar {v.variationId}</Link>}
+              <dl>
+                <div><dt>Chromosome</dt><dd>{v.chr}</dd></div>
+                <div><dt>Position</dt><dd>{v.pos?.toLocaleString() ?? 'Not recorded'}</dd></div>
+                <div><dt>Reference allele</dt><dd><AlleleValue value={v.ref} label="reference allele" /></dd></div>
+                <div><dt>Alternate allele</dt><dd><AlleleValue value={v.alt} label="alternate allele" /></dd></div>
+                <div><dt>Significance</dt><dd>{v.significance}</dd></div>
+                <div><dt>Associated phenotype</dt><dd>{v.disease}</dd></div>
+                <div><dt>Allele frequency</dt><dd>{v.af}<FrequencyEvidence observations={v.populationFrequencies} /><details><summary>Frequency availability</summary><p>{v.afReason}</p></details></dd></div>
+              </dl>
+            </li>)}
+          </ul> : <div className="variant-results-table" role="region" aria-label="Variant results table" tabIndex={0} aria-busy={state.loading}>
             <table className="data-table">
               <thead>
                 <tr>
-                  <th onClick={() => toggleSort('gene')}>Gene <SortIcon col="gene" sortKey={sortKey} sortDir={sortDir} /></th>
-                  <th onClick={() => toggleSort('chr')}>Chr <SortIcon col="chr" sortKey={sortKey} sortDir={sortDir} /></th>
-                  <th onClick={() => toggleSort('pos')}>Position <SortIcon col="pos" sortKey={sortKey} sortDir={sortDir} /></th>
+                  <th scope="col" aria-sort={sortKey === 'gene' ? (sortDir === 'asc' ? 'ascending' : 'descending') : 'none'}><button type="button" className="sort-button" onClick={() => toggleSort('gene')} aria-label="Sort by Gene">Gene <SortIcon col="gene" sortKey={sortKey} sortDir={sortDir} /></button></th>
+                  <th scope="col" aria-sort={sortKey === 'chr' ? (sortDir === 'asc' ? 'ascending' : 'descending') : 'none'}><button type="button" className="sort-button" onClick={() => toggleSort('chr')} aria-label="Sort by Chr">Chr <SortIcon col="chr" sortKey={sortKey} sortDir={sortDir} /></button></th>
+                  <th scope="col" aria-sort={sortKey === 'pos' ? (sortDir === 'asc' ? 'ascending' : 'descending') : 'none'}><button type="button" className="sort-button" onClick={() => toggleSort('pos')} aria-label="Sort by Position">Position <SortIcon col="pos" sortKey={sortKey} sortDir={sortDir} /></button></th>
                   <th>Change</th>
-                  <th onClick={() => toggleSort('significance')}>Significance <SortIcon col="significance" sortKey={sortKey} sortDir={sortDir} /></th>
+                  <th scope="col" aria-sort={sortKey === 'significance' ? (sortDir === 'asc' ? 'ascending' : 'descending') : 'none'}><button type="button" className="sort-button" onClick={() => toggleSort('significance')} aria-label="Sort by Significance">Significance <SortIcon col="significance" sortKey={sortKey} sortDir={sortDir} /></button></th>
                   <th>Associated Phenotype</th>
-                  <th onClick={() => toggleSort('af')}>Allele Freq <SortIcon col="af" sortKey={sortKey} sortDir={sortDir} /></th>
+                  <th scope="col">Population allele frequencies</th>
                 </tr>
               </thead>
               <tbody>
@@ -190,33 +202,34 @@ export default function VariantExplorer() {
                       <span style={{ fontWeight: 700, color: 'var(--accent-primary)', fontFamily: 'JetBrains Mono, monospace' }}>
                         {v.gene}
                       </span>
+                      {v.variationId && <div><Link to={`/evidence-graph?variation_id=${encodeURIComponent(v.variationId)}`}>ClinVar {v.variationId} evidence</Link></div>}
                     </td>
                     <td><span className="badge badge-default">{v.chr}</span></td>
-                    <td style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 12 }}>{v.pos.toLocaleString()}</td>
+                    <td style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 12 }}>{v.pos?.toLocaleString() ?? 'Not recorded'}</td>
                     <td>
                       <span style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 12 }}>
                         <span style={{ color: 'var(--accent-rose)' }}>{v.ref}</span>
-                        {' → '}
+                        {' to '}
                         <span style={{ color: 'var(--accent-green)' }}>{v.alt}</span>
                       </span>
                     </td>
                     <td><span className={`badge ${sigBadge(v.significance)}`}>{v.significance}</span></td>
-                    <td style={{ maxWidth: 220, overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap', fontSize: 12 }}>
+                    <td style={{ fontSize: 12 }}>
                       {v.disease}
                     </td>
                     <td style={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 12, color: 'var(--text-secondary)' }}>
-                      {v.af}
+                      {v.af}<FrequencyEvidence observations={v.populationFrequencies} /><details><summary>Frequency availability</summary><p>{v.afReason}</p></details>
                     </td>
                   </tr>
                 ))}
               </tbody>
             </table>
+          </div>}
             {filtered.length === 0 && (
-              <div style={{ textAlign: 'center', padding: '36px', color: 'var(--text-muted)', fontSize: 13 }}>
-                No variants match your query.
+              <div role="status" style={{ textAlign: 'center', padding: '36px', color: 'var(--text-muted)', fontSize: 13 }}>
+                {state.loading ? 'Loading variant evidence…' : loadError ? 'Variant evidence unavailable.' : 'No variants match your query.'}
               </div>
             )}
-          </div>
         </div>
       </div>
     </div>

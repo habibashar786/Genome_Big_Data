@@ -1,0 +1,71 @@
+{
+  "schema_version": "context-review-v1",
+  "variation_id": "6978",
+  "record_shape": "ClassifiedRecord/SimpleAllele",
+  "acceptance_states": {
+    "review_display_export": "engineering_candidate",
+    "scientific_review": "pending_reviewer",
+    "accepted_identity": "not_approved",
+    "gene_analysis": "not_authorized",
+    "model_inputs": "not_authorized"
+  },
+  "identity_counts": {
+    "conflict": 1
+  },
+  "capture_status": "captured",
+  "total_relationships": 1,
+  "offset": 0,
+  "limit": 1,
+  "relationships": [
+    {
+      "source_ordinal": 1,
+      "raw_attributes": {
+        "Symbol": "SLC22A18",
+        "FullName": "solute carrier family 22 member 18",
+        "GeneID": "5002",
+        "HGNC_ID": "HGNC:10964",
+        "Source": "submitted",
+        "RelationshipType": "within single gene"
+      },
+      "relationship_context": {
+        "scope": "ClassifiedRecord/SimpleAllele",
+        "component_ordinal": null
+      },
+      "identity_status": "conflict",
+      "identity_reasons": [
+        "symbol_conflict"
+      ],
+      "entity_type": "protein-coding",
+      "exact_entity_id": null,
+      "reference_sha256": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd",
+      "reference_evidence": {
+        "#tax_id": "9606",
+        "Symbol": "SLC67A1",
+        "chromosome": "11",
+        "dbXrefs": "MIM:602631|HGNC:HGNC:10964|Ensembl:ENSG00000110628|AllianceGenome:HGNC:10964",
+        "type_of_gene": "protein-coding"
+      },
+      "effect_status": "unassessed",
+      "quality_credit": false
+    }
+  ],
+  "components": [],
+  "source_loci": [],
+  "preferred_locus": null,
+  "coordinate_status": "exact_start_stop",
+  "snapshot": {
+    "population_sha256": "d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f",
+    "contract_sha256": "5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c",
+    "manifest_sha256": "95f82b6926b8605923712fe48fc0e34a6535e3625221e1d369332dade216a2a0",
+    "locus_review_sha256": "f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5",
+    "artifact_sha256": {
+      "annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+      "relationships.parquet": "dcd50c7f31bedbf4aea49181d4d10ec9c2ac221c8704bf7ef7579a85454b3364"
+    },
+    "retrieved_utc": "2026-10-23T21:11:09.477854+00:00"
+  },
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "disclaimer": "Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending."
+}

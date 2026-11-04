@@ -1,0 +1,11 @@
+{
+  "args": [
+    "docker",
+    "network",
+    "ls",
+    "-q",
+    "--filter",
+    "label=com.docker.compose.project=genomeflow-context-soak-20261026"
+  ],
+  "returncode": 0
+}

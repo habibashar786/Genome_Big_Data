@@ -1,0 +1,14 @@
+{
+  "question": "What did Narrator actually announce? Report whether Review VariationID, Inspect source context, 15592 gate blocked/pending, and 3572 showing 51 through 100 of 137 were heard; note missing/repeated output.",
+  "readiness_response_verbatim": "I can listen now",
+  "listening_response_verbatim": "yes",
+  "interpretation": "Affirmative listening feedback for requested checks; not an itemized transcript or independent approval.",
+  "native_keyboard_focus_acceptance": false,
+  "limitation": "Native UIA repeatedly reported address bar focus despite page interactions. Functional mouse/pagination outcomes verified; full keyboard/focus acceptance remains open.",
+  "native_functional_cases_before_group_role_fix": [
+    "15592 blocked/pending, 1 through 3 of 3",
+    "3572 blocked/pending, 51 through 100 of 137"
+  ],
+  "after_group_role_fix": "3572 page one verified with named pagination group; final application audit 0 violations/0 incomplete",
+  "independent_accessibility_approval": false
+}

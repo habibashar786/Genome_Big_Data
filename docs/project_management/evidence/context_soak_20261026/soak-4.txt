@@ -1,0 +1,21 @@
+{
+  "requests": 960,
+  "concurrency": 8,
+  "elapsed_s": 3.995481175952591,
+  "requests_per_second": 240.27143608582253,
+  "p50_ms": 31.33634099503979,
+  "p95_ms": 52.05486202612519,
+  "max_ms": 126.04038696736097,
+  "errors": 0,
+  "client_setup_outside_measurement_ms": 0.00014493707567453384,
+  "population_quantile_sample": false,
+  "engineering_guardrails": {
+    "warm_p95_under_1000ms": true,
+    "no_errors_or_cross_id_responses": true
+  },
+  "not_a_production_sla_or_capacity_claim": true
+}
+
+STDERR:
+ Container genomeflow-context-soak-20261026-runner-run-b07f386a582d Creating 
+ Container genomeflow-context-soak-20261026-runner-run-b07f386a582d Created 

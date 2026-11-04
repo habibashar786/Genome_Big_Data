@@ -1,0 +1,39 @@
+{
+  "intermediate_image": {
+    "tag": "genomeflow-context-api:perf01-20261024",
+    "id": "sha256:2c61b1fd4cf4548c00021f56605d13bcc6610ccb613d2e784e1c759e63bceffe",
+    "layers": [
+      "sha256:9b35de7893378218e365c34c2c735fb0032a859112fb7345ca8ea73f9aa1db70",
+      "sha256:535ecd2088497f5955e24fd33c534fc9ba37fb717a33a841315a358dd4ff8b35",
+      "sha256:536ebec0f9d8119e620ed0e261faa2cfdeab88621f35924fb0ec74f646b5c53b",
+      "sha256:b8a5c0b25a3657c3b43a3a4cf1815f27fd7ca6c8bc3ffd36164f90731ca83db4",
+      "sha256:ccf79205eea3736370c589d39cad1c15f84e6e57b982192035ecd4dbd20eb4e7",
+      "sha256:4fb290a9c01c969bd810fe90dc9d4a1bebd26bf15f61d3aa3ebc251c8272c060",
+      "sha256:d5f060973c94901bdc3b53e086b0c7c7613d26813065abb568ec3ed2b7c9fa3d",
+      "sha256:0cf010b10b294200dfa330a5d51b14e97937c86bdffeedaf7fd8a8aed86182a8",
+      "sha256:e1180880be9ffaec299706bd7c35f67b01f7fa6cf758760d6eeaa62f8043d762",
+      "sha256:3053d1c460f1da007d6021e62d8aad2d290f6e820210f6b2243468defa1483a6",
+      "sha256:923481a0bf3a1fa3faf6397dc55cf79da7522de536ddc58cf879ef6cee1764d7",
+      "sha256:abce597ab045e98ed5d374e64c4547f2fb37a5c160bca38842c9d82549476a0a",
+      "sha256:40cfd67390a592d655b40851f68e6d152d592aef92464b8bf4617354d4f0eef2",
+      "sha256:1024ef627d4d134c2ee485e980d5ca7cbf9f3cb6915a820cea1d11929cc976c5",
+      "sha256:abb9b6ddb6c33ee7a8e799a518faf632381dcc95bcf7b68754e0c6f30bdb3dd2",
+      "sha256:d4a8cdcf11ebb004a2695412f5d2fce551c10ed34cc36585ff0b7cda049a984f",
+      "sha256:2c22991f0aee6d60ec2daf0eb452e9a43443373241cd67f68e7fac2d207e14d6",
+      "sha256:976505986e042740b9e846de0e39c77208f045d8ae9747c75b7f192de193ffbc",
+      "sha256:77a99f9b4add27f8821bc77aeabf8ebdc49aafbf22077313751d6f980fb0fe74",
+      "sha256:6a319d120e18f3ed58d4c770a2d6820b19189ba94956a4f6518dc40eaf533414",
+      "sha256:b511a607286d632dcc6c4576ed622cd502b452d1bb2e10f4eeb38bbe1967dfcf",
+      "sha256:e8e2163b32af843ec2cb3293d74e5ecc639e51ffd7aecbf5c354216a78604da7"
+    ],
+    "source_preserved_at": "docs\\project_management\\evidence\\context_cleanup_20261024\\intermediate_image_source"
+  },
+  "completed_initializer": {
+    "name": "genomeflow_airflow_init",
+    "id": "be830391f0a5"
+  },
+  "retained_review_images": [
+    "genomeflow-context-api:review-20261024",
+    "genomeflow-context-api:perf01-final-20261024"
+  ]
+}

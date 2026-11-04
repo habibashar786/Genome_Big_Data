@@ -1,0 +1,17 @@
+[
+  {
+    "host": "localhost:5000",
+    "status": 200,
+    "expected": 200
+  },
+  {
+    "host": "mlflow:5000",
+    "status": 200,
+    "expected": 200
+  },
+  {
+    "host": "untrusted.invalid",
+    "status": 403,
+    "expected": 403
+  }
+]

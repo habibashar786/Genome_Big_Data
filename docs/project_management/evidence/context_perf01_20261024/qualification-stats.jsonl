@@ -1,0 +1,2 @@
+{"BlockIO":"45.1kB / 0B","CPUPerc":"1.02%","Container":"genomeflow-context-perf01-20261024-api-1","ID":"5351eca7fa19","MemPerc":"41.97%","MemUsage":"1.259GiB / 3GiB","Name":"genomeflow-context-perf01-20261024-api-1","NetIO":"843kB / 9.83MB","PIDs":"78"}
+{"BlockIO":"0B / 0B","CPUPerc":"0.00%","Container":"genomeflow-context-perf01-20261024-frontend-1","ID":"7d87e7efbbdd","MemPerc":"5.74%","MemUsage":"14.7MiB / 256MiB","Name":"genomeflow-context-perf01-20261024-frontend-1","NetIO":"10.5MB / 10.9MB","PIDs":"19"}

@@ -1,0 +1,99 @@
+{
+  "prepared_utc": "2026-10-31T08:40:22.089548+00:00",
+  "scope": "all legacy-unresolved variants; retained evidence only",
+  "variants": 49981,
+  "unresolved_variants": 2895,
+  "review_buckets": {
+    "descriptive_or_missing_gene_annotation": 2431,
+    "non_gene_entity_applicability": 448,
+    "gene_identifier_or_target_unestablished": 11,
+    "identifier_or_chromosome_conflict": 5
+  },
+  "description_token_counts": {
+    "reported_gene_set_with_named_subset": 1339,
+    "reported_gene_count_no_named_genes": 981,
+    "missing_gene_annotation": 111,
+    "unrecognized_annotation": 1
+  },
+  "entity_token_counts": {
+    "biological-region / exact_biological_region_annotation_verified": 1189,
+    "other / other_or_unknown_type_requires_model_review": 2
+  },
+  "record_shapes": {
+    "ClassifiedRecord/SimpleAllele": 2895
+  },
+  "coordinate_states": {
+    "exact_inner_bounds": 2734,
+    "exact_start_stop": 159,
+    "exact_outer_bounds": 1,
+    "multiple_source_loci_review": 1
+  },
+  "structural_effect_findings": {
+    "copy_loss_overlap_geometry_only": 1265,
+    "copy_gain_overlap_geometry_only": 1128,
+    "outside_bounded_interval_scope": 340,
+    "not_in_structural_review": 148,
+    "deletion_gene_span_geometry_only": 7,
+    "deletion_partial_overlap_geometry_only": 4,
+    "no_gene_overlap_recorded": 3
+  },
+  "source_empty_variants": 111,
+  "unresolved_relationship_entries": 452968,
+  "relationship_identity_states": {
+    "identified": 451726,
+    "conflict": 995,
+    "missing": 247
+  },
+  "variants_with_identified_conventional_gene_context": 2756,
+  "variants_with_conflict_or_missing_identity": 802,
+  "context_by_legacy_bucket": {
+    "descriptive_or_missing_gene_annotation": {
+      "variants": 2431,
+      "source_empty": 111,
+      "with_gene_context": 2318,
+      "with_identity_issue": 780
+    },
+    "gene_identifier_or_target_unestablished": {
+      "variants": 11,
+      "source_empty": 0,
+      "with_gene_context": 8,
+      "with_identity_issue": 4
+    },
+    "identifier_or_chromosome_conflict": {
+      "variants": 5,
+      "source_empty": 0,
+      "with_gene_context": 1,
+      "with_identity_issue": 4
+    },
+    "non_gene_entity_applicability": {
+      "variants": 448,
+      "source_empty": 0,
+      "with_gene_context": 429,
+      "with_identity_issue": 14
+    }
+  },
+  "scientific_approval": false,
+  "legacy_gate_blocked": true,
+  "quality_credit": false,
+  "input_sha256": {
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\docs\\project_management\\evidence\\population_shapes_20261024\\scientific_evidence_packet.json": "0631a3a50342c52fbc08ca63ed21127274ed537682b2d3e44c1ff05913150aa9",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\reconciliation-rerun-20261031\\summary.json": "4f893f1984dbde77273b6a0fc2387c8c7eb7b6ce6c9086db29df7ade446ec528",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\reconciliation-rerun-20261031\\pending_gene_tokens.csv": "8797c508401879371bd10169b1fa8777d952b87849fa94c5e51cf29cab4dda89",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\population-shapes-20261024\\annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\population-shapes-20261024\\relationships.parquet": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\population-shapes-20261024\\population.json": "b959f90de11482a34c05d02c809b5f13733ad28766af41bcf6c22d243cde8aff",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\population-shapes-20261024\\validation_summary.json": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\population-shapes-20261024\\identity_investigation.csv": "e48aa34f6e6650dd545711abf6aec03453abb0d3573452d3c8113ed60cb1384c",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\population-shapes-20261024\\variant_scientific_queue.csv": "6957a3188550f5ff1d8da50648500d446c96657013fe2d71fef9212bdd57c8a0",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\population-shapes-20261024\\coordinate_investigation.csv": "5d27bb21d5c85527a8fa55641c0ad7258a2e282ab965c19ea279ebaacbdd9e45",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\population-shapes-20261024\\multi_locus_investigation.json": "f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\reconciliation-rerun-20261031\\gold\\fact_variant.parquet": "cc10a2dc240ff3972bca35c4d16afeeb9fe7558bc8037851d7a4cc460d1a61a5",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\reconciliation-rerun-20261031\\gold\\bridge_variant_gene.parquet": "06c97dec7be409b0984bcf20b049bcb9eb5aa9bb17dc6a65a27dd91c91134f9b",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\reconciliation-rerun-20261031\\gold\\variant_gene_audit.parquet": "90f846c36bac6c81fb5ff13a1dec721370125c1cec69ec9420525e216167f8e8",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\reconciliation-rerun-20261031\\gold\\dim_gene.parquet": "fff6208a2592fc54df7d49dd480e5a5f16b53a5e06450486bcbb2fb6ac235f9f",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\reconciliation-rerun-20261031\\gold\\variant_description_review.parquet": "41354999622bc8181cc7e7fd4c115e2daaeff58f2da4ae6a2a01287c045c5790",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\reconciliation-rerun-20261031\\gold\\variant_entity_annotation.parquet": "6ce3607dd0c43378e5b322db1bb1abf143940890250e58f1455d288277c49065",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\reconciliation-rerun-20261031\\gold\\variant_structural_effect_review.parquet": "9b469019ecb969f502100c6d4509d81338b9c3d26cd6a615314969f197b3ce6a"
+  },
+  "inputs_unchanged": true
+}

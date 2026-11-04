@@ -7,7 +7,10 @@ from __future__ import annotations
 
 import pandas as pd
 
-from data_transformation.silver_promoters import ClinVarSilverPromoter, EnsemblSilverPromoter
+from data_transformation.silver_promoters import (
+    ClinVarSilverPromoter,
+    EnsemblSilverPromoter,
+)
 
 
 def test_ensembl_transform_coerces_and_drops_bad_coordinates():

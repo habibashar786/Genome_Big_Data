@@ -1,0 +1,14 @@
+[
+  {
+    "name": "/genomeflow_api",
+    "image": "sha256:b08379ab839d681e46d79ddc1d5ebbda95cad19fa2f69201846c637df5fcc4e1",
+    "started_at": "2026-10-22T18:17:51.801229134Z",
+    "running": true
+  },
+  {
+    "name": "/genomeflow_frontend",
+    "image": "sha256:2ece0b752e3413d1b2200c4db2d744794835da11c4ca4ab2c970d7c4c00f539f",
+    "started_at": "2026-10-22T18:23:09.207631612Z",
+    "running": true
+  }
+]

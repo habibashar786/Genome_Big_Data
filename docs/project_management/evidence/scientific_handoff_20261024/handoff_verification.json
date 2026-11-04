@@ -1,0 +1,50 @@
+{
+  "date_local": "2026-10-24",
+  "handoff_sha256": "f55f43e556550ad1e237951cf644f6be08ea6eef880b508e670f5ab6e5c4c5b2",
+  "review_bundle_sha256": "a05eae4e7eec8852b57066a163e0888bc1309402f5855a327e8d87516c7ac032",
+  "decision_template_sha256": "553e916955d8821f00b4d3c35d511cc32679bcbcdd3bf200bd75c051495ac02d",
+  "evidence_links_verified": 19,
+  "review_artifacts_verified": 15,
+  "live_file_pins_unchanged": 100,
+  "fresh_schedules": [
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v1",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v2",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v3",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v4",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v5",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v6",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v7",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v8",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v9",
+      "is_paused": true
+    }
+  ],
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "runtime_activation_authorized": false
+}

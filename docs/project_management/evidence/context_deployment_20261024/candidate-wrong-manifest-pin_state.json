@@ -1,0 +1,746 @@
+[
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 503,
+    "ms": 46.97832197416574,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:32 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "91"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "5a45681ce03e45d2bb10c46ee145f04f"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 91,
+    "body_sha256": "8ceb898aa6d73a02c5991df6993b4181dd5fac506f7bc546f24dd38b39168d8a",
+    "body": "{\"detail\":\"Pinned source context evidence failed validation; no substitute was generated.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/15592",
+    "status": 503,
+    "ms": 7.240629987791181,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:32 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "91"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "402600cb1b1747de9de1fab8cf5a61d3"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 91,
+    "body_sha256": "8ceb898aa6d73a02c5991df6993b4181dd5fac506f7bc546f24dd38b39168d8a",
+    "body": "{\"detail\":\"Pinned source context evidence failed validation; no substitute was generated.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/2374",
+    "status": 503,
+    "ms": 28.887399996165186,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:32 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "91"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "122c1a0b029e432891d4f5c2465f93b7"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 91,
+    "body_sha256": "8ceb898aa6d73a02c5991df6993b4181dd5fac506f7bc546f24dd38b39168d8a",
+    "body": "{\"detail\":\"Pinned source context evidence failed validation; no substitute was generated.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/6978",
+    "status": 503,
+    "ms": 8.46699596149847,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:33 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "91"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "a40711c7fc1b42e693f1fd0415b32173"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 91,
+    "body_sha256": "8ceb898aa6d73a02c5991df6993b4181dd5fac506f7bc546f24dd38b39168d8a",
+    "body": "{\"detail\":\"Pinned source context evidence failed validation; no substitute was generated.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 503,
+    "ms": 8.814005996100605,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:33 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "91"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "2039c9e0f11d4692b29afadf9238e319"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 91,
+    "body_sha256": "8ceb898aa6d73a02c5991df6993b4181dd5fac506f7bc546f24dd38b39168d8a",
+    "body": "{\"detail\":\"Pinned source context evidence failed validation; no substitute was generated.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/15592",
+    "status": 503,
+    "ms": 7.1259079850278795,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:33 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "91"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "516b115000aa4b8b87e0529051543436"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 91,
+    "body_sha256": "8ceb898aa6d73a02c5991df6993b4181dd5fac506f7bc546f24dd38b39168d8a",
+    "body": "{\"detail\":\"Pinned source context evidence failed validation; no substitute was generated.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/2374",
+    "status": 503,
+    "ms": 5.265536019578576,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:33 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "91"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "478d326a22af441c9be23b2947600507"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 91,
+    "body_sha256": "8ceb898aa6d73a02c5991df6993b4181dd5fac506f7bc546f24dd38b39168d8a",
+    "body": "{\"detail\":\"Pinned source context evidence failed validation; no substitute was generated.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/6978",
+    "status": 503,
+    "ms": 5.5071309907361865,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:33 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "91"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "c497d71661cf43e6a293c147193dfcb5"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 91,
+    "body_sha256": "8ceb898aa6d73a02c5991df6993b4181dd5fac506f7bc546f24dd38b39168d8a",
+    "body": "{\"detail\":\"Pinned source context evidence failed validation; no substitute was generated.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 503,
+    "ms": 7.142752001527697,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:33 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "91"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "ebbd5627e0954dba82bbbdeeb40aacdf"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 91,
+    "body_sha256": "8ceb898aa6d73a02c5991df6993b4181dd5fac506f7bc546f24dd38b39168d8a",
+    "body": "{\"detail\":\"Pinned source context evidence failed validation; no substitute was generated.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/15592",
+    "status": 503,
+    "ms": 9.308824024628848,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:33 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "91"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "694ea3e3e42140e2989accf948f01cfc"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 91,
+    "body_sha256": "8ceb898aa6d73a02c5991df6993b4181dd5fac506f7bc546f24dd38b39168d8a",
+    "body": "{\"detail\":\"Pinned source context evidence failed validation; no substitute was generated.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/2374",
+    "status": 503,
+    "ms": 7.514959026593715,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:33 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "91"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "32a79dd1fe9f4f2dac80b59d9f3c20ab"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 91,
+    "body_sha256": "8ceb898aa6d73a02c5991df6993b4181dd5fac506f7bc546f24dd38b39168d8a",
+    "body": "{\"detail\":\"Pinned source context evidence failed validation; no substitute was generated.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/6978",
+    "status": 503,
+    "ms": 7.654633023776114,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 11:56:33 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "91"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "0ab2ac65924c4ce5a19f2846884cabd3"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 91,
+    "body_sha256": "8ceb898aa6d73a02c5991df6993b4181dd5fac506f7bc546f24dd38b39168d8a",
+    "body": "{\"detail\":\"Pinned source context evidence failed validation; no substitute was generated.\"}"
+  }
+]

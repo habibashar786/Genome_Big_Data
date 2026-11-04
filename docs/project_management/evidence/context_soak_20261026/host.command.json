@@ -1,0 +1,9 @@
+{
+  "args": [
+    "docker",
+    "info",
+    "--format",
+    "{{json .}}"
+  ],
+  "returncode": 0
+}

@@ -1,0 +1,8 @@
+{
+  "url": "http://127.0.0.1:5184/evidence-graph?variation_id=198",
+  "variation_id": "198",
+  "verified": "2026-11-04T18:39:33.152Z",
+  "text": "Biological knowledge and population evidence\n\nSupplement status: captured. Reactome memberships describe gene products, not demonstrated variant effects.\n\nSource states: Ensembl: matched observations · Reactome: linked pathways\n\nSnapshot coverage: 301 retained variants. Coverage is bounded; other variants remain explicitly unqueried.\n\n8 population allele-frequency observations\n\nPathway query coverage: 1 of 1 eligible source entities (bounded at five per variant).\n\nExternal snapshot provenance and acquisition states",
+  "scientific_approval": false,
+  "runtime_activation": false
+}

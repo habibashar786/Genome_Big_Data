@@ -1,0 +1,19 @@
+															2627 text Review VariationID
+															2628 edit (settable, string) Review VariationID Value: 39353
+															3470 region Source context result
+																	3472 text Gate blocked · Independent approval pending
+																	3473 text VariationID
+																	3474 text 39353
+																	3484 term VariationID
+																		3485 text VariationID
+																	3486 text 39353
+																	3489 text ClassifiedRecord/Haplotype
+																3496 text Component
+																3498 text : VariationID
+																3499 text 39353
+																	3509 table Source relationships · effects unassessed
+																		3510 text Source relationships · effects unassessed
+																			3519 item CYP2C19 · GeneID 1557
+																			3521 item submitted: within single gene
+																			3522 item ClassifiedRecord/Haplotype/SimpleAllele · Component 1
+																			3524 item unassessed

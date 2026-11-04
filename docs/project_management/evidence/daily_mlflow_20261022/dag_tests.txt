@@ -1,0 +1,24 @@
+............                                                             [100%]
+=============================== warnings summary ===============================
+tests/test_dags.py: 10 warnings
+  /opt/airflow/project/orchestration/dags/genomeflow_batch_pipeline.py:77: UserWarning: The `airflow.decorators.dag` attribute is deprecated. Please use `'airflow.sdk.dag'`.
+    from airflow.decorators import dag, task
+
+tests/test_dags.py: 10 warnings
+  /opt/airflow/project/orchestration/dags/genomeflow_batch_pipeline.py:77: UserWarning: The `airflow.decorators.task` attribute is deprecated. Please use `'airflow.sdk.task'`.
+    from airflow.decorators import dag, task
+
+tests/test_dags.py: 10 warnings
+  /opt/airflow/project/orchestration/dags/genomeflow_batch_pipeline.py:78: UserWarning: The `airflow.utils.task_group.TaskGroup` attribute is deprecated. Please use `'airflow.sdk.TaskGroup'`.
+    from airflow.utils.task_group import TaskGroup
+
+tests/test_dags.py: 10 warnings
+  /opt/airflow/project/orchestration/dags/genomeflow_streaming_demo.py:28: UserWarning: The `airflow.decorators.dag` attribute is deprecated. Please use `'airflow.sdk.dag'`.
+    from airflow.decorators import dag, task
+
+tests/test_dags.py: 10 warnings
+  /opt/airflow/project/orchestration/dags/genomeflow_streaming_demo.py:28: UserWarning: The `airflow.decorators.task` attribute is deprecated. Please use `'airflow.sdk.task'`.
+    from airflow.decorators import dag, task
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+12 passed, 50 warnings in 6.52s

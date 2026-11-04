@@ -1,0 +1,49 @@
+[
+  {
+    "name": "/genomeflow-context-keyboard-security-final-20261026-api-1",
+    "image": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "user": "appuser",
+    "security_opt": [
+      "no-new-privileges:true"
+    ],
+    "cap_drop": [
+      "ALL"
+    ],
+    "read_only": true,
+    "privileged": false,
+    "ports": {},
+    "mounts": [
+      {
+        "Type": "bind",
+        "Source": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\airflow-fresh-20261023-v8\\runs\\94f1d592a7787780\\data_lake\\gold",
+        "Destination": "/gold",
+        "Mode": "ro",
+        "RW": false,
+        "Propagation": "rprivate"
+      },
+      {
+        "Type": "bind",
+        "Source": "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\population-shapes-20261024",
+        "Destination": "/review",
+        "Mode": "ro",
+        "RW": false,
+        "Propagation": "rprivate"
+      }
+    ]
+  },
+  {
+    "name": "/genomeflow-context-keyboard-security-final-20261026-frontend-1",
+    "image": "sha256:53668cbc0d1744d39d5d6ef1df51b12cf10f43982796c735375c5d297c51e718",
+    "user": "101:101",
+    "security_opt": [
+      "no-new-privileges:true"
+    ],
+    "cap_drop": [
+      "ALL"
+    ],
+    "read_only": true,
+    "privileged": false,
+    "ports": {},
+    "mounts": []
+  }
+]

@@ -84,5 +84,11 @@ def platform_status() -> dict:
         "total_services": len(services),
         "services": services,
         "roadmap": {"completed": 21, "total": 24, "next_phase": 22},
-        "verification": {"python_tests": "94/94", "airflow_dags": "2/2", "known_vulnerabilities": 0},
+        "verification": {
+            "status": "unavailable",
+            "python_tests": None,
+            "airflow_dags": None,
+            "known_vulnerabilities": None,
+            "limitations": "Connectivity checks do not execute tests or vulnerability scans. Consult dated verification evidence.",
+        },
     }

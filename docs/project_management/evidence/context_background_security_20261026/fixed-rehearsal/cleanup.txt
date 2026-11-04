@@ -1,0 +1,12 @@
+
+STDERR:
+ Container genomeflow-context-background-security-20261026-fixed-frontend-1 Stopping 
+ Container genomeflow-context-background-security-20261026-fixed-frontend-1 Stopped 
+ Container genomeflow-context-background-security-20261026-fixed-frontend-1 Removing 
+ Container genomeflow-context-background-security-20261026-fixed-frontend-1 Removed 
+ Container genomeflow-context-background-security-20261026-fixed-api-1 Stopping 
+ Container genomeflow-context-background-security-20261026-fixed-api-1 Stopped 
+ Container genomeflow-context-background-security-20261026-fixed-api-1 Removing 
+ Container genomeflow-context-background-security-20261026-fixed-api-1 Removed 
+ Network genomeflow-context-background-security-20261026-fixed_default Removing 
+ Network genomeflow-context-background-security-20261026-fixed_default Removed 

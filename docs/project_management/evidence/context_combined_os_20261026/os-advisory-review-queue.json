@@ -1,0 +1,524 @@
+[
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2005-2541",
+    "packages": [
+      "pkg:deb/debian/tar@1.35%2Bdfsg-3.1?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2005-2541?s=debian&n=tar&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2005-2541",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2007-5686",
+    "packages": [
+      "pkg:deb/debian/shadow@1%3A4.17.4-2?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2007-5686?s=debian&n=shadow&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2007-5686",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2010-0928",
+    "packages": [
+      "pkg:deb/debian/openssl@3.5.7-1~deb13u3?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">=3.2.1-3",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2010-0928?s=debian&n=openssl&ns=debian&t=deb&osn=debian&osv=13&vr=%3E%3D3.2.1-3",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2010-0928",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2010-4756",
+    "packages": [
+      "pkg:deb/debian/glibc@2.41-12%2Bdeb13u4?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2010-4756?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2010-4756",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2011-3374",
+    "packages": [
+      "pkg:deb/debian/apt@3.0.3?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2011-3374?s=debian&n=apt&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2011-3374",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2011-4116",
+    "packages": [
+      "pkg:deb/debian/perl@5.40.1-6%2Bdeb13u1?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2011-4116?s=debian&n=perl&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2011-4116",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2013-4392",
+    "packages": [
+      "pkg:deb/debian/systemd@257.13-1~deb13u1?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2013-4392?s=debian&n=systemd&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2013-4392",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2017-18018",
+    "packages": [
+      "pkg:deb/debian/coreutils@9.7-3?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2017-18018?s=debian&n=coreutils&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2017-18018",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2018-20796",
+    "packages": [
+      "pkg:deb/debian/glibc@2.41-12%2Bdeb13u4?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2018-20796?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2018-20796",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2019-1010022",
+    "packages": [
+      "pkg:deb/debian/glibc@2.41-12%2Bdeb13u4?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2019-1010022?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2019-1010022",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2019-1010023",
+    "packages": [
+      "pkg:deb/debian/glibc@2.41-12%2Bdeb13u4?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2019-1010023?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2019-1010023",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2019-1010024",
+    "packages": [
+      "pkg:deb/debian/glibc@2.41-12%2Bdeb13u4?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2019-1010024?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2019-1010024",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2019-1010025",
+    "packages": [
+      "pkg:deb/debian/glibc@2.41-12%2Bdeb13u4?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2019-1010025?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2019-1010025",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2019-9192",
+    "packages": [
+      "pkg:deb/debian/glibc@2.41-12%2Bdeb13u4?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2019-9192?s=debian&n=glibc&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2019-9192",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2021-45346",
+    "packages": [
+      "pkg:deb/debian/sqlite3@3.46.1-7%2Bdeb13u2?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2021-45346?s=debian&n=sqlite3&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2021-45346",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2022-0563",
+    "packages": [
+      "pkg:deb/debian/util-linux@2.41.5-0%2Bdeb13u1?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2022-0563?s=debian&n=util-linux&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2022-0563",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2023-31437",
+    "packages": [
+      "pkg:deb/debian/systemd@257.13-1~deb13u1?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2023-31437?s=debian&n=systemd&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2023-31437",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2023-31438",
+    "packages": [
+      "pkg:deb/debian/systemd@257.13-1~deb13u1?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2023-31438?s=debian&n=systemd&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2023-31438",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2023-31439",
+    "packages": [
+      "pkg:deb/debian/systemd@257.13-1~deb13u1?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2023-31439?s=debian&n=systemd&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2023-31439",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2025-5278",
+    "packages": [
+      "pkg:deb/debian/coreutils@9.7-3?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2025-5278?s=debian&n=coreutils&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2025-5278",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2025-70873",
+    "packages": [
+      "pkg:deb/debian/sqlite3@3.46.1-7%2Bdeb13u2?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2025-70873?s=debian&n=sqlite3&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2025-70873",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2026-102473",
+    "packages": [
+      "pkg:deb/debian/dash@0.5.12-12?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2026-102473?s=debian&n=dash&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2026-102473",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2026-102474",
+    "packages": [
+      "pkg:deb/debian/dash@0.5.12-12?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2026-102474?s=debian&n=dash&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2026-102474",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2026-53910",
+    "packages": [
+      "pkg:deb/debian/diffutils@1%3A3.10-4?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2026-53910?s=debian&n=diffutils&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2026-53910",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2026-56391",
+    "packages": [
+      "pkg:deb/debian/coreutils@9.7-3?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2026-56391?s=debian&n=coreutils&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2026-56391",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2026-56392",
+    "packages": [
+      "pkg:deb/debian/coreutils@9.7-3?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "LOW",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2026-56392?s=debian&n=coreutils&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2026-56392",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2025-45582",
+    "packages": [
+      "pkg:deb/debian/tar@1.35%2Bdfsg-3.1?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "MEDIUM",
+    "affected_range": ">=1.35+dfsg-3.1",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2025-45582?s=debian&n=tar&ns=debian&t=deb&osn=debian&osv=13&vr=%3E%3D1.35%2Bdfsg-3.1",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2025-45582",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "api",
+    "image_id": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+    "cve": "CVE-2026-85091",
+    "packages": [
+      "pkg:deb/debian/zlib@1%3A1.3.dfsg%2Breally1.3.1-1?os_distro=trixie&os_name=debian&os_version=13"
+    ],
+    "severity": "HIGH",
+    "affected_range": ">0",
+    "scanner_fixed_version": "not fixed",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2026-85091?s=debian&n=zlib&ns=debian&t=deb&osn=debian&osv=13&vr=%3E0",
+    "vendor_reference": "https://security-tracker.debian.org/tracker/CVE-2026-85091",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  },
+  {
+    "candidate": "frontend",
+    "image_id": "sha256:53668cbc0d1744d39d5d6ef1df51b12cf10f43982796c735375c5d297c51e718",
+    "cve": "CVE-2026-107891",
+    "packages": [
+      "pkg:apk/alpine/musl@1.2.6-r3?os_name=alpine&os_version=3.24"
+    ],
+    "severity": "UNSPECIFIED",
+    "affected_range": "<1.2.6-r6",
+    "scanner_fixed_version": "1.2.6-r6",
+    "scanner_reference": "https://scout.docker.com/v/CVE-2026-107891?s=alpine&n=musl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.2.6-r6",
+    "vendor_reference": "https://security.alpinelinux.org/vuln/CVE-2026-107891",
+    "review_note": "No automatic not-affected conclusion. Confirm source/binary applicability, exposure and supported remedy; named independent disposition required.",
+    "reviewer": null,
+    "decision": null,
+    "risk_accepted": false,
+    "suppressed": false
+  }
+]

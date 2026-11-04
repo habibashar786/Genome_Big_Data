@@ -1,0 +1,30 @@
+{
+  "original_affected_variants": 802,
+  "original_issue_entries": 1242,
+  "technically_resolved_entries": 660,
+  "remaining_issue_entries": 582,
+  "remaining_affected_variants": 461,
+  "variants_with_all_identity_issues_resolved": 341,
+  "methods": {
+    "exact_geneid_hgnc_current_or_previous_symbol": 660,
+    "unresolved_requires_review": 582
+  },
+  "history_entry_states": {
+    "not_applicable": 995,
+    "replacement_candidate_not_applied": 191,
+    "discontinued_without_replacement": 56
+  },
+  "scientific_approval": false,
+  "gene_bridge_changes": 0,
+  "legacy_gate_changed": false,
+  "inputs_unchanged": true,
+  "input_sha256": {
+    ".tools\\scientific-review-20261031\\unresolved_relationship_evidence.parquet": "ff204bd8b61b5e6811c588591a17a0c8b4b18e1e5415f2665c2390d2c9f6290b",
+    ".tools\\population-shapes-20261024\\identity_investigation.csv": "e48aa34f6e6650dd545711abf6aec03453abb0d3573452d3c8113ed60cb1384c",
+    ".tools\\airflow-fresh-20261023-v8\\runs\\94f1d592a7787780\\data_lake\\bronze\\hgnc_reference\\hgnc_complete_set.tsv": "12363916be36f8f6f91879b0faade4eeaac973722de7136ec61329b77f2c2f91",
+    ".tools\\airflow-fresh-20261023-v8\\runs\\94f1d592a7787780\\data_lake\\bronze\\hgnc_reference\\manifest.json": "369effea1038058ebda12ce5d06f1c4cb38bea651cde2d755bec5887dfc28255",
+    ".tools\\population-shapes-history-20261024\\gene_history.gz": "71fd28c314995363e49ceb6dd7e321892a20e915726a8c3b46a740f8e992bcc3",
+    ".tools\\population-shapes-history-20261024\\history_review.json": "9ad2a28428137bdc3b995f5018bb2588d98a8a7f226faac3b24f6c27ca8e0dba"
+  },
+  "candidate_sha256": "0eb2a459f47ac6e5601601a04a6e3ccec1fd8319fddbc281a8cf32b7455c5e02"
+}

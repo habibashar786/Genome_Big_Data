@@ -1,0 +1,77 @@
+{
+  "complete": true,
+  "cold": [
+    {
+      "requests": 8,
+      "concurrency": 8,
+      "elapsed_s": 4.560955125023611,
+      "requests_per_second": 1.7540185730195244,
+      "p50_ms": 4545.680066454224,
+      "p95_ms": 4547.354811918922,
+      "max_ms": 4548.232148052193,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00023597385734319687,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "cold_max_under_5000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "requests": 8,
+      "concurrency": 8,
+      "elapsed_s": 1.1438569290330634,
+      "requests_per_second": 6.993881662073456,
+      "p50_ms": 1125.8501179981977,
+      "p95_ms": 1129.4046989642084,
+      "max_ms": 1130.2314889617264,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00017206184566020966,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "cold_max_under_5000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "requests": 8,
+      "concurrency": 8,
+      "elapsed_s": 2.1486774309305474,
+      "requests_per_second": 3.723220565748376,
+      "p50_ms": 2131.3543600263074,
+      "p95_ms": 2137.322880909778,
+      "max_ms": 2138.0104480776936,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00011606607586145401,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "cold_max_under_5000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    }
+  ],
+  "population": {
+    "requests": 96,
+    "concurrency": 8,
+    "elapsed_s": 0.48452538705896586,
+    "requests_per_second": 198.13203304518896,
+    "p50_ms": 25.532001513056457,
+    "p95_ms": 53.436716087162495,
+    "max_ms": 128.1670780153945,
+    "errors": 0,
+    "client_setup_outside_measurement_ms": 0.001561013050377369,
+    "population_quantile_sample": true,
+    "engineering_guardrails": {
+      "warm_p95_under_1000ms": true,
+      "no_errors_or_cross_id_responses": true
+    },
+    "not_a_production_sla_or_capacity_claim": true
+  },
+  "findings": [],
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "independent_performance_acceptance": false
+}

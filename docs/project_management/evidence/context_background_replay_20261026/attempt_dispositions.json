@@ -1,0 +1,22 @@
+{
+  "attempts": [
+    {
+      "browser": "Edge headless",
+      "result": "exited before connection in both sandbox and escalated runs"
+    },
+    {
+      "browser": "Chrome headless",
+      "result": "networkidle navigation timeout; zero completed cases; preserved"
+    },
+    {
+      "browser": "Chrome headless",
+      "result": "review selector timeout; review feature flag missing; preserved"
+    },
+    {
+      "browser": "Chrome headless",
+      "result": "diagnostic attempt interrupted after identifying disabled review feature flag"
+    }
+  ],
+  "correction": "Temporary Vite process launched with VITE_CONTEXT_REVIEW_ENABLED=true; production config unchanged",
+  "native_replay": "pending per user instruction"
+}

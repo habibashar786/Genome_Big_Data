@@ -1,0 +1,18 @@
+{
+  "checks": {
+    "bound_artifact_hashes_match": true,
+    "all_six_decisions_unsigned": true,
+    "gate_and_runtime_restrictions_retained": true,
+    "all_unresolved_variants_once": true,
+    "legacy_buckets_reconcile": true,
+    "all_relationship_entries_accounted": true,
+    "no_relationship_quality_or_effect_approval": true,
+    "no_queue_signatures": true,
+    "context_and_identity_counts_reconcile": true,
+    "source_empty_is_explicit": true,
+    "all_16_legacy_technical_cases_exported": true,
+    "89_regression_tests_pass": true
+  },
+  "all_passed": true,
+  "scope": "Artifact integrity and technical regression only; no scientific approval"
+}

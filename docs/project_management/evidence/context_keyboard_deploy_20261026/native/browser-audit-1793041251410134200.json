@@ -1,0 +1,695 @@
+{
+  "kind": "keyboard-focus",
+  "url": "http://127.0.0.1:5184/variants",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0",
+  "events": [
+    {
+      "kind": "state",
+      "ms": 696.8999999761581,
+      "trusted": null,
+      "target": null,
+      "active": {
+        "node": 1,
+        "tag": "BODY",
+        "name": "Accessibility audit scope Full pageGenomeFlow applicationSource context reviewRun browser accessibil",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "state",
+      "ms": 1477,
+      "trusted": null,
+      "target": null,
+      "active": {
+        "node": 2,
+        "tag": "MAIN",
+        "name": "Variant ExplorerClinVar pathogenicity classifications \u00b7 GRCh38 \u00b7 Loading evidence\u2026Loading live sourc",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "busy": null,
+      "status": "Gate blocked. Independent approval pending.",
+      "result_present": false
+    },
+    {
+      "kind": "focusin",
+      "ms": 95252.10000002384,
+      "trusted": true,
+      "target": {
+        "node": 3,
+        "tag": "INPUT",
+        "name": "Review VariationID",
+        "role": null,
+        "disabled": null,
+        "inside_review": true
+      },
+      "active": {
+        "node": 3,
+        "tag": "INPUT",
+        "name": "Review VariationID",
+        "role": null,
+        "disabled": null,
+        "inside_review": true
+      },
+      "busy": null,
+      "status": "Gate blocked. Independent approval pending.",
+      "result_present": false
+    },
+    {
+      "kind": "focusin",
+      "ms": 173265.29999995232,
+      "trusted": true,
+      "target": {
+        "node": 3,
+        "tag": "INPUT",
+        "name": "Review VariationID",
+        "role": null,
+        "disabled": null,
+        "inside_review": true
+      },
+      "active": {
+        "node": 3,
+        "tag": "INPUT",
+        "name": "Review VariationID",
+        "role": null,
+        "disabled": null,
+        "inside_review": true
+      },
+      "busy": null,
+      "status": "Gate blocked. Independent approval pending.",
+      "result_present": false
+    },
+    {
+      "kind": "keydown",
+      "ms": 193072.10000002384,
+      "trusted": true,
+      "key": "Tab",
+      "shift": false,
+      "target": {
+        "node": 3,
+        "tag": "INPUT",
+        "name": "Review VariationID",
+        "role": null,
+        "disabled": null,
+        "inside_review": true
+      },
+      "active": {
+        "node": 3,
+        "tag": "INPUT",
+        "name": "Review VariationID",
+        "role": null,
+        "disabled": null,
+        "inside_review": true
+      },
+      "busy": null,
+      "status": "Gate blocked. Independent approval pending.",
+      "result_present": false
+    },
+    {
+      "kind": "focusin",
+      "ms": 193077.89999997616,
+      "trusted": true,
+      "target": {
+        "node": 4,
+        "tag": "BUTTON",
+        "name": "Inspect source context",
+        "role": null,
+        "disabled": null,
+        "inside_review": true
+      },
+      "active": {
+        "node": 4,
+        "tag": "BUTTON",
+        "name": "Inspect source context",
+        "role": null,
+        "disabled": null,
+        "inside_review": true
+      },
+      "busy": null,
+      "status": "Gate blocked. Independent approval pending.",
+      "result_present": false
+    },
+    {
+      "kind": "keydown",
+      "ms": 199744.5,
+      "trusted": true,
+      "key": "Enter",
+      "shift": false,
+      "target": {
+        "node": 4,
+        "tag": "BUTTON",
+        "name": "Inspect source context",
+        "role": null,
+        "disabled": null,
+        "inside_review": true
+      },
+      "active": {
+        "node": 4,
+        "tag": "BUTTON",
+        "name": "Inspect source context",
+        "role": null,
+        "disabled": null,
+        "inside_review": true
+      },
+      "busy": null,
+      "status": "Gate blocked. Independent approval pending.",
+      "result_present": false
+    },
+    {
+      "kind": "state",
+      "ms": 199759.60000002384,
+      "trusted": null,
+      "target": null,
+      "active": {
+        "node": 4,
+        "tag": "BUTTON",
+        "name": "Inspect source context",
+        "role": null,
+        "disabled": null,
+        "inside_review": true
+      },
+      "busy": null,
+      "status": "Gate blocked. Independent approval pending. Loading source context.",
+      "result_present": false
+    },
+    {
+      "kind": "state",
+      "ms": 200156.79999995232,
+      "trusted": null,
+      "target": null,
+      "active": {
+        "node": 4,
+        "tag": "BUTTON",
+        "name": "Inspect source context",
+        "role": null,
+        "disabled": null,
+        "inside_review": true
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. Loading source context.",
+      "result_present": true
+    },
+    {
+      "kind": "state",
+      "ms": 200183.69999992847,
+      "trusted": null,
+      "target": null,
+      "active": {
+        "node": 4,
+        "tag": "BUTTON",
+        "name": "Inspect source context",
+        "role": null,
+        "disabled": null,
+        "inside_review": true
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. VariationID 3572. Showing 1 through 50 of 137 source relationships.",
+      "result_present": true
+    },
+    {
+      "kind": "keydown",
+      "ms": 233138.60000002384,
+      "trusted": true,
+      "key": "Tab",
+      "shift": false,
+      "target": {
+        "node": 4,
+        "tag": "BUTTON",
+        "name": "Inspect source context",
+        "role": null,
+        "disabled": null,
+        "inside_review": true
+      },
+      "active": {
+        "node": 4,
+        "tag": "BUTTON",
+        "name": "Inspect source context",
+        "role": null,
+        "disabled": null,
+        "inside_review": true
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. VariationID 3572. Showing 1 through 50 of 137 source relationships.",
+      "result_present": true
+    },
+    {
+      "kind": "focusin",
+      "ms": 233140.29999995232,
+      "trusted": true,
+      "target": {
+        "node": 5,
+        "tag": "DIV",
+        "name": "Source relationship table",
+        "role": "region",
+        "disabled": null,
+        "inside_review": true
+      },
+      "active": {
+        "node": 5,
+        "tag": "DIV",
+        "name": "Source relationship table",
+        "role": "region",
+        "disabled": null,
+        "inside_review": true
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. VariationID 3572. Showing 1 through 50 of 137 source relationships.",
+      "result_present": true
+    },
+    {
+      "kind": "keydown",
+      "ms": 239453,
+      "trusted": true,
+      "key": "Tab",
+      "shift": false,
+      "target": {
+        "node": 5,
+        "tag": "DIV",
+        "name": "Source relationship table",
+        "role": "region",
+        "disabled": null,
+        "inside_review": true
+      },
+      "active": {
+        "node": 5,
+        "tag": "DIV",
+        "name": "Source relationship table",
+        "role": "region",
+        "disabled": null,
+        "inside_review": true
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. VariationID 3572. Showing 1 through 50 of 137 source relationships.",
+      "result_present": true
+    },
+    {
+      "kind": "focusin",
+      "ms": 239454.5,
+      "trusted": true,
+      "target": {
+        "node": 6,
+        "tag": "BUTTON",
+        "name": "Previous context page",
+        "role": null,
+        "disabled": "true",
+        "inside_review": true
+      },
+      "active": {
+        "node": 6,
+        "tag": "BUTTON",
+        "name": "Previous context page",
+        "role": null,
+        "disabled": "true",
+        "inside_review": true
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. VariationID 3572. Showing 1 through 50 of 137 source relationships.",
+      "result_present": true
+    },
+    {
+      "kind": "keydown",
+      "ms": 245967.79999995232,
+      "trusted": true,
+      "key": "Enter",
+      "shift": false,
+      "target": {
+        "node": 6,
+        "tag": "BUTTON",
+        "name": "Previous context page",
+        "role": null,
+        "disabled": "true",
+        "inside_review": true
+      },
+      "active": {
+        "node": 6,
+        "tag": "BUTTON",
+        "name": "Previous context page",
+        "role": null,
+        "disabled": "true",
+        "inside_review": true
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. VariationID 3572. Showing 1 through 50 of 137 source relationships.",
+      "result_present": true
+    },
+    {
+      "kind": "keydown",
+      "ms": 252067.19999992847,
+      "trusted": true,
+      "key": "Tab",
+      "shift": false,
+      "target": {
+        "node": 6,
+        "tag": "BUTTON",
+        "name": "Previous context page",
+        "role": null,
+        "disabled": "true",
+        "inside_review": true
+      },
+      "active": {
+        "node": 6,
+        "tag": "BUTTON",
+        "name": "Previous context page",
+        "role": null,
+        "disabled": "true",
+        "inside_review": true
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. VariationID 3572. Showing 1 through 50 of 137 source relationships.",
+      "result_present": true
+    },
+    {
+      "kind": "focusin",
+      "ms": 252068.79999995232,
+      "trusted": true,
+      "target": {
+        "node": 7,
+        "tag": "BUTTON",
+        "name": "Next context page",
+        "role": null,
+        "disabled": "false",
+        "inside_review": true
+      },
+      "active": {
+        "node": 7,
+        "tag": "BUTTON",
+        "name": "Next context page",
+        "role": null,
+        "disabled": "false",
+        "inside_review": true
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. VariationID 3572. Showing 1 through 50 of 137 source relationships.",
+      "result_present": true
+    },
+    {
+      "kind": "keydown",
+      "ms": 258190.69999992847,
+      "trusted": true,
+      "key": "Enter",
+      "shift": false,
+      "target": {
+        "node": 7,
+        "tag": "BUTTON",
+        "name": "Next context page",
+        "role": null,
+        "disabled": "false",
+        "inside_review": true
+      },
+      "active": {
+        "node": 7,
+        "tag": "BUTTON",
+        "name": "Next context page",
+        "role": null,
+        "disabled": "false",
+        "inside_review": true
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. VariationID 3572. Showing 1 through 50 of 137 source relationships.",
+      "result_present": true
+    },
+    {
+      "kind": "state",
+      "ms": 258196,
+      "trusted": null,
+      "target": null,
+      "active": {
+        "node": 7,
+        "tag": "BUTTON",
+        "name": "Next context page",
+        "role": null,
+        "disabled": "true",
+        "inside_review": true
+      },
+      "busy": "true",
+      "status": "Gate blocked. Independent approval pending. VariationID 3572. Showing 1 through 50 of 137 source relationships.",
+      "result_present": false
+    },
+    {
+      "kind": "state",
+      "ms": 258208.19999992847,
+      "trusted": null,
+      "target": null,
+      "active": {
+        "node": 7,
+        "tag": "BUTTON",
+        "name": "Next context page",
+        "role": null,
+        "disabled": "true",
+        "inside_review": true
+      },
+      "busy": "true",
+      "status": "Gate blocked. Independent approval pending. Loading source context.",
+      "result_present": false
+    },
+    {
+      "kind": "state",
+      "ms": 260233.19999992847,
+      "trusted": null,
+      "target": null,
+      "active": {
+        "node": 7,
+        "tag": "BUTTON",
+        "name": "Next context page",
+        "role": null,
+        "disabled": "false",
+        "inside_review": true
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. Loading source context.",
+      "result_present": true
+    },
+    {
+      "kind": "state",
+      "ms": 260251.69999992847,
+      "trusted": null,
+      "target": null,
+      "active": {
+        "node": 7,
+        "tag": "BUTTON",
+        "name": "Next context page",
+        "role": null,
+        "disabled": "false",
+        "inside_review": true
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. VariationID 3572. Showing 51 through 100 of 137 source relationships.",
+      "result_present": true
+    },
+    {
+      "kind": "keydown",
+      "ms": 275696.2999999523,
+      "trusted": true,
+      "key": "Tab",
+      "shift": true,
+      "target": {
+        "node": 7,
+        "tag": "BUTTON",
+        "name": "Next context page",
+        "role": null,
+        "disabled": "false",
+        "inside_review": true
+      },
+      "active": {
+        "node": 7,
+        "tag": "BUTTON",
+        "name": "Next context page",
+        "role": null,
+        "disabled": "false",
+        "inside_review": true
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. VariationID 3572. Showing 51 through 100 of 137 source relationships.",
+      "result_present": true
+    },
+    {
+      "kind": "focusin",
+      "ms": 275698,
+      "trusted": true,
+      "target": {
+        "node": 6,
+        "tag": "BUTTON",
+        "name": "Previous context page",
+        "role": null,
+        "disabled": "false",
+        "inside_review": true
+      },
+      "active": {
+        "node": 6,
+        "tag": "BUTTON",
+        "name": "Previous context page",
+        "role": null,
+        "disabled": "false",
+        "inside_review": true
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. VariationID 3572. Showing 51 through 100 of 137 source relationships.",
+      "result_present": true
+    },
+    {
+      "kind": "keydown",
+      "ms": 285541.5,
+      "trusted": true,
+      "key": " ",
+      "shift": false,
+      "target": {
+        "node": 6,
+        "tag": "BUTTON",
+        "name": "Previous context page",
+        "role": null,
+        "disabled": "false",
+        "inside_review": true
+      },
+      "active": {
+        "node": 6,
+        "tag": "BUTTON",
+        "name": "Previous context page",
+        "role": null,
+        "disabled": "false",
+        "inside_review": true
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. VariationID 3572. Showing 51 through 100 of 137 source relationships.",
+      "result_present": true
+    },
+    {
+      "kind": "state",
+      "ms": 285546.39999997616,
+      "trusted": null,
+      "target": null,
+      "active": {
+        "node": 6,
+        "tag": "BUTTON",
+        "name": "Previous context page",
+        "role": null,
+        "disabled": "true",
+        "inside_review": true
+      },
+      "busy": "true",
+      "status": "Gate blocked. Independent approval pending. VariationID 3572. Showing 51 through 100 of 137 source relationships.",
+      "result_present": false
+    },
+    {
+      "kind": "state",
+      "ms": 285564.89999997616,
+      "trusted": null,
+      "target": null,
+      "active": {
+        "node": 6,
+        "tag": "BUTTON",
+        "name": "Previous context page",
+        "role": null,
+        "disabled": "true",
+        "inside_review": true
+      },
+      "busy": "true",
+      "status": "Gate blocked. Independent approval pending. Loading source context.",
+      "result_present": false
+    },
+    {
+      "kind": "state",
+      "ms": 285594.1999999285,
+      "trusted": null,
+      "target": null,
+      "active": {
+        "node": 6,
+        "tag": "BUTTON",
+        "name": "Previous context page",
+        "role": null,
+        "disabled": "true",
+        "inside_review": true
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. Loading source context.",
+      "result_present": true
+    },
+    {
+      "kind": "state",
+      "ms": 285622.2999999523,
+      "trusted": null,
+      "target": null,
+      "active": {
+        "node": 6,
+        "tag": "BUTTON",
+        "name": "Previous context page",
+        "role": null,
+        "disabled": "true",
+        "inside_review": true
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. VariationID 3572. Showing 1 through 50 of 137 source relationships.",
+      "result_present": true
+    },
+    {
+      "kind": "save",
+      "ms": 344512,
+      "trusted": null,
+      "target": null,
+      "active": {
+        "node": 8,
+        "tag": "BUTTON",
+        "name": "Save keyboard focus evidence",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "busy": "false",
+      "status": "Gate blocked. Independent approval pending. VariationID 3572. Showing 1 through 50 of 137 source relationships.",
+      "result_present": true
+    }
+  ],
+  "context_requests": [
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 384.39999997615814,
+      "variation_id": "3572",
+      "offset": 0,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 399.10000002384186,
+      "variation_id": "3572",
+      "offset": 0,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=50&limit=50",
+      "status": 200,
+      "duration_ms": 2028.3999999761581,
+      "variation_id": "3572",
+      "offset": 50,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 30.200000047683716,
+      "variation_id": "3572",
+      "offset": 0,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    }
+  ],
+  "gate_blocked": true,
+  "scientific_approval": false
+}

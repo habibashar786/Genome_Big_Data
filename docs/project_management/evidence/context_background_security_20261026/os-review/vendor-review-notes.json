@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-26",
+  "scope": "Evidence for qualified independent review; no applicability waiver",
+  "zlib": {
+    "url": "https://security-tracker.debian.org/tracker/CVE-2026-85091",
+    "observation": "Tracker still lists trixie vulnerable. Its described affected upstream range begins after candidate Python zlib runtime 1.3.1; the tracker links the non-blocking feature introduction and fix. Reconcile Debian source/backports and native-library call paths before a signed disposition.",
+    "upstream_introduction": "https://github.com/madler/zlib/commit/81cc0bebedd935daeb81b0b6e475d8786b51af3d",
+    "upstream_fix": "https://github.com/madler/zlib/commit/df84af25dc1942490e1d1c899a07619152a46148"
+  },
+  "tar": {
+    "url": "https://security-tracker.debian.org/tracker/CVE-2025-45582",
+    "observation": "Debian notes the issue is disputed and described by upstream. Candidate first-party import inventory found no tarfile import; absence of a direct import does not prove no extraction or transitive exposure. Named security disposition still required.",
+    "upstream_link": "https://lists.gnu.org/archive/html/bug-tar/2025-08/msg00012.html",
+    "upstream_link_retrievable": false
+  },
+  "musl": {
+    "url": "https://security.alpinelinux.org/vuln/CVE-2026-107891",
+    "vendor_page_retrievable": false,
+    "observation": "Repository refresh still offers 1.2.6-r3; scanner names r6 fixed. Keep finding open."
+  },
+  "supported_repositories": "Debian simulation: zero upgrades. Alpine: no newer installed-package versions listed.",
+  "raw_queue_origin": "fresh unfiltered scans of exact candidate image IDs",
+  "gate_blocked": true
+}

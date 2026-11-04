@@ -1,0 +1,8 @@
+{
+  "baseline_cpu_profile_total_s": 3.9103490329999997,
+  "final_cpu_profile_total_s": 0.8517562970000002,
+  "same_profiled_responses": 120,
+  "cpu_profile_speedup": 4.590924712588299,
+  "baseline_median_build_ms": 31.45090996986255,
+  "final_median_build_ms": 4.2160735465586185
+}

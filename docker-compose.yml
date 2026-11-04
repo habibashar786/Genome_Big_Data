@@ -1,0 +1,375 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# GenomeFlow — docker-compose.yml
+# Phase 16: Docker & docker-compose
+#
+# Services:
+#   postgres   — metadata store (Airflow + optional gold layer sink)
+#   kafka      — single-broker event bus (Kafka + KRaft, no ZooKeeper)
+#   api        — FastAPI REST service (genomic analytics + ML inference)
+#   frontend   — Vite/React SPA served by nginx
+#   airflow-init    — one-shot DB migration + default admin user creation
+#   airflow-webserver
+#   airflow-scheduler
+#
+# Quick start:
+#   cp .env.example .env          # edit as needed
+#   docker compose up --build -d  # all services
+#   docker compose logs -f api    # tail one service
+#   docker compose down           # stop services while preserving volumes
+#
+# Ports exposed on host:
+#   Postgres stays on the private Compose network
+#   9092  Kafka broker
+#   8000  FastAPI  → http://localhost:8000/docs
+#   8080  Airflow  → http://localhost:8080  (admin / admin)
+#   3000  Frontend → http://localhost:3000
+#   5000  MLflow   → http://localhost:5000
+# ─────────────────────────────────────────────────────────────────────────────
+
+name: genomeflow
+
+# ── Shared env anchors ────────────────────────────────────────────────────────
+x-airflow-env: &airflow-env
+  AIRFLOW__CORE__EXECUTOR: LocalExecutor
+  AIRFLOW__CORE__AUTH_MANAGER: airflow.providers.fab.auth_manager.fab_auth_manager.FabAuthManager
+  AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres:5432/airflow
+  AIRFLOW__CORE__FERNET_KEY: "${AIRFLOW_FERNET_KEY:-GenomeFlowDevFernetKeyMustBe32BytesXX=}"
+  AIRFLOW__CORE__LOAD_EXAMPLES: "False"
+  AIRFLOW__WEBSERVER__EXPOSE_CONFIG: "False"
+  AIRFLOW__LOGGING__LOGGING_LEVEL: INFO
+  AIRFLOW__API__SECRET_KEY: "${AIRFLOW_SECRET_KEY:-genomeflow-dev-secret}"
+  # Point Airflow DAGs at the mounted project directory
+  AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/dags
+  PYTHONPATH: /opt/airflow/project
+
+x-airflow-volumes: &airflow-volumes
+  - ./orchestration/dags:/opt/airflow/dags:ro
+  - airflow_logs:/opt/airflow/logs
+  - .:/opt/airflow/project:ro   # whole project readable by DAG tasks
+
+# ── Networks ──────────────────────────────────────────────────────────────────
+networks:
+  genomeflow_net:
+    driver: bridge
+
+# ── Volumes ───────────────────────────────────────────────────────────────────
+volumes:
+  postgres_data:
+  kafka_data:
+  airflow_logs:
+  data_lake:
+  mlflow_data:
+  prometheus_data:
+  grafana_data:
+
+# ── Services ──────────────────────────────────────────────────────────────────
+services:
+
+  # ── 1. PostgreSQL ─────────────────────────────────────────────────────────
+  postgres:
+    image: postgres:16-alpine
+    container_name: genomeflow_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: airflow
+      POSTGRES_PASSWORD: airflow
+      POSTGRES_DB: airflow
+      # Second DB for gold layer (optional)
+      POSTGRES_MULTIPLE_DATABASES: airflow,genomeflow
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./docker/postgres-init.sh:/docker-entrypoint-initdb.d/init.sh:ro
+    networks:
+      - genomeflow_net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U airflow"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  # ── 2. Kafka (KRaft — no ZooKeeper) ───────────────────────────────────────
+  kafka:
+    image: apache/kafka:3.8.0
+    container_name: genomeflow_kafka
+    restart: unless-stopped
+    environment:
+      # KRaft mode settings
+      KAFKA_NODE_ID: 1
+      KAFKA_PROCESS_ROLES: broker,controller
+      KAFKA_LISTENERS: PLAINTEXT://:9092,CONTROLLER://:9093
+      KAFKA_ADVERTISED_LISTENERS: PLAINTEXT://kafka:9092
+      KAFKA_CONTROLLER_LISTENER_NAMES: CONTROLLER
+      KAFKA_LISTENER_SECURITY_PROTOCOL_MAP: PLAINTEXT:PLAINTEXT,CONTROLLER:PLAINTEXT
+      KAFKA_CONTROLLER_QUORUM_VOTERS: 1@kafka:9093
+      KAFKA_OFFSETS_TOPIC_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_REPLICATION_FACTOR: 1
+      KAFKA_TRANSACTION_STATE_LOG_MIN_ISR: 1
+      KAFKA_AUTO_CREATE_TOPICS_ENABLE: "true"
+      KAFKA_LOG_DIRS: /var/lib/kafka/data
+      CLUSTER_ID: "genomeflow-cluster-01"
+    volumes:
+      - kafka_data:/var/lib/kafka/data
+    ports:
+      - "127.0.0.1:9092:9092"
+    networks:
+      - genomeflow_net
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/kafka/bin/kafka-topics.sh --bootstrap-server localhost:9092 --list >/dev/null 2>&1 || exit 1"]
+      interval: 15s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+  # ── 3. FastAPI (GenomeFlow REST API) ──────────────────────────────────────
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+      target: runtime
+    container_name: genomeflow_api
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      GENOMEFLOW_DATA_LAKE_ROOT: /app/data_lake
+      GENOMEFLOW_LOG_LEVEL: "${GENOMEFLOW_LOG_LEVEL:-INFO}"
+    volumes:
+      # Mount data_lake read-only so the API can serve existing gold/ML artifacts
+      - ./data_lake:/app/data_lake:ro
+    ports:
+      - "127.0.0.1:8000:8000"
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - genomeflow_net
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8000/health')\""]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+
+  # ── 4. Frontend (Vite/React → nginx) ──────────────────────────────────────
+  frontend:
+    build:
+      context: .
+      dockerfile: Dockerfile.frontend
+      target: runtime
+      args:
+        VITE_V2_UI_ENABLED: "${VITE_V2_UI_ENABLED:-true}"
+    container_name: genomeflow_frontend
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:3000:80"
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - genomeflow_net
+    depends_on:
+      api:
+        condition: service_healthy
+
+  # ── 5. MLflow Tracking Server ─────────────────────────────────────────────
+  mlflow:
+    build:
+      context: .
+      dockerfile: Dockerfile.mlflow
+    container_name: genomeflow_mlflow
+    restart: unless-stopped
+    environment:
+      BACKEND_STORE_URI: postgresql+psycopg2://airflow:airflow@postgres:5432/genomeflow
+      ARTIFACT_ROOT: /mlflow/artifacts
+    command: >
+      mlflow server
+      --backend-store-uri postgresql+psycopg2://airflow:airflow@postgres:5432/genomeflow
+      --default-artifact-root /mlflow/artifacts
+      --serve-artifacts
+      --artifacts-destination /mlflow/artifacts
+      --allowed-hosts "localhost:*,127.0.0.1:*,mlflow:5000"
+      --host 0.0.0.0
+      --port 5000
+    volumes:
+      - mlflow_data:/mlflow/artifacts
+    ports:
+      - "127.0.0.1:5000:5000"
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - genomeflow_net
+    depends_on:
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:5000/health')\""]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 20s
+
+  # ── 6. Airflow — one-shot init ─────────────────────────────────────────────
+  airflow-init:
+    image: apache/airflow:3.3.2-python3.12
+    container_name: genomeflow_airflow_init
+    entrypoint: /bin/bash
+    command:
+      - -c
+      - |
+        airflow db migrate
+        airflow users create \
+          --username "$${AIRFLOW_ADMIN_USERNAME}" \
+          --password "$${AIRFLOW_ADMIN_PASSWORD}" \
+          --firstname GenomeFlow \
+          --lastname Admin \
+          --role Admin \
+          --email admin@genomeflow.local || true
+        echo "Airflow initialised."
+    environment:
+      <<: *airflow-env
+      AIRFLOW_ADMIN_USERNAME: "${AIRFLOW_ADMIN_USERNAME:-admin}"
+      AIRFLOW_ADMIN_PASSWORD: "${AIRFLOW_ADMIN_PASSWORD:-admin}"
+    volumes: *airflow-volumes
+    networks:
+      - genomeflow_net
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: "no"
+
+  # ── 6. Airflow Webserver ───────────────────────────────────────────────────
+  airflow-webserver:
+    image: apache/airflow:3.3.2-python3.12
+    container_name: genomeflow_airflow_webserver
+    restart: unless-stopped
+    command: api-server
+    environment:
+      <<: *airflow-env
+    volumes: *airflow-volumes
+    ports:
+      - "127.0.0.1:8080:8080"
+    networks:
+      - genomeflow_net
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "curl -f http://localhost:8080/api/v2/monitor/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 60s
+
+  # ── 7. Airflow Scheduler ───────────────────────────────────────────────────
+  airflow-scheduler:
+    image: apache/airflow:3.3.2-python3.12
+    container_name: genomeflow_airflow_scheduler
+    restart: unless-stopped
+    command: scheduler
+    environment:
+      <<: *airflow-env
+    volumes: *airflow-volumes
+    networks:
+      - genomeflow_net
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "airflow jobs check --job-type SchedulerJob --hostname \"$(hostname)\""]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+  airflow-dag-processor:
+    image: apache/airflow:3.3.2-python3.12
+    container_name: genomeflow_airflow_dag_processor
+    restart: unless-stopped
+    command: dag-processor
+    environment:
+      <<: *airflow-env
+    volumes: *airflow-volumes
+    networks:
+      - genomeflow_net
+    depends_on:
+      airflow-init:
+        condition: service_completed_successfully
+      postgres:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "airflow jobs check --job-type DagProcessorJob --hostname \"$(hostname)\""]
+      interval: 30s
+      timeout: 10s
+      retries: 5
+      start_period: 30s
+
+  # 8. Prometheus metrics collector
+  prometheus:
+    image: prom/prometheus:v2.55.1
+    container_name: genomeflow_prometheus
+    restart: unless-stopped
+    command:
+      - --config.file=/etc/prometheus/prometheus.yml
+      - --storage.tsdb.path=/prometheus
+    volumes:
+      - ./infrastructure/observability/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+      - ./infrastructure/observability/alert_rules.yml:/etc/prometheus/alert_rules.yml:ro
+      - prometheus_data:/prometheus
+    ports:
+      - "127.0.0.1:9090:9090"
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - genomeflow_net
+    depends_on:
+      api:
+        condition: service_healthy
+      alertmanager:
+        condition: service_started
+
+  # 9. Alertmanager (local UI receiver; production routes use secrets)
+  alertmanager:
+    image: prom/alertmanager:v0.27.0
+    container_name: genomeflow_alertmanager
+    restart: unless-stopped
+    command:
+      - --config.file=/etc/alertmanager/alertmanager.yml
+    volumes:
+      - ./infrastructure/observability/alertmanager.yml:/etc/alertmanager/alertmanager.yml:ro
+    ports:
+      - "127.0.0.1:9093:9093"
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - genomeflow_net
+
+  # 10. Grafana operations dashboard
+  grafana:
+    image: grafana/grafana:11.2.2
+    container_name: genomeflow_grafana
+    restart: unless-stopped
+    environment:
+      GF_SECURITY_ADMIN_USER: "${GRAFANA_ADMIN_USER:-admin}"
+      GF_SECURITY_ADMIN_PASSWORD: "${GRAFANA_ADMIN_PASSWORD:-genomeflow-dev-only}"
+      GF_USERS_ALLOW_SIGN_UP: "false"
+      GF_AUTH_ANONYMOUS_ENABLED: "false"
+      GF_ANALYTICS_REPORTING_ENABLED: "false"
+      GF_ANALYTICS_CHECK_FOR_UPDATES: "false"
+      GF_SECURITY_DISABLE_GRAVATAR: "true"
+    volumes:
+      - grafana_data:/var/lib/grafana
+      - ./infrastructure/observability/grafana/provisioning:/etc/grafana/provisioning:ro
+      - ./infrastructure/observability/grafana/dashboards:/var/lib/grafana/dashboards:ro
+    ports:
+      - "127.0.0.1:3001:3000"
+    security_opt:
+      - no-new-privileges:true
+    networks:
+      - genomeflow_net
+    depends_on:
+      - prometheus

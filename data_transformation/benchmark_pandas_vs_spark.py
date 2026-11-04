@@ -42,6 +42,7 @@ def benchmark_pandas() -> tuple[float, int]:
 
 def benchmark_spark() -> tuple[float, int]:
     from pyspark.sql import functions as F
+
     from data_transformation.spark_session import get_spark_session
 
     start = time.perf_counter()

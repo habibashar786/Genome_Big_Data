@@ -72,7 +72,7 @@ DAG diagram.
 
 from __future__ import annotations
 
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 
 from airflow.decorators import dag, task
 from airflow.utils.task_group import TaskGroup
@@ -189,7 +189,9 @@ def gold_build(
 
 @task(task_id="clinvar_variant_burden")
 def run_clinvar_spark_analytics(_gold_marker: str) -> str:
-    from data_transformation.spark_clinvar_analytics import main as clinvar_analytics_main
+    from data_transformation.spark_clinvar_analytics import (
+        main as clinvar_analytics_main,
+    )
     clinvar_analytics_main()
     return "ran"
 
@@ -228,24 +230,31 @@ def run_analytics_views(_clinvar_result: str, _gtex_result: str) -> str:
     return f"{len(row_counts)} views materialized"
 
 
+@task(task_id="ml_pipeline")
+def run_ml_pipeline_task(_analytics_marker: str) -> str:
+    from ml.run_pipeline import run_ml_pipeline
+    model_path = run_ml_pipeline()
+    return f"Model saved at {model_path}"
+
+
 @dag(
     dag_id="genomeflow_batch_pipeline",
-    description="GenomeFlow bronze -> silver -> gold -> Spark analytics batch pipeline (Phases 4-8)",
+    description="GenomeFlow bronze -> silver -> gold -> Spark analytics -> DQ -> Analytics -> ML batch pipeline (Phases 4-12)",
     schedule=None,
-    start_date=datetime(2026, 1, 1),
+    start_date=datetime(2026, 1, 1, tzinfo=timezone.utc),
     catchup=False,
     default_args=DEFAULT_ARGS,
-    tags=["genomeflow", "batch", "phase9"],
+    tags=["genomeflow", "batch", "phase12"],
 )
 def genomeflow_batch_pipeline():
-    with TaskGroup(group_id="ingestion") as ingestion_group:
+    with TaskGroup(group_id="ingestion"):
         ensembl_bronze = ingest_ensembl()
         clinvar_bronze = ingest_clinvar()
         cbio_clinical_bronze = ingest_cbioportal_clinical()
         cbio_mutation_bronze = ingest_cbioportal_mutation()
         gtex_bronze = ingest_gtex()
 
-    with TaskGroup(group_id="silver_promotion") as silver_group:
+    with TaskGroup(group_id="silver_promotion"):
         ensembl_silver = silver_ensembl(ensembl_bronze)
         clinvar_silver = silver_clinvar(clinvar_bronze)
         cbio_clinical_silver = silver_cbioportal_clinical(cbio_clinical_bronze)
@@ -256,13 +265,14 @@ def genomeflow_batch_pipeline():
         ensembl_silver, clinvar_silver, cbio_clinical_silver, cbio_mutation_silver, gtex_silver,
     )
 
-    with TaskGroup(group_id="spark_analytics") as spark_group:
+    with TaskGroup(group_id="spark_analytics"):
         clinvar_analytics_result = run_clinvar_spark_analytics(gold_marker)
         gtex_melt_result = run_gtex_spark_melt(gold_marker)
 
-    run_data_quality_gate(clinvar_analytics_result, gtex_melt_result)
-    run_analytics_views(clinvar_analytics_result, gtex_melt_result)
-
+    quality_gate = run_data_quality_gate(clinvar_analytics_result, gtex_melt_result)
+    analytics_marker = run_analytics_views(clinvar_analytics_result, gtex_melt_result)
+    quality_gate >> analytics_marker
+    run_ml_pipeline_task(analytics_marker)
 
 
 genomeflow_batch_pipeline()

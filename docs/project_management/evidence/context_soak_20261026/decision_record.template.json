@@ -1,0 +1,61 @@
+{
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "scientific_decisions": {
+    "SCI-01": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-02": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-03": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-04": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-05": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-06": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    }
+  },
+  "release_decisions": [
+    {
+      "id": "SEC-OS-01\u201303",
+      "decision_needed": "Supported OS patches or independent disposition of remaining 28 Debian/one Alpine findings",
+      "decision": null
+    },
+    {
+      "id": "A11Y-NATIVE-01",
+      "decision_needed": "Repeat actual Narrator listening and native keyboard/focus checks on the repaired final bundle; initial listening failed",
+      "decision": null
+    },
+    {
+      "id": "PERF-COLD-01",
+      "decision_needed": "Accept intended-host resource limits, bounded pools and cold/soak workload; preserve all historical cold misses",
+      "decision": null
+    }
+  ],
+  "packet_sha256": "e113953fe9db9f8ade744e3b4d0000cf2f39af3bf6b2fb0f291b4f577c800144",
+  "instructions": "Return a new named, dated, reasoned record, with exact artifact hashes, scope and restrictions. No implied activation."
+}

@@ -1,0 +1,16 @@
+{
+  "unchanged_dependency_services": [
+    "airflow-dag-processor",
+    "airflow-scheduler",
+    "airflow-webserver",
+    "alertmanager",
+    "grafana",
+    "kafka",
+    "mlflow",
+    "postgres",
+    "prometheus"
+  ],
+  "api_replaced": true,
+  "frontend_replaced": true,
+  "unchanged_model_lineage_artifacts": 11
+}

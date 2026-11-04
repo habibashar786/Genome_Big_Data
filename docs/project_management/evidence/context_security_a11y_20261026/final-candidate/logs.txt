@@ -1,0 +1,122 @@
+frontend-1  | /docker-entrypoint.sh: /docker-entrypoint.d/ is not empty, will attempt to perform configuration
+frontend-1  | /docker-entrypoint.sh: Looking for shell scripts in /docker-entrypoint.d/
+frontend-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/10-listen-on-ipv6-by-default.sh
+frontend-1  | 10-listen-on-ipv6-by-default.sh: info: can not modify /etc/nginx/conf.d/default.conf (read-only file system?)
+frontend-1  | /docker-entrypoint.sh: Sourcing /docker-entrypoint.d/15-local-resolvers.envsh
+frontend-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/20-envsubst-on-templates.sh
+frontend-1  | /docker-entrypoint.sh: Launching /docker-entrypoint.d/30-tune-worker-processes.sh
+frontend-1  | /docker-entrypoint.sh: Configuration complete; ready for start up
+frontend-1  | 2026/10/26 18:46:18 [warn] 1#1: the "user" directive makes sense only if the master process runs with super-user privileges, ignored in /etc/nginx/nginx.conf:2
+frontend-1  | nginx: [warn] the "user" directive makes sense only if the master process runs with super-user privileges, ignored in /etc/nginx/nginx.conf:2
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: using the "epoll" event method
+api-1       | INFO:     Uvicorn running on http://0.0.0.0:8000 (Press CTRL+C to quit)
+api-1       | INFO:     Started parent process [1]
+api-1       | INFO:     Started server process [8]
+api-1       | INFO:     Waiting for application startup.
+api-1       | INFO:     Application startup complete.
+api-1       | INFO:     Started server process [9]
+api-1       | INFO:     Waiting for application startup.
+api-1       | INFO:     Application startup complete.
+api-1       | {"timestamp": "2026-10-26 18:46:21,062", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "2ee16df1cd7f47358df3913b13dbdf5b", "method": "GET", "path": "/health", "status_code": 200, "duration_ms": 5.23}
+api-1       | INFO:     127.0.0.1:37808 - "GET /health HTTP/1.1" 200 OK
+api-1       | {"timestamp": "2026-10-26 18:46:23,226", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "564228300abe4a8fb0e3b0a36dd09275", "method": "GET", "path": "/health", "status_code": 200, "duration_ms": 10.03}
+api-1       | INFO:     127.0.0.1:37818 - "GET /health HTTP/1.1" 200 OK
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: nginx/1.30.6
+api-1       | {"timestamp": "2026-10-26 18:46:24,732", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "88b30662c2b24c4284ebb3ec67505172", "method": "GET", "path": "/evidence/variant-context/{variation_id}", "status_code": 200, "duration_ms": 916.87}
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: built by gcc 15.2.0 (Alpine 15.2.0) 
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: OS: Linux 6.6.87.2-microsoft-standard-WSL2
+api-1       | INFO:     172.20.0.3:37186 - "GET /api/v1/evidence/variant-context/39353 HTTP/1.1" 200 OK
+api-1       | {"timestamp": "2026-10-26 18:46:25,973", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "39a182f9d963469ab134d9f25831f244", "method": "GET", "path": "/evidence/variant-context/{variation_id}", "status_code": 200, "duration_ms": 1236.24}
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: getrlimit(RLIMIT_NOFILE): 1048576:1048576
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker processes
+api-1       | INFO:     172.20.0.3:37202 - "GET /api/v1/evidence/variant-context/3572?offset=50&limit=50 HTTP/1.1" 200 OK
+api-1       | {"timestamp": "2026-10-26 18:46:25,978", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "bf63680a74274a2583d5671630d461e5", "method": "GET", "path": "/evidence/variant-context/{variation_id}", "status_code": 404, "duration_ms": 1.38}
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 21
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 22
+api-1       | INFO:     172.20.0.3:37214 - "GET /api/v1/evidence/variant-context/999999999999 HTTP/1.1" 404 Not Found
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 23
+api-1       | {"timestamp": "2026-10-26 18:46:25,983", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "111488068ca24daeab1b675d331621b2", "method": "GET", "path": "/evidence/variant-context/{variation_id}", "status_code": 422, "duration_ms": 0.67}
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 24
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 25
+api-1       | INFO:     172.20.0.3:37224 - "GET /api/v1/evidence/variant-context/not-numeric HTTP/1.1" 422 Unprocessable Entity
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 26
+api-1       | {"timestamp": "2026-10-26 18:46:25,986", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "cd800124e106407cba2a652562593cfe", "method": "GET", "path": "/evidence/variant-context/{variation_id}", "status_code": 422, "duration_ms": 0.53}
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 27
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 28
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 29
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 30
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 31
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 32
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 33
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 34
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 35
+api-1       | INFO:     172.20.0.3:37240 - "GET /api/v1/evidence/variant-context/1?limit=201 HTTP/1.1" 422 Unprocessable Entity
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 36
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 37
+frontend-1  | 2026/10/26 18:46:18 [notice] 1#1: start worker process 38
+frontend-1  | 127.0.0.1 - - [26/Oct/2026:18:46:23 +0000] "GET / HTTP/1.1" 200 1029 "-" "Wget" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:23 +0000] "GET /variants HTTP/1.1" 200 1029 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:23 +0000] "GET /assets/missing-validation.js HTTP/1.1" 404 146 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:24 +0000] "GET /api/v1/evidence/variant-context/39353 HTTP/1.1" 200 2449 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:25 +0000] "GET /api/v1/evidence/variant-context/3572?offset=50&limit=50 HTTP/1.1" 200 37049 "-" "Python-urllib/3.12" "-"
+api-1       | {"timestamp": "2026-10-26 18:46:25,989", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "e6455facf00548c495687422e2a5b5f1", "method": "GET", "path": "/evidence/variant-context/{variation_id}", "status_code": 422, "duration_ms": 0.92}
+api-1       | INFO:     172.20.0.3:37250 - "GET /api/v1/evidence/variant-context/1?offset=-1 HTTP/1.1" 422 Unprocessable Entity
+api-1       | {"timestamp": "2026-10-26 18:46:25,998", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "05197ce0725f477a9d0d918c9b80cb88", "method": "GET", "path": "/evidence/variant-context/{variation_id}", "status_code": 200, "duration_ms": 4.49}
+api-1       | INFO:     172.20.0.3:37256 - "GET /api/v1/evidence/variant-context/39353 HTTP/1.1" 200 OK
+api-1       | {"timestamp": "2026-10-26 18:46:26,001", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "0a25257ae23041738db451e649bcac7b", "method": "OPTIONS", "path": "__unmatched__", "status_code": 400, "duration_ms": 0.13}
+api-1       | INFO:     172.20.0.3:37258 - "OPTIONS /api/v1/evidence/variant-context/39353 HTTP/1.1" 400 Bad Request
+api-1       | INFO:     172.20.0.4:44942 - "GET /health HTTP/1.1" 400 Bad Request
+api-1       | {"timestamp": "2026-10-26 18:46:26,011", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "566a1db9e8a14456b506d25833e29d25", "method": "GET", "path": "__unmatched__", "status_code": 404, "duration_ms": 5.13}
+api-1       | INFO:     172.20.0.4:44950 - "GET /docs HTTP/1.1" 404 Not Found
+api-1       | {"timestamp": "2026-10-26 18:46:26,018", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "a0f279127ae44267bee9a9e3f4b17282", "method": "GET", "path": "__unmatched__", "status_code": 404, "duration_ms": 3.6}
+api-1       | INFO:     172.20.0.4:44954 - "GET /openapi.json HTTP/1.1" 404 Not Found
+api-1       | INFO:     172.20.0.3:37272 - "GET /api/unknown-validation-path HTTP/1.1" 404 Not Found
+api-1       | {"timestamp": "2026-10-26 18:46:26,025", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "8af95240da324691aac11eaa81eb7659", "method": "GET", "path": "__unmatched__", "status_code": 404, "duration_ms": 0.42}
+api-1       | {"timestamp": "2026-10-26 18:46:26,047", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "56cd36e38fc34ca893b9662cb0262778", "method": "GET", "path": "/evidence/variant-context/{variation_id}", "status_code": 200, "duration_ms": 5.97}
+api-1       | INFO:     172.20.0.3:37276 - "GET /api/v1/evidence/variant-context/39353 HTTP/1.1" 200 OK
+api-1       | {"timestamp": "2026-10-26 18:46:26,051", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "059f74d3120941e9b9a14f35509b8fb9", "method": "GET", "path": "/version", "status_code": 200, "duration_ms": 1.02}
+api-1       | INFO:     172.20.0.3:37278 - "GET /version HTTP/1.1" 200 OK
+api-1       | {"timestamp": "2026-10-26 18:46:26,054", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "11ddbc66a2e24cedaa85d65d6f595a99", "method": "GET", "path": "/health", "status_code": 200, "duration_ms": 1.31}
+api-1       | INFO:     172.20.0.3:37284 - "GET /health HTTP/1.1" 200 OK
+api-1       | {"timestamp": "2026-10-26 18:46:26,063", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "b166b9e843a14aaa94f9f791b2273bcd", "method": "GET", "path": "/evidence/variant-context/{variation_id}", "status_code": 200, "duration_ms": 5.08}
+api-1       | INFO:     172.20.0.3:37298 - "GET /api/v1/evidence/variant-context/39353 HTTP/1.1" 200 OK
+api-1       | {"timestamp": "2026-10-26 18:46:27,794", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "83c7c6d8ccdd4aa394ae22d367615621", "method": "GET", "path": "/evidence/variant-context/{variation_id}", "status_code": 200, "duration_ms": 4.42}
+api-1       | INFO:     172.20.0.3:37312 - "GET /api/v1/evidence/variant-context/39353?offset=0&limit=50 HTTP/1.1" 200 OK
+api-1       | {"timestamp": "2026-10-26 18:46:27,801", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "008e7b67fa3b49ba857d5fc48b071f3e", "method": "GET", "path": "/evidence/variant-context/{variation_id}", "status_code": 200, "duration_ms": 3.99}
+api-1       | INFO:     172.20.0.3:37328 - "GET /api/v1/evidence/variant-context/15592?offset=0&limit=50 HTTP/1.1" 200 OK
+api-1       | {"timestamp": "2026-10-26 18:46:27,808", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "8b3887397af24964be731bf2670a1545", "method": "GET", "path": "/evidence/variant-context/{variation_id}", "status_code": 200, "duration_ms": 3.97}
+api-1       | INFO:     172.20.0.3:37340 - "GET /api/v1/evidence/variant-context/2374?offset=0&limit=50 HTTP/1.1" 200 OK
+api-1       | {"timestamp": "2026-10-26 18:46:27,814", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "dc4942f15a894b0cbc1ddb189ef3f569", "method": "GET", "path": "/evidence/variant-context/{variation_id}", "status_code": 200, "duration_ms": 3.26}
+api-1       | INFO:     172.20.0.3:37350 - "GET /api/v1/evidence/variant-context/6978?offset=0&limit=50 HTTP/1.1" 200 OK
+api-1       | {"timestamp": "2026-10-26 18:46:27,823", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "d61e1f1f39be43908a6979081c26c7b1", "method": "GET", "path": "/evidence/variant-context/{variation_id}", "status_code": 200, "duration_ms": 4.43}
+api-1       | INFO:     172.20.0.3:37366 - "GET /api/v1/evidence/variant-context/2374?offset=0&limit=50 HTTP/1.1" 200 OK
+api-1       | {"timestamp": "2026-10-26 18:46:27,833", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "81230bda17dd45cc9161b6d896ae2f31", "method": "GET", "path": "/evidence/variant-context/{variation_id}", "status_code": 200, "duration_ms": 6.68}
+api-1       | INFO:     172.20.0.3:37368 - "GET /api/v1/evidence/variant-context/3572?offset=0&limit=50 HTTP/1.1" 200 OK
+api-1       | {"timestamp": "2026-10-26 18:46:27,846", "level": "INFO", "logger": "genomeflow_api.request", "message": "request_complete", "request_id": "701d4a608ffb49ab88793d23c1628557", "method": "GET", "path": "/evidence/variant-context/{variation_id}", "status_code": 200, "duration_ms": 9.32}
+api-1       | INFO:     172.20.0.3:37376 - "GET /api/v1/evidence/variant-context/3572?offset=50&limit=50 HTTP/1.1" 200 OK
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:25 +0000] "GET /api/v1/evidence/variant-context/999999999999 HTTP/1.1" 404 56 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:25 +0000] "GET /api/v1/evidence/variant-context/not-numeric HTTP/1.1" 422 175 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:25 +0000] "GET /api/v1/evidence/variant-context/1?limit=201 HTTP/1.1" 422 144 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:25 +0000] "GET /api/v1/evidence/variant-context/1?offset=-1 HTTP/1.1" 422 146 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:25 +0000] "GET /api/v1/evidence/variant-context/39353 HTTP/1.1" 200 2449 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:26 +0000] "OPTIONS /api/v1/evidence/variant-context/39353 HTTP/1.1" 400 22 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:26 +0000] "GET /.env HTTP/1.1" 404 146 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:26 +0000] "GET /.git/config HTTP/1.1" 404 146 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:26 +0000] "GET /api/unknown-validation-path HTTP/1.1" 404 22 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:26 +0000] "GET /assets/index-K4vh4dSo.js HTTP/1.1" 200 265988 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:26 +0000] "GET /assets/index-K4vh4dSo.js HTTP/1.1" 304 0 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:26 +0000] "GET /assets/index-K4vh4dSo.js HTTP/1.1" 200 98588 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:26 +0000] "GET /variants HTTP/1.1" 304 0 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:26 +0000] "GET /api/v1/evidence/variant-context/39353 HTTP/1.1" 200 2449 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:26 +0000] "GET /version HTTP/1.1" 200 73 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:26 +0000] "GET /health HTTP/1.1" 200 147 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:26 +0000] "GET /api/v1/evidence/variant-context/39353 HTTP/1.1" 200 2449 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:27 +0000] "GET /api/v1/evidence/variant-context/39353?offset=0&limit=50 HTTP/1.1" 200 2449 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:27 +0000] "GET /api/v1/evidence/variant-context/15592?offset=0&limit=50 HTTP/1.1" 200 3215 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:27 +0000] "GET /api/v1/evidence/variant-context/2374?offset=0&limit=50 HTTP/1.1" 200 1374 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:27 +0000] "GET /api/v1/evidence/variant-context/6978?offset=0&limit=50 HTTP/1.1" 200 1890 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:27 +0000] "GET /api/v1/evidence/variant-context/2374?offset=0&limit=50 HTTP/1.1" 200 1374 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:27 +0000] "GET /api/v1/evidence/variant-context/3572?offset=0&limit=50 HTTP/1.1" 200 36936 "-" "Python-urllib/3.12" "-"
+frontend-1  | 172.20.0.4 - - [26/Oct/2026:18:46:27 +0000] "GET /api/v1/evidence/variant-context/3572?offset=50&limit=50 HTTP/1.1" 200 37049 "-" "Python-urllib/3.12" "-"
+
+STDERR:

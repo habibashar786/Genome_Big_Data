@@ -1,0 +1,49 @@
+{
+  "preexisting_evidence_files_unchanged": 468,
+  "preserved_file_mappings_verified": 604,
+  "relocated_build_hash_references_verified": 109,
+  "live_file_pins_unchanged": 100,
+  "fresh_schedules": [
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v1",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v2",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v3",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v4",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v5",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v6",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v7",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v8",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v9",
+      "is_paused": true
+    }
+  ],
+  "scientific_packet_sha256": "d3cd0d0abe70c3a7addd0c3e3c38daca82fb8804237e1fef9fcfba159210779c",
+  "independent_scientific_decisions_unsigned": 6,
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "removed_targets": 21
+}

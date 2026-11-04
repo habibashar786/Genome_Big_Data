@@ -1,0 +1,2 @@
+FROM genomeflow-context-frontend:security-a11y-20261026
+COPY docker/nginx.conf /etc/nginx/conf.d/default.conf

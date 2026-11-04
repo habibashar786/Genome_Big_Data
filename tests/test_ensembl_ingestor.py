@@ -7,7 +7,6 @@ we're validating our own parsing/filtering logic here, not Ensembl's uptime.
 
 from __future__ import annotations
 
-import pandas as pd
 import pytest
 
 from data_ingestion.ensembl_ingestor import EnsemblGeneReferenceIngestor

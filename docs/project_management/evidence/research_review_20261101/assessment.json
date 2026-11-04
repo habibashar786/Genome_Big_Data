@@ -1,0 +1,76 @@
+{
+  "population": 49981,
+  "relationships": 508451,
+  "source_accounting": {
+    "status": "pass",
+    "errors": []
+  },
+  "review_output": {
+    "status": "candidate_ready",
+    "scope": "research review only; unresolved records visible"
+  },
+  "accepted_identity": {
+    "status": "blocked",
+    "accepted_entries": 507648,
+    "quarantined_entries": 803,
+    "affected_variants": 686
+  },
+  "legacy_gene_gate": {
+    "status": "fail",
+    "unresolved": 2894,
+    "denominator": 49981,
+    "percent": 5.79020027610492,
+    "threshold": 5
+  },
+  "release_alignment": {
+    "status": "pending",
+    "reason": "source/reference chronology requires independent adjudication"
+  },
+  "structural_effects": {
+    "status": "pending",
+    "reason": "geometry and source context do not establish functional effects"
+  },
+  "scientific_review": {
+    "status": "pending_reviewer",
+    "reviewer": null
+  },
+  "consumer_acceptance": {
+    "review_display_export": "pending_scientific_review",
+    "gene_analytics": "not_authorized",
+    "model_inputs": "not_authorized"
+  },
+  "scientific_approval": false,
+  "activation": false,
+  "overall_release": "blocked",
+  "generated_utc": "2026-11-01T18:06:59.519429+00:00",
+  "snapshot_label": "31 October 2026 \u2022 isolated candidate",
+  "baseline_unresolved": 2895,
+  "candidate_gene_links": 5,
+  "additional_complete_variants": 1,
+  "source_empty": 111,
+  "entity_types": {
+    "biological-region": 302703,
+    "protein-coding": 143592,
+    "ncRNA": 51210,
+    "snoRNA": 5397,
+    "other": 2530,
+    "tRNA": 1616,
+    "snRNA": 450,
+    "pseudo": 434,
+    "rRNA": 239,
+    "unknown": 33
+  },
+  "input_sha256": {
+    ".tools\\population-shapes-20261024\\annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+    ".tools\\population-shapes-20261024\\relationships.parquet": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1",
+    ".tools\\identity-423-20261031\\candidate_relationships.parquet": "55d74ea657ab310101134104bd30d6d0ce849b16bb36f411795ed6d1db7021e7",
+    ".tools\\direct-annotation-20261031\\gold\\fact_variant.parquet": "32cf1c5cb6ec4308babe99d829353a22b613d888b32315ae6ad320e7c3d4ba0f",
+    ".tools\\direct-annotation-20261031\\gold\\variant_gene_audit.parquet": "523833e9af82cb3d21a8578315979800755f26aa3cb5ad4cc64dea9f42cf6a56",
+    ".tools\\direct-annotation-20261031\\gold\\bridge_variant_gene.parquet": "687144b9af8da7e811d2ef66943ecc9c75ada141e1e5ff13e52de8015b7be98b",
+    ".tools\\direct-annotation-20261031\\gold\\dim_gene.parquet": "fff6208a2592fc54df7d49dd480e5a5f16b53a5e06450486bcbb2fb6ac235f9f",
+    "contracts\\source_annotation_review_candidate.json": "2bdca798d74e0553cf92fa07eb480f368f7988473ba581511cfd16b65460c188",
+    "docs\\project_management\\research_review_authorization_20261101.json": "980c154b932a3f4777a3119bd3e438c385ce4b836e35c8874006b676042ff7eb",
+    "scripts\\run_assessment_candidate.py": "262be766801f7442e469c8f4a313c5a8064c4fbbdef1fa2d12461b6305db3329",
+    "data_quality\\assessment_candidate.py": "e4fc0fcea958709ca133bc2dcbb597aa6c11505d679601bb043379aeaa234516"
+  }
+}

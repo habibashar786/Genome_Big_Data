@@ -1,0 +1,43 @@
+{
+  "experiment_id": "2",
+  "artifact_location": "mlflow-artifacts:/genomeflow-local-daily-v1",
+  "runs": 1,
+  "run_id": "3e2921b8108d429b904eb03462c35b07",
+  "status": "FINISHED",
+  "metrics": {
+    "roc_auc": 0.7084646394368501,
+    "accuracy": 0.7296211251435132,
+    "precision": 0.48322147651006714,
+    "recall": 0.47368421052631576,
+    "f1": 0.47840531561461797,
+    "brier_score": 0.19758031907822235
+  },
+  "params": {
+    "expression_unit": "RSEM_normalized",
+    "input_profile": "multiomic",
+    "n_features": "24",
+    "n_samples": "1742",
+    "cv_folds": "5",
+    "random_seed": "42"
+  },
+  "tags": {
+    "airflow_dag_id": "genomeflow_local_multiomic_daily_v1",
+    "airflow_run_id": "scheduled__2026-10-22T00:00:00+00:00",
+    "airflow_run_key": "e0add233763195362594e1df8c200ba0875e4e769a6066ce11453c0bc80ae2f3",
+    "claim_level": "exploratory_research_only",
+    "promotion_status": "research_only_not_promoted",
+    "source_mode": "cached_bronze_replay",
+    "release_parent": "7384e453ab1fd4b779bed6ec1fa149f3f9478016",
+    "mlflow.runName": "scheduled__2026-10-22T00:00:00+00:00",
+    "source_sha256": "7a47042022a2f3e49bb36b7dffc91fbeb27246038d47b05f875870889aa1ae07",
+    "model_sha256": "6fcf74933dbd3a7f1859b055ebc34b0ab9e29054bc2faee2f78daec09f4f0488"
+  },
+  "artifacts": [
+    "model_artifacts/_model_metadata.json",
+    "model_artifacts/evaluation_report.json",
+    "model_artifacts/explanation_background.csv",
+    "model_artifacts/run_manifest.json",
+    "model_artifacts/shap_summary.json",
+    "model_artifacts/survival_classifier.joblib"
+  ]
+}

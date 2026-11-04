@@ -13,6 +13,8 @@ Two settings worth explaining rather than leaving as magic numbers:
 
 from __future__ import annotations
 
+import os
+
 from pyspark.sql import SparkSession
 
 from data_ingestion.config import settings
@@ -22,7 +24,7 @@ def get_spark_session(app_name: str) -> SparkSession:
     return (
         SparkSession.builder
         .appName(app_name)
-        .master("local[*]")
+        .master(os.getenv("SPARK_MASTER", "local[*]"))
         .config("spark.sql.shuffle.partitions", "8")
         .config("spark.driver.memory", "2g")
         .config("spark.sql.parquet.compression.codec", "snappy")

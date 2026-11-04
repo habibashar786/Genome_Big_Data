@@ -1,0 +1,782 @@
+{
+  "kind": "activation-replay",
+  "version": "activation-replay-v3",
+  "time_origin": 1793561076945.4,
+  "url": "http://127.0.0.1:5184/evidence-graph?variation_id=1108",
+  "events": [
+    {
+      "kind": "state",
+      "ms": 4220,
+      "wall_time_ms": 1793561081165,
+      "trusted": null,
+      "target": null,
+      "related": null,
+      "active": {
+        "node": 1,
+        "tag": "BODY",
+        "name": "Accessibility audit scope Full pageGenomeFlow applicationSource context reviewRun browser accessibil",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "focusin",
+      "ms": 4353.199999988079,
+      "wall_time_ms": 1793561081298,
+      "trusted": true,
+      "detail": 0,
+      "target": {
+        "node": 2,
+        "tag": "MAIN",
+        "name": "Loading workspace\u2026",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": null,
+      "active": {
+        "node": 2,
+        "tag": "MAIN",
+        "name": "Loading workspace\u2026",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "state",
+      "ms": 4624,
+      "wall_time_ms": 1793561081569,
+      "trusted": null,
+      "target": null,
+      "related": null,
+      "active": {
+        "node": 2,
+        "tag": "MAIN",
+        "name": "Variant ExplorerClinVar pathogenicity classifications \u00b7 GRCh38 \u00b7 Loading evidence\u2026Loading live sourc",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "Gate blocked. Independent approval pending.",
+      "result_present": false
+    },
+    {
+      "kind": "focusout",
+      "ms": 62898.39999997616,
+      "wall_time_ms": 1793561139843,
+      "trusted": true,
+      "detail": 0,
+      "target": {
+        "node": 2,
+        "tag": "MAIN",
+        "name": "Variant ExplorerClinVar pathogenicity classifications \u00b7 GRCh38 \u00b7 100 variants in viewGold table \u00b7 cl",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": {
+        "node": 3,
+        "tag": "A",
+        "name": "ClinVar 1108 evidence",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "active": {
+        "node": 1,
+        "tag": "BODY",
+        "name": "Skip to main content\ud83e\uddecGenomeFlowBig Data PlatformNavigationResults & readinessDiscoverData AtlasTarg",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "Gate blocked. Independent approval pending.",
+      "result_present": false
+    },
+    {
+      "kind": "focusin",
+      "ms": 62903.5,
+      "wall_time_ms": 1793561139848,
+      "trusted": true,
+      "detail": 0,
+      "target": {
+        "node": 3,
+        "tag": "A",
+        "name": "ClinVar 1108 evidence",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": {
+        "node": 2,
+        "tag": "MAIN",
+        "name": "Variant ExplorerClinVar pathogenicity classifications \u00b7 GRCh38 \u00b7 100 variants in viewGold table \u00b7 cl",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "active": {
+        "node": 3,
+        "tag": "A",
+        "name": "ClinVar 1108 evidence",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "Gate blocked. Independent approval pending.",
+      "result_present": false
+    },
+    {
+      "kind": "keydown",
+      "ms": 62918.59999999404,
+      "wall_time_ms": 1793561139864,
+      "trusted": true,
+      "key": "Enter",
+      "code": "Enter",
+      "repeat": false,
+      "shift": false,
+      "detail": 0,
+      "target": {
+        "node": 3,
+        "tag": "A",
+        "name": "ClinVar 1108 evidence",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": null,
+      "active": {
+        "node": 3,
+        "tag": "A",
+        "name": "ClinVar 1108 evidence",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "Gate blocked. Independent approval pending.",
+      "result_present": false
+    },
+    {
+      "kind": "activation",
+      "ms": 62918.89999997616,
+      "wall_time_ms": 1793561139864,
+      "trusted": true,
+      "shift": false,
+      "detail": 0,
+      "target": {
+        "node": 3,
+        "tag": "A",
+        "name": "ClinVar 1108 evidence",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": null,
+      "active": {
+        "node": 3,
+        "tag": "A",
+        "name": "ClinVar 1108 evidence",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "Gate blocked. Independent approval pending.",
+      "result_present": false
+    },
+    {
+      "kind": "keyup",
+      "ms": 62926.29999998212,
+      "wall_time_ms": 1793561139871,
+      "trusted": true,
+      "key": "Enter",
+      "code": "Enter",
+      "repeat": false,
+      "shift": false,
+      "detail": 0,
+      "target": {
+        "node": 3,
+        "tag": "A",
+        "name": "ClinVar 1108 evidence",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": null,
+      "active": {
+        "node": 3,
+        "tag": "A",
+        "name": "ClinVar 1108 evidence",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "Gate blocked. Independent approval pending.",
+      "result_present": false
+    },
+    {
+      "kind": "focusout",
+      "ms": 62971.29999998212,
+      "wall_time_ms": 1793561139916,
+      "trusted": true,
+      "detail": 0,
+      "target": {
+        "node": 3,
+        "tag": "A",
+        "name": "ClinVar 1108 evidence",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": null,
+      "active": {
+        "node": 1,
+        "tag": "BODY",
+        "name": "Skip to main content\ud83e\uddecGenomeFlowBig Data PlatformNavigationResults & readinessDiscoverData AtlasTarg",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "Gate blocked. Independent approval pending.",
+      "result_present": false
+    },
+    {
+      "kind": "state",
+      "ms": 62980,
+      "wall_time_ms": 1793561139925,
+      "trusted": null,
+      "target": null,
+      "related": null,
+      "active": {
+        "node": 1,
+        "tag": "BODY",
+        "name": "Skip to main content\ud83e\uddecGenomeFlowBig Data PlatformNavigationResults & readinessDiscoverData AtlasTarg",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "focusin",
+      "ms": 62989.5,
+      "wall_time_ms": 1793561139934,
+      "trusted": true,
+      "detail": 0,
+      "target": {
+        "node": 2,
+        "tag": "MAIN",
+        "name": "Evidence graphLocate source evidence, inspect identity differences, and review what remains unknown.",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": null,
+      "active": {
+        "node": 2,
+        "tag": "MAIN",
+        "name": "Evidence graphLocate source evidence, inspect identity differences, and review what remains unknown.",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "focusout",
+      "ms": 103808.5,
+      "wall_time_ms": 1793561180753,
+      "trusted": true,
+      "detail": 0,
+      "target": {
+        "node": 2,
+        "tag": "MAIN",
+        "name": "Evidence graphLocate source evidence, inspect identity differences, and review what remains unknown.",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": {
+        "node": 4,
+        "tag": "INPUT",
+        "name": "ClinVar VariationID ",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "active": {
+        "node": 1,
+        "tag": "BODY",
+        "name": "Skip to main content\ud83e\uddecGenomeFlowBig Data PlatformNavigationResults & readinessDiscoverData AtlasTarg",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "focusin",
+      "ms": 103808.89999997616,
+      "wall_time_ms": 1793561180754,
+      "trusted": true,
+      "detail": 0,
+      "target": {
+        "node": 4,
+        "tag": "INPUT",
+        "name": "ClinVar VariationID ",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": {
+        "node": 2,
+        "tag": "MAIN",
+        "name": "Evidence graphLocate source evidence, inspect identity differences, and review what remains unknown.",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "active": {
+        "node": 4,
+        "tag": "INPUT",
+        "name": "ClinVar VariationID ",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "keydown",
+      "ms": 103838,
+      "wall_time_ms": 1793561180783,
+      "trusted": true,
+      "key": "Enter",
+      "code": "Enter",
+      "repeat": false,
+      "shift": false,
+      "detail": 0,
+      "target": {
+        "node": 4,
+        "tag": "INPUT",
+        "name": "ClinVar VariationID ",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": null,
+      "active": {
+        "node": 4,
+        "tag": "INPUT",
+        "name": "ClinVar VariationID ",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "activation",
+      "ms": 103838.29999998212,
+      "wall_time_ms": 1793561180783,
+      "trusted": true,
+      "shift": false,
+      "detail": 0,
+      "target": {
+        "node": 5,
+        "tag": "BUTTON",
+        "name": "Load evidence graph",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": null,
+      "active": {
+        "node": 4,
+        "tag": "INPUT",
+        "name": "ClinVar VariationID ",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "keyup",
+      "ms": 103843.89999997616,
+      "wall_time_ms": 1793561180789,
+      "trusted": true,
+      "key": "Enter",
+      "code": "Enter",
+      "repeat": false,
+      "shift": false,
+      "detail": 0,
+      "target": {
+        "node": 4,
+        "tag": "INPUT",
+        "name": "ClinVar VariationID ",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": null,
+      "active": {
+        "node": 4,
+        "tag": "INPUT",
+        "name": "ClinVar VariationID ",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "focusout",
+      "ms": 104197.59999999404,
+      "wall_time_ms": 1793561181143,
+      "trusted": true,
+      "detail": 0,
+      "target": {
+        "node": 4,
+        "tag": "INPUT",
+        "name": "ClinVar VariationID ",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": null,
+      "active": {
+        "node": 1,
+        "tag": "BODY",
+        "name": "Skip to main content\ud83e\uddecGenomeFlowBig Data PlatformNavigationResults & readinessDiscoverData AtlasTarg",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "focusin",
+      "ms": 104197.89999997616,
+      "wall_time_ms": 1793561181143,
+      "trusted": true,
+      "detail": 0,
+      "target": null,
+      "related": {
+        "node": 4,
+        "tag": "INPUT",
+        "name": "ClinVar VariationID ",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "active": null,
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "keydown",
+      "ms": 104205.09999999404,
+      "wall_time_ms": 1793561181150,
+      "trusted": true,
+      "key": " ",
+      "code": "Space",
+      "repeat": false,
+      "shift": false,
+      "detail": 0,
+      "target": null,
+      "related": null,
+      "active": null,
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "keyup",
+      "ms": 104211.19999998808,
+      "wall_time_ms": 1793561181156,
+      "trusted": true,
+      "key": " ",
+      "code": "Space",
+      "repeat": false,
+      "shift": false,
+      "detail": 0,
+      "target": null,
+      "related": null,
+      "active": null,
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "focusout",
+      "ms": 104222.39999997616,
+      "wall_time_ms": 1793561181167,
+      "trusted": true,
+      "detail": 0,
+      "target": null,
+      "related": {
+        "node": 5,
+        "tag": "BUTTON",
+        "name": "Load evidence graph",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "active": {
+        "node": 1,
+        "tag": "BODY",
+        "name": "Skip to main content\ud83e\uddecGenomeFlowBig Data PlatformNavigationResults & readinessDiscoverData AtlasTarg",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "focusin",
+      "ms": 104222.79999998212,
+      "wall_time_ms": 1793561181168,
+      "trusted": true,
+      "detail": 0,
+      "target": {
+        "node": 5,
+        "tag": "BUTTON",
+        "name": "Load evidence graph",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": null,
+      "active": {
+        "node": 5,
+        "tag": "BUTTON",
+        "name": "Load evidence graph",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "keydown",
+      "ms": 104232.19999998808,
+      "wall_time_ms": 1793561181177,
+      "trusted": true,
+      "key": "Tab",
+      "code": "Tab",
+      "repeat": false,
+      "shift": false,
+      "detail": 0,
+      "target": {
+        "node": 5,
+        "tag": "BUTTON",
+        "name": "Load evidence graph",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": null,
+      "active": {
+        "node": 5,
+        "tag": "BUTTON",
+        "name": "Load evidence graph",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "focusout",
+      "ms": 104232.29999998212,
+      "wall_time_ms": 1793561181177,
+      "trusted": true,
+      "detail": 0,
+      "target": {
+        "node": 5,
+        "tag": "BUTTON",
+        "name": "Load evidence graph",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": {
+        "node": 6,
+        "tag": "SELECT",
+        "name": "Show evidence All typesSource entitiesPhenotypesReview issues",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "active": {
+        "node": 1,
+        "tag": "BODY",
+        "name": "Skip to main content\ud83e\uddecGenomeFlowBig Data PlatformNavigationResults & readinessDiscoverData AtlasTarg",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "focusin",
+      "ms": 104232.69999998808,
+      "wall_time_ms": 1793561181178,
+      "trusted": true,
+      "detail": 0,
+      "target": {
+        "node": 6,
+        "tag": "SELECT",
+        "name": "Show evidence All typesSource entitiesPhenotypesReview issues",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": {
+        "node": 5,
+        "tag": "BUTTON",
+        "name": "Load evidence graph",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "active": {
+        "node": 6,
+        "tag": "SELECT",
+        "name": "Show evidence All typesSource entitiesPhenotypesReview issues",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    },
+    {
+      "kind": "keyup",
+      "ms": 104234.59999999404,
+      "wall_time_ms": 1793561181180,
+      "trusted": true,
+      "key": "Tab",
+      "code": "Tab",
+      "repeat": false,
+      "shift": false,
+      "detail": 0,
+      "target": {
+        "node": 6,
+        "tag": "SELECT",
+        "name": "Show evidence All typesSource entitiesPhenotypesReview issues",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "related": null,
+      "active": {
+        "node": 6,
+        "tag": "SELECT",
+        "name": "Show evidence All typesSource entitiesPhenotypesReview issues",
+        "role": null,
+        "disabled": null,
+        "inside_review": false
+      },
+      "document_focused": true,
+      "visibility": "visible",
+      "busy": null,
+      "status": "",
+      "result_present": false
+    }
+  ],
+  "context_requests": [],
+  "gate_blocked": true,
+  "scientific_approval": false
+}

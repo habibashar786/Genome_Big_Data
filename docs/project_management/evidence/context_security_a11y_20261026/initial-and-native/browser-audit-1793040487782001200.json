@@ -1,0 +1,136 @@
+{
+  "url": "http://127.0.0.1:5184/variants",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0",
+  "viewport": {
+    "width": 1252,
+    "height": 517
+  },
+  "scope": "app",
+  "context_result": "Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\n\nVariationID\n3572\nRecord shape\nClassifiedRecord/SimpleAllele\nCoordinate review\nexact_outer_bounds\nReview snapshot\ndd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\n\n137 source relationships; showing 1\u201350.\n\nSource relationships \u00b7 effects unassessed\nSOURCE ENTITY\tENTITY TYPE\tRELATIONSHIP\tCONTEXT\tIDENTITY REVIEW\tEFFECTS\nLOC130004644 \u00b7 GeneID 130004644\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004645 \u00b7 GeneID 130004645\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004646 \u00b7 GeneID 130004646\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004647 \u00b7 GeneID 130004647\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004648 \u00b7 GeneID 130004648\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004649 \u00b7 GeneID 130004649\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004650 \u00b7 GeneID 130004650\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004651 \u00b7 GeneID 130004651\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004652 \u00b7 GeneID 130004652\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004653 \u00b7 GeneID 130004653\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004654 \u00b7 GeneID 130004654\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004655 \u00b7 GeneID 130004655\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004656 \u00b7 GeneID 130004656\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004657 \u00b7 GeneID 130004657\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004658 \u00b7 GeneID 130004658\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004659 \u00b7 GeneID 130004659\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004660 \u00b7 GeneID 130004660\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004661 \u00b7 GeneID 130004661\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004662 \u00b7 GeneID 130004662\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004663 \u00b7 GeneID 130004663\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004664 \u00b7 GeneID 130004664\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004665 \u00b7 GeneID 130004665\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004666 \u00b7 GeneID 130004666\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004667 \u00b7 GeneID 130004667\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004668 \u00b7 GeneID 130004668\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004669 \u00b7 GeneID 130004669\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004670 \u00b7 GeneID 130004670\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nMIR1307 \u00b7 GeneID 100302174\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nMIR4482 \u00b7 GeneID 100616323\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nMIR609 \u00b7 GeneID 693194\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nMIR936 \u00b7 GeneID 100126326\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nNEURL1 \u00b7 GeneID 9148\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nNEURL1-AS1 \u00b7 GeneID 102724341\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nNT5C2 \u00b7 GeneID 22978\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nPCGF6 \u00b7 GeneID 84108\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nPDCD11 \u00b7 GeneID 22984\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nRPEL1 \u00b7 GeneID 729020\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSFR1 \u00b7 GeneID 119392\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSFXN2 \u00b7 GeneID 118980\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSH3PXD2A \u00b7 GeneID 9644\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSH3PXD2A-AS1 \u00b7 GeneID 100505839\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSLC68A1 \u00b7 GeneID 79847\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSLK \u00b7 GeneID 9748\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSORCS3 \u00b7 GeneID 22986\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSORCS3-AS1 \u00b7 GeneID 100505890\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSTN1 \u00b7 GeneID 79991\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSUFU \u00b7 GeneID 51684\tprotein-coding\tsubmitted: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nTAF5 \u00b7 GeneID 6877\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nTRIM8 \u00b7 GeneID 81603\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nTRIM8-DT \u00b7 GeneID 121232369\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed",
+  "context_requests": [
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 34.299999952316284,
+      "variation_id": "3572",
+      "offset": 0,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 63.699999928474426,
+      "variation_id": "3572",
+      "offset": 0,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    }
+  ],
+  "violations": [],
+  "incomplete": [],
+  "passes": [
+    {
+      "id": "aria-allowed-attr",
+      "nodes": 23
+    },
+    {
+      "id": "aria-conditional-attr",
+      "nodes": 23
+    },
+    {
+      "id": "aria-deprecated-role",
+      "nodes": 4
+    },
+    {
+      "id": "aria-hidden-focus",
+      "nodes": 14
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "nodes": 23
+    },
+    {
+      "id": "aria-required-attr",
+      "nodes": 4
+    },
+    {
+      "id": "aria-roles",
+      "nodes": 4
+    },
+    {
+      "id": "aria-valid-attr-value",
+      "nodes": 23
+    },
+    {
+      "id": "aria-valid-attr",
+      "nodes": 23
+    },
+    {
+      "id": "avoid-inline-spacing",
+      "nodes": 729
+    },
+    {
+      "id": "button-name",
+      "nodes": 15
+    },
+    {
+      "id": "color-contrast",
+      "nodes": 1263
+    },
+    {
+      "id": "definition-list",
+      "nodes": 1
+    },
+    {
+      "id": "dlitem",
+      "nodes": 8
+    },
+    {
+      "id": "duplicate-id-aria",
+      "nodes": 2
+    },
+    {
+      "id": "form-field-multiple-labels",
+      "nodes": 3
+    },
+    {
+      "id": "label",
+      "nodes": 2
+    },
+    {
+      "id": "link-name",
+      "nodes": 8
+    },
+    {
+      "id": "nested-interactive",
+      "nodes": 20
+    },
+    {
+      "id": "scrollable-region-focusable",
+      "nodes": 2
+    },
+    {
+      "id": "select-name",
+      "nodes": 1
+    },
+    {
+      "id": "summary-name",
+      "nodes": 1
+    },
+    {
+      "id": "td-headers-attr",
+      "nodes": 2
+    },
+    {
+      "id": "th-has-data-cells",
+      "nodes": 2
+    }
+  ],
+  "gate_blocked": true,
+  "scientific_approval": false
+}

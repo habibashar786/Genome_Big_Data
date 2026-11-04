@@ -1,0 +1,37 @@
+{
+  "cold_max_ms": [
+    4548.232148052193,
+    1130.2314889617264,
+    2138.0104480776936
+  ],
+  "soak_duration_s": 302.2419579999987,
+  "soak_requests": 45120,
+  "soak_rounds": 47,
+  "measured_batch_windows_s": 177.258851360064,
+  "aggregate_p95_ms": 52.74325702339411,
+  "worst_batch_p95_ms": 71.7956000007689,
+  "max_request_ms": 237.14863997884095,
+  "errors": 0,
+  "resources": {
+    "memory_peak_bytes": 1338171392,
+    "memory_current_start_bytes": 1324253184,
+    "memory_current_end_bytes": 1119043584,
+    "memory_current_sample_min_bytes": 1118973952,
+    "memory_current_sample_max_bytes": 1324253184,
+    "oom_or_limit_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0
+    },
+    "cpu_throttled_usec_before_soak": 514616,
+    "cpu_throttled_usec_during_soak": 0,
+    "cpu_throttled_periods_during_soak": 0
+  },
+  "population_p95_ms": 53.436716087162495,
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "independent_acceptance": false
+}

@@ -8,7 +8,6 @@ ARCHITECTURE.md's Processing subgraph.
 
 from __future__ import annotations
 
-import json
 import logging
 
 from data_ingestion.config import settings

@@ -1,0 +1,30 @@
+{
+  "date_local": "2026-10-24",
+  "tests_passed": 77,
+  "junit_sha256": "4bb4b9f1cee349b78360c7a7405260075d17a457129c7d96778e56c634912a65",
+  "source_sha256": {
+    "scripts/validate_population_xml.py": "9888449b50221d113a3543c2145759c58199a5ab61fcea4f4a51c1ee008368f9",
+    "scripts/rehearse_population_migration.py": "854b1467f5ee4f0de55e4688cc308ab64b898422aa16f280520a0500e7f3e1d1",
+    "scripts/prepare_population_scientific_packet.py": "83683fd6a6fa8f424b97c3820affd01227161c406ebdc6a453769dac38d00e38",
+    "tests/test_population_xml.py": "b2cad678cf14a82122371c7f486c233f8c30dd9c6d1f25915c00f4586bf2c456",
+    "data_modeling/source_annotation_review.sql": "44d1982d976fa139da7e7402c852c191e267e8943e80ba37a4d6280c38b50043",
+    "contracts/source_annotation_policy.draft.json": "a1e79af54d144dde3ca19db5c08911c321e80047102458e4c0400ea52443d33a",
+    "docs/project_management/population_xml_migration_review_20261024.md": "14dc5761b1f9da14e2cbe760bee3971accf96236bbab8109211a48ecfc29e21d"
+  },
+  "gate_blocked": true,
+  "fresh_schedules_paused": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "initial_copy_failure": "Windows doubled CSV CRLF; zero rows loaded; fixed LF serialization and guarded empty-baseline resume",
+  "scientific_decisions": "SCI-01 through SCI-06 unsigned",
+  "rehearsal_passed": true,
+  "scientific_source_acceptance": false
+}

@@ -1,0 +1,10 @@
+{
+  "run_id": "scheduled__2026-10-23T00:00:00+00:00",
+  "rows": 2895,
+  "path": ".tools/airflow-fresh-20261023-v8/runs/94f1d592a7787780/independent_applicability_review.csv",
+  "sha256": "72e25e983984299980273d69f189dfe2499334d096c8cfff6de4860e27bffee7",
+  "source_sha256": "323afadf12e8220e926acd3090ced753f2f628540f0ca75d3c2b105fb31da4c5",
+  "decision_fields": "blank; requires independent evidence and review",
+  "decisions_ingested": false,
+  "applied_to_pipeline": false
+}

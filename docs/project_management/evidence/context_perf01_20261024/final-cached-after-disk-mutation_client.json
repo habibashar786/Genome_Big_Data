@@ -1,0 +1,11 @@
+{
+  "client": "initialized-urllib",
+  "initialization_outside_measurement_ms": 24.097468005493283,
+  "ssl_context_creations": 1,
+  "ssl_context_durations_ms": [
+    23.75077991746366
+  ],
+  "tls_verification_disabled": false,
+  "created_contexts_verify_certificates": true,
+  "counter_version": 2
+}

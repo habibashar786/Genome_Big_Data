@@ -13,7 +13,7 @@ from __future__ import annotations
 
 import logging
 import random
-from typing import Any, Iterable
+from typing import Any
 
 import pandas as pd
 

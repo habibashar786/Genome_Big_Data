@@ -1,0 +1,27 @@
+{
+  "gate_blocked": true,
+  "artifact_sha256": {
+    "api-repository-check.command.json": "f6bfc43f37faf0fd631798577315eae7f09486d05826af26b6495d92b54905ac",
+    "api-repository-check.txt": "dca9486fc92a2b7a71d1c4f3848240b8e046da0d536fe8341068e6abaa30e5dc",
+    "api.sarif.json": "765df53c3afa616501a756a08f0590d7ee32425e996d66ef5e5aed6e69f6a2cb",
+    "api_service.json": "1d3ae638c8f9bd7ea075f91138d051c15642ad2c3b65540bf87a0b72b819ba76",
+    "browser-audit-1793042064341055700.json": "b5fac125a8aab3cf19473cd161c363908167b9931a44f5dfc926f6736d70717c",
+    "combined_findings.json": "cbc771d2214a0ba3f2171c5546f14377c2249d31808295b1d9071d88a1b29d41",
+    "decision_record.template.json": "ca9710cf7cbd9b613addf4da522fa47c731f649bd4cf004a1637838f123d90ff",
+    "focus-harness-initial.js": "d800d1d1ffedaa38971d87b8e52729f5826a5c03db55dea5a529e2aa5b24a1a4",
+    "frontend-repository-check.command.json": "39f2e515717f235d5577907f65a42f8d9dc8b326ccb06494104553b7a7ef01d2",
+    "frontend-repository-check.txt": "c75a4cf6d76ce5c12b2b690a832793d86141e44223aab27bfee44e693c7417eb",
+    "frontend.sarif.json": "419cc51c83c55ac0f4d1835d6ea24d6ec3b03abe885f12c9f906e321554234c6",
+    "isolation_verification.json": "a353fb5724ea89547ea52cd2bbf2852c334bcf21b57e45257c152d44716d8d95",
+    "os-advisory-review-queue.json": "a0c840ea036bbf6fd0f62308dfc48fd193f9fee4acc360e6d750fa39f9492098",
+    "os-review-summary.json": "a001836b173f64b7dcfa197fc85188238212358a138d0177a2e990a363a3443d",
+    "scientific_evidence_packet.json": "c9c16a3a6fee5a2e26c9e9bd999bec2fa4f61ef258f61a4d5b3628c5e19a5145",
+    "vendor_review_sources.json": "cef7a72f756bbe153f7e3dd38f2efd1ddd15720a17ed9cd0b14169a66ebffb51",
+    "source\\scripts\\review_os_advisories_20261026.py": "8ca25b5c2f78247a01e85257cc9156ef3571ca5c31fb0bda14d0a41215f2f3a7",
+    "source\\scripts\\seal_context_combined_os_20261026.py": "c29251225792e3118f7bf6fd68055ac827892d2c89ef11cc7627e3dd0258e823",
+    "source\\frontend\\src\\browserReviewAudit.js": "31a694eea2075245151e8a54b2fddf991e6ac8c27a95524ac9cc704921f5ac95"
+  },
+  "report_sha256": {
+    "docs\\project_management\\context_combined_narrator_os_review_20261026.md": "e1a6518a7877bed2f2dc7490ae1021c463265d0b81345d6865fd1922e0564b73"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "computer_use_stop": "Could not determine the current browser URL on Windows with enough confidence to enforce policy.",
+  "ui_actions_after_stop": 0,
+  "native_listening_retest": "not completed; no new speech acceptance",
+  "narrator_launched": true,
+  "narrator_exit_requires_user": true,
+  "temporary_api_and_vite_sessions_stopped": true,
+  "candidate_performance": "started stack; stopped before cold/soak measurement; no new performance claim",
+  "user_selected_host": "Docker Desktop, candidate checks only; independent acceptance remains open",
+  "docker_scout_transmission": "explicit user approval obtained after automatic review rejection"
+}

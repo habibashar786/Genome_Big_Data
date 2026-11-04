@@ -1,0 +1,79 @@
+{
+  "url": "http://127.0.0.1:5184/variants",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "scope": "context",
+  "violations": [],
+  "incomplete": [],
+  "passes": [
+    {
+      "id": "aria-allowed-attr",
+      "nodes": 3
+    },
+    {
+      "id": "aria-conditional-attr",
+      "nodes": 3
+    },
+    {
+      "id": "aria-deprecated-role",
+      "nodes": 2
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "nodes": 3
+    },
+    {
+      "id": "aria-required-attr",
+      "nodes": 2
+    },
+    {
+      "id": "aria-roles",
+      "nodes": 2
+    },
+    {
+      "id": "aria-valid-attr-value",
+      "nodes": 3
+    },
+    {
+      "id": "aria-valid-attr",
+      "nodes": 3
+    },
+    {
+      "id": "button-name",
+      "nodes": 1
+    },
+    {
+      "id": "color-contrast",
+      "nodes": 19
+    },
+    {
+      "id": "definition-list",
+      "nodes": 1
+    },
+    {
+      "id": "dlitem",
+      "nodes": 8
+    },
+    {
+      "id": "duplicate-id-aria",
+      "nodes": 1
+    },
+    {
+      "id": "form-field-multiple-labels",
+      "nodes": 1
+    },
+    {
+      "id": "label",
+      "nodes": 1
+    },
+    {
+      "id": "nested-interactive",
+      "nodes": 1
+    }
+  ],
+  "gate_blocked": true,
+  "scientific_approval": false
+}

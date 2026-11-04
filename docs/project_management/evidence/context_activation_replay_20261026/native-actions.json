@@ -1,0 +1,53 @@
+[
+  {
+    "name": "return-to-form",
+    "method": "press_key",
+    "args": {
+      "key": "Control_L+Home"
+    },
+    "started_wall_ms": 1793042543570,
+    "finished_wall_ms": 1793042543710,
+    "outcome": "returned"
+  },
+  {
+    "name": "seed-3572",
+    "method": "set_value",
+    "args": {
+      "element_index": 995,
+      "value": "3572"
+    },
+    "started_wall_ms": 1793042549116,
+    "finished_wall_ms": 1793042550470,
+    "outcome": "returned"
+  },
+  {
+    "name": "narrator-tab-to-submit",
+    "method": "press_key",
+    "args": {
+      "key": "Tab"
+    },
+    "started_wall_ms": 1793042596778,
+    "finished_wall_ms": 1793042597271,
+    "outcome": "returned"
+  },
+  {
+    "name": "narrator-enter-submit",
+    "method": "press_key",
+    "args": {
+      "key": "Return"
+    },
+    "started_wall_ms": 1793042602445,
+    "finished_wall_ms": 1793042602667,
+    "outcome": "returned"
+  },
+  {
+    "name": "narrator-tab-to-table",
+    "method": "press_key",
+    "args": {
+      "key": "Tab"
+    },
+    "started_wall_ms": 1793042622906,
+    "finished_wall_ms": 1793042623115,
+    "outcome": "returned"
+  }
+]

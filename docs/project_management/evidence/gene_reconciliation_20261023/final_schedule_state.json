@@ -1,0 +1,32 @@
+[
+  {
+    "dag_id": "genomeflow_local_fresh_daily_v1",
+    "is_paused": true,
+    "next_dagrun_create_after": "2026-10-24T00:00:00+00:00"
+  },
+  {
+    "dag_id": "genomeflow_local_fresh_daily_v2",
+    "is_paused": true,
+    "next_dagrun_create_after": "2026-10-24T00:00:00+00:00"
+  },
+  {
+    "dag_id": "genomeflow_local_multiomic",
+    "is_paused": true,
+    "next_dagrun_create_after": null
+  },
+  {
+    "dag_id": "genomeflow_local_multiomic_daily_v1",
+    "is_paused": true,
+    "next_dagrun_create_after": "2026-10-23T00:00:00+00:00"
+  },
+  {
+    "dag_id": "genomeflow_local_multiomic_once",
+    "is_paused": true,
+    "next_dagrun_create_after": null
+  },
+  {
+    "dag_id": "genomeflow_local_retry_alert_once_v1",
+    "is_paused": true,
+    "next_dagrun_create_after": null
+  }
+]

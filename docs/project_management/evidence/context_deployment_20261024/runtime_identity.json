@@ -1,0 +1,12 @@
+{
+  "api_image": "sha256:b08379ab839d681e46d79ddc1d5ebbda95cad19fa2f69201846c637df5fcc4e1",
+  "frontend_image": "sha256:2ece0b752e3413d1b2200c4db2d744794835da11c4ca4ab2c970d7c4c00f539f",
+  "source_mount": "Current API source mounted read-only over the deployed runtime image",
+  "frontend_mount": "Previously verified opt-in production build mounted read-only",
+  "snapshot_sha256": {
+    "annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+    "multi_locus_investigation.json": "f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5",
+    "relationships.parquet": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1",
+    "validation_summary.json": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+  }
+}

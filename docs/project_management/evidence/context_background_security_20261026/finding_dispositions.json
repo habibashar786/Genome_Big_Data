@@ -1,0 +1,26 @@
+{
+  "SEC-CACHE-01": {
+    "status": "fixed in isolated candidate; not deployed",
+    "before": "Frontend SPA-location 405 omitted Cache-Control.",
+    "after": "Non-success document responses use no-store; success/304 use no-cache; asset rules preserved.",
+    "evidence": "fixed-rehearsal/extended-boundaries.json"
+  },
+  "native_findings": {
+    "status": "pending per user instruction",
+    "findings": [
+      "A11Y-COMBINED-01",
+      "A11Y-COMBINED-02"
+    ]
+  },
+  "os_findings": {
+    "status": "29 retained; no waivers or suppressions",
+    "severity": {
+      "LOW": 26,
+      "MEDIUM": 1,
+      "HIGH": 1,
+      "UNSPECIFIED": 1
+    }
+  },
+  "independent_security_approval": false,
+  "gate_blocked": true
+}

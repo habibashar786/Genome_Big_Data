@@ -1,0 +1,42 @@
+{
+  "label": "baseline",
+  "instrumented_cold_ms": 3345.371339004487,
+  "phases": [
+    {
+      "phase": "read:validation_summary.json",
+      "ms": 4.80418698862195
+    },
+    {
+      "phase": "read:annotations.parquet",
+      "ms": 67.26142100524157
+    },
+    {
+      "phase": "parquet_decode",
+      "ms": 695.2772550284863
+    },
+    {
+      "phase": "read:relationships.parquet",
+      "ms": 386.45627291407436
+    },
+    {
+      "phase": "parquet_decode",
+      "ms": 374.2845960659906
+    },
+    {
+      "phase": "read:multi_locus_investigation.json",
+      "ms": 5.756239988841116
+    },
+    {
+      "phase": "row_selections",
+      "ms": 211.2249310594052
+    },
+    {
+      "phase": "row_selections",
+      "ms": 550.316602922976
+    }
+  ],
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "body_sha256": "a12cda35541b36f7b4503d57bffad33ab6af2aa8b5bd7886db31becfa48bda58",
+  "boundary": "Fresh process request; application imports excluded; cProfile adds overhead; not HTTP qualification"
+}

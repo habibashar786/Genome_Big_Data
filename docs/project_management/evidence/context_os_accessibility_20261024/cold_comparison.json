@@ -1,0 +1,86 @@
+[
+  {
+    "image": "genomeflow-context-api:os-review-20261024",
+    "label": "os-repeat-1",
+    "summary": {
+      "requests": 8,
+      "concurrency": 8,
+      "elapsed_s": 3.6271005159942433,
+      "requests_per_second": 2.2056185001553725,
+      "p50_ms": 3601.6417645150796,
+      "p95_ms": 3613.48205502145,
+      "max_ms": 3614.4391470588744,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00018998980522155762,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "cold_max_under_5000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    }
+  },
+  {
+    "image": "genomeflow-context-api:os-review-20261024",
+    "label": "os-repeat-2",
+    "summary": {
+      "requests": 8,
+      "concurrency": 8,
+      "elapsed_s": 2.0050593490013853,
+      "requests_per_second": 3.989906834420826,
+      "p50_ms": 1985.2889699977823,
+      "p95_ms": 1995.3555240062997,
+      "max_ms": 1996.7928829137236,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00013201497495174408,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "cold_max_under_5000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    }
+  },
+  {
+    "image": "genomeflow-context-api:perf01-final-20261024",
+    "label": "baseline-control",
+    "summary": {
+      "requests": 8,
+      "concurrency": 8,
+      "elapsed_s": 2.2802493050694466,
+      "requests_per_second": 3.508388307460247,
+      "p50_ms": 2219.2026740522124,
+      "p95_ms": 2260.996088036336,
+      "max_ms": 2266.4303519995883,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.0001260777935385704,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "cold_max_under_5000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    }
+  },
+  {
+    "image": "genomeflow-context-api:os-review-20261024",
+    "label": "os-repeat-3",
+    "summary": {
+      "requests": 8,
+      "concurrency": 8,
+      "elapsed_s": 2.246230110991746,
+      "requests_per_second": 3.5615229093638465,
+      "p50_ms": 2221.009676984977,
+      "p95_ms": 2234.848974039778,
+      "max_ms": 2236.600074917078,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00013201497495174408,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "cold_max_under_5000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    }
+  }
+]

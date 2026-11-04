@@ -1,0 +1,125 @@
+{
+  "schema_version": "context-review-v1",
+  "variation_id": "15592",
+  "record_shape": "IncludedRecord/SimpleAllele",
+  "acceptance_states": {
+    "review_display_export": "engineering_candidate",
+    "scientific_review": "pending_reviewer",
+    "accepted_identity": "not_approved",
+    "gene_analysis": "not_authorized",
+    "model_inputs": "not_authorized"
+  },
+  "identity_counts": {
+    "identified": 3
+  },
+  "capture_status": "captured",
+  "total_relationships": 3,
+  "offset": 0,
+  "limit": 3,
+  "relationships": [
+    {
+      "source_ordinal": 1,
+      "raw_attributes": {
+        "Symbol": "HBB",
+        "FullName": "hemoglobin subunit beta",
+        "GeneID": "3043",
+        "HGNC_ID": "HGNC:4827",
+        "Source": "submitted",
+        "RelationshipType": "within multiple genes by overlap"
+      },
+      "relationship_context": {
+        "scope": "IncludedRecord/SimpleAllele",
+        "component_ordinal": null
+      },
+      "identity_status": "identified",
+      "identity_reasons": [],
+      "entity_type": "protein-coding",
+      "exact_entity_id": "3043",
+      "reference_sha256": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd",
+      "reference_evidence": {
+        "#tax_id": "9606",
+        "Symbol": "HBB",
+        "chromosome": "11",
+        "dbXrefs": "MIM:141900|HGNC:HGNC:4827|Ensembl:ENSG00000244734|AllianceGenome:HGNC:4827",
+        "type_of_gene": "protein-coding"
+      },
+      "effect_status": "unassessed",
+      "quality_credit": false
+    },
+    {
+      "source_ordinal": 2,
+      "raw_attributes": {
+        "Symbol": "LOC106099062",
+        "FullName": "HBB recombination region",
+        "GeneID": "106099062",
+        "Source": "calculated",
+        "RelationshipType": "within multiple genes by overlap"
+      },
+      "relationship_context": {
+        "scope": "IncludedRecord/SimpleAllele",
+        "component_ordinal": null
+      },
+      "identity_status": "identified",
+      "identity_reasons": [],
+      "entity_type": "biological-region",
+      "exact_entity_id": "106099062",
+      "reference_sha256": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd",
+      "reference_evidence": {
+        "#tax_id": "9606",
+        "Symbol": "LOC106099062",
+        "chromosome": "11",
+        "dbXrefs": "-",
+        "type_of_gene": "biological-region"
+      },
+      "effect_status": "unassessed",
+      "quality_credit": false
+    },
+    {
+      "source_ordinal": 3,
+      "raw_attributes": {
+        "Symbol": "LOC107133510",
+        "FullName": "origin of replication at HBB",
+        "GeneID": "107133510",
+        "Source": "calculated",
+        "RelationshipType": "within multiple genes by overlap"
+      },
+      "relationship_context": {
+        "scope": "IncludedRecord/SimpleAllele",
+        "component_ordinal": null
+      },
+      "identity_status": "identified",
+      "identity_reasons": [],
+      "entity_type": "biological-region",
+      "exact_entity_id": "107133510",
+      "reference_sha256": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd",
+      "reference_evidence": {
+        "#tax_id": "9606",
+        "Symbol": "LOC107133510",
+        "chromosome": "11",
+        "dbXrefs": "-",
+        "type_of_gene": "biological-region"
+      },
+      "effect_status": "unassessed",
+      "quality_credit": false
+    }
+  ],
+  "components": [],
+  "source_loci": [],
+  "preferred_locus": null,
+  "coordinate_status": "exact_start_stop",
+  "snapshot": {
+    "population_sha256": "d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f",
+    "contract_sha256": "5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c",
+    "manifest_sha256": "95f82b6926b8605923712fe48fc0e34a6535e3625221e1d369332dade216a2a0",
+    "locus_review_sha256": "f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5",
+    "artifact_sha256": {
+      "annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+      "relationships.parquet": "dcd50c7f31bedbf4aea49181d4d10ec9c2ac221c8704bf7ef7579a85454b3364"
+    },
+    "retrieved_utc": "2026-10-23T21:12:47.073226+00:00"
+  },
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "disclaimer": "Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending."
+}

@@ -1,0 +1,23 @@
+{
+  "python_non_spark_non_dag": {
+    "passed": 99,
+    "excluded": [
+      "test_dags.py",
+      "test_spark_clinvar_analytics.py",
+      "test_spark_gtex_melt.py"
+    ]
+  },
+  "final_focused_regressions": {
+    "passed": 19,
+    "overlaps_previous": true
+  },
+  "airflow_dag_assertions": {
+    "passed": 10,
+    "method": "Direct assertion function execution in Compose Airflow; pytest unavailable"
+  },
+  "full_windows_suite": "Interrupted at Spark; not passed",
+  "initial_sandbox_attempts": "Interrupted after stalls; no pass claim",
+  "api_image": "sha256:18f911326ad6524e8f6fbd28273086ba86a52098a04f114b31ea03130db54fd7",
+  "frontend_image": "sha256:8a4447bfd4f5a5de8edb4c97d756491d55af73451f1dd9ba022527c0b35072dc",
+  "full_acceptance": false
+}

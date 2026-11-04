@@ -1,0 +1,17 @@
+{
+  "date": "2026-10-21",
+  "baseline_review": "passed scoped checks",
+  "responsive_checks": 27,
+  "responsive_failures": 0,
+  "contrast_text_elements": 1544,
+  "contrast_failures": 0,
+  "contrast_skipped_elements": 10,
+  "contrast_mode": "static; computed backgrounds including gradient stop bounds; not pixel certification",
+  "isolated_recovery_checks": 5,
+  "model_lineage_hashes_unchanged": 11,
+  "feature_flag_ui": "Legacy Overview and navigation verified with fixture notice",
+  "live_v2_replaced_for_drill": false,
+  "native_screen_reader_test": "not performed",
+  "independent_acceptance": "pending",
+  "v2_1_gate": "open"
+}

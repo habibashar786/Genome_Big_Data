@@ -1,0 +1,11 @@
+{
+  "source_unchanged": true,
+  "source_sha256": "29c349bed9633511f37e918ab6bc6acd4490a0774b17c0c97c2a282da4fa6a34",
+  "serving_data_unchanged": true,
+  "committed_fresh_inputs_unchanged": true,
+  "training_executed": false,
+  "model_promoted": false,
+  "mlflow_run_created": false,
+  "gate_failure_threshold_percent": 5,
+  "gate_denominator": "all 49981 source variants, including non-gene and partial/ambiguous annotations"
+}

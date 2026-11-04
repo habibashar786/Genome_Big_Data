@@ -1,0 +1,18 @@
+[
+  {
+    "check_name": "gene_key_resolution",
+    "status": "fail",
+    "details": "5.79% of all 49981 variants lack complete audited gene links; 3074 scalar gene keys remain null, including multi-gene variants. All source rows remain in the denominator; non-gene annotations and partial/ambiguous matches remain unresolved.",
+    "actual_value": 5.79,
+    "threshold": 5.0,
+    "source": "gold.fact_variant"
+  },
+  {
+    "check_name": "gene_key_resolution",
+    "status": "warn",
+    "details": "2.82% of fact_expression rows have no gene_key (source identifier did not resolve against dim_gene). Diagnostic: 1584 GTEx Ensembl IDs are absent from dim_gene; they require reference-release reconciliation and are not auto-mapped.",
+    "actual_value": 2.82,
+    "threshold": 5.0,
+    "source": "gold.fact_expression"
+  }
+]

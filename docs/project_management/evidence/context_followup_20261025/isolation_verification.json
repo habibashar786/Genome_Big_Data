@@ -1,0 +1,127 @@
+{
+  "live_file_pins_checked": 100,
+  "changed_live_files": [],
+  "active_services_match_prior_packet": true,
+  "existing_services_unchanged": [
+    {
+      "name": "/genomeflow_mlflow",
+      "id": "a3aa356d90c121af38c70b8358ec217b4e6ac1868fcb958ab50f86fa2f61cf19",
+      "image": "sha256:8b4c7601d82fba4a4d4e5aa6f30cff217665960da228da7ba6ce8ca354c923d5",
+      "started": "2026-10-22T19:05:20.904490553Z"
+    },
+    {
+      "name": "/genomeflow-acceptance-airflow-local-1",
+      "id": "e88f50da913953f3b832254c6e066eb47b653dbf472ae03167c295d1edc3c6ef",
+      "image": "sha256:82085372cbe2ffe3d14426bce716f48c077d338f01ec67627d41c03ac7f389a8",
+      "started": "2026-10-23T09:49:38.804850999Z"
+    },
+    {
+      "name": "/genomeflow_frontend",
+      "id": "ea0a38d7b2b6418e78329374e92f7d3eb5485d34d7792bd4d7b72a7fb4c647ee",
+      "image": "sha256:2ece0b752e3413d1b2200c4db2d744794835da11c4ca4ab2c970d7c4c00f539f",
+      "started": "2026-10-22T18:23:09.207631612Z"
+    },
+    {
+      "name": "/genomeflow_api",
+      "id": "ae4f37e9eaa3b903cd1c5c64d2c9fb5fd2e1b763b948633ee1d876147541a047",
+      "image": "sha256:b08379ab839d681e46d79ddc1d5ebbda95cad19fa2f69201846c637df5fcc4e1",
+      "started": "2026-10-22T18:17:51.801229134Z"
+    },
+    {
+      "name": "/genomeflow_airflow_webserver",
+      "id": "30df09a0b1faafb76e31f9ad909284ff15525919556d210b1ce35fd85dfe4772",
+      "image": "sha256:9df9c8be4096b9cc626bd7cb1f2b8c712eef66c59c615f8c7e6200871ca10bd1",
+      "started": "2026-10-15T19:41:02.243918353Z"
+    },
+    {
+      "name": "/genomeflow_airflow_scheduler",
+      "id": "583a7b37af32d22b6a269d1c051985b8c30c06c218af899d6d26d591fec28b97",
+      "image": "sha256:9df9c8be4096b9cc626bd7cb1f2b8c712eef66c59c615f8c7e6200871ca10bd1",
+      "started": "2026-10-15T19:41:01.964486962Z"
+    },
+    {
+      "name": "/genomeflow_airflow_dag_processor",
+      "id": "acd2675de2cdc503d6f9468385efe9a6b37eebb3c584a5f127d51ce3eedc4e86",
+      "image": "sha256:9df9c8be4096b9cc626bd7cb1f2b8c712eef66c59c615f8c7e6200871ca10bd1",
+      "started": "2026-10-15T19:41:01.762893835Z"
+    },
+    {
+      "name": "/genomeflow_postgres",
+      "id": "adc4f848130ab31e2ea6f5c5bd5924143c3c2a7abd7e945b4f03d873a4df8c6b",
+      "image": "sha256:721873c34ceb9f8d8fc265984940dc982404c105f19ad51be9fdc5970a6080ea",
+      "started": "2026-10-15T19:37:21.318943091Z"
+    },
+    {
+      "name": "/genomeflow_grafana",
+      "id": "2479a064869201ee9410dd132426b88f4f36de19e5e7de39d83e2e5d5890039d",
+      "image": "sha256:d5133220d770aba5cb655147b619fa8770b90f41d8489a821d33b1cd34d16f89",
+      "started": "2026-10-15T19:37:38.986675063Z"
+    },
+    {
+      "name": "/genomeflow_prometheus",
+      "id": "d6bf13433ecf5d02b58500a61fa782049332eca4c5a49cab7feb926b8af70b4d",
+      "image": "sha256:2659f4c2ebb718e7695cb9b25ffa7d6be64db013daba13e05c875451cf51b0d3",
+      "started": "2026-10-15T19:37:38.592797664Z"
+    },
+    {
+      "name": "/genomeflow_kafka",
+      "id": "80c46d7e1d65d763e1d50a731a4ae73e379be1f72e1190a660f02cf933650f12",
+      "image": "sha256:c89f315cff967322c5d2021434b32271393cb193aa7ec1d43e97341924e57069",
+      "started": "2026-10-15T19:37:06.42202893Z"
+    },
+    {
+      "name": "/genomeflow_alertmanager",
+      "id": "07dad3c13c4815a4f0f4d6e53407c26c393b055c1993203a49b79b62c02ddbba",
+      "image": "sha256:e13b6ed5cb929eeaee733479dce55e10eb3bc2e9c4586c705a4e8da41e5eacf5",
+      "started": "2026-10-15T19:37:06.09472242Z"
+    }
+  ],
+  "schedules": [
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v1",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v2",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v3",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v4",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v5",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v6",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v7",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v8",
+      "is_paused": true
+    },
+    {
+      "dag_id": "genomeflow_local_fresh_daily_v9",
+      "is_paused": true
+    }
+  ],
+  "temporary_loopback_connection_results": {
+    "5184": 10035,
+    "8094": 10035
+  },
+  "temporary_loopback_listeners": [],
+  "port_verification_boundary": "OS listener table confirms no listeners; socket status may be inconclusive on Windows",
+  "isolated_containers_remaining": [],
+  "isolated_networks_remaining": [],
+  "gate_blocked": true,
+  "scientific_approval": false
+}

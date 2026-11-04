@@ -1,0 +1,35 @@
+{
+  "generated_utc": "2026-11-01T18:57:36.982610+00:00",
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "checks": {
+    "focused_backend": "26 passed; one existing Starlette/httpx deprecation warning",
+    "frontend": "24 passed in 3 files (10 new staged-API integration cases, 12 context UI cases, 2 Results cases)",
+    "build": "pass after correcting introduced UI file encoding",
+    "lint": "exit 0 with existing pagination ref-during-render warnings",
+    "rollback": "review disable and bad-pin rejection; cold restore exact JSON equality; original process settings restored"
+  },
+  "scope_limits": [
+    "ASGI TestClient for HTTP and jsdom component/download tests with exact API-generated payloads; no real browser download or native accessibility acceptance",
+    "Full 49,981-variant/508,451-relationship candidate staged; five representative variants exercised through HTTP",
+    "Configuration/file snapshot rehearsal only; no live container switch or database migration"
+  ],
+  "code_sha256": {
+    "api/context_review.py": "01d3aa2ac9c8589925e6ca6f9a4a580cc02000b5dae73278b6f9819a41f94ae5",
+    "api/routers/evidence.py": "0d938922264c0804307526b2d983f38c4a206138ca7e76cd82be32e7478d08b9",
+    "frontend/src/apiClient.js": "72129fd196855b0298774ece8b63b50824479a19c0bdcc5d56faf6748f2a8890",
+    "frontend/src/v2/ContextReview.jsx": "ecc54eed245ba0db02ad26200ccbd9f340b2d3f8c700218b34ecf7dca9d7ead0",
+    "frontend/src/v2/ResearchReview.integration.test.jsx": "7c7c6e02bc36ce6704625fe53075792fc59db3e4c21514c86e0214472d226a70",
+    "scripts/integrate_research_review.py": "f719a04961732b4281242515b7bf6873a06a3161f8f14306268e496b35e25fec",
+    "tests/test_context_api.py": "03d745a4b85294ac2ec11eb97fc4bfb3ca9ba34cb904a450c4cfae52fee17201"
+  },
+  "artifact_sha256": {
+    "api_cases.json": "8d671866d5b6d0a571f64a3f586142d505f3804b2327e1842feee974c295f34c",
+    "conflict.json": "476ab76aba3efd077013a249dab1e3784c48b18e285b72f90dfd96d1c01aa849",
+    "empty.json": "399d4281ab157ef53cb5440f78c4a86b485d1998f1c7843e732c52750ca83f31",
+    "haplotype.json": "48baa4e33677b1fb08fc4c44595725c379d79da205b35edb604015bb7d3b18ac",
+    "included.json": "c06ee1f0737b5d09e66c898b2fa42f4aed794d6746338414f7cfddfaab9dc6f3",
+    "paginated.json": "d385b66a017543fe284563ee2c6a47e4790d3304a36455b02ceadb7c887b6ccd",
+    "report.json": "a967150bae7b1b999d6ada914cd11235390e169b3e5c6f8680a871015038ae08"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "model_bytes_identical": true,
+  "oof_predictions_identical": true,
+  "model_sha256": "c6ece9c1cd27a9747d66152edc4bf2d0d1f73300dcea52f48c818f987b5c35a3",
+  "limitation": "Same input snapshots and environment with fixed seed; not independent study validation."
+}

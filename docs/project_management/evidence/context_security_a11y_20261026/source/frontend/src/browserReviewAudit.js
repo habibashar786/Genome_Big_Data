@@ -1,0 +1,68 @@
+// Loaded only by vite.review.config.js, never by the production entry point.
+import axe from 'axe-core';
+
+const controls = document.createElement('aside');
+controls.setAttribute('aria-label', 'Browser validation controls');
+controls.style.cssText = 'margin:24px 24px 100px calc(var(--sidebar-w,0px) + 24px);padding:16px;background:#fff;color:#111;border:2px solid #111;';
+const button = document.createElement('button');
+button.textContent = 'Run browser accessibility audit';
+button.style.cssText = 'background:#fff;color:#111;border:2px solid #111;padding:12px;font-size:16px;';
+const status = document.createElement('p');
+status.setAttribute('role', 'status');
+const scopeLabel = document.createElement('label');
+scopeLabel.textContent = 'Accessibility audit scope ';
+const scope = document.createElement('select');
+scope.setAttribute('aria-label', 'Accessibility audit scope');
+for (const [value, text] of [['page', 'Full page'], ['app', 'GenomeFlow application'], ['context', 'Source context review']]) {
+  const option = document.createElement('option'); option.value = value; option.textContent = text; scope.append(option);
+}
+scopeLabel.append(scope);
+const requests = document.createElement('pre'); requests.id = 'browser-review-requests'; requests.hidden = true;
+const entries = [];
+const originalFetch = window.fetch.bind(window);
+window.fetch = async (...args) => {
+  const url = new URL(typeof args[0] === 'string' ? args[0] : args[0].url, location.href);
+  const record = url.pathname.startsWith('/api/v1/evidence/variant-context/');
+  const started = performance.now();
+  try {
+    const response = await originalFetch(...args);
+    if (record) {
+      const entry = { url: url.href, status: response.status, duration_ms: performance.now() - started };
+      if (response.ok) {
+        const data = await response.clone().json();
+        Object.assign(entry, { variation_id: data.variation_id, offset: data.offset,
+          relationships_returned: data.relationships?.length, gate_blocked: data.gate_blocked,
+          scientific_approval: data.scientific_approval, manifest_sha256: data.snapshot?.manifest_sha256 });
+      }
+      entries.push(entry); requests.textContent = JSON.stringify(entries);
+    }
+    return response;
+  } catch (error) {
+    if (record) { entries.push({ url: url.href, error: error.message }); requests.textContent = JSON.stringify(entries); }
+    throw error;
+  }
+};
+const output = document.createElement('pre');
+output.id = 'browser-review-audit';
+output.hidden = true;
+button.addEventListener('click', async () => {
+  button.disabled = true; status.textContent = 'Running browser accessibility audit…';
+  try {
+    const target = scope.value === 'context' ? document.querySelector('[aria-label="Source context review"]')
+      : scope.value === 'app' ? document.getElementById('root') : document;
+    const result = await axe.run(target, { runOnly: { type: 'tag', values: ['wcag2a', 'wcag2aa', 'wcag21aa'] } });
+    output.textContent = JSON.stringify({ url: location.href, userAgent: navigator.userAgent,
+      viewport: { width: innerWidth, height: innerHeight }, scope: scope.value,
+      context_result: document.querySelector('[aria-label="Source context result"]')?.innerText ?? null,
+      context_requests: [...entries],
+      violations: result.violations, incomplete: result.incomplete,
+      passes: result.passes.map(item => ({ id: item.id, nodes: item.nodes.length })),
+      gate_blocked: true, scientific_approval: false });
+    const saved = await originalFetch('/_review/audit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: output.textContent });
+    if (!saved.ok) throw new Error('Evidence persistence failed');
+    status.textContent = `Browser accessibility audit: ${result.violations.length} violations, ${result.incomplete.length} checks needing review.`;
+  } catch (error) { status.textContent = `Browser audit failed: ${error.message}`; }
+  finally { button.disabled = false; }
+});
+controls.append(scopeLabel, button, status, output, requests);
+document.body.append(controls);

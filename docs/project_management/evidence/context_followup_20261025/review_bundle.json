@@ -1,0 +1,33 @@
+{
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "active_policy_sha256": "d6ade2f127857b80ca867fea6a2752090d7acab618f47d348a4ba1f9faaa2278",
+  "proposed_contract_sha256": "5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c",
+  "artifacts_sha256": {
+    "docs/project_management/evidence/context_perf01_20261024/scientific_evidence_packet.json": "d3cd0d0abe70c3a7addd0c3e3c38daca82fb8804237e1fef9fcfba159210779c",
+    "docs/project_management/evidence/context_perf01_20261024/execution_receipt.json": "fc86a499e3047592a4f63c6bcf2677f09ee346b7bc3d7cd3076f8964a54ab381",
+    "contracts/source_annotation_shapes_policy.draft.json": "5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c",
+    "contracts/source_annotation_policy.draft.json": "a1e79af54d144dde3ca19db5c08911c321e80047102458e4c0400ea52443d33a",
+    "contracts/gene_reconciliation_policy.json": "d6ade2f127857b80ca867fea6a2752090d7acab618f47d348a4ba1f9faaa2278",
+    "data_modeling/source_annotation_review.sql": "44d1982d976fa139da7e7402c852c191e267e8943e80ba37a4d6280c38b50043",
+    "data_modeling/source_annotation_context_review.sql": "35a84f5c85cf017e9524fd19cd94b0b93a39ea323f7a2b3808669a208aaaf58e",
+    ".tools/population-shapes-20261024/validation_summary.json": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6",
+    ".tools/population-shapes-20261024/annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+    ".tools/population-shapes-20261024/relationships.parquet": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1",
+    ".tools/population-shapes-20261024/variant_scientific_queue.csv": "6957a3188550f5ff1d8da50648500d446c96657013fe2d71fef9212bdd57c8a0",
+    ".tools/population-shapes-20261024/identity_investigation.csv": "e48aa34f6e6650dd545711abf6aec03453abb0d3573452d3c8113ed60cb1384c",
+    ".tools/population-shapes-20261024/coordinate_investigation.csv": "5d27bb21d5c85527a8fa55641c0ad7258a2e282ab965c19ea279ebaacbdd9e45",
+    ".tools/population-shapes-20261024/multi_locus_investigation.json": "f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5",
+    "docs/project_management/evidence/context_cleanup_20261024/preservation_manifest.json": "297ed1ca05471dfd609807eadbc29213936fdc24103aae02d1dbc4e8b81d9bf4",
+    "docs/project_management/evidence/context_os_accessibility_20261024/scientific_evidence_packet.json": "b06acf04f7bbd60e623443ea1027252b6f80acb7fff008de3d3519c24bfd5b7d",
+    "docs/project_management/evidence/context_os_accessibility_20261024/execution_receipt.json": "39bb98121d14b318cfd2f4827bf652c441e4ddc2c7f2bfb58ccf377bd946bd80",
+    "docs/project_management/evidence/context_os_accessibility_20261024/decision_record.template.json": "00e1046b837b8095814a2490c98dc217e9248f8194eff05e409471de9bff22c3",
+    "docs/project_management/context_os_accessibility_review_20261024.md": "9e010a0b48fc8bdc6de1c241a65006216574bbb1819a6813f8ebd68bda284945",
+    "docs/project_management/scientific_review_handoff_os_a11y_20261024.md": "4b52b833adcd7837afc9a61d6e52ebd3c544fbfc80b3a890722d87acb8a71816",
+    "docs/project_management/context_followup_review_20261025.md": "d15dfe6b8158706e8ba51d7d79013f9dc841ccd20cc70b766751c4dfd744d286",
+    "docs/project_management/scientific_review_handoff_followup_20261025.md": "eba456ceddf850822daef3792bf4c9f103a4ac6a55adb4d76f2d2b3d61e23065",
+    "docs/project_management/evidence/context_followup_20261025/scientific_evidence_packet.json": "fa784b155c1618dc227660a46576375065e24db4951965bbed5a13f0c336064d",
+    "docs/project_management/evidence/context_followup_20261025/execution_receipt.json": "e6dac0eff029330cbaae2eee299f2d1231b9f97fdc7a3fc21e07d065b8d1f00f",
+    "docs/project_management/evidence/context_followup_20261025/decision_record.template.json": "07baad14a14b2bfa7396e33e1bf536bc969f4fb72d6664e72a4f2d8e69436001"
+  }
+}

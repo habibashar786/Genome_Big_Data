@@ -1,0 +1,255 @@
+{
+  "url": "http://127.0.0.1:5184/variants",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "scope": "context",
+  "context_result": "Gate blocked \u00b7 Independent approval pending\nVariationID 15592. Showing 1\u20133 of 3 source relationships.\n\nSource relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\n\nVariationID\n15592\nRecord shape\nIncludedRecord/SimpleAllele\nCoordinate review\nexact_start_stop\nReview snapshot\ndd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\n\n3 source relationships; showing 1\u20133.\n\nSource relationships \u00b7 effects unassessed\nSOURCE ENTITY\tENTITY TYPE\tRELATIONSHIP\tCONTEXT\tIDENTITY REVIEW\tEFFECTS\nHBB \u00b7 GeneID 3043\tprotein-coding\tsubmitted: within multiple genes by overlap\tIncludedRecord/SimpleAllele\tidentified\tunassessed\nLOC106099062 \u00b7 GeneID 106099062\tbiological-region\tcalculated: within multiple genes by overlap\tIncludedRecord/SimpleAllele\tidentified\tunassessed\nLOC107133510 \u00b7 GeneID 107133510\tbiological-region\tcalculated: within multiple genes by overlap\tIncludedRecord/SimpleAllele\tidentified\tunassessed\nPrevious context page\nNext context page",
+  "context_requests": [
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 24.600000023841858,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 27.800000071525574,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/15592?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 24.299999952316284,
+      "variation_id": "15592",
+      "offset": 0,
+      "relationships_returned": 3,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/2374?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 15.5,
+      "variation_id": "2374",
+      "offset": 0,
+      "relationships_returned": 0,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/6978?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 15,
+      "variation_id": "6978",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 33.89999997615814,
+      "variation_id": "3572",
+      "offset": 0,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=50&limit=50",
+      "status": 200,
+      "duration_ms": 16.5,
+      "variation_id": "3572",
+      "offset": 50,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 24,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/15592?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 21.59999990463257,
+      "variation_id": "15592",
+      "offset": 0,
+      "relationships_returned": 3,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/2374?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 23.899999976158142,
+      "variation_id": "2374",
+      "offset": 0,
+      "relationships_returned": 0,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/6978?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 14.699999928474426,
+      "variation_id": "6978",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 36.5,
+      "variation_id": "3572",
+      "offset": 0,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=50&limit=50",
+      "status": 200,
+      "duration_ms": 20.299999952316284,
+      "variation_id": "3572",
+      "offset": 50,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 33.299999952316284,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/15592?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 16.600000023841858,
+      "variation_id": "15592",
+      "offset": 0,
+      "relationships_returned": 3,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    }
+  ],
+  "violations": [],
+  "incomplete": [],
+  "passes": [
+    {
+      "id": "aria-allowed-attr",
+      "nodes": 4
+    },
+    {
+      "id": "aria-conditional-attr",
+      "nodes": 4
+    },
+    {
+      "id": "aria-deprecated-role",
+      "nodes": 2
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "nodes": 4
+    },
+    {
+      "id": "aria-required-attr",
+      "nodes": 2
+    },
+    {
+      "id": "aria-roles",
+      "nodes": 2
+    },
+    {
+      "id": "aria-valid-attr-value",
+      "nodes": 4
+    },
+    {
+      "id": "aria-valid-attr",
+      "nodes": 4
+    },
+    {
+      "id": "button-name",
+      "nodes": 3
+    },
+    {
+      "id": "color-contrast",
+      "nodes": 41
+    },
+    {
+      "id": "definition-list",
+      "nodes": 1
+    },
+    {
+      "id": "dlitem",
+      "nodes": 8
+    },
+    {
+      "id": "duplicate-id-aria",
+      "nodes": 1
+    },
+    {
+      "id": "form-field-multiple-labels",
+      "nodes": 1
+    },
+    {
+      "id": "label",
+      "nodes": 1
+    },
+    {
+      "id": "nested-interactive",
+      "nodes": 3
+    },
+    {
+      "id": "td-headers-attr",
+      "nodes": 1
+    },
+    {
+      "id": "th-has-data-cells",
+      "nodes": 1
+    }
+  ],
+  "gate_blocked": true,
+  "scientific_approval": false
+}

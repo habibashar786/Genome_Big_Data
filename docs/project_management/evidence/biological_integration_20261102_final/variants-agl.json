@@ -1,0 +1,1828 @@
+{
+  "query_symbol": "AGL",
+  "query_significance": null,
+  "total_matches": 16,
+  "variants": [
+    {
+      "variant_key": 69,
+      "variant_id": "1094",
+      "chromosome_key": 1,
+      "gene_key": 6819,
+      "position": 99921580,
+      "reference_allele": "T",
+      "alternate_allele": "TA",
+      "variant_type": "Duplication",
+      "clinical_significance": "Pathogenic/Likely pathogenic",
+      "clin_sig_simple": "1",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "rsid": "387906244",
+      "number_submitters": "11",
+      "source_gene_annotation": "AGL",
+      "source_ncbi_gene_ids": "178",
+      "source_hgnc_ids": "HGNC:321",
+      "gene_link_status": "fully_resolved",
+      "hgnc_symbol": "AGL",
+      "chromosome": "1",
+      "phenotype_list": "Glycogen storage disease IIIa|Glycogen storage disease type III|Inborn genetic diseases",
+      "phenotype_status": "source_reported",
+      "phenotype_provenance": {
+        "source": "ClinVar PhenotypeList",
+        "reference_build": "GRCh38",
+        "artifacts_sha256": {
+          "silver\\clinvar\\chromosome=1\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "2e967822e1f3bba8187286d3fc65af1a0f772bf8017913712198beff478b131f",
+          "silver\\clinvar\\chromosome=10\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "6c94b5e49a041e291a462fd53be2d46acfb12fa1827be3e1a81fde872a7e748d",
+          "silver\\clinvar\\chromosome=11\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "dd5d2522cf38a4cc3d50e889a38f00990523d307ed93d9b46b9633b50d4b9ad8",
+          "silver\\clinvar\\chromosome=12\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "03be0080508488aa89b33b67c36f3de0bfac37ea8cbba0d4c0d8743bfea14fd7",
+          "silver\\clinvar\\chromosome=13\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "5f4c2655e3827b3e0a79055025d46b7218a65f6c379d3a8b3e503aeb6ce3ff19",
+          "silver\\clinvar\\chromosome=14\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "935cce011b322856fd4a3e72b113ebf16a4798b767c7871138bfd45284591f3d",
+          "silver\\clinvar\\chromosome=15\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "48fa4571f7f68990d49d41c5dc3f228ab8f0cbeac91075f98df2259eabdd5bdf",
+          "silver\\clinvar\\chromosome=16\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "91bf8eb010f859e688ed6062f11d72cbb7a7a44a5942103a626114bdfd5df614",
+          "silver\\clinvar\\chromosome=17\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9a50698f396bd3d9418b69f57918f6a3b16fab914c4645320af2b45cca4a959b",
+          "silver\\clinvar\\chromosome=18\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "175b24ddec1f561885606c2ce0809c09dd2702dcb50eb27a5e59d85e2e2ce157",
+          "silver\\clinvar\\chromosome=19\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4ee0a43ddf3e6ec90c7d4c04f573f3a05f96bcd16a6ea58373c0984c7a481798",
+          "silver\\clinvar\\chromosome=2\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "f8ab19ddd2cde127dfdb23c99b5273e3de7511ae61268fb8a78254e0fee81aa6",
+          "silver\\clinvar\\chromosome=20\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "32ab5034f6e4e28b0d3a77a06552421db8b2c70333dae3e19bbc11a866ff1009",
+          "silver\\clinvar\\chromosome=21\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "3c6ff4692bed90403758c709f94bcf9531f85847fa50c88b92f9217d411fb41a",
+          "silver\\clinvar\\chromosome=22\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "8e50995a87d174c6286be2a882521241bc8144669b7b08fdb28436c5eec33d2c",
+          "silver\\clinvar\\chromosome=3\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "84b90e07e878aa203a5ed7802ea0e33bdc4fde2b8e9aa4d424786c436a0fbdf0",
+          "silver\\clinvar\\chromosome=4\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "29153d4bcb1ef9aca741028513fb926ea386094384fc4dd0aed81bc52eaa9dce",
+          "silver\\clinvar\\chromosome=5\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "e77009385c2fea7e351f5e5aadd447fa9ee5f2a9c360f5822fc441c3a62baf6e",
+          "silver\\clinvar\\chromosome=6\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "840a97f2036b1aa85c47bc4cae13b74fb45ccb3935711bd4a869b0e265f1fb95",
+          "silver\\clinvar\\chromosome=7\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "069353c778855710025719bc26e2e5c9baf01fae5874d17b8d8184b1d5b168c4",
+          "silver\\clinvar\\chromosome=8\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "64bddd117d29da112e948dec915c36bd8676af8c32a3c11e716e536889faa9d8",
+          "silver\\clinvar\\chromosome=9\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "eabee3fbf1dfece6ae1bb3e119bf3cbecb3361e09bbfd810fc484806b1f787be",
+          "silver\\clinvar\\chromosome=MT\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9e13289df75ac55448fa37cdc0a3e67bc9c38399eac1462757ea6917bfc04eaf",
+          "silver\\clinvar\\chromosome=X\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4b51f3f7b3b8372d8e3e153559fe1edae74ce4d3f884388cc47b2d2c01461dfb",
+          "silver\\clinvar\\chromosome=Y\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4f7cf9d67b7e120e666757ec2531866b3d4ded884d105b3d24e73bcc9c21f48d"
+        }
+      },
+      "allele_frequency": null,
+      "allele_frequency_status": "not_ingested",
+      "allele_frequency_reason": "Biological supplement: captured. assembly_locus_or_allele_mismatch; no_matched_population_observation; not evidence of absence; Cross-source release chronology and biological effect acceptance remain pending. Missing is not zero.",
+      "population_frequencies": [],
+      "biological_evidence_status": "captured"
+    },
+    {
+      "variant_key": 70,
+      "variant_id": "1095",
+      "chromosome_key": 1,
+      "gene_key": 6819,
+      "position": 99851058,
+      "reference_allele": "C",
+      "alternate_allele": "T",
+      "variant_type": "single nucleotide variant",
+      "clinical_significance": "Pathogenic/Likely pathogenic",
+      "clin_sig_simple": "1",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "rsid": "113994126",
+      "number_submitters": "13",
+      "source_gene_annotation": "AGL",
+      "source_ncbi_gene_ids": "178",
+      "source_hgnc_ids": "HGNC:321",
+      "gene_link_status": "fully_resolved",
+      "hgnc_symbol": "AGL",
+      "chromosome": "1",
+      "phenotype_list": "Glycogen storage disease IIIb|Glycogen storage disease type III|not provided|Glycogen storage disease",
+      "phenotype_status": "source_reported",
+      "phenotype_provenance": {
+        "source": "ClinVar PhenotypeList",
+        "reference_build": "GRCh38",
+        "artifacts_sha256": {
+          "silver\\clinvar\\chromosome=1\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "2e967822e1f3bba8187286d3fc65af1a0f772bf8017913712198beff478b131f",
+          "silver\\clinvar\\chromosome=10\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "6c94b5e49a041e291a462fd53be2d46acfb12fa1827be3e1a81fde872a7e748d",
+          "silver\\clinvar\\chromosome=11\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "dd5d2522cf38a4cc3d50e889a38f00990523d307ed93d9b46b9633b50d4b9ad8",
+          "silver\\clinvar\\chromosome=12\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "03be0080508488aa89b33b67c36f3de0bfac37ea8cbba0d4c0d8743bfea14fd7",
+          "silver\\clinvar\\chromosome=13\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "5f4c2655e3827b3e0a79055025d46b7218a65f6c379d3a8b3e503aeb6ce3ff19",
+          "silver\\clinvar\\chromosome=14\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "935cce011b322856fd4a3e72b113ebf16a4798b767c7871138bfd45284591f3d",
+          "silver\\clinvar\\chromosome=15\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "48fa4571f7f68990d49d41c5dc3f228ab8f0cbeac91075f98df2259eabdd5bdf",
+          "silver\\clinvar\\chromosome=16\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "91bf8eb010f859e688ed6062f11d72cbb7a7a44a5942103a626114bdfd5df614",
+          "silver\\clinvar\\chromosome=17\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9a50698f396bd3d9418b69f57918f6a3b16fab914c4645320af2b45cca4a959b",
+          "silver\\clinvar\\chromosome=18\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "175b24ddec1f561885606c2ce0809c09dd2702dcb50eb27a5e59d85e2e2ce157",
+          "silver\\clinvar\\chromosome=19\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4ee0a43ddf3e6ec90c7d4c04f573f3a05f96bcd16a6ea58373c0984c7a481798",
+          "silver\\clinvar\\chromosome=2\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "f8ab19ddd2cde127dfdb23c99b5273e3de7511ae61268fb8a78254e0fee81aa6",
+          "silver\\clinvar\\chromosome=20\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "32ab5034f6e4e28b0d3a77a06552421db8b2c70333dae3e19bbc11a866ff1009",
+          "silver\\clinvar\\chromosome=21\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "3c6ff4692bed90403758c709f94bcf9531f85847fa50c88b92f9217d411fb41a",
+          "silver\\clinvar\\chromosome=22\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "8e50995a87d174c6286be2a882521241bc8144669b7b08fdb28436c5eec33d2c",
+          "silver\\clinvar\\chromosome=3\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "84b90e07e878aa203a5ed7802ea0e33bdc4fde2b8e9aa4d424786c436a0fbdf0",
+          "silver\\clinvar\\chromosome=4\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "29153d4bcb1ef9aca741028513fb926ea386094384fc4dd0aed81bc52eaa9dce",
+          "silver\\clinvar\\chromosome=5\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "e77009385c2fea7e351f5e5aadd447fa9ee5f2a9c360f5822fc441c3a62baf6e",
+          "silver\\clinvar\\chromosome=6\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "840a97f2036b1aa85c47bc4cae13b74fb45ccb3935711bd4a869b0e265f1fb95",
+          "silver\\clinvar\\chromosome=7\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "069353c778855710025719bc26e2e5c9baf01fae5874d17b8d8184b1d5b168c4",
+          "silver\\clinvar\\chromosome=8\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "64bddd117d29da112e948dec915c36bd8676af8c32a3c11e716e536889faa9d8",
+          "silver\\clinvar\\chromosome=9\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "eabee3fbf1dfece6ae1bb3e119bf3cbecb3361e09bbfd810fc484806b1f787be",
+          "silver\\clinvar\\chromosome=MT\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9e13289df75ac55448fa37cdc0a3e67bc9c38399eac1462757ea6917bfc04eaf",
+          "silver\\clinvar\\chromosome=X\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4b51f3f7b3b8372d8e3e153559fe1edae74ce4d3f884388cc47b2d2c01461dfb",
+          "silver\\clinvar\\chromosome=Y\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4f7cf9d67b7e120e666757ec2531866b3d4ded884d105b3d24e73bcc9c21f48d"
+        }
+      },
+      "allele_frequency": null,
+      "allele_frequency_status": "population_specific",
+      "allele_frequency_reason": "Inspect populations separately. Provider release is distinct from population dataset release; missing denominators remain explicit.",
+      "population_frequencies": [
+        {
+          "source_ordinal": 2,
+          "population": "gnomADe:ALL",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 3.01e-05,
+          "allele_count": 44,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs113994126?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:10:33.137703+00:00",
+            "raw_file": "raw/233e5901ec236b224e16c75cdf4b97ea596dbaf5748260bce6b9134385b81f12.json",
+            "sha256": "6b9d6d5fd34dd4a9d9c193958e74b61cdf065dd4ae425fccf7018ab23c4142e2",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 6,
+          "population": "gnomADe:nfe",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 3.957e-05,
+          "allele_count": 44,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs113994126?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:10:33.137703+00:00",
+            "raw_file": "raw/233e5901ec236b224e16c75cdf4b97ea596dbaf5748260bce6b9134385b81f12.json",
+            "sha256": "6b9d6d5fd34dd4a9d9c193958e74b61cdf065dd4ae425fccf7018ab23c4142e2",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 17,
+          "population": "gnomADg:nfe",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 4.41e-05,
+          "allele_count": 3,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs113994126?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:10:33.137703+00:00",
+            "raw_file": "raw/233e5901ec236b224e16c75cdf4b97ea596dbaf5748260bce6b9134385b81f12.json",
+            "sha256": "6b9d6d5fd34dd4a9d9c193958e74b61cdf065dd4ae425fccf7018ab23c4142e2",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 19,
+          "population": "gnomADg:remaining",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 0.0004785,
+          "allele_count": 1,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs113994126?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:10:33.137703+00:00",
+            "raw_file": "raw/233e5901ec236b224e16c75cdf4b97ea596dbaf5748260bce6b9134385b81f12.json",
+            "sha256": "6b9d6d5fd34dd4a9d9c193958e74b61cdf065dd4ae425fccf7018ab23c4142e2",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 24,
+          "population": "gnomADg:ALL",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 2.629e-05,
+          "allele_count": 4,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs113994126?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:10:33.137703+00:00",
+            "raw_file": "raw/233e5901ec236b224e16c75cdf4b97ea596dbaf5748260bce6b9134385b81f12.json",
+            "sha256": "6b9d6d5fd34dd4a9d9c193958e74b61cdf065dd4ae425fccf7018ab23c4142e2",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 32,
+          "population": "ALFA:SAMN10492695",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 0.0001032,
+          "allele_count": 1,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs113994126?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:10:33.137703+00:00",
+            "raw_file": "raw/233e5901ec236b224e16c75cdf4b97ea596dbaf5748260bce6b9134385b81f12.json",
+            "sha256": "6b9d6d5fd34dd4a9d9c193958e74b61cdf065dd4ae425fccf7018ab23c4142e2",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 36,
+          "population": "ALFA:SAMN10492705",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 7.117e-05,
+          "allele_count": 1,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs113994126?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:10:33.137703+00:00",
+            "raw_file": "raw/233e5901ec236b224e16c75cdf4b97ea596dbaf5748260bce6b9134385b81f12.json",
+            "sha256": "6b9d6d5fd34dd4a9d9c193958e74b61cdf065dd4ae425fccf7018ab23c4142e2",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 41,
+          "population": "TOPMed",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 1.5928e-05,
+          "allele_count": null,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs113994126?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:10:33.137703+00:00",
+            "raw_file": "raw/233e5901ec236b224e16c75cdf4b97ea596dbaf5748260bce6b9134385b81f12.json",
+            "sha256": "6b9d6d5fd34dd4a9d9c193958e74b61cdf065dd4ae425fccf7018ab23c4142e2",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        }
+      ],
+      "biological_evidence_status": "captured"
+    },
+    {
+      "variant_key": 71,
+      "variant_id": "1096",
+      "chromosome_key": 1,
+      "gene_key": 6819,
+      "position": 99881329,
+      "reference_allele": "G",
+      "alternate_allele": "A",
+      "variant_type": "single nucleotide variant",
+      "clinical_significance": "Pathogenic/Likely pathogenic",
+      "clin_sig_simple": "1",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "rsid": "113994129",
+      "number_submitters": "14",
+      "source_gene_annotation": "AGL",
+      "source_ncbi_gene_ids": "178",
+      "source_hgnc_ids": "HGNC:321",
+      "gene_link_status": "fully_resolved",
+      "hgnc_symbol": "AGL",
+      "chromosome": "1",
+      "phenotype_list": "Glycogen storage disease IIIb|Glycogen storage disease type III|not provided|Glycogen storage disease IIIa",
+      "phenotype_status": "source_reported",
+      "phenotype_provenance": {
+        "source": "ClinVar PhenotypeList",
+        "reference_build": "GRCh38",
+        "artifacts_sha256": {
+          "silver\\clinvar\\chromosome=1\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "2e967822e1f3bba8187286d3fc65af1a0f772bf8017913712198beff478b131f",
+          "silver\\clinvar\\chromosome=10\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "6c94b5e49a041e291a462fd53be2d46acfb12fa1827be3e1a81fde872a7e748d",
+          "silver\\clinvar\\chromosome=11\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "dd5d2522cf38a4cc3d50e889a38f00990523d307ed93d9b46b9633b50d4b9ad8",
+          "silver\\clinvar\\chromosome=12\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "03be0080508488aa89b33b67c36f3de0bfac37ea8cbba0d4c0d8743bfea14fd7",
+          "silver\\clinvar\\chromosome=13\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "5f4c2655e3827b3e0a79055025d46b7218a65f6c379d3a8b3e503aeb6ce3ff19",
+          "silver\\clinvar\\chromosome=14\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "935cce011b322856fd4a3e72b113ebf16a4798b767c7871138bfd45284591f3d",
+          "silver\\clinvar\\chromosome=15\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "48fa4571f7f68990d49d41c5dc3f228ab8f0cbeac91075f98df2259eabdd5bdf",
+          "silver\\clinvar\\chromosome=16\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "91bf8eb010f859e688ed6062f11d72cbb7a7a44a5942103a626114bdfd5df614",
+          "silver\\clinvar\\chromosome=17\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9a50698f396bd3d9418b69f57918f6a3b16fab914c4645320af2b45cca4a959b",
+          "silver\\clinvar\\chromosome=18\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "175b24ddec1f561885606c2ce0809c09dd2702dcb50eb27a5e59d85e2e2ce157",
+          "silver\\clinvar\\chromosome=19\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4ee0a43ddf3e6ec90c7d4c04f573f3a05f96bcd16a6ea58373c0984c7a481798",
+          "silver\\clinvar\\chromosome=2\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "f8ab19ddd2cde127dfdb23c99b5273e3de7511ae61268fb8a78254e0fee81aa6",
+          "silver\\clinvar\\chromosome=20\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "32ab5034f6e4e28b0d3a77a06552421db8b2c70333dae3e19bbc11a866ff1009",
+          "silver\\clinvar\\chromosome=21\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "3c6ff4692bed90403758c709f94bcf9531f85847fa50c88b92f9217d411fb41a",
+          "silver\\clinvar\\chromosome=22\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "8e50995a87d174c6286be2a882521241bc8144669b7b08fdb28436c5eec33d2c",
+          "silver\\clinvar\\chromosome=3\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "84b90e07e878aa203a5ed7802ea0e33bdc4fde2b8e9aa4d424786c436a0fbdf0",
+          "silver\\clinvar\\chromosome=4\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "29153d4bcb1ef9aca741028513fb926ea386094384fc4dd0aed81bc52eaa9dce",
+          "silver\\clinvar\\chromosome=5\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "e77009385c2fea7e351f5e5aadd447fa9ee5f2a9c360f5822fc441c3a62baf6e",
+          "silver\\clinvar\\chromosome=6\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "840a97f2036b1aa85c47bc4cae13b74fb45ccb3935711bd4a869b0e265f1fb95",
+          "silver\\clinvar\\chromosome=7\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "069353c778855710025719bc26e2e5c9baf01fae5874d17b8d8184b1d5b168c4",
+          "silver\\clinvar\\chromosome=8\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "64bddd117d29da112e948dec915c36bd8676af8c32a3c11e716e536889faa9d8",
+          "silver\\clinvar\\chromosome=9\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "eabee3fbf1dfece6ae1bb3e119bf3cbecb3361e09bbfd810fc484806b1f787be",
+          "silver\\clinvar\\chromosome=MT\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9e13289df75ac55448fa37cdc0a3e67bc9c38399eac1462757ea6917bfc04eaf",
+          "silver\\clinvar\\chromosome=X\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4b51f3f7b3b8372d8e3e153559fe1edae74ce4d3f884388cc47b2d2c01461dfb",
+          "silver\\clinvar\\chromosome=Y\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4f7cf9d67b7e120e666757ec2531866b3d4ded884d105b3d24e73bcc9c21f48d"
+        }
+      },
+      "allele_frequency": null,
+      "allele_frequency_status": "not_ingested",
+      "allele_frequency_reason": "Biological supplement: partial_source_failure. ensembl_unavailable:HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=20); Cross-source release chronology and biological effect acceptance remain pending. Missing is not zero.",
+      "population_frequencies": [],
+      "biological_evidence_status": "partial_source_failure"
+    },
+    {
+      "variant_key": 72,
+      "variant_id": "1098",
+      "chromosome_key": 1,
+      "gene_key": 6819,
+      "position": 99916703,
+      "reference_allele": "CT",
+      "alternate_allele": "C",
+      "variant_type": "Deletion",
+      "clinical_significance": "Pathogenic",
+      "clin_sig_simple": "1",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "rsid": "113994134",
+      "number_submitters": "15",
+      "source_gene_annotation": "AGL",
+      "source_ncbi_gene_ids": "178",
+      "source_hgnc_ids": "HGNC:321",
+      "gene_link_status": "fully_resolved",
+      "hgnc_symbol": "AGL",
+      "chromosome": "1",
+      "phenotype_list": "Glycogen storage disease IIIa|Glycogen storage disease type III|not provided|AGL-related disorder",
+      "phenotype_status": "source_reported",
+      "phenotype_provenance": {
+        "source": "ClinVar PhenotypeList",
+        "reference_build": "GRCh38",
+        "artifacts_sha256": {
+          "silver\\clinvar\\chromosome=1\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "2e967822e1f3bba8187286d3fc65af1a0f772bf8017913712198beff478b131f",
+          "silver\\clinvar\\chromosome=10\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "6c94b5e49a041e291a462fd53be2d46acfb12fa1827be3e1a81fde872a7e748d",
+          "silver\\clinvar\\chromosome=11\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "dd5d2522cf38a4cc3d50e889a38f00990523d307ed93d9b46b9633b50d4b9ad8",
+          "silver\\clinvar\\chromosome=12\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "03be0080508488aa89b33b67c36f3de0bfac37ea8cbba0d4c0d8743bfea14fd7",
+          "silver\\clinvar\\chromosome=13\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "5f4c2655e3827b3e0a79055025d46b7218a65f6c379d3a8b3e503aeb6ce3ff19",
+          "silver\\clinvar\\chromosome=14\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "935cce011b322856fd4a3e72b113ebf16a4798b767c7871138bfd45284591f3d",
+          "silver\\clinvar\\chromosome=15\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "48fa4571f7f68990d49d41c5dc3f228ab8f0cbeac91075f98df2259eabdd5bdf",
+          "silver\\clinvar\\chromosome=16\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "91bf8eb010f859e688ed6062f11d72cbb7a7a44a5942103a626114bdfd5df614",
+          "silver\\clinvar\\chromosome=17\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9a50698f396bd3d9418b69f57918f6a3b16fab914c4645320af2b45cca4a959b",
+          "silver\\clinvar\\chromosome=18\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "175b24ddec1f561885606c2ce0809c09dd2702dcb50eb27a5e59d85e2e2ce157",
+          "silver\\clinvar\\chromosome=19\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4ee0a43ddf3e6ec90c7d4c04f573f3a05f96bcd16a6ea58373c0984c7a481798",
+          "silver\\clinvar\\chromosome=2\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "f8ab19ddd2cde127dfdb23c99b5273e3de7511ae61268fb8a78254e0fee81aa6",
+          "silver\\clinvar\\chromosome=20\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "32ab5034f6e4e28b0d3a77a06552421db8b2c70333dae3e19bbc11a866ff1009",
+          "silver\\clinvar\\chromosome=21\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "3c6ff4692bed90403758c709f94bcf9531f85847fa50c88b92f9217d411fb41a",
+          "silver\\clinvar\\chromosome=22\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "8e50995a87d174c6286be2a882521241bc8144669b7b08fdb28436c5eec33d2c",
+          "silver\\clinvar\\chromosome=3\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "84b90e07e878aa203a5ed7802ea0e33bdc4fde2b8e9aa4d424786c436a0fbdf0",
+          "silver\\clinvar\\chromosome=4\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "29153d4bcb1ef9aca741028513fb926ea386094384fc4dd0aed81bc52eaa9dce",
+          "silver\\clinvar\\chromosome=5\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "e77009385c2fea7e351f5e5aadd447fa9ee5f2a9c360f5822fc441c3a62baf6e",
+          "silver\\clinvar\\chromosome=6\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "840a97f2036b1aa85c47bc4cae13b74fb45ccb3935711bd4a869b0e265f1fb95",
+          "silver\\clinvar\\chromosome=7\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "069353c778855710025719bc26e2e5c9baf01fae5874d17b8d8184b1d5b168c4",
+          "silver\\clinvar\\chromosome=8\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "64bddd117d29da112e948dec915c36bd8676af8c32a3c11e716e536889faa9d8",
+          "silver\\clinvar\\chromosome=9\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "eabee3fbf1dfece6ae1bb3e119bf3cbecb3361e09bbfd810fc484806b1f787be",
+          "silver\\clinvar\\chromosome=MT\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9e13289df75ac55448fa37cdc0a3e67bc9c38399eac1462757ea6917bfc04eaf",
+          "silver\\clinvar\\chromosome=X\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4b51f3f7b3b8372d8e3e153559fe1edae74ce4d3f884388cc47b2d2c01461dfb",
+          "silver\\clinvar\\chromosome=Y\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4f7cf9d67b7e120e666757ec2531866b3d4ded884d105b3d24e73bcc9c21f48d"
+        }
+      },
+      "allele_frequency": null,
+      "allele_frequency_status": "not_ingested",
+      "allele_frequency_reason": "Biological supplement: partial_source_failure. ensembl_unavailable:HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=20); Cross-source release chronology and biological effect acceptance remain pending. Missing is not zero.",
+      "population_frequencies": [],
+      "biological_evidence_status": "partial_source_failure"
+    },
+    {
+      "variant_key": 73,
+      "variant_id": "1099",
+      "chromosome_key": 1,
+      "gene_key": 6819,
+      "position": 99916398,
+      "reference_allele": "A",
+      "alternate_allele": "G",
+      "variant_type": "single nucleotide variant",
+      "clinical_significance": "Pathogenic/Likely pathogenic",
+      "clin_sig_simple": "1",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "rsid": "369973784",
+      "number_submitters": "21",
+      "source_gene_annotation": "AGL",
+      "source_ncbi_gene_ids": "178",
+      "source_hgnc_ids": "HGNC:321",
+      "gene_link_status": "fully_resolved",
+      "hgnc_symbol": "AGL",
+      "chromosome": "1",
+      "phenotype_list": "Glycogen storage disease IIIb|Glycogen storage disease IIIa|Glycogen storage disease type III|not provided|AGL-related disorder|Glycogen storage disease",
+      "phenotype_status": "source_reported",
+      "phenotype_provenance": {
+        "source": "ClinVar PhenotypeList",
+        "reference_build": "GRCh38",
+        "artifacts_sha256": {
+          "silver\\clinvar\\chromosome=1\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "2e967822e1f3bba8187286d3fc65af1a0f772bf8017913712198beff478b131f",
+          "silver\\clinvar\\chromosome=10\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "6c94b5e49a041e291a462fd53be2d46acfb12fa1827be3e1a81fde872a7e748d",
+          "silver\\clinvar\\chromosome=11\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "dd5d2522cf38a4cc3d50e889a38f00990523d307ed93d9b46b9633b50d4b9ad8",
+          "silver\\clinvar\\chromosome=12\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "03be0080508488aa89b33b67c36f3de0bfac37ea8cbba0d4c0d8743bfea14fd7",
+          "silver\\clinvar\\chromosome=13\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "5f4c2655e3827b3e0a79055025d46b7218a65f6c379d3a8b3e503aeb6ce3ff19",
+          "silver\\clinvar\\chromosome=14\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "935cce011b322856fd4a3e72b113ebf16a4798b767c7871138bfd45284591f3d",
+          "silver\\clinvar\\chromosome=15\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "48fa4571f7f68990d49d41c5dc3f228ab8f0cbeac91075f98df2259eabdd5bdf",
+          "silver\\clinvar\\chromosome=16\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "91bf8eb010f859e688ed6062f11d72cbb7a7a44a5942103a626114bdfd5df614",
+          "silver\\clinvar\\chromosome=17\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9a50698f396bd3d9418b69f57918f6a3b16fab914c4645320af2b45cca4a959b",
+          "silver\\clinvar\\chromosome=18\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "175b24ddec1f561885606c2ce0809c09dd2702dcb50eb27a5e59d85e2e2ce157",
+          "silver\\clinvar\\chromosome=19\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4ee0a43ddf3e6ec90c7d4c04f573f3a05f96bcd16a6ea58373c0984c7a481798",
+          "silver\\clinvar\\chromosome=2\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "f8ab19ddd2cde127dfdb23c99b5273e3de7511ae61268fb8a78254e0fee81aa6",
+          "silver\\clinvar\\chromosome=20\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "32ab5034f6e4e28b0d3a77a06552421db8b2c70333dae3e19bbc11a866ff1009",
+          "silver\\clinvar\\chromosome=21\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "3c6ff4692bed90403758c709f94bcf9531f85847fa50c88b92f9217d411fb41a",
+          "silver\\clinvar\\chromosome=22\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "8e50995a87d174c6286be2a882521241bc8144669b7b08fdb28436c5eec33d2c",
+          "silver\\clinvar\\chromosome=3\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "84b90e07e878aa203a5ed7802ea0e33bdc4fde2b8e9aa4d424786c436a0fbdf0",
+          "silver\\clinvar\\chromosome=4\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "29153d4bcb1ef9aca741028513fb926ea386094384fc4dd0aed81bc52eaa9dce",
+          "silver\\clinvar\\chromosome=5\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "e77009385c2fea7e351f5e5aadd447fa9ee5f2a9c360f5822fc441c3a62baf6e",
+          "silver\\clinvar\\chromosome=6\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "840a97f2036b1aa85c47bc4cae13b74fb45ccb3935711bd4a869b0e265f1fb95",
+          "silver\\clinvar\\chromosome=7\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "069353c778855710025719bc26e2e5c9baf01fae5874d17b8d8184b1d5b168c4",
+          "silver\\clinvar\\chromosome=8\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "64bddd117d29da112e948dec915c36bd8676af8c32a3c11e716e536889faa9d8",
+          "silver\\clinvar\\chromosome=9\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "eabee3fbf1dfece6ae1bb3e119bf3cbecb3361e09bbfd810fc484806b1f787be",
+          "silver\\clinvar\\chromosome=MT\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9e13289df75ac55448fa37cdc0a3e67bc9c38399eac1462757ea6917bfc04eaf",
+          "silver\\clinvar\\chromosome=X\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4b51f3f7b3b8372d8e3e153559fe1edae74ce4d3f884388cc47b2d2c01461dfb",
+          "silver\\clinvar\\chromosome=Y\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4f7cf9d67b7e120e666757ec2531866b3d4ded884d105b3d24e73bcc9c21f48d"
+        }
+      },
+      "allele_frequency": null,
+      "allele_frequency_status": "not_ingested",
+      "allele_frequency_reason": "Biological supplement: partial_source_failure. ensembl_unavailable:HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=20); Cross-source release chronology and biological effect acceptance remain pending. Missing is not zero.",
+      "population_frequencies": [],
+      "biological_evidence_status": "partial_source_failure"
+    },
+    {
+      "variant_key": 74,
+      "variant_id": "1100",
+      "chromosome_key": 1,
+      "gene_key": 6819,
+      "position": 99880047,
+      "reference_allele": "G",
+      "alternate_allele": "T",
+      "variant_type": "single nucleotide variant",
+      "clinical_significance": "Pathogenic/Likely pathogenic",
+      "clin_sig_simple": "1",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "rsid": "199922945",
+      "number_submitters": "11",
+      "source_gene_annotation": "AGL",
+      "source_ncbi_gene_ids": "178",
+      "source_hgnc_ids": "HGNC:321",
+      "gene_link_status": "fully_resolved",
+      "hgnc_symbol": "AGL",
+      "chromosome": "1",
+      "phenotype_list": "Glycogen storage disease IIIa|Glycogen storage disease type III|AGL-related disorder",
+      "phenotype_status": "source_reported",
+      "phenotype_provenance": {
+        "source": "ClinVar PhenotypeList",
+        "reference_build": "GRCh38",
+        "artifacts_sha256": {
+          "silver\\clinvar\\chromosome=1\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "2e967822e1f3bba8187286d3fc65af1a0f772bf8017913712198beff478b131f",
+          "silver\\clinvar\\chromosome=10\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "6c94b5e49a041e291a462fd53be2d46acfb12fa1827be3e1a81fde872a7e748d",
+          "silver\\clinvar\\chromosome=11\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "dd5d2522cf38a4cc3d50e889a38f00990523d307ed93d9b46b9633b50d4b9ad8",
+          "silver\\clinvar\\chromosome=12\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "03be0080508488aa89b33b67c36f3de0bfac37ea8cbba0d4c0d8743bfea14fd7",
+          "silver\\clinvar\\chromosome=13\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "5f4c2655e3827b3e0a79055025d46b7218a65f6c379d3a8b3e503aeb6ce3ff19",
+          "silver\\clinvar\\chromosome=14\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "935cce011b322856fd4a3e72b113ebf16a4798b767c7871138bfd45284591f3d",
+          "silver\\clinvar\\chromosome=15\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "48fa4571f7f68990d49d41c5dc3f228ab8f0cbeac91075f98df2259eabdd5bdf",
+          "silver\\clinvar\\chromosome=16\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "91bf8eb010f859e688ed6062f11d72cbb7a7a44a5942103a626114bdfd5df614",
+          "silver\\clinvar\\chromosome=17\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9a50698f396bd3d9418b69f57918f6a3b16fab914c4645320af2b45cca4a959b",
+          "silver\\clinvar\\chromosome=18\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "175b24ddec1f561885606c2ce0809c09dd2702dcb50eb27a5e59d85e2e2ce157",
+          "silver\\clinvar\\chromosome=19\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4ee0a43ddf3e6ec90c7d4c04f573f3a05f96bcd16a6ea58373c0984c7a481798",
+          "silver\\clinvar\\chromosome=2\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "f8ab19ddd2cde127dfdb23c99b5273e3de7511ae61268fb8a78254e0fee81aa6",
+          "silver\\clinvar\\chromosome=20\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "32ab5034f6e4e28b0d3a77a06552421db8b2c70333dae3e19bbc11a866ff1009",
+          "silver\\clinvar\\chromosome=21\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "3c6ff4692bed90403758c709f94bcf9531f85847fa50c88b92f9217d411fb41a",
+          "silver\\clinvar\\chromosome=22\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "8e50995a87d174c6286be2a882521241bc8144669b7b08fdb28436c5eec33d2c",
+          "silver\\clinvar\\chromosome=3\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "84b90e07e878aa203a5ed7802ea0e33bdc4fde2b8e9aa4d424786c436a0fbdf0",
+          "silver\\clinvar\\chromosome=4\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "29153d4bcb1ef9aca741028513fb926ea386094384fc4dd0aed81bc52eaa9dce",
+          "silver\\clinvar\\chromosome=5\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "e77009385c2fea7e351f5e5aadd447fa9ee5f2a9c360f5822fc441c3a62baf6e",
+          "silver\\clinvar\\chromosome=6\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "840a97f2036b1aa85c47bc4cae13b74fb45ccb3935711bd4a869b0e265f1fb95",
+          "silver\\clinvar\\chromosome=7\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "069353c778855710025719bc26e2e5c9baf01fae5874d17b8d8184b1d5b168c4",
+          "silver\\clinvar\\chromosome=8\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "64bddd117d29da112e948dec915c36bd8676af8c32a3c11e716e536889faa9d8",
+          "silver\\clinvar\\chromosome=9\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "eabee3fbf1dfece6ae1bb3e119bf3cbecb3361e09bbfd810fc484806b1f787be",
+          "silver\\clinvar\\chromosome=MT\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9e13289df75ac55448fa37cdc0a3e67bc9c38399eac1462757ea6917bfc04eaf",
+          "silver\\clinvar\\chromosome=X\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4b51f3f7b3b8372d8e3e153559fe1edae74ce4d3f884388cc47b2d2c01461dfb",
+          "silver\\clinvar\\chromosome=Y\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4f7cf9d67b7e120e666757ec2531866b3d4ded884d105b3d24e73bcc9c21f48d"
+        }
+      },
+      "allele_frequency": null,
+      "allele_frequency_status": "population_specific",
+      "allele_frequency_reason": "Inspect populations separately. Provider release is distinct from population dataset release; missing denominators remain explicit.",
+      "population_frequencies": [
+        {
+          "source_ordinal": 3,
+          "population": "gnomADe:remaining",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 1.657e-05,
+          "allele_count": 1,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs199922945?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:11:47.711208+00:00",
+            "raw_file": "raw/076ef6d0edae85a5927a4bcc3e13b2eaf736f12a4a3d6f256dbe2abbc7c85caa.json",
+            "sha256": "7ca5a7d1da8a4d8e8448fd0d5130f58d8c17c0136e04a9be41dbc08628dfcdda",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 6,
+          "population": "gnomADe:eas",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 0.0001516,
+          "allele_count": 6,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs199922945?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:11:47.711208+00:00",
+            "raw_file": "raw/076ef6d0edae85a5927a4bcc3e13b2eaf736f12a4a3d6f256dbe2abbc7c85caa.json",
+            "sha256": "7ca5a7d1da8a4d8e8448fd0d5130f58d8c17c0136e04a9be41dbc08628dfcdda",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 11,
+          "population": "gnomADe:ALL",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 5.476e-06,
+          "allele_count": 8,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs199922945?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:11:47.711208+00:00",
+            "raw_file": "raw/076ef6d0edae85a5927a4bcc3e13b2eaf736f12a4a3d6f256dbe2abbc7c85caa.json",
+            "sha256": "7ca5a7d1da8a4d8e8448fd0d5130f58d8c17c0136e04a9be41dbc08628dfcdda",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 12,
+          "population": "gnomADe:nfe",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 8.997e-07,
+          "allele_count": 1,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs199922945?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:11:47.711208+00:00",
+            "raw_file": "raw/076ef6d0edae85a5927a4bcc3e13b2eaf736f12a4a3d6f256dbe2abbc7c85caa.json",
+            "sha256": "7ca5a7d1da8a4d8e8448fd0d5130f58d8c17c0136e04a9be41dbc08628dfcdda",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 16,
+          "population": "gnomADg:ALL",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 6.566e-06,
+          "allele_count": 1,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs199922945?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:11:47.711208+00:00",
+            "raw_file": "raw/076ef6d0edae85a5927a4bcc3e13b2eaf736f12a4a3d6f256dbe2abbc7c85caa.json",
+            "sha256": "7ca5a7d1da8a4d8e8448fd0d5130f58d8c17c0136e04a9be41dbc08628dfcdda",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 25,
+          "population": "gnomADg:eas",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 0.000193,
+          "allele_count": 1,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs199922945?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:11:47.711208+00:00",
+            "raw_file": "raw/076ef6d0edae85a5927a4bcc3e13b2eaf736f12a4a3d6f256dbe2abbc7c85caa.json",
+            "sha256": "7ca5a7d1da8a4d8e8448fd0d5130f58d8c17c0136e04a9be41dbc08628dfcdda",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 41,
+          "population": "GEM-J",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 0.0001316,
+          "allele_count": 2,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs199922945?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:11:47.711208+00:00",
+            "raw_file": "raw/076ef6d0edae85a5927a4bcc3e13b2eaf736f12a4a3d6f256dbe2abbc7c85caa.json",
+            "sha256": "7ca5a7d1da8a4d8e8448fd0d5130f58d8c17c0136e04a9be41dbc08628dfcdda",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 42,
+          "population": "TOPMed",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 4.7783e-05,
+          "allele_count": null,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs199922945?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:11:47.711208+00:00",
+            "raw_file": "raw/076ef6d0edae85a5927a4bcc3e13b2eaf736f12a4a3d6f256dbe2abbc7c85caa.json",
+            "sha256": "7ca5a7d1da8a4d8e8448fd0d5130f58d8c17c0136e04a9be41dbc08628dfcdda",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 46,
+          "population": "1000GENOMES:phase_3:ALL",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 0.000199680511182109,
+          "allele_count": 1,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs199922945?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:11:47.711208+00:00",
+            "raw_file": "raw/076ef6d0edae85a5927a4bcc3e13b2eaf736f12a4a3d6f256dbe2abbc7c85caa.json",
+            "sha256": "7ca5a7d1da8a4d8e8448fd0d5130f58d8c17c0136e04a9be41dbc08628dfcdda",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 54,
+          "population": "1000GENOMES:phase_3:CHB",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 0.00485436893203883,
+          "allele_count": 1,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs199922945?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:11:47.711208+00:00",
+            "raw_file": "raw/076ef6d0edae85a5927a4bcc3e13b2eaf736f12a4a3d6f256dbe2abbc7c85caa.json",
+            "sha256": "7ca5a7d1da8a4d8e8448fd0d5130f58d8c17c0136e04a9be41dbc08628dfcdda",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 57,
+          "population": "1000GENOMES:phase_3:EAS",
+          "allele": "T",
+          "vcf_alternate": "T",
+          "frequency": 0.000992063492063492,
+          "allele_count": 1,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs199922945?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:11:47.711208+00:00",
+            "raw_file": "raw/076ef6d0edae85a5927a4bcc3e13b2eaf736f12a4a3d6f256dbe2abbc7c85caa.json",
+            "sha256": "7ca5a7d1da8a4d8e8448fd0d5130f58d8c17c0136e04a9be41dbc08628dfcdda",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        }
+      ],
+      "biological_evidence_status": "captured"
+    },
+    {
+      "variant_key": 75,
+      "variant_id": "1102",
+      "chromosome_key": 1,
+      "gene_key": 6819,
+      "position": 99916492,
+      "reference_allele": "G",
+      "alternate_allele": "C",
+      "variant_type": "single nucleotide variant",
+      "clinical_significance": "Pathogenic",
+      "clin_sig_simple": "1",
+      "review_status": "no assertion criteria provided",
+      "rsid": "118203964",
+      "number_submitters": "1",
+      "source_gene_annotation": "AGL",
+      "source_ncbi_gene_ids": "178",
+      "source_hgnc_ids": "HGNC:321",
+      "gene_link_status": "fully_resolved",
+      "hgnc_symbol": "AGL",
+      "chromosome": "1",
+      "phenotype_list": "Glycogen storage disease IIIa",
+      "phenotype_status": "source_reported",
+      "phenotype_provenance": {
+        "source": "ClinVar PhenotypeList",
+        "reference_build": "GRCh38",
+        "artifacts_sha256": {
+          "silver\\clinvar\\chromosome=1\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "2e967822e1f3bba8187286d3fc65af1a0f772bf8017913712198beff478b131f",
+          "silver\\clinvar\\chromosome=10\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "6c94b5e49a041e291a462fd53be2d46acfb12fa1827be3e1a81fde872a7e748d",
+          "silver\\clinvar\\chromosome=11\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "dd5d2522cf38a4cc3d50e889a38f00990523d307ed93d9b46b9633b50d4b9ad8",
+          "silver\\clinvar\\chromosome=12\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "03be0080508488aa89b33b67c36f3de0bfac37ea8cbba0d4c0d8743bfea14fd7",
+          "silver\\clinvar\\chromosome=13\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "5f4c2655e3827b3e0a79055025d46b7218a65f6c379d3a8b3e503aeb6ce3ff19",
+          "silver\\clinvar\\chromosome=14\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "935cce011b322856fd4a3e72b113ebf16a4798b767c7871138bfd45284591f3d",
+          "silver\\clinvar\\chromosome=15\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "48fa4571f7f68990d49d41c5dc3f228ab8f0cbeac91075f98df2259eabdd5bdf",
+          "silver\\clinvar\\chromosome=16\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "91bf8eb010f859e688ed6062f11d72cbb7a7a44a5942103a626114bdfd5df614",
+          "silver\\clinvar\\chromosome=17\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9a50698f396bd3d9418b69f57918f6a3b16fab914c4645320af2b45cca4a959b",
+          "silver\\clinvar\\chromosome=18\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "175b24ddec1f561885606c2ce0809c09dd2702dcb50eb27a5e59d85e2e2ce157",
+          "silver\\clinvar\\chromosome=19\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4ee0a43ddf3e6ec90c7d4c04f573f3a05f96bcd16a6ea58373c0984c7a481798",
+          "silver\\clinvar\\chromosome=2\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "f8ab19ddd2cde127dfdb23c99b5273e3de7511ae61268fb8a78254e0fee81aa6",
+          "silver\\clinvar\\chromosome=20\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "32ab5034f6e4e28b0d3a77a06552421db8b2c70333dae3e19bbc11a866ff1009",
+          "silver\\clinvar\\chromosome=21\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "3c6ff4692bed90403758c709f94bcf9531f85847fa50c88b92f9217d411fb41a",
+          "silver\\clinvar\\chromosome=22\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "8e50995a87d174c6286be2a882521241bc8144669b7b08fdb28436c5eec33d2c",
+          "silver\\clinvar\\chromosome=3\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "84b90e07e878aa203a5ed7802ea0e33bdc4fde2b8e9aa4d424786c436a0fbdf0",
+          "silver\\clinvar\\chromosome=4\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "29153d4bcb1ef9aca741028513fb926ea386094384fc4dd0aed81bc52eaa9dce",
+          "silver\\clinvar\\chromosome=5\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "e77009385c2fea7e351f5e5aadd447fa9ee5f2a9c360f5822fc441c3a62baf6e",
+          "silver\\clinvar\\chromosome=6\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "840a97f2036b1aa85c47bc4cae13b74fb45ccb3935711bd4a869b0e265f1fb95",
+          "silver\\clinvar\\chromosome=7\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "069353c778855710025719bc26e2e5c9baf01fae5874d17b8d8184b1d5b168c4",
+          "silver\\clinvar\\chromosome=8\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "64bddd117d29da112e948dec915c36bd8676af8c32a3c11e716e536889faa9d8",
+          "silver\\clinvar\\chromosome=9\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "eabee3fbf1dfece6ae1bb3e119bf3cbecb3361e09bbfd810fc484806b1f787be",
+          "silver\\clinvar\\chromosome=MT\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9e13289df75ac55448fa37cdc0a3e67bc9c38399eac1462757ea6917bfc04eaf",
+          "silver\\clinvar\\chromosome=X\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4b51f3f7b3b8372d8e3e153559fe1edae74ce4d3f884388cc47b2d2c01461dfb",
+          "silver\\clinvar\\chromosome=Y\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4f7cf9d67b7e120e666757ec2531866b3d4ded884d105b3d24e73bcc9c21f48d"
+        }
+      },
+      "allele_frequency": null,
+      "allele_frequency_status": "not_ingested",
+      "allele_frequency_reason": "Biological supplement: partial_source_failure. ensembl_unavailable:HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=20); Cross-source release chronology and biological effect acceptance remain pending. Missing is not zero.",
+      "population_frequencies": [],
+      "biological_evidence_status": "partial_source_failure"
+    },
+    {
+      "variant_key": 76,
+      "variant_id": "1103",
+      "chromosome_key": 1,
+      "gene_key": 6819,
+      "position": 99913541,
+      "reference_allele": "GT",
+      "alternate_allele": "G",
+      "variant_type": "Deletion",
+      "clinical_significance": "Pathogenic",
+      "clin_sig_simple": "1",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "rsid": "113994132",
+      "number_submitters": "10",
+      "source_gene_annotation": "AGL",
+      "source_ncbi_gene_ids": "178",
+      "source_hgnc_ids": "HGNC:321",
+      "gene_link_status": "fully_resolved",
+      "hgnc_symbol": "AGL",
+      "chromosome": "1",
+      "phenotype_list": "Glycogen storage disease IIIa|Glycogen storage disease type III|not provided",
+      "phenotype_status": "source_reported",
+      "phenotype_provenance": {
+        "source": "ClinVar PhenotypeList",
+        "reference_build": "GRCh38",
+        "artifacts_sha256": {
+          "silver\\clinvar\\chromosome=1\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "2e967822e1f3bba8187286d3fc65af1a0f772bf8017913712198beff478b131f",
+          "silver\\clinvar\\chromosome=10\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "6c94b5e49a041e291a462fd53be2d46acfb12fa1827be3e1a81fde872a7e748d",
+          "silver\\clinvar\\chromosome=11\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "dd5d2522cf38a4cc3d50e889a38f00990523d307ed93d9b46b9633b50d4b9ad8",
+          "silver\\clinvar\\chromosome=12\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "03be0080508488aa89b33b67c36f3de0bfac37ea8cbba0d4c0d8743bfea14fd7",
+          "silver\\clinvar\\chromosome=13\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "5f4c2655e3827b3e0a79055025d46b7218a65f6c379d3a8b3e503aeb6ce3ff19",
+          "silver\\clinvar\\chromosome=14\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "935cce011b322856fd4a3e72b113ebf16a4798b767c7871138bfd45284591f3d",
+          "silver\\clinvar\\chromosome=15\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "48fa4571f7f68990d49d41c5dc3f228ab8f0cbeac91075f98df2259eabdd5bdf",
+          "silver\\clinvar\\chromosome=16\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "91bf8eb010f859e688ed6062f11d72cbb7a7a44a5942103a626114bdfd5df614",
+          "silver\\clinvar\\chromosome=17\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9a50698f396bd3d9418b69f57918f6a3b16fab914c4645320af2b45cca4a959b",
+          "silver\\clinvar\\chromosome=18\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "175b24ddec1f561885606c2ce0809c09dd2702dcb50eb27a5e59d85e2e2ce157",
+          "silver\\clinvar\\chromosome=19\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4ee0a43ddf3e6ec90c7d4c04f573f3a05f96bcd16a6ea58373c0984c7a481798",
+          "silver\\clinvar\\chromosome=2\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "f8ab19ddd2cde127dfdb23c99b5273e3de7511ae61268fb8a78254e0fee81aa6",
+          "silver\\clinvar\\chromosome=20\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "32ab5034f6e4e28b0d3a77a06552421db8b2c70333dae3e19bbc11a866ff1009",
+          "silver\\clinvar\\chromosome=21\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "3c6ff4692bed90403758c709f94bcf9531f85847fa50c88b92f9217d411fb41a",
+          "silver\\clinvar\\chromosome=22\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "8e50995a87d174c6286be2a882521241bc8144669b7b08fdb28436c5eec33d2c",
+          "silver\\clinvar\\chromosome=3\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "84b90e07e878aa203a5ed7802ea0e33bdc4fde2b8e9aa4d424786c436a0fbdf0",
+          "silver\\clinvar\\chromosome=4\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "29153d4bcb1ef9aca741028513fb926ea386094384fc4dd0aed81bc52eaa9dce",
+          "silver\\clinvar\\chromosome=5\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "e77009385c2fea7e351f5e5aadd447fa9ee5f2a9c360f5822fc441c3a62baf6e",
+          "silver\\clinvar\\chromosome=6\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "840a97f2036b1aa85c47bc4cae13b74fb45ccb3935711bd4a869b0e265f1fb95",
+          "silver\\clinvar\\chromosome=7\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "069353c778855710025719bc26e2e5c9baf01fae5874d17b8d8184b1d5b168c4",
+          "silver\\clinvar\\chromosome=8\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "64bddd117d29da112e948dec915c36bd8676af8c32a3c11e716e536889faa9d8",
+          "silver\\clinvar\\chromosome=9\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "eabee3fbf1dfece6ae1bb3e119bf3cbecb3361e09bbfd810fc484806b1f787be",
+          "silver\\clinvar\\chromosome=MT\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9e13289df75ac55448fa37cdc0a3e67bc9c38399eac1462757ea6917bfc04eaf",
+          "silver\\clinvar\\chromosome=X\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4b51f3f7b3b8372d8e3e153559fe1edae74ce4d3f884388cc47b2d2c01461dfb",
+          "silver\\clinvar\\chromosome=Y\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4f7cf9d67b7e120e666757ec2531866b3d4ded884d105b3d24e73bcc9c21f48d"
+        }
+      },
+      "allele_frequency": null,
+      "allele_frequency_status": "not_ingested",
+      "allele_frequency_reason": "Biological supplement: partial_source_failure. ensembl_unavailable:HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=20); Cross-source release chronology and biological effect acceptance remain pending. Missing is not zero.",
+      "population_frequencies": [],
+      "biological_evidence_status": "partial_source_failure"
+    },
+    {
+      "variant_key": 77,
+      "variant_id": "1104",
+      "chromosome_key": 1,
+      "gene_key": 6819,
+      "position": 99881174,
+      "reference_allele": "TC",
+      "alternate_allele": "T",
+      "variant_type": "Deletion",
+      "clinical_significance": "Pathogenic",
+      "clin_sig_simple": "1",
+      "review_status": "no assertion criteria provided",
+      "rsid": "387906246",
+      "number_submitters": "1",
+      "source_gene_annotation": "AGL",
+      "source_ncbi_gene_ids": "178",
+      "source_hgnc_ids": "HGNC:321",
+      "gene_link_status": "fully_resolved",
+      "hgnc_symbol": "AGL",
+      "chromosome": "1",
+      "phenotype_list": "Glycogen storage disease IIIb",
+      "phenotype_status": "source_reported",
+      "phenotype_provenance": {
+        "source": "ClinVar PhenotypeList",
+        "reference_build": "GRCh38",
+        "artifacts_sha256": {
+          "silver\\clinvar\\chromosome=1\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "2e967822e1f3bba8187286d3fc65af1a0f772bf8017913712198beff478b131f",
+          "silver\\clinvar\\chromosome=10\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "6c94b5e49a041e291a462fd53be2d46acfb12fa1827be3e1a81fde872a7e748d",
+          "silver\\clinvar\\chromosome=11\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "dd5d2522cf38a4cc3d50e889a38f00990523d307ed93d9b46b9633b50d4b9ad8",
+          "silver\\clinvar\\chromosome=12\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "03be0080508488aa89b33b67c36f3de0bfac37ea8cbba0d4c0d8743bfea14fd7",
+          "silver\\clinvar\\chromosome=13\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "5f4c2655e3827b3e0a79055025d46b7218a65f6c379d3a8b3e503aeb6ce3ff19",
+          "silver\\clinvar\\chromosome=14\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "935cce011b322856fd4a3e72b113ebf16a4798b767c7871138bfd45284591f3d",
+          "silver\\clinvar\\chromosome=15\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "48fa4571f7f68990d49d41c5dc3f228ab8f0cbeac91075f98df2259eabdd5bdf",
+          "silver\\clinvar\\chromosome=16\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "91bf8eb010f859e688ed6062f11d72cbb7a7a44a5942103a626114bdfd5df614",
+          "silver\\clinvar\\chromosome=17\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9a50698f396bd3d9418b69f57918f6a3b16fab914c4645320af2b45cca4a959b",
+          "silver\\clinvar\\chromosome=18\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "175b24ddec1f561885606c2ce0809c09dd2702dcb50eb27a5e59d85e2e2ce157",
+          "silver\\clinvar\\chromosome=19\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4ee0a43ddf3e6ec90c7d4c04f573f3a05f96bcd16a6ea58373c0984c7a481798",
+          "silver\\clinvar\\chromosome=2\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "f8ab19ddd2cde127dfdb23c99b5273e3de7511ae61268fb8a78254e0fee81aa6",
+          "silver\\clinvar\\chromosome=20\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "32ab5034f6e4e28b0d3a77a06552421db8b2c70333dae3e19bbc11a866ff1009",
+          "silver\\clinvar\\chromosome=21\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "3c6ff4692bed90403758c709f94bcf9531f85847fa50c88b92f9217d411fb41a",
+          "silver\\clinvar\\chromosome=22\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "8e50995a87d174c6286be2a882521241bc8144669b7b08fdb28436c5eec33d2c",
+          "silver\\clinvar\\chromosome=3\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "84b90e07e878aa203a5ed7802ea0e33bdc4fde2b8e9aa4d424786c436a0fbdf0",
+          "silver\\clinvar\\chromosome=4\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "29153d4bcb1ef9aca741028513fb926ea386094384fc4dd0aed81bc52eaa9dce",
+          "silver\\clinvar\\chromosome=5\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "e77009385c2fea7e351f5e5aadd447fa9ee5f2a9c360f5822fc441c3a62baf6e",
+          "silver\\clinvar\\chromosome=6\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "840a97f2036b1aa85c47bc4cae13b74fb45ccb3935711bd4a869b0e265f1fb95",
+          "silver\\clinvar\\chromosome=7\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "069353c778855710025719bc26e2e5c9baf01fae5874d17b8d8184b1d5b168c4",
+          "silver\\clinvar\\chromosome=8\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "64bddd117d29da112e948dec915c36bd8676af8c32a3c11e716e536889faa9d8",
+          "silver\\clinvar\\chromosome=9\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "eabee3fbf1dfece6ae1bb3e119bf3cbecb3361e09bbfd810fc484806b1f787be",
+          "silver\\clinvar\\chromosome=MT\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9e13289df75ac55448fa37cdc0a3e67bc9c38399eac1462757ea6917bfc04eaf",
+          "silver\\clinvar\\chromosome=X\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4b51f3f7b3b8372d8e3e153559fe1edae74ce4d3f884388cc47b2d2c01461dfb",
+          "silver\\clinvar\\chromosome=Y\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4f7cf9d67b7e120e666757ec2531866b3d4ded884d105b3d24e73bcc9c21f48d"
+        }
+      },
+      "allele_frequency": null,
+      "allele_frequency_status": "not_ingested",
+      "allele_frequency_reason": "Biological supplement: partial_source_failure. ensembl_unavailable:HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=20); Cross-source release chronology and biological effect acceptance remain pending. Missing is not zero.",
+      "population_frequencies": [],
+      "biological_evidence_status": "partial_source_failure"
+    },
+    {
+      "variant_key": 78,
+      "variant_id": "1105",
+      "chromosome_key": 1,
+      "gene_key": 6819,
+      "position": 99915491,
+      "reference_allele": "G",
+      "alternate_allele": "A",
+      "variant_type": "single nucleotide variant",
+      "clinical_significance": "Conflicting classifications of pathogenicity",
+      "clin_sig_simple": "1",
+      "review_status": "criteria provided, conflicting classifications",
+      "rsid": "780504025",
+      "number_submitters": "7",
+      "source_gene_annotation": "AGL",
+      "source_ncbi_gene_ids": "178",
+      "source_hgnc_ids": "HGNC:321",
+      "gene_link_status": "fully_resolved",
+      "hgnc_symbol": "AGL",
+      "chromosome": "1",
+      "phenotype_list": "Glycogen storage disease IIIb|Glycogen storage disease type III|not provided",
+      "phenotype_status": "source_reported",
+      "phenotype_provenance": {
+        "source": "ClinVar PhenotypeList",
+        "reference_build": "GRCh38",
+        "artifacts_sha256": {
+          "silver\\clinvar\\chromosome=1\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "2e967822e1f3bba8187286d3fc65af1a0f772bf8017913712198beff478b131f",
+          "silver\\clinvar\\chromosome=10\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "6c94b5e49a041e291a462fd53be2d46acfb12fa1827be3e1a81fde872a7e748d",
+          "silver\\clinvar\\chromosome=11\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "dd5d2522cf38a4cc3d50e889a38f00990523d307ed93d9b46b9633b50d4b9ad8",
+          "silver\\clinvar\\chromosome=12\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "03be0080508488aa89b33b67c36f3de0bfac37ea8cbba0d4c0d8743bfea14fd7",
+          "silver\\clinvar\\chromosome=13\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "5f4c2655e3827b3e0a79055025d46b7218a65f6c379d3a8b3e503aeb6ce3ff19",
+          "silver\\clinvar\\chromosome=14\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "935cce011b322856fd4a3e72b113ebf16a4798b767c7871138bfd45284591f3d",
+          "silver\\clinvar\\chromosome=15\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "48fa4571f7f68990d49d41c5dc3f228ab8f0cbeac91075f98df2259eabdd5bdf",
+          "silver\\clinvar\\chromosome=16\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "91bf8eb010f859e688ed6062f11d72cbb7a7a44a5942103a626114bdfd5df614",
+          "silver\\clinvar\\chromosome=17\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9a50698f396bd3d9418b69f57918f6a3b16fab914c4645320af2b45cca4a959b",
+          "silver\\clinvar\\chromosome=18\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "175b24ddec1f561885606c2ce0809c09dd2702dcb50eb27a5e59d85e2e2ce157",
+          "silver\\clinvar\\chromosome=19\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4ee0a43ddf3e6ec90c7d4c04f573f3a05f96bcd16a6ea58373c0984c7a481798",
+          "silver\\clinvar\\chromosome=2\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "f8ab19ddd2cde127dfdb23c99b5273e3de7511ae61268fb8a78254e0fee81aa6",
+          "silver\\clinvar\\chromosome=20\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "32ab5034f6e4e28b0d3a77a06552421db8b2c70333dae3e19bbc11a866ff1009",
+          "silver\\clinvar\\chromosome=21\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "3c6ff4692bed90403758c709f94bcf9531f85847fa50c88b92f9217d411fb41a",
+          "silver\\clinvar\\chromosome=22\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "8e50995a87d174c6286be2a882521241bc8144669b7b08fdb28436c5eec33d2c",
+          "silver\\clinvar\\chromosome=3\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "84b90e07e878aa203a5ed7802ea0e33bdc4fde2b8e9aa4d424786c436a0fbdf0",
+          "silver\\clinvar\\chromosome=4\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "29153d4bcb1ef9aca741028513fb926ea386094384fc4dd0aed81bc52eaa9dce",
+          "silver\\clinvar\\chromosome=5\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "e77009385c2fea7e351f5e5aadd447fa9ee5f2a9c360f5822fc441c3a62baf6e",
+          "silver\\clinvar\\chromosome=6\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "840a97f2036b1aa85c47bc4cae13b74fb45ccb3935711bd4a869b0e265f1fb95",
+          "silver\\clinvar\\chromosome=7\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "069353c778855710025719bc26e2e5c9baf01fae5874d17b8d8184b1d5b168c4",
+          "silver\\clinvar\\chromosome=8\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "64bddd117d29da112e948dec915c36bd8676af8c32a3c11e716e536889faa9d8",
+          "silver\\clinvar\\chromosome=9\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "eabee3fbf1dfece6ae1bb3e119bf3cbecb3361e09bbfd810fc484806b1f787be",
+          "silver\\clinvar\\chromosome=MT\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9e13289df75ac55448fa37cdc0a3e67bc9c38399eac1462757ea6917bfc04eaf",
+          "silver\\clinvar\\chromosome=X\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4b51f3f7b3b8372d8e3e153559fe1edae74ce4d3f884388cc47b2d2c01461dfb",
+          "silver\\clinvar\\chromosome=Y\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4f7cf9d67b7e120e666757ec2531866b3d4ded884d105b3d24e73bcc9c21f48d"
+        }
+      },
+      "allele_frequency": null,
+      "allele_frequency_status": "not_ingested",
+      "allele_frequency_reason": "Biological supplement: partial_source_failure. ensembl_unavailable:HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=20); Cross-source release chronology and biological effect acceptance remain pending. Missing is not zero.",
+      "population_frequencies": [],
+      "biological_evidence_status": "partial_source_failure"
+    },
+    {
+      "variant_key": 79,
+      "variant_id": "1106",
+      "chromosome_key": 1,
+      "gene_key": 6819,
+      "position": 99875394,
+      "reference_allele": "C",
+      "alternate_allele": "T",
+      "variant_type": "single nucleotide variant",
+      "clinical_significance": "Pathogenic",
+      "clin_sig_simple": "1",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "rsid": "113994128",
+      "number_submitters": "11",
+      "source_gene_annotation": "AGL",
+      "source_ncbi_gene_ids": "178",
+      "source_hgnc_ids": "HGNC:321",
+      "gene_link_status": "fully_resolved",
+      "hgnc_symbol": "AGL",
+      "chromosome": "1",
+      "phenotype_list": "Glycogen storage disease IIIa|Glycogen storage disease type III|not provided|AGL-related disorder",
+      "phenotype_status": "source_reported",
+      "phenotype_provenance": {
+        "source": "ClinVar PhenotypeList",
+        "reference_build": "GRCh38",
+        "artifacts_sha256": {
+          "silver\\clinvar\\chromosome=1\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "2e967822e1f3bba8187286d3fc65af1a0f772bf8017913712198beff478b131f",
+          "silver\\clinvar\\chromosome=10\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "6c94b5e49a041e291a462fd53be2d46acfb12fa1827be3e1a81fde872a7e748d",
+          "silver\\clinvar\\chromosome=11\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "dd5d2522cf38a4cc3d50e889a38f00990523d307ed93d9b46b9633b50d4b9ad8",
+          "silver\\clinvar\\chromosome=12\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "03be0080508488aa89b33b67c36f3de0bfac37ea8cbba0d4c0d8743bfea14fd7",
+          "silver\\clinvar\\chromosome=13\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "5f4c2655e3827b3e0a79055025d46b7218a65f6c379d3a8b3e503aeb6ce3ff19",
+          "silver\\clinvar\\chromosome=14\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "935cce011b322856fd4a3e72b113ebf16a4798b767c7871138bfd45284591f3d",
+          "silver\\clinvar\\chromosome=15\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "48fa4571f7f68990d49d41c5dc3f228ab8f0cbeac91075f98df2259eabdd5bdf",
+          "silver\\clinvar\\chromosome=16\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "91bf8eb010f859e688ed6062f11d72cbb7a7a44a5942103a626114bdfd5df614",
+          "silver\\clinvar\\chromosome=17\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9a50698f396bd3d9418b69f57918f6a3b16fab914c4645320af2b45cca4a959b",
+          "silver\\clinvar\\chromosome=18\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "175b24ddec1f561885606c2ce0809c09dd2702dcb50eb27a5e59d85e2e2ce157",
+          "silver\\clinvar\\chromosome=19\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4ee0a43ddf3e6ec90c7d4c04f573f3a05f96bcd16a6ea58373c0984c7a481798",
+          "silver\\clinvar\\chromosome=2\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "f8ab19ddd2cde127dfdb23c99b5273e3de7511ae61268fb8a78254e0fee81aa6",
+          "silver\\clinvar\\chromosome=20\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "32ab5034f6e4e28b0d3a77a06552421db8b2c70333dae3e19bbc11a866ff1009",
+          "silver\\clinvar\\chromosome=21\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "3c6ff4692bed90403758c709f94bcf9531f85847fa50c88b92f9217d411fb41a",
+          "silver\\clinvar\\chromosome=22\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "8e50995a87d174c6286be2a882521241bc8144669b7b08fdb28436c5eec33d2c",
+          "silver\\clinvar\\chromosome=3\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "84b90e07e878aa203a5ed7802ea0e33bdc4fde2b8e9aa4d424786c436a0fbdf0",
+          "silver\\clinvar\\chromosome=4\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "29153d4bcb1ef9aca741028513fb926ea386094384fc4dd0aed81bc52eaa9dce",
+          "silver\\clinvar\\chromosome=5\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "e77009385c2fea7e351f5e5aadd447fa9ee5f2a9c360f5822fc441c3a62baf6e",
+          "silver\\clinvar\\chromosome=6\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "840a97f2036b1aa85c47bc4cae13b74fb45ccb3935711bd4a869b0e265f1fb95",
+          "silver\\clinvar\\chromosome=7\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "069353c778855710025719bc26e2e5c9baf01fae5874d17b8d8184b1d5b168c4",
+          "silver\\clinvar\\chromosome=8\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "64bddd117d29da112e948dec915c36bd8676af8c32a3c11e716e536889faa9d8",
+          "silver\\clinvar\\chromosome=9\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "eabee3fbf1dfece6ae1bb3e119bf3cbecb3361e09bbfd810fc484806b1f787be",
+          "silver\\clinvar\\chromosome=MT\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9e13289df75ac55448fa37cdc0a3e67bc9c38399eac1462757ea6917bfc04eaf",
+          "silver\\clinvar\\chromosome=X\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4b51f3f7b3b8372d8e3e153559fe1edae74ce4d3f884388cc47b2d2c01461dfb",
+          "silver\\clinvar\\chromosome=Y\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4f7cf9d67b7e120e666757ec2531866b3d4ded884d105b3d24e73bcc9c21f48d"
+        }
+      },
+      "allele_frequency": null,
+      "allele_frequency_status": "not_ingested",
+      "allele_frequency_reason": "Biological supplement: partial_source_failure. ensembl_unavailable:HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=20); Cross-source release chronology and biological effect acceptance remain pending. Missing is not zero.",
+      "population_frequencies": [],
+      "biological_evidence_status": "partial_source_failure"
+    },
+    {
+      "variant_key": 80,
+      "variant_id": "1107",
+      "chromosome_key": 1,
+      "gene_key": 6819,
+      "position": 99900712,
+      "reference_allele": "A",
+      "alternate_allele": "G",
+      "variant_type": "single nucleotide variant",
+      "clinical_significance": "Pathogenic",
+      "clin_sig_simple": "1",
+      "review_status": "no assertion criteria provided",
+      "rsid": "267606639",
+      "number_submitters": "1",
+      "source_gene_annotation": "AGL",
+      "source_ncbi_gene_ids": "178",
+      "source_hgnc_ids": "HGNC:321",
+      "gene_link_status": "fully_resolved",
+      "hgnc_symbol": "AGL",
+      "chromosome": "1",
+      "phenotype_list": "Glycogen storage disease IIIc",
+      "phenotype_status": "source_reported",
+      "phenotype_provenance": {
+        "source": "ClinVar PhenotypeList",
+        "reference_build": "GRCh38",
+        "artifacts_sha256": {
+          "silver\\clinvar\\chromosome=1\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "2e967822e1f3bba8187286d3fc65af1a0f772bf8017913712198beff478b131f",
+          "silver\\clinvar\\chromosome=10\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "6c94b5e49a041e291a462fd53be2d46acfb12fa1827be3e1a81fde872a7e748d",
+          "silver\\clinvar\\chromosome=11\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "dd5d2522cf38a4cc3d50e889a38f00990523d307ed93d9b46b9633b50d4b9ad8",
+          "silver\\clinvar\\chromosome=12\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "03be0080508488aa89b33b67c36f3de0bfac37ea8cbba0d4c0d8743bfea14fd7",
+          "silver\\clinvar\\chromosome=13\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "5f4c2655e3827b3e0a79055025d46b7218a65f6c379d3a8b3e503aeb6ce3ff19",
+          "silver\\clinvar\\chromosome=14\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "935cce011b322856fd4a3e72b113ebf16a4798b767c7871138bfd45284591f3d",
+          "silver\\clinvar\\chromosome=15\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "48fa4571f7f68990d49d41c5dc3f228ab8f0cbeac91075f98df2259eabdd5bdf",
+          "silver\\clinvar\\chromosome=16\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "91bf8eb010f859e688ed6062f11d72cbb7a7a44a5942103a626114bdfd5df614",
+          "silver\\clinvar\\chromosome=17\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9a50698f396bd3d9418b69f57918f6a3b16fab914c4645320af2b45cca4a959b",
+          "silver\\clinvar\\chromosome=18\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "175b24ddec1f561885606c2ce0809c09dd2702dcb50eb27a5e59d85e2e2ce157",
+          "silver\\clinvar\\chromosome=19\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4ee0a43ddf3e6ec90c7d4c04f573f3a05f96bcd16a6ea58373c0984c7a481798",
+          "silver\\clinvar\\chromosome=2\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "f8ab19ddd2cde127dfdb23c99b5273e3de7511ae61268fb8a78254e0fee81aa6",
+          "silver\\clinvar\\chromosome=20\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "32ab5034f6e4e28b0d3a77a06552421db8b2c70333dae3e19bbc11a866ff1009",
+          "silver\\clinvar\\chromosome=21\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "3c6ff4692bed90403758c709f94bcf9531f85847fa50c88b92f9217d411fb41a",
+          "silver\\clinvar\\chromosome=22\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "8e50995a87d174c6286be2a882521241bc8144669b7b08fdb28436c5eec33d2c",
+          "silver\\clinvar\\chromosome=3\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "84b90e07e878aa203a5ed7802ea0e33bdc4fde2b8e9aa4d424786c436a0fbdf0",
+          "silver\\clinvar\\chromosome=4\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "29153d4bcb1ef9aca741028513fb926ea386094384fc4dd0aed81bc52eaa9dce",
+          "silver\\clinvar\\chromosome=5\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "e77009385c2fea7e351f5e5aadd447fa9ee5f2a9c360f5822fc441c3a62baf6e",
+          "silver\\clinvar\\chromosome=6\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "840a97f2036b1aa85c47bc4cae13b74fb45ccb3935711bd4a869b0e265f1fb95",
+          "silver\\clinvar\\chromosome=7\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "069353c778855710025719bc26e2e5c9baf01fae5874d17b8d8184b1d5b168c4",
+          "silver\\clinvar\\chromosome=8\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "64bddd117d29da112e948dec915c36bd8676af8c32a3c11e716e536889faa9d8",
+          "silver\\clinvar\\chromosome=9\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "eabee3fbf1dfece6ae1bb3e119bf3cbecb3361e09bbfd810fc484806b1f787be",
+          "silver\\clinvar\\chromosome=MT\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9e13289df75ac55448fa37cdc0a3e67bc9c38399eac1462757ea6917bfc04eaf",
+          "silver\\clinvar\\chromosome=X\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4b51f3f7b3b8372d8e3e153559fe1edae74ce4d3f884388cc47b2d2c01461dfb",
+          "silver\\clinvar\\chromosome=Y\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4f7cf9d67b7e120e666757ec2531866b3d4ded884d105b3d24e73bcc9c21f48d"
+        }
+      },
+      "allele_frequency": null,
+      "allele_frequency_status": "population_specific",
+      "allele_frequency_reason": "Inspect populations separately. Provider release is distinct from population dataset release; missing denominators remain explicit.",
+      "population_frequencies": [
+        {
+          "source_ordinal": 5,
+          "population": "gnomADe:nfe",
+          "allele": "G",
+          "vcf_alternate": "G",
+          "frequency": 8.993e-07,
+          "allele_count": 1,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs267606639?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:13:33.434528+00:00",
+            "raw_file": "raw/12713e5f4047d763f3384a3d3ec264e47ad45bc2f12b373c8524ba3ab002c9ad.json",
+            "sha256": "67f4914391f602dfbb7bca206041a6e793232a9c29e9ac0f166682ba80426cd7",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 7,
+          "population": "gnomADe:ALL",
+          "allele": "G",
+          "vcf_alternate": "G",
+          "frequency": 6.841e-07,
+          "allele_count": 1,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs267606639?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:13:33.434528+00:00",
+            "raw_file": "raw/12713e5f4047d763f3384a3d3ec264e47ad45bc2f12b373c8524ba3ab002c9ad.json",
+            "sha256": "67f4914391f602dfbb7bca206041a6e793232a9c29e9ac0f166682ba80426cd7",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        }
+      ],
+      "biological_evidence_status": "captured"
+    },
+    {
+      "variant_key": 81,
+      "variant_id": "1108",
+      "chromosome_key": 1,
+      "gene_key": 6819,
+      "position": 99913557,
+      "reference_allele": "G",
+      "alternate_allele": "A",
+      "variant_type": "single nucleotide variant",
+      "clinical_significance": "Pathogenic",
+      "clin_sig_simple": "1",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "rsid": "267606640",
+      "number_submitters": "18",
+      "source_gene_annotation": "AGL",
+      "source_ncbi_gene_ids": "178",
+      "source_hgnc_ids": "HGNC:321",
+      "gene_link_status": "fully_resolved",
+      "hgnc_symbol": "AGL",
+      "chromosome": "1",
+      "phenotype_list": "Glycogen storage disease IIIa|Glycogen storage disease type III|not provided|Acute rhabdomyolysis|Autosomal recessive AGL-related disorders|AGL-related disorder",
+      "phenotype_status": "source_reported",
+      "phenotype_provenance": {
+        "source": "ClinVar PhenotypeList",
+        "reference_build": "GRCh38",
+        "artifacts_sha256": {
+          "silver\\clinvar\\chromosome=1\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "2e967822e1f3bba8187286d3fc65af1a0f772bf8017913712198beff478b131f",
+          "silver\\clinvar\\chromosome=10\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "6c94b5e49a041e291a462fd53be2d46acfb12fa1827be3e1a81fde872a7e748d",
+          "silver\\clinvar\\chromosome=11\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "dd5d2522cf38a4cc3d50e889a38f00990523d307ed93d9b46b9633b50d4b9ad8",
+          "silver\\clinvar\\chromosome=12\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "03be0080508488aa89b33b67c36f3de0bfac37ea8cbba0d4c0d8743bfea14fd7",
+          "silver\\clinvar\\chromosome=13\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "5f4c2655e3827b3e0a79055025d46b7218a65f6c379d3a8b3e503aeb6ce3ff19",
+          "silver\\clinvar\\chromosome=14\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "935cce011b322856fd4a3e72b113ebf16a4798b767c7871138bfd45284591f3d",
+          "silver\\clinvar\\chromosome=15\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "48fa4571f7f68990d49d41c5dc3f228ab8f0cbeac91075f98df2259eabdd5bdf",
+          "silver\\clinvar\\chromosome=16\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "91bf8eb010f859e688ed6062f11d72cbb7a7a44a5942103a626114bdfd5df614",
+          "silver\\clinvar\\chromosome=17\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9a50698f396bd3d9418b69f57918f6a3b16fab914c4645320af2b45cca4a959b",
+          "silver\\clinvar\\chromosome=18\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "175b24ddec1f561885606c2ce0809c09dd2702dcb50eb27a5e59d85e2e2ce157",
+          "silver\\clinvar\\chromosome=19\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4ee0a43ddf3e6ec90c7d4c04f573f3a05f96bcd16a6ea58373c0984c7a481798",
+          "silver\\clinvar\\chromosome=2\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "f8ab19ddd2cde127dfdb23c99b5273e3de7511ae61268fb8a78254e0fee81aa6",
+          "silver\\clinvar\\chromosome=20\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "32ab5034f6e4e28b0d3a77a06552421db8b2c70333dae3e19bbc11a866ff1009",
+          "silver\\clinvar\\chromosome=21\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "3c6ff4692bed90403758c709f94bcf9531f85847fa50c88b92f9217d411fb41a",
+          "silver\\clinvar\\chromosome=22\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "8e50995a87d174c6286be2a882521241bc8144669b7b08fdb28436c5eec33d2c",
+          "silver\\clinvar\\chromosome=3\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "84b90e07e878aa203a5ed7802ea0e33bdc4fde2b8e9aa4d424786c436a0fbdf0",
+          "silver\\clinvar\\chromosome=4\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "29153d4bcb1ef9aca741028513fb926ea386094384fc4dd0aed81bc52eaa9dce",
+          "silver\\clinvar\\chromosome=5\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "e77009385c2fea7e351f5e5aadd447fa9ee5f2a9c360f5822fc441c3a62baf6e",
+          "silver\\clinvar\\chromosome=6\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "840a97f2036b1aa85c47bc4cae13b74fb45ccb3935711bd4a869b0e265f1fb95",
+          "silver\\clinvar\\chromosome=7\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "069353c778855710025719bc26e2e5c9baf01fae5874d17b8d8184b1d5b168c4",
+          "silver\\clinvar\\chromosome=8\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "64bddd117d29da112e948dec915c36bd8676af8c32a3c11e716e536889faa9d8",
+          "silver\\clinvar\\chromosome=9\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "eabee3fbf1dfece6ae1bb3e119bf3cbecb3361e09bbfd810fc484806b1f787be",
+          "silver\\clinvar\\chromosome=MT\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9e13289df75ac55448fa37cdc0a3e67bc9c38399eac1462757ea6917bfc04eaf",
+          "silver\\clinvar\\chromosome=X\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4b51f3f7b3b8372d8e3e153559fe1edae74ce4d3f884388cc47b2d2c01461dfb",
+          "silver\\clinvar\\chromosome=Y\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4f7cf9d67b7e120e666757ec2531866b3d4ded884d105b3d24e73bcc9c21f48d"
+        }
+      },
+      "allele_frequency": null,
+      "allele_frequency_status": "population_specific",
+      "allele_frequency_reason": "Inspect populations separately. Provider release is distinct from population dataset release; missing denominators remain explicit.",
+      "population_frequencies": [
+        {
+          "source_ordinal": 1,
+          "population": "gnomADe:ALL",
+          "allele": "A",
+          "vcf_alternate": "A",
+          "frequency": 9.989e-05,
+          "allele_count": 146,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+            "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+            "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 4,
+          "population": "gnomADe:amr",
+          "allele": "A",
+          "vcf_alternate": "A",
+          "frequency": 8.957e-05,
+          "allele_count": 4,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+            "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+            "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 11,
+          "population": "gnomADe:nfe",
+          "allele": "A",
+          "vcf_alternate": "A",
+          "frequency": 0.0001205,
+          "allele_count": 134,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+            "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+            "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 14,
+          "population": "gnomADe:remaining",
+          "allele": "A",
+          "vcf_alternate": "A",
+          "frequency": 0.0001325,
+          "allele_count": 8,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+            "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+            "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 17,
+          "population": "gnomADg:nfe",
+          "allele": "A",
+          "vcf_alternate": "A",
+          "frequency": 0.0001176,
+          "allele_count": 8,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+            "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+            "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 22,
+          "population": "gnomADg:remaining",
+          "allele": "A",
+          "vcf_alternate": "A",
+          "frequency": 0.0004785,
+          "allele_count": 1,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+            "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+            "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 25,
+          "population": "gnomADg:ALL",
+          "allele": "A",
+          "vcf_alternate": "A",
+          "frequency": 6.572e-05,
+          "allele_count": 10,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+            "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+            "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 28,
+          "population": "gnomADg:amr",
+          "allele": "A",
+          "vcf_alternate": "A",
+          "frequency": 6.552e-05,
+          "allele_count": 1,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+            "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+            "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 38,
+          "population": "ALFA:SAMN10492695",
+          "allele": "A",
+          "vcf_alternate": "A",
+          "frequency": 0.0002633,
+          "allele_count": 7,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+            "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+            "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 41,
+          "population": "ALFA:SAMN10492705",
+          "allele": "A",
+          "vcf_alternate": "A",
+          "frequency": 0.0001949,
+          "allele_count": 7,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+            "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+            "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        },
+        {
+          "source_ordinal": 45,
+          "population": "TOPMed",
+          "allele": "A",
+          "vcf_alternate": "A",
+          "frequency": 7.1674e-05,
+          "allele_count": null,
+          "allele_number": null,
+          "population_dataset_release": null,
+          "denominator_status": "not_reported_by_endpoint",
+          "provenance": {
+            "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+            "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+            "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+            "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+            "etag": null,
+            "last_modified": null,
+            "provider": "Ensembl",
+            "server_data_release": {
+              "releases": [
+                116
+              ]
+            },
+            "population_dataset_release": null,
+            "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+          }
+        }
+      ],
+      "biological_evidence_status": "captured"
+    },
+    {
+      "variant_key": 1406,
+      "variant_id": "21215",
+      "chromosome_key": 1,
+      "gene_key": 6819,
+      "position": 99884612,
+      "reference_allele": "C",
+      "alternate_allele": "T",
+      "variant_type": "single nucleotide variant",
+      "clinical_significance": "Pathogenic",
+      "clin_sig_simple": "1",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "rsid": "113994130",
+      "number_submitters": "14",
+      "source_gene_annotation": "AGL",
+      "source_ncbi_gene_ids": "178",
+      "source_hgnc_ids": "HGNC:321",
+      "gene_link_status": "fully_resolved",
+      "hgnc_symbol": "AGL",
+      "chromosome": "1",
+      "phenotype_list": "Glycogen storage disease type III|not provided|Acute rhabdomyolysis|Glycogen storage disease|Autosomal recessive AGL-related disorders|AGL-related disorder",
+      "phenotype_status": "source_reported",
+      "phenotype_provenance": {
+        "source": "ClinVar PhenotypeList",
+        "reference_build": "GRCh38",
+        "artifacts_sha256": {
+          "silver\\clinvar\\chromosome=1\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "2e967822e1f3bba8187286d3fc65af1a0f772bf8017913712198beff478b131f",
+          "silver\\clinvar\\chromosome=10\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "6c94b5e49a041e291a462fd53be2d46acfb12fa1827be3e1a81fde872a7e748d",
+          "silver\\clinvar\\chromosome=11\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "dd5d2522cf38a4cc3d50e889a38f00990523d307ed93d9b46b9633b50d4b9ad8",
+          "silver\\clinvar\\chromosome=12\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "03be0080508488aa89b33b67c36f3de0bfac37ea8cbba0d4c0d8743bfea14fd7",
+          "silver\\clinvar\\chromosome=13\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "5f4c2655e3827b3e0a79055025d46b7218a65f6c379d3a8b3e503aeb6ce3ff19",
+          "silver\\clinvar\\chromosome=14\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "935cce011b322856fd4a3e72b113ebf16a4798b767c7871138bfd45284591f3d",
+          "silver\\clinvar\\chromosome=15\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "48fa4571f7f68990d49d41c5dc3f228ab8f0cbeac91075f98df2259eabdd5bdf",
+          "silver\\clinvar\\chromosome=16\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "91bf8eb010f859e688ed6062f11d72cbb7a7a44a5942103a626114bdfd5df614",
+          "silver\\clinvar\\chromosome=17\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9a50698f396bd3d9418b69f57918f6a3b16fab914c4645320af2b45cca4a959b",
+          "silver\\clinvar\\chromosome=18\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "175b24ddec1f561885606c2ce0809c09dd2702dcb50eb27a5e59d85e2e2ce157",
+          "silver\\clinvar\\chromosome=19\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4ee0a43ddf3e6ec90c7d4c04f573f3a05f96bcd16a6ea58373c0984c7a481798",
+          "silver\\clinvar\\chromosome=2\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "f8ab19ddd2cde127dfdb23c99b5273e3de7511ae61268fb8a78254e0fee81aa6",
+          "silver\\clinvar\\chromosome=20\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "32ab5034f6e4e28b0d3a77a06552421db8b2c70333dae3e19bbc11a866ff1009",
+          "silver\\clinvar\\chromosome=21\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "3c6ff4692bed90403758c709f94bcf9531f85847fa50c88b92f9217d411fb41a",
+          "silver\\clinvar\\chromosome=22\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "8e50995a87d174c6286be2a882521241bc8144669b7b08fdb28436c5eec33d2c",
+          "silver\\clinvar\\chromosome=3\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "84b90e07e878aa203a5ed7802ea0e33bdc4fde2b8e9aa4d424786c436a0fbdf0",
+          "silver\\clinvar\\chromosome=4\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "29153d4bcb1ef9aca741028513fb926ea386094384fc4dd0aed81bc52eaa9dce",
+          "silver\\clinvar\\chromosome=5\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "e77009385c2fea7e351f5e5aadd447fa9ee5f2a9c360f5822fc441c3a62baf6e",
+          "silver\\clinvar\\chromosome=6\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "840a97f2036b1aa85c47bc4cae13b74fb45ccb3935711bd4a869b0e265f1fb95",
+          "silver\\clinvar\\chromosome=7\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "069353c778855710025719bc26e2e5c9baf01fae5874d17b8d8184b1d5b168c4",
+          "silver\\clinvar\\chromosome=8\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "64bddd117d29da112e948dec915c36bd8676af8c32a3c11e716e536889faa9d8",
+          "silver\\clinvar\\chromosome=9\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "eabee3fbf1dfece6ae1bb3e119bf3cbecb3361e09bbfd810fc484806b1f787be",
+          "silver\\clinvar\\chromosome=MT\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9e13289df75ac55448fa37cdc0a3e67bc9c38399eac1462757ea6917bfc04eaf",
+          "silver\\clinvar\\chromosome=X\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4b51f3f7b3b8372d8e3e153559fe1edae74ce4d3f884388cc47b2d2c01461dfb",
+          "silver\\clinvar\\chromosome=Y\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4f7cf9d67b7e120e666757ec2531866b3d4ded884d105b3d24e73bcc9c21f48d"
+        }
+      },
+      "allele_frequency": null,
+      "allele_frequency_status": "not_ingested",
+      "allele_frequency_reason": "Biological supplement: not_in_snapshot.  Missing is not zero.",
+      "population_frequencies": [],
+      "biological_evidence_status": "not_in_snapshot"
+    },
+    {
+      "variant_key": 1407,
+      "variant_id": "21216",
+      "chromosome_key": 1,
+      "gene_key": 6819,
+      "position": 99902776,
+      "reference_allele": "C",
+      "alternate_allele": "T",
+      "variant_type": "single nucleotide variant",
+      "clinical_significance": "Pathogenic/Likely pathogenic",
+      "clin_sig_simple": "1",
+      "review_status": "criteria provided, multiple submitters, no conflicts",
+      "rsid": "113994131",
+      "number_submitters": "10",
+      "source_gene_annotation": "AGL",
+      "source_ncbi_gene_ids": "178",
+      "source_hgnc_ids": "HGNC:321",
+      "gene_link_status": "fully_resolved",
+      "hgnc_symbol": "AGL",
+      "chromosome": "1",
+      "phenotype_list": "Glycogen storage disease type III|not provided|AGL-related disorder",
+      "phenotype_status": "source_reported",
+      "phenotype_provenance": {
+        "source": "ClinVar PhenotypeList",
+        "reference_build": "GRCh38",
+        "artifacts_sha256": {
+          "silver\\clinvar\\chromosome=1\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "2e967822e1f3bba8187286d3fc65af1a0f772bf8017913712198beff478b131f",
+          "silver\\clinvar\\chromosome=10\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "6c94b5e49a041e291a462fd53be2d46acfb12fa1827be3e1a81fde872a7e748d",
+          "silver\\clinvar\\chromosome=11\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "dd5d2522cf38a4cc3d50e889a38f00990523d307ed93d9b46b9633b50d4b9ad8",
+          "silver\\clinvar\\chromosome=12\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "03be0080508488aa89b33b67c36f3de0bfac37ea8cbba0d4c0d8743bfea14fd7",
+          "silver\\clinvar\\chromosome=13\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "5f4c2655e3827b3e0a79055025d46b7218a65f6c379d3a8b3e503aeb6ce3ff19",
+          "silver\\clinvar\\chromosome=14\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "935cce011b322856fd4a3e72b113ebf16a4798b767c7871138bfd45284591f3d",
+          "silver\\clinvar\\chromosome=15\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "48fa4571f7f68990d49d41c5dc3f228ab8f0cbeac91075f98df2259eabdd5bdf",
+          "silver\\clinvar\\chromosome=16\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "91bf8eb010f859e688ed6062f11d72cbb7a7a44a5942103a626114bdfd5df614",
+          "silver\\clinvar\\chromosome=17\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9a50698f396bd3d9418b69f57918f6a3b16fab914c4645320af2b45cca4a959b",
+          "silver\\clinvar\\chromosome=18\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "175b24ddec1f561885606c2ce0809c09dd2702dcb50eb27a5e59d85e2e2ce157",
+          "silver\\clinvar\\chromosome=19\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4ee0a43ddf3e6ec90c7d4c04f573f3a05f96bcd16a6ea58373c0984c7a481798",
+          "silver\\clinvar\\chromosome=2\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "f8ab19ddd2cde127dfdb23c99b5273e3de7511ae61268fb8a78254e0fee81aa6",
+          "silver\\clinvar\\chromosome=20\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "32ab5034f6e4e28b0d3a77a06552421db8b2c70333dae3e19bbc11a866ff1009",
+          "silver\\clinvar\\chromosome=21\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "3c6ff4692bed90403758c709f94bcf9531f85847fa50c88b92f9217d411fb41a",
+          "silver\\clinvar\\chromosome=22\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "8e50995a87d174c6286be2a882521241bc8144669b7b08fdb28436c5eec33d2c",
+          "silver\\clinvar\\chromosome=3\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "84b90e07e878aa203a5ed7802ea0e33bdc4fde2b8e9aa4d424786c436a0fbdf0",
+          "silver\\clinvar\\chromosome=4\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "29153d4bcb1ef9aca741028513fb926ea386094384fc4dd0aed81bc52eaa9dce",
+          "silver\\clinvar\\chromosome=5\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "e77009385c2fea7e351f5e5aadd447fa9ee5f2a9c360f5822fc441c3a62baf6e",
+          "silver\\clinvar\\chromosome=6\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "840a97f2036b1aa85c47bc4cae13b74fb45ccb3935711bd4a869b0e265f1fb95",
+          "silver\\clinvar\\chromosome=7\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "069353c778855710025719bc26e2e5c9baf01fae5874d17b8d8184b1d5b168c4",
+          "silver\\clinvar\\chromosome=8\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "64bddd117d29da112e948dec915c36bd8676af8c32a3c11e716e536889faa9d8",
+          "silver\\clinvar\\chromosome=9\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "eabee3fbf1dfece6ae1bb3e119bf3cbecb3361e09bbfd810fc484806b1f787be",
+          "silver\\clinvar\\chromosome=MT\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9e13289df75ac55448fa37cdc0a3e67bc9c38399eac1462757ea6917bfc04eaf",
+          "silver\\clinvar\\chromosome=X\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4b51f3f7b3b8372d8e3e153559fe1edae74ce4d3f884388cc47b2d2c01461dfb",
+          "silver\\clinvar\\chromosome=Y\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4f7cf9d67b7e120e666757ec2531866b3d4ded884d105b3d24e73bcc9c21f48d"
+        }
+      },
+      "allele_frequency": null,
+      "allele_frequency_status": "not_ingested",
+      "allele_frequency_reason": "Biological supplement: not_in_snapshot.  Missing is not zero.",
+      "population_frequencies": [],
+      "biological_evidence_status": "not_in_snapshot"
+    },
+    {
+      "variant_key": 3352,
+      "variant_id": "2963563",
+      "chromosome_key": 1,
+      "gene_key": 6819,
+      "position": 99876494,
+      "reference_allele": "C",
+      "alternate_allele": "T",
+      "variant_type": "single nucleotide variant",
+      "clinical_significance": "Likely benign",
+      "clin_sig_simple": "0",
+      "review_status": "criteria provided, single submitter",
+      "rsid": "267597890",
+      "number_submitters": "1",
+      "source_gene_annotation": "AGL",
+      "source_ncbi_gene_ids": "178",
+      "source_hgnc_ids": "HGNC:321",
+      "gene_link_status": "fully_resolved",
+      "hgnc_symbol": "AGL",
+      "chromosome": "1",
+      "phenotype_list": "Glycogen storage disease type III",
+      "phenotype_status": "source_reported",
+      "phenotype_provenance": {
+        "source": "ClinVar PhenotypeList",
+        "reference_build": "GRCh38",
+        "artifacts_sha256": {
+          "silver\\clinvar\\chromosome=1\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "2e967822e1f3bba8187286d3fc65af1a0f772bf8017913712198beff478b131f",
+          "silver\\clinvar\\chromosome=10\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "6c94b5e49a041e291a462fd53be2d46acfb12fa1827be3e1a81fde872a7e748d",
+          "silver\\clinvar\\chromosome=11\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "dd5d2522cf38a4cc3d50e889a38f00990523d307ed93d9b46b9633b50d4b9ad8",
+          "silver\\clinvar\\chromosome=12\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "03be0080508488aa89b33b67c36f3de0bfac37ea8cbba0d4c0d8743bfea14fd7",
+          "silver\\clinvar\\chromosome=13\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "5f4c2655e3827b3e0a79055025d46b7218a65f6c379d3a8b3e503aeb6ce3ff19",
+          "silver\\clinvar\\chromosome=14\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "935cce011b322856fd4a3e72b113ebf16a4798b767c7871138bfd45284591f3d",
+          "silver\\clinvar\\chromosome=15\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "48fa4571f7f68990d49d41c5dc3f228ab8f0cbeac91075f98df2259eabdd5bdf",
+          "silver\\clinvar\\chromosome=16\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "91bf8eb010f859e688ed6062f11d72cbb7a7a44a5942103a626114bdfd5df614",
+          "silver\\clinvar\\chromosome=17\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9a50698f396bd3d9418b69f57918f6a3b16fab914c4645320af2b45cca4a959b",
+          "silver\\clinvar\\chromosome=18\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "175b24ddec1f561885606c2ce0809c09dd2702dcb50eb27a5e59d85e2e2ce157",
+          "silver\\clinvar\\chromosome=19\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4ee0a43ddf3e6ec90c7d4c04f573f3a05f96bcd16a6ea58373c0984c7a481798",
+          "silver\\clinvar\\chromosome=2\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "f8ab19ddd2cde127dfdb23c99b5273e3de7511ae61268fb8a78254e0fee81aa6",
+          "silver\\clinvar\\chromosome=20\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "32ab5034f6e4e28b0d3a77a06552421db8b2c70333dae3e19bbc11a866ff1009",
+          "silver\\clinvar\\chromosome=21\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "3c6ff4692bed90403758c709f94bcf9531f85847fa50c88b92f9217d411fb41a",
+          "silver\\clinvar\\chromosome=22\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "8e50995a87d174c6286be2a882521241bc8144669b7b08fdb28436c5eec33d2c",
+          "silver\\clinvar\\chromosome=3\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "84b90e07e878aa203a5ed7802ea0e33bdc4fde2b8e9aa4d424786c436a0fbdf0",
+          "silver\\clinvar\\chromosome=4\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "29153d4bcb1ef9aca741028513fb926ea386094384fc4dd0aed81bc52eaa9dce",
+          "silver\\clinvar\\chromosome=5\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "e77009385c2fea7e351f5e5aadd447fa9ee5f2a9c360f5822fc441c3a62baf6e",
+          "silver\\clinvar\\chromosome=6\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "840a97f2036b1aa85c47bc4cae13b74fb45ccb3935711bd4a869b0e265f1fb95",
+          "silver\\clinvar\\chromosome=7\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "069353c778855710025719bc26e2e5c9baf01fae5874d17b8d8184b1d5b168c4",
+          "silver\\clinvar\\chromosome=8\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "64bddd117d29da112e948dec915c36bd8676af8c32a3c11e716e536889faa9d8",
+          "silver\\clinvar\\chromosome=9\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "eabee3fbf1dfece6ae1bb3e119bf3cbecb3361e09bbfd810fc484806b1f787be",
+          "silver\\clinvar\\chromosome=MT\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9e13289df75ac55448fa37cdc0a3e67bc9c38399eac1462757ea6917bfc04eaf",
+          "silver\\clinvar\\chromosome=X\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4b51f3f7b3b8372d8e3e153559fe1edae74ce4d3f884388cc47b2d2c01461dfb",
+          "silver\\clinvar\\chromosome=Y\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4f7cf9d67b7e120e666757ec2531866b3d4ded884d105b3d24e73bcc9c21f48d"
+        }
+      },
+      "allele_frequency": null,
+      "allele_frequency_status": "not_ingested",
+      "allele_frequency_reason": "Biological supplement: not_in_snapshot.  Missing is not zero.",
+      "population_frequencies": [],
+      "biological_evidence_status": "not_in_snapshot"
+    }
+  ],
+  "provenance": {
+    "mode": "gold",
+    "source_name": "clinvar",
+    "source_artifact": ".tools/airflow-fresh-20261023-v8/runs/94f1d592a7787780/data_lake/gold/fact_variant.parquet",
+    "lineage_recorded_at_utc": "2026-09-24T12:02:02.440656+00:00",
+    "source_rows_out": 299936,
+    "reference_build": "GRCh38",
+    "disclaimer": "Research data provenance only. Variant classifications and expression values are not clinical interpretation or patient-specific advice."
+  }
+}

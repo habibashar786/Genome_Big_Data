@@ -10,6 +10,7 @@ import { checkApiHealth, fetchPlatformStatus } from './apiClient';
 const V2_UI_ENABLED = import.meta.env.VITE_V2_UI_ENABLED !== 'false';
 
 const V2_NAV = [
+  { to: '/results', icon: ChartNoAxesCombined, label: 'Results & readiness' },
   { to: '/', icon: Compass, label: 'Discover' },
   { to: '/data', icon: Database, label: 'Data Atlas' },
   { to: '/targets', icon: Microscope, label: 'Targets' },
@@ -65,7 +66,7 @@ export default function Sidebar() {
         </div>
       </div>
 
-      <nav className="sidebar-nav">
+      <nav className="sidebar-nav" aria-label="Primary navigation">
         <div className="nav-section-label">Navigation</div>
         {NAV.map(({ to, icon: Icon, label }) => (
           <NavLink

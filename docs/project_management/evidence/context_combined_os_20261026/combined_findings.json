@@ -1,0 +1,41 @@
+{
+  "narrator_observed_running_window_id": 1705500,
+  "window_inventory_observed_before_and_mid_run": true,
+  "human_readiness_verbatim": "I can listen now",
+  "human_listening_and_input_report_verbatim": "Heard all; I did not press navigation keys",
+  "observed_successes": [
+    "Tab input to submit",
+    "keyboard submit with Narrator active",
+    "Tab to source table",
+    "documented Narrator+3 pass-through allowed table-to-pagination Tab",
+    "page-two focus node retained while pending and complete",
+    "Shift+Tab returned to Previous; Space activated reverse pagination"
+  ],
+  "findings": [
+    {
+      "id": "A11Y-COMBINED-01",
+      "status": "open",
+      "detail": "Initial default Narrator Tab path moved to skip link rather than pagination; pass-through reached pagination. Exact mode state was not independently observed."
+    },
+    {
+      "id": "A11Y-COMBINED-02",
+      "status": "open",
+      "detail": "Additional advance from offset 50 to 100 occurred while tool reported window input. User denies navigation input. Root cause not established; do not claim clean end-to-end acceptance."
+    }
+  ],
+  "trace_events": 35,
+  "trusted_key_events": 7,
+  "page_offsets": [
+    0,
+    0,
+    50,
+    100,
+    50
+  ],
+  "activation_trace_limit": "Narrator primary activation can occur without page keydown; initial harness did not record click or request start timestamps.",
+  "followup_harness": "Added activation, keyup and request timestamps. Syntax checked, but native reload/replay was prevented by Computer Use safety stop; initial executed harness preserved.",
+  "computer_use_stop": "Could not determine the current browser URL on Windows with enough confidence to enforce policy.",
+  "ui_actions_after_stop": 0,
+  "combined_acceptance": false,
+  "independent_accessibility_approval": false
+}

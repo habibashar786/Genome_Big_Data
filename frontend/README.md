@@ -1,5 +1,16 @@
 # React + Vite
 
+For an isolated API preview, set `GENOMEFLOW_DEV_API_TARGET` before starting
+Vite. PowerShell example:
+
+```powershell
+$env:GENOMEFLOW_DEV_API_TARGET = 'http://127.0.0.1:8002'
+npm run dev -- --host 127.0.0.1 --port 5181 --strictPort
+```
+
+The backend must be running on that address. Without this variable the proxy
+uses `http://localhost:8000`. This setting affects the local development proxy.
+
 This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
 
 Currently, two official plugins are available:

@@ -1,0 +1,54 @@
+{
+  "schema_version": "1.0",
+  "purpose": "GenomeFlow local-development source provenance registry. Confirm current publisher terms and release identifiers before any external redistribution or production use.",
+  "sources": [
+    {
+      "source_id": "gtex_expression",
+      "display_name": "GTEx bulk RNA-seq expression",
+      "source_version": "GTEx v8",
+      "access_posture": "public expression matrix; protected genotype and WGS data are out of scope",
+      "terms_status": "publisher terms must be verified before redistribution",
+      "used_for": ["gene expression exploration", "feature engineering"],
+      "reference_build": "GRCh38"
+    },
+    {
+      "source_id": "clinvar",
+      "display_name": "ClinVar variant clinical-significance records",
+      "source_version": "release identifier not captured in this local lineage artifact",
+      "access_posture": "public source",
+      "terms_status": "publisher terms and release identifier must be verified before redistribution",
+      "used_for": ["variant exploration", "streaming-event demonstration"],
+      "reference_build": "GRCh38"
+    },
+    {
+      "source_id": "cbioportal",
+      "display_name": "cBioPortal selected public cancer studies",
+      "source_version": "study/version identifiers not captured in this local lineage artifact",
+      "access_posture": "public REST source",
+      "terms_status": "study-specific access and attribution requirements must be verified before redistribution",
+      "used_for": ["clinical and mutation context", "exploratory model labels"],
+      "reference_build": "GRCh38"
+    },
+    {
+      "source_id": "ensembl",
+      "display_name": "Ensembl gene reference",
+      "source_version": "GRCh38 reference build; release identifier not captured in this local lineage artifact",
+      "access_posture": "public reference source",
+      "terms_status": "publisher terms and release identifier must be verified before redistribution",
+      "used_for": ["gene and chromosome dimensions"],
+      "reference_build": "GRCh38"
+    },
+    {
+      "source_id": "cbioportal_patient_rsem",
+      "display_name": "TCGA PanCancer Atlas sample-linked RNASeqV2 RSEM and matched mutation panel",
+      "source_version": "2018 named studies; retrieved API profile metadata and response hashes retained in local manifest",
+      "access_posture": "public de-identified cohort data; bounded local research only",
+      "terms_status": "study LICENSE files and cBioPortal FAQ reviewed; retain TCGA/cBioPortal attribution; external redistribution not approved",
+      "used_for": ["patient-linked multiomic research training"],
+      "expression_unit": "RSEM_normalized (not TPM or z-score)",
+      "patient_linkage": "API study/sample/patient mapping; one sequenced primary tumor sample per study/patient",
+      "coordinate_build_policy": "Gene symbol/Entrez linkage only; no genomic coordinate build inferred from expression",
+      "references": ["https://docs.cbioportal.org/user-guide/faq/", "https://docs.cbioportal.org/web-api-and-clients/", "https://github.com/cBioPortal/datahub"]
+    }
+  ]
+}

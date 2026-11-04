@@ -1,0 +1,121 @@
+{
+  "selected_run": {
+    "run_id": "scheduled__2026-10-23T00:00:00+00:00",
+    "run_type": "scheduled",
+    "state": "failed",
+    "start_date": "2026-10-23T11:47:27.969223+00:00",
+    "end_date": "2026-10-23T11:53:52.062017+00:00",
+    "data_interval_start": "2026-10-22T00:00:00+00:00",
+    "data_interval_end": "2026-10-23T00:00:00+00:00"
+  },
+  "tasks": [
+    {
+      "task_id": "analytics",
+      "state": "upstream_failed",
+      "try_number": 0
+    },
+    {
+      "task_id": "gold",
+      "state": "upstream_failed",
+      "try_number": 0
+    },
+    {
+      "task_id": "ingest_cbioportal_clinical",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "ingest_cbioportal_expression",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "ingest_cbioportal_mutation",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "ingest_clinvar",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "ingest_ensembl",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "ingest_ensembl_archive_reference",
+      "state": "failed",
+      "try_number": 3
+    },
+    {
+      "task_id": "ingest_gtex_expression",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "ingest_hgnc_reference",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "prepare",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "quality",
+      "state": "upstream_failed",
+      "try_number": 0
+    },
+    {
+      "task_id": "seal_snapshots",
+      "state": "upstream_failed",
+      "try_number": 0
+    },
+    {
+      "task_id": "silver",
+      "state": "upstream_failed",
+      "try_number": 0
+    },
+    {
+      "task_id": "spark",
+      "state": "upstream_failed",
+      "try_number": 0
+    },
+    {
+      "task_id": "track_model",
+      "state": "upstream_failed",
+      "try_number": 0
+    },
+    {
+      "task_id": "train",
+      "state": "upstream_failed",
+      "try_number": 0
+    },
+    {
+      "task_id": "verify_outputs",
+      "state": "upstream_failed",
+      "try_number": 0
+    }
+  ],
+  "all_runs_retained": [
+    {
+      "run_id": "scheduled__2026-10-23T00:00:00+00:00",
+      "run_type": "scheduled",
+      "state": "failed",
+      "start_date": "2026-10-23T11:47:27.969223+00:00",
+      "end_date": "2026-10-23T11:53:52.062017+00:00",
+      "data_interval_start": "2026-10-22T00:00:00+00:00",
+      "data_interval_end": "2026-10-23T00:00:00+00:00"
+    }
+  ],
+  "dag_paused": true,
+  "schedule": "0 0 * * *",
+  "timezone": "UTC",
+  "new_run_count": 1,
+  "pipeline_passed": false,
+  "fresh_acquisition_passed": false,
+  "schedule_control": "Leave enabled only after complete success; pause on failure; preserve history"
+}

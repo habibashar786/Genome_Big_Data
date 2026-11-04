@@ -1,0 +1,57 @@
+[
+  {
+    "path": "data_lake/gold/ml_models/_model_metadata.json",
+    "bytes": 2447,
+    "sha256": "878006221cdd308e4055911d3ddc65e2386c9678ca6acc07ed909a5121f11732"
+  },
+  {
+    "path": "data_lake/gold/ml_models/evaluation_report.json",
+    "bytes": 37525,
+    "sha256": "4064c6440a3365d207281da592c8ed345e7fbadf3df90645c986842bb754a484"
+  },
+  {
+    "path": "data_lake/gold/ml_models/explanation_background.csv",
+    "bytes": 11798,
+    "sha256": "cc440684b7ac9aefc55e26887fedbf53447f922999a93dbf83ea7d12a440f14a"
+  },
+  {
+    "path": "data_lake/gold/ml_models/run_manifest.json",
+    "bytes": 1766,
+    "sha256": "d0e3fc9635bd918104ae318e93d17fe67ec532a27c6984f81e46c41215d424db"
+  },
+  {
+    "path": "data_lake/gold/ml_models/shap_summary.json",
+    "bytes": 3191,
+    "sha256": "96d1f38f0833392abc38e8ff1503bb6f4830dac432fd19c1b44a266870a98ed6"
+  },
+  {
+    "path": "data_lake/gold/ml_models/survival_classifier.joblib",
+    "bytes": 292658,
+    "sha256": "0668de6903aa970f8e6f43150dad05616a6e5466fcee401b69a85c405fcd5c46"
+  },
+  {
+    "path": "data_lake/silver/cbioportal_clinical/_lineage.json",
+    "bytes": 519,
+    "sha256": "f22bf265acf9c3d61d5680cfa5335e00fa66d1f84439081959188057f9e5ef0c"
+  },
+  {
+    "path": "data_lake/silver/cbioportal_mutation/_lineage.json",
+    "bytes": 514,
+    "sha256": "98e264d0f37b73e4904fc858257dcd6d57103cd08f9ff5e6ecf7e8f2bebae01e"
+  },
+  {
+    "path": "data_lake/silver/clinvar/_lineage.json",
+    "bytes": 472,
+    "sha256": "1ac5ef6f5fa2df26b95050ca8ee1ca11b29f589f65cb28604d6b16544e6bdda2"
+  },
+  {
+    "path": "data_lake/silver/ensembl/_lineage.json",
+    "bytes": 448,
+    "sha256": "8e03e3d8e4a5775b796ebec49a81fef5796193c9dfc70782539d8bfe024b6982"
+  },
+  {
+    "path": "data_lake/silver/gtex_expression/_lineage.json",
+    "bytes": 476,
+    "sha256": "0c3de2eb037cf7eeb053871375c075fbb3a5dceaea58525178ce465e53950650"
+  }
+]

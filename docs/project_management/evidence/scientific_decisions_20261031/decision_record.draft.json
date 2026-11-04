@@ -1,0 +1,205 @@
+{
+  "status": "unsigned_prepared_recommendations",
+  "prepared_date": "2026-10-31",
+  "prepared_by": "Codex automated technical review; not an independent scientific reviewer",
+  "instructions": "Recommendations are proposals, not reviewer decisions. Return a new signed record with exact scope, restrictions, evidence binding and record-level revisions. Do not edit sealed artifacts.",
+  "allowed_final_decisions": [
+    "approve",
+    "reject",
+    "revise"
+  ],
+  "artifact_sha256": {
+    "contracts\\source_annotation_shapes_policy.draft.json": "5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c",
+    "contracts\\gene_reconciliation_policy.json": "d6ade2f127857b80ca867fea6a2752090d7acab618f47d348a4ba1f9faaa2278",
+    "data_modeling\\source_annotation_context_review.sql": "35a84f5c85cf017e9524fd19cd94b0b93a39ea323f7a2b3808669a208aaaf58e",
+    "docs\\project_management\\scientific_decision_brief_20261031.md": "5e44f5eaf688a3ec2a7931ffd22c5536026bdce94933827f11180958f8d9a2d2",
+    "docs\\project_management\\evidence\\context_final_20261026\\scientific_evidence_packet.json": "ba97863fa904398ad7eb1291d60b8a60f9aefb309368df378d9a2e110a296e12",
+    "scripts\\prepare_unresolved_scientific_review.py": "c8219195d1748c6f637fd6c412b2fef80ac6bac96eab57aa3d07cb7473269a3f",
+    ".tools\\scientific-review-20261031\\unresolved_relationship_evidence.parquet": "ff204bd8b61b5e6811c588591a17a0c8b4b18e1e5415f2665c2390d2c9f6290b",
+    ".tools\\scientific-review-20261031\\artifact_sha256.json": "f27f310c080acc97c97423719df735424a13be53152b077f2e307f16275f2c1a",
+    "docs\\project_management\\evidence\\scientific_decisions_20261031\\relationship_strata.csv": "f6856ef4affef3d3047c09b58355fc4de7e658ba50080f4a374984752db9e211",
+    "docs\\project_management\\evidence\\scientific_decisions_20261031\\review_summary.json": "f7928c3390da73340fc48d2a7347cfb13a7667703722f7da9326cc7cc16da8dd",
+    "docs\\project_management\\evidence\\scientific_decisions_20261031\\technical_exception_tokens.csv": "bdfb1241f5f08903c79051a104801464689710a3462b9d9e53f42a1377edd9b2",
+    "docs\\project_management\\evidence\\scientific_decisions_20261031\\variant_decision_queue.csv": "5a95e722528bf72c7e8315f0c8e6ede57ed572f138e6064788d8f886a0cbb829"
+  },
+  "decisions": {
+    "SCI-01": {
+      "proposed_recommendation": "approve_with_restrictions",
+      "proposed_decision_text": "Approve separate source completeness, entity identity, consumer applicability and biological effect states; retain source-empty as explicit missingness.",
+      "required_conditions_and_findings": [
+        "111 source-empty unresolved variants",
+        "No denominator exemption or quality credit"
+      ],
+      "reviewer": null,
+      "independence_attestation": null,
+      "decision": null,
+      "date": null,
+      "rationale": null,
+      "approved_scope_and_restrictions": null,
+      "evidence_ids": [],
+      "requested_revisions": []
+    },
+    "SCI-02": {
+      "proposed_recommendation": "approve_context_only_with_restrictions",
+      "proposed_decision_text": "Approve the exact observed source vocabulary for source-context display/export; preserve submitted/calculated and component/parent distinctions.",
+      "required_conditions_and_findings": [
+        "Nine observed source/relationship combinations",
+        "No effect/classification inheritance; unknown combinations block"
+      ],
+      "reviewer": null,
+      "independence_attestation": null,
+      "decision": null,
+      "date": null,
+      "rationale": null,
+      "approved_scope_and_restrictions": null,
+      "evidence_ids": [],
+      "requested_revisions": []
+    },
+    "SCI-03": {
+      "proposed_recommendation": "revise",
+      "proposed_decision_text": "Permit typed non-gene context in principle; adjudicate all conflicting/missing identities before blanket identity acceptance.",
+      "required_conditions_and_findings": [
+        "802 unresolved variants have XML identity issues: 995 conflict and 247 missing entries",
+        "16 legacy technical cases require separate exact-target adjudication"
+      ],
+      "reviewer": null,
+      "independence_attestation": null,
+      "decision": null,
+      "date": null,
+      "rationale": null,
+      "approved_scope_and_restrictions": null,
+      "evidence_ids": [],
+      "requested_revisions": []
+    },
+    "SCI-04": {
+      "proposed_recommendation": "revise",
+      "proposed_decision_text": "Approve only after explicit chronology/locus/bounds reconciliation; interval geometry is not functional effect evidence.",
+      "required_conditions_and_findings": [
+        "2,734 inner-bound matches, one outer-bound match, one multi-locus unresolved variant",
+        "VariationID 2374: retain all loci, no preferred locus",
+        "Full 49,981 population release alignment remains open"
+      ],
+      "reviewer": null,
+      "independence_attestation": null,
+      "decision": null,
+      "date": null,
+      "rationale": null,
+      "approved_scope_and_restrictions": null,
+      "evidence_ids": [],
+      "requested_revisions": []
+    },
+    "SCI-05": {
+      "proposed_recommendation": "approve_restricted_design_only",
+      "proposed_decision_text": "Approve a research context design for API/UI/export; withhold new analytics/training input acceptance pending consumer-specific review.",
+      "required_conditions_and_findings": [
+        "No patient linkage or absence-to-zero conversion",
+        "All denominators, missingness, rejected counts and empty-population behavior specified per consumer"
+      ],
+      "reviewer": null,
+      "independence_attestation": null,
+      "decision": null,
+      "date": null,
+      "rationale": null,
+      "approved_scope_and_restrictions": null,
+      "evidence_ids": [],
+      "requested_revisions": []
+    },
+    "SCI-06": {
+      "proposed_recommendation": "revise_withhold_activation",
+      "proposed_decision_text": "Withhold successor-gate activation until SCI-01\u201305 revisions, full-population QA, migration and explicit release authorization.",
+      "required_conditions_and_findings": [
+        "Legacy 5.792201% gate remains blocking",
+        "Zero-unresolved identity requirement not met",
+        "No schedule activation, model promotion or effect approval"
+      ],
+      "reviewer": null,
+      "independence_attestation": null,
+      "decision": null,
+      "date": null,
+      "rationale": null,
+      "approved_scope_and_restrictions": null,
+      "evidence_ids": [],
+      "requested_revisions": []
+    }
+  },
+  "legacy_gate_blocked": true,
+  "scientific_approval": false,
+  "runtime_activation_authorized": false,
+  "gene_bridge_write_authorized": false,
+  "schedule_activation_authorized": false,
+  "model_promotion_authorized": false,
+  "proposed_context_vocabulary": [
+    {
+      "source": "calculated",
+      "relationship_type": "genes overlapped by variant",
+      "entries": 452650,
+      "proposed_use": "source-context display/export only",
+      "gene_effect_assertion_approved": false,
+      "independent_decision": null
+    },
+    {
+      "source": "calculated",
+      "relationship_type": "within multiple genes by overlap",
+      "entries": 96,
+      "proposed_use": "source-context display/export only",
+      "gene_effect_assertion_approved": false,
+      "independent_decision": null
+    },
+    {
+      "source": "calculated",
+      "relationship_type": "within single gene",
+      "entries": 89,
+      "proposed_use": "source-context display/export only",
+      "gene_effect_assertion_approved": false,
+      "independent_decision": null
+    },
+    {
+      "source": "submitted",
+      "relationship_type": "asserted, but not computed",
+      "entries": 9,
+      "proposed_use": "source-context display/export only",
+      "gene_effect_assertion_approved": false,
+      "independent_decision": null
+    },
+    {
+      "source": "submitted",
+      "relationship_type": "genes overlapped by variant",
+      "entries": 10,
+      "proposed_use": "source-context display/export only",
+      "gene_effect_assertion_approved": false,
+      "independent_decision": null
+    },
+    {
+      "source": "submitted",
+      "relationship_type": "near gene, downstream",
+      "entries": 25,
+      "proposed_use": "source-context display/export only",
+      "gene_effect_assertion_approved": false,
+      "independent_decision": null
+    },
+    {
+      "source": "submitted",
+      "relationship_type": "near gene, upstream",
+      "entries": 33,
+      "proposed_use": "source-context display/export only",
+      "gene_effect_assertion_approved": false,
+      "independent_decision": null
+    },
+    {
+      "source": "submitted",
+      "relationship_type": "within multiple genes by overlap",
+      "entries": 51,
+      "proposed_use": "source-context display/export only",
+      "gene_effect_assertion_approved": false,
+      "independent_decision": null
+    },
+    {
+      "source": "submitted",
+      "relationship_type": "within single gene",
+      "entries": 5,
+      "proposed_use": "source-context display/export only",
+      "gene_effect_assertion_approved": false,
+      "independent_decision": null
+    }
+  ]
+}

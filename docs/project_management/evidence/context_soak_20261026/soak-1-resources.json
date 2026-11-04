@@ -1,0 +1,6 @@
+{
+  "memory.current": "1239191552\n",
+  "memory.peak": "1338171392\n",
+  "memory.events": "low 0\nhigh 0\nmax 0\noom 0\noom_kill 0\noom_group_kill 0\n",
+  "cpu.stat": "usage_usec 19895906\nuser_usec 13080049\nsystem_usec 6815857\nnr_periods 166\nnr_throttled 10\nthrottled_usec 514616\nnr_bursts 0\nburst_usec 0\n"
+}

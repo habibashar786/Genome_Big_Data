@@ -1,0 +1,68 @@
+[
+  {
+    "Service": "airflow-dag-processor",
+    "ID": "acd2675de2cd",
+    "State": "running",
+    "Health": "healthy"
+  },
+  {
+    "Service": "airflow-scheduler",
+    "ID": "583a7b37af32",
+    "State": "running",
+    "Health": "healthy"
+  },
+  {
+    "Service": "airflow-webserver",
+    "ID": "30df09a0b1fa",
+    "State": "running",
+    "Health": "healthy"
+  },
+  {
+    "Service": "alertmanager",
+    "ID": "07dad3c13c48",
+    "State": "running",
+    "Health": ""
+  },
+  {
+    "Service": "api",
+    "ID": "7f573b813a27",
+    "State": "running",
+    "Health": "healthy"
+  },
+  {
+    "Service": "frontend",
+    "ID": "8898af5719df",
+    "State": "running",
+    "Health": "healthy"
+  },
+  {
+    "Service": "grafana",
+    "ID": "2479a0648692",
+    "State": "running",
+    "Health": ""
+  },
+  {
+    "Service": "kafka",
+    "ID": "80c46d7e1d65",
+    "State": "running",
+    "Health": "healthy"
+  },
+  {
+    "Service": "mlflow",
+    "ID": "c091dbe063df",
+    "State": "running",
+    "Health": "healthy"
+  },
+  {
+    "Service": "postgres",
+    "ID": "adc4f848130a",
+    "State": "running",
+    "Health": "healthy"
+  },
+  {
+    "Service": "prometheus",
+    "ID": "d6bf13433ecf",
+    "State": "running",
+    "Health": ""
+  }
+]

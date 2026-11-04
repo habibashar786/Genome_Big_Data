@@ -1,0 +1,43 @@
+{
+  "population": {
+    "policy_sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+  },
+  "captured_variants": 1,
+  "relationships": 1,
+  "capture_states": {
+    "captured": 1
+  },
+  "identity_states": {
+    "conflict": 1
+  },
+  "entity_types": {
+    "protein-coding": 1
+  },
+  "relationship_vocabulary": [
+    {
+      "source": "calculated",
+      "relationship_type": "",
+      "count": 1,
+      "scientific_allowlist_approved": false
+    }
+  ],
+  "duplicate_source_entries": 0,
+  "record_shapes": {
+    "ClassifiedRecord/SimpleAllele": 1
+  },
+  "coordinate_states": {
+    "exact_start_stop": 1
+  },
+  "identity_reason_counts": {
+    "symbol_conflict": 1
+  },
+  "source_acceptance": "pending; release, coordinate and vocabulary review required",
+  "coordinate_review_count": 0,
+  "release_alignment_review_count": 1,
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "artifacts": {
+    "annotations.parquet": "19e1c2de49d8775e702167e51885a509b411b987bce518582f60644a2998158f",
+    "relationships.parquet": "fd8e6c312304c52870ab1151b621b20c061475d4c1afd39341d16cf491f22267"
+  }
+}

@@ -11,8 +11,8 @@ name to a small stand-in object with just the fields each test needs.
 
 from __future__ import annotations
 
-import requests
 import pytest
+import requests
 
 from data_ingestion import cbioportal_ingestor as mod
 

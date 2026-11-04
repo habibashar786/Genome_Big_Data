@@ -1,0 +1,2008 @@
+{
+  "rows": 100,
+  "equal": true,
+  "cards": [
+    [
+      "AGL",
+      "1",
+      "99,913,557",
+      "G",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,900,712",
+      "A",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,875,394",
+      "C",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,915,491",
+      "G",
+      "A",
+      "Conflicting classifications of pathogenicity",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,881,174",
+      "TC",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,913,541",
+      "GT",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,916,492",
+      "G",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,880,047",
+      "G",
+      "T",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,916,398",
+      "A",
+      "G",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,916,703",
+      "CT",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,881,329",
+      "G",
+      "A",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,851,058",
+      "C",
+      "T",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,921,580",
+      "T",
+      "TA",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "ATP13A2",
+      "1",
+      "16,996,008",
+      "C",
+      "G",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "ATP13A2",
+      "1",
+      "16,993,723",
+      "A",
+      "AGCAGGGGCCCCACAGGCAGGCG",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "ATP13A2",
+      "1",
+      "16,996,381",
+      "C",
+      "T",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,857,644",
+      "T",
+      "A",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,857,604",
+      "C",
+      "T",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,850,408",
+      "G",
+      "T",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,833,419",
+      "G",
+      "A",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,826,692",
+      "A",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,831,632",
+      "T",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,831,593",
+      "G",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,838,207",
+      "G",
+      "A",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,838,206",
+      "C",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,857,643",
+      "C",
+      "G",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,828,312",
+      "TT",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DPYD",
+      "1",
+      "97,098,598",
+      "C",
+      "T",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DPYD",
+      "1",
+      "97,883,329",
+      "A",
+      "G",
+      "drug response",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DPYD",
+      "1",
+      "97,079,133",
+      "T",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DPYD",
+      "1",
+      "97,450,058",
+      "C",
+      "T",
+      "drug response",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,552,693",
+      "A",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,518,453",
+      "G",
+      "A",
+      "Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,529,623",
+      "A",
+      "AC",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,541,609",
+      "G",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,542,689",
+      "G",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,530,805",
+      "T",
+      "C",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,555,250",
+      "CCACCTCTT",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,540,387",
+      "G",
+      "GCAAT",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,541,162",
+      "TCTGA",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,560,701",
+      "C",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,555,299",
+      "C",
+      "G",
+      "Conflicting classifications of pathogenicity",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,555,300",
+      "T",
+      "C",
+      "Conflicting classifications of pathogenicity",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,549,811",
+      "C",
+      "T",
+      "drug response",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FOXD3",
+      "1",
+      "63,322,420",
+      "G",
+      "T",
+      "risk factor",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,846,105",
+      "A",
+      "C",
+      "Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,854,472",
+      "T",
+      "C",
+      "Benign/Likely benign",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,863,134",
+      "CT",
+      "C",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,865,577",
+      "CG",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,863,148",
+      "G",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,848,649",
+      "C",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,868,043",
+      "G",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,854,359",
+      "C",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,848,671",
+      "C",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,845,837",
+      "G",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "LAMTOR2",
+      "1",
+      "156,058,394",
+      "C",
+      "A",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "NEXN",
+      "1",
+      "77,942,632",
+      "C",
+      "A",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "NEXN",
+      "1",
+      "77,942,756",
+      "A",
+      "G",
+      "Conflicting classifications of pathogenicity",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "P3H1",
+      "1",
+      "42,747,254",
+      "C",
+      "T",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "P3H1",
+      "1",
+      "42,755,616",
+      "G",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "P3H1",
+      "1",
+      "42,752,644",
+      "CT",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "P3H1",
+      "1",
+      "42,750,250",
+      "G",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "P3H1",
+      "1",
+      "42,759,261",
+      "AG",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "P3H1",
+      "1",
+      "42,752,536",
+      "C",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "P3H1",
+      "1",
+      "42,757,782",
+      "C",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "PIGV",
+      "1",
+      "26,795,056",
+      "C",
+      "A",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "PLEKHG5",
+      "1",
+      "6,469,444",
+      "A",
+      "G",
+      "Conflicting classifications of pathogenicity",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SDCCAG8",
+      "1",
+      "243,304,716",
+      "A",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SDCCAG8",
+      "1",
+      "243,305,133",
+      "C",
+      "T",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SDCCAG8",
+      "1",
+      "243,426,516",
+      "AGTGT",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SDCCAG8",
+      "1",
+      "243,341,153",
+      "C",
+      "CG",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SDCCAG8",
+      "1",
+      "243,344,276",
+      "AG",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SLC35D1",
+      "1",
+      "67,053,821",
+      "T",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SLC35D1",
+      "1",
+      "67,044,093",
+      "GGGGAGGCCAAGACAGGCGGATCGCCTGAGGTCAGGAATTTGAGACCAGCCTGGCCAACATAGAGTAACCCCGTCTCTACTAAAAATACAAAAATTAGCCTGGCGTGGTGGTGCACACCTGTAATCCCAGCTATTCAAGAGGCTGAGGCACAAGAATCACTTGAACCCAGGAGACACAGGCTGCAGTAAGCTGATGTGCCACTGCACTCCAGGCTGGGCGACAGAGTGAGACTCCATCTGAAAAAAAAAAAAAAAACCCCGAAGGAAAACTAGCTGATTAGATGATTAGACTATAACTAGCTATACAATGAAACATTACACAGCCACTAAAAATGTTTAATGATGCTGATTGACATTAAAAAGGTGTTCAAGAAATGGTACTAAGTGAAAAATACAAGTTAGAAACTATATCATCCCTTTTTTGCTTAAAATTTTAACATACAGATAAGTGTGCACACACATACACATACAAAATAAAGGATATCCACCAAAACAGTGCTTCTCACTCGATGATAGTATTAAGGGAGATTTATGTTTTCTTCCTCTTGCTTATCCATGTTTTCTACTACTTCTATCATAAACATGCATTATTTTATGTAATATTTTAAAGTTAAAAAGTTTTAAATTCGATAGCCACATTCAGGTCTAAAATGCAGCACAAAATCTTTATGCCATATGACTCATACTCAATGGACTATAATTGTAAGCAGCCTGATATTATCAGTAATAAAACTCCTGATTGGCTGCCCTGCCTATGGAGTAGCCATTCTTTTGTTTCTCTACTTCTAAAAACAAAAGAAAACAAGAAAACTCCGGATGTATTAAAAAGCACCTCAGCATGGCCGTACTGCCTTACTGCCTCTGGGATAAACCAAGTAACTGATTGCTTATGGTCACCACAAGCATCAGTGTAAAGGTGTGCCTCATGTGTACGGCAGCAAAAAAAAAAGCCATACTGGGACAACCTTTAAGAAGGGTGCCCAGTCAGCCAGAGACATGAGTGTTATCCAGGAAGTAGAGGATATGCATGGAGGCACACATACACACAAATACACATCATCCAGTAACTGACAAACAGCAAGAACTTAAATGCCAAAACTTCTGTTTTTCTTTATACATTTTAATTGTTTTGAATGTCTTTCTCCCTGCCTTCTTAAAGTACACTGACTGAAACTAGATTTAGGGCATCATCATAAACATGTATTATTACATCTTATGATACACTGTTACGCATCATAAATCTGTATTATTATGTTTATGTATTATGTTCTTATTCAGTGTTGCCCTTACGGCTGTTTAATAGACCCTGTATCTTTTTCTTCTTCTCCAGTATTTCTGTCTTTTACAATCTGACTGTTTCTCTTGTTAGCTGACCTTTTATACTGCTGGTAAACCTCTCTGCCTCTAAATAGAATTCTACCTTCTAGTTTGTTGCTTATAAGATATGAGCTAGGAGAAGTAATCAATGAACTTAAAAGTTCTAGTATAAATAAGTCATAGTGATTTCTAAGTGAGAAACTGAAGGGCTCTCCTAGGAATAAAACACTCAGAAACTTTGATTTTTTTTCTAGATTCTAGGATATACTATAGATTGTACTAATATGGTAGCCACTAGCCACATGTAGCTATTTCAATTTAATTATAATCACATAAAACTACTGATTTCAGTTTCTCAGTTATTTTCAAGTGCTCAAGGGCCATGCATGGCTAATGACCAGTTAATGGAAAGCAGAAATATAAATTTCCAATGTCACAGAAAATTCTATTAACAGTGATGTTTTAGACAACTGAAGCTGCTGGACAAATAAAATGTCATTAATAGTATCTATTTTCCAAAGCAGCAAATGGGCTGAAGAAAAGAGTAAGATCAATCACTAACTGCTACCTTTTCTCTAGCTATTTTAAAAAGATAAAAATTCTTACTAGTAGCTTCCATTAAAATGTAACCATCATATAGATTCATCAAAGCAAATAAATGGAGGCCAAGACATGCATATTTAAAGAAAATGGATTGGAAACAAATCAACACCGTCCTTGGTTCTTCAAGCCTATTCCAAAAACAAAAACAAAACAAAAAAAAATAAACTATCTGCAAAATAATGAAACCTACTGGGATAGACATTGAATCTACACTTCTTTTCTAGAGGAGCAGGCAAAGCCCCTGGCCAAGGCAAGATCAATTCAATACTAATAGTACTATCAAGCAGGTAGGACACTTGTATTTATTTATTATCTAAGCTCCCAAAAAGGAACTTAAGTAGTTTCAGAAACATTCTACACATAATAGAAAAGACTAAAAACTAAGCAGTTAAAGTCATCTGACTAAAGAGAAAATATGGGTAGGAAAATAAGATAAAGTCATGGTCAGTTACAAGATGTAATTATGAGATAAAAATGTACCAGCTGCTCAGGAAAAACTATGGTGACATCTAAGATAAGTATCTCATATGAGTCCTCATATAGGATACATTATGATATCAAGGACAATTCCTTCAATTAGCCACCCTAGGATATATAAAGTTGAGATCCATTTAGGTGTTTCTTACAGTAATGTAATCTCATAACGTAATGTTGCAAAAGCAATATGATTCAAATACTCAGCTTTCTAATAATCTGGCTTGATCTAAAAATAATATATTTAAAGTATATAGTAAACAAATAAACAATATCTGGTAAAGCCAAGGCCAGGAAACACTGTGTTGCCCCTAAGAGAGACAGAGATACTAATGCTCCCTAAAATTTCCCATTATTTATAGGGCAAATACATAAAGGCCATTTTTGTTTTGCAGCCCCTTCCAACATTCATTTCCCTTCAAGTCTGCCCAAAGGTTTCCAAGTAGTTCTCTTTCTGCCTCCCAGGTCCCTCGGAAAGTCCTCTAGAATACAGCCATGAACATTTAAAGACACTGCAGTGAACACACTTTACTTTCCCTACCCCACACGAAGTCAAAATTCACGCAATCCCAGAAAAGCCTGGAATAAAACCTAATTGCTAATTAATTAAAAAATAAAGTTTCTTATATGAACACTAAAGTACAGGAATTTTACCCTCAGAGAGCCACTATGTCTTTCTCATCCCCAGTAAGAACTTTCTTTATTCCCCACTTTTTCTCCTATGAATTGACATGCCAACATCAGTACACAACTGTTAAAGCTTTAGATTGCTACTTACTTTTGAATCTAATTTTTGTTTTACGTATGCACCATTTGCTGCTGTTAGGACATCGTTTATCAGAATAAAAGCATATCCTTCCAGATCAAATGCCAAGTCAGAGCTGCAAAACATAAGCAACACTTTAAGAACAACTTAAAGAACATGCATTTAATTTTAAATAGATATAAGCTAAAATATTTACAAGAACATATTCTCATCTAGGGAAGTGAATATTAGGCATTTTATCAGCTACTAGTATTTCTTGATTTCTGGTCATAGTTTGCAATTTCACCTCAATAAGGGATTCCTCAGAAATAAGAGGCACTAACATTTAAACACATAATTAGCAACGGTCATTCATGTCATTTAATAGCACACCGCTCTGCATTCAAAGCCAGATGACAACAAGCACCAAATTACCATTAAGTACATCTGTGAAGCAGGCAGAAGCAGGCAGAGCTCAATTTCATAGACAAGAAAACCAAAAGGATGAGGCCATTAACAAGTCATTTTCTGAAGGTCCACATGAAAGGTAGGACTATCTTGCATAGGTAGTTGGGCCCCTGGGTGAAATTTCTGAAGTGTGGATCATGGTTAGTTCTGAGATCAAGCTAGAACAATGTCTAAGCACATAGCAGGAACTCAAATACTTAAACAATAGCTCAATGAACCTGTGAAGTATAACTTGGGGGTTTAGGGAAACTGAAAATTTCTGGAACTTAGAGTACCAGGCACGAGATAAGAATTTAGTAAATTAAACAGAATAAATGAAAATCTGAGAAAGGTATGCCTTCAGCATACTTCAGCACCCTAGCTAAAATAGTGGCTGCACAGACTCTGATTTTGCAGAGATACTGTATAGGAGCCAAGACTTATCTAATGAGTTCTATGCCACTGCAATTTTAGGCAGGACTAACTTAATGCACACTCCCTACCCCAAGCAGTCTAACAACCTTCTGACTGACTTCAGAGGTCTGAGTTCCCTTCCTTTCAATCTTTTTCCAAGTCAAAGGGTCTAACCAGATAAGGCTGGTCCAGACAGTAATCCTTTTCAGAAGTTTTTGTAGACACAAGAAAGCCCTGAGGAACCCCTGTTGTTTGGTACAATTTTGGGTCCCATCAGCTTCAAGGAAATGTTTCAAAGACTAGCAGGGCACCTCTAAAAAGAAAGGTAGGAGGCTAGCATAGAATTTTTCTCCAAGGGGGGAATATGACATAGAAGGAAAAGCAGTTAGCTATATAGCCAATTTCTAGTAACCAATTACGCCACTCTCTTTTTTTTAGAATGAAATTTTACTTGGAGATTGGACTTGTAAAACAGGACTGGACTGATAATATTTTCTTCCACCTATACTACAGGAATGTGATGAAGGTAAATGAGTCAATTCAAGAAGTACACTGGAACTCCTGGATGGAAAACATATGTCTGGCAGAATGTGTGGCATTAGTAAATACATATATGCATGCCCTGGGCTGATTAAAATGTTGTAGAAGACTTCTAGCATCATTATAATTTTCTAGGTCTGTGGGTATACATTTTCCTCATGTATTTTAAAACTAAAACTTAAGAAAAATGGGAAAAGCTTTAATAACCTAATAGAATATCTAAGTTATGGCATTTGTGACATATCTTATGTGAGGCCAATTAAAGCAATGTTATTGTTCATTATTCGAAAAGGCAAGCAAATGTTTCATAGTCATTTTCCTCACCTCACAGAAGAGGAGACATGCTTTTCTTTAGCAGCATGCAAAATTAAGGAACGCCAGGCCAGGCGCGGTGGCTCACGCCTGTAATCCCAGCACTTT",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SLC35D1",
+      "1",
+      "67,052,009",
+      "T",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SLC35D1",
+      "1",
+      "67,052,776",
+      "G",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SLC35D1",
+      "1",
+      "67,047,264",
+      "C",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SLC35D1",
+      "1",
+      "67,009,112",
+      "C",
+      "T",
+      "Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SLC35D1",
+      "1",
+      "67,053,888",
+      "CT",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,285,822",
+      "C",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,285,670",
+      "G",
+      "A",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,274,042",
+      "T",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,273,866",
+      "A",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,285,809",
+      "A",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,274,055",
+      "C",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,273,886",
+      "A",
+      "G",
+      "Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,274,060",
+      "G",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,273,836",
+      "A",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,015,389",
+      "G",
+      "A",
+      "Conflicting classifications of pathogenicity",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,014,976",
+      "C",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,014,017",
+      "C",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,013,928",
+      "T",
+      "G",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,015,006",
+      "G",
+      "A",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,014,996",
+      "A",
+      "G",
+      "Conflicting classifications of pathogenicity",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,013,187",
+      "C",
+      "T",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,014,835",
+      "C",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,013,933",
+      "G",
+      "A",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,014,071",
+      "G",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,014,803",
+      "G",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,014,803",
+      "G",
+      "T",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ]
+  ],
+  "table": [
+    [
+      "AGL",
+      "1",
+      "99,913,557",
+      "G",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,900,712",
+      "A",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,875,394",
+      "C",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,915,491",
+      "G",
+      "A",
+      "Conflicting classifications of pathogenicity",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,881,174",
+      "TC",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,913,541",
+      "GT",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,916,492",
+      "G",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,880,047",
+      "G",
+      "T",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,916,398",
+      "A",
+      "G",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,916,703",
+      "CT",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,881,329",
+      "G",
+      "A",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,851,058",
+      "C",
+      "T",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "AGL",
+      "1",
+      "99,921,580",
+      "T",
+      "TA",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "ATP13A2",
+      "1",
+      "16,996,008",
+      "C",
+      "G",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "ATP13A2",
+      "1",
+      "16,993,723",
+      "A",
+      "AGCAGGGGCCCCACAGGCAGGCG",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "ATP13A2",
+      "1",
+      "16,996,381",
+      "C",
+      "T",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,857,644",
+      "T",
+      "A",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,857,604",
+      "C",
+      "T",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,850,408",
+      "G",
+      "T",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,833,419",
+      "G",
+      "A",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,826,692",
+      "A",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,831,632",
+      "T",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,831,593",
+      "G",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,838,207",
+      "G",
+      "A",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,838,206",
+      "C",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,857,643",
+      "C",
+      "G",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DARS2",
+      "1",
+      "173,828,312",
+      "TT",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DPYD",
+      "1",
+      "97,098,598",
+      "C",
+      "T",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DPYD",
+      "1",
+      "97,883,329",
+      "A",
+      "G",
+      "drug response",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DPYD",
+      "1",
+      "97,079,133",
+      "T",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "DPYD",
+      "1",
+      "97,450,058",
+      "C",
+      "T",
+      "drug response",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,552,693",
+      "A",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,518,453",
+      "G",
+      "A",
+      "Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,529,623",
+      "A",
+      "AC",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,541,609",
+      "G",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,542,689",
+      "G",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,530,805",
+      "T",
+      "C",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,555,250",
+      "CCACCTCTT",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,540,387",
+      "G",
+      "GCAAT",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,541,162",
+      "TCTGA",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,560,701",
+      "C",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,555,299",
+      "C",
+      "G",
+      "Conflicting classifications of pathogenicity",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,555,300",
+      "T",
+      "C",
+      "Conflicting classifications of pathogenicity",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "F5",
+      "1",
+      "169,549,811",
+      "C",
+      "T",
+      "drug response",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FOXD3",
+      "1",
+      "63,322,420",
+      "G",
+      "T",
+      "risk factor",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,846,105",
+      "A",
+      "C",
+      "Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,854,472",
+      "T",
+      "C",
+      "Benign/Likely benign",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,863,134",
+      "CT",
+      "C",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,865,577",
+      "CG",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,863,148",
+      "G",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,848,649",
+      "C",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,868,043",
+      "G",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,854,359",
+      "C",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,848,671",
+      "C",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "FUCA1",
+      "1",
+      "23,845,837",
+      "G",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "LAMTOR2",
+      "1",
+      "156,058,394",
+      "C",
+      "A",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "NEXN",
+      "1",
+      "77,942,632",
+      "C",
+      "A",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "NEXN",
+      "1",
+      "77,942,756",
+      "A",
+      "G",
+      "Conflicting classifications of pathogenicity",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "P3H1",
+      "1",
+      "42,747,254",
+      "C",
+      "T",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "P3H1",
+      "1",
+      "42,755,616",
+      "G",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "P3H1",
+      "1",
+      "42,752,644",
+      "CT",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "P3H1",
+      "1",
+      "42,750,250",
+      "G",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "P3H1",
+      "1",
+      "42,759,261",
+      "AG",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "P3H1",
+      "1",
+      "42,752,536",
+      "C",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "P3H1",
+      "1",
+      "42,757,782",
+      "C",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "PIGV",
+      "1",
+      "26,795,056",
+      "C",
+      "A",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "PLEKHG5",
+      "1",
+      "6,469,444",
+      "A",
+      "G",
+      "Conflicting classifications of pathogenicity",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SDCCAG8",
+      "1",
+      "243,304,716",
+      "A",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SDCCAG8",
+      "1",
+      "243,305,133",
+      "C",
+      "T",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SDCCAG8",
+      "1",
+      "243,426,516",
+      "AGTGT",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SDCCAG8",
+      "1",
+      "243,341,153",
+      "C",
+      "CG",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SDCCAG8",
+      "1",
+      "243,344,276",
+      "AG",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SLC35D1",
+      "1",
+      "67,053,821",
+      "T",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SLC35D1",
+      "1",
+      "67,044,093",
+      "GGGGAGGCCAAGACAGGCGGATCGCCTGAGGTCAGGAATTTGAGACCAGCCTGGCCAACATAGAGTAACCCCGTCTCTACTAAAAATACAAAAATTAGCCTGGCGTGGTGGTGCACACCTGTAATCCCAGCTATTCAAGAGGCTGAGGCACAAGAATCACTTGAACCCAGGAGACACAGGCTGCAGTAAGCTGATGTGCCACTGCACTCCAGGCTGGGCGACAGAGTGAGACTCCATCTGAAAAAAAAAAAAAAAACCCCGAAGGAAAACTAGCTGATTAGATGATTAGACTATAACTAGCTATACAATGAAACATTACACAGCCACTAAAAATGTTTAATGATGCTGATTGACATTAAAAAGGTGTTCAAGAAATGGTACTAAGTGAAAAATACAAGTTAGAAACTATATCATCCCTTTTTTGCTTAAAATTTTAACATACAGATAAGTGTGCACACACATACACATACAAAATAAAGGATATCCACCAAAACAGTGCTTCTCACTCGATGATAGTATTAAGGGAGATTTATGTTTTCTTCCTCTTGCTTATCCATGTTTTCTACTACTTCTATCATAAACATGCATTATTTTATGTAATATTTTAAAGTTAAAAAGTTTTAAATTCGATAGCCACATTCAGGTCTAAAATGCAGCACAAAATCTTTATGCCATATGACTCATACTCAATGGACTATAATTGTAAGCAGCCTGATATTATCAGTAATAAAACTCCTGATTGGCTGCCCTGCCTATGGAGTAGCCATTCTTTTGTTTCTCTACTTCTAAAAACAAAAGAAAACAAGAAAACTCCGGATGTATTAAAAAGCACCTCAGCATGGCCGTACTGCCTTACTGCCTCTGGGATAAACCAAGTAACTGATTGCTTATGGTCACCACAAGCATCAGTGTAAAGGTGTGCCTCATGTGTACGGCAGCAAAAAAAAAAGCCATACTGGGACAACCTTTAAGAAGGGTGCCCAGTCAGCCAGAGACATGAGTGTTATCCAGGAAGTAGAGGATATGCATGGAGGCACACATACACACAAATACACATCATCCAGTAACTGACAAACAGCAAGAACTTAAATGCCAAAACTTCTGTTTTTCTTTATACATTTTAATTGTTTTGAATGTCTTTCTCCCTGCCTTCTTAAAGTACACTGACTGAAACTAGATTTAGGGCATCATCATAAACATGTATTATTACATCTTATGATACACTGTTACGCATCATAAATCTGTATTATTATGTTTATGTATTATGTTCTTATTCAGTGTTGCCCTTACGGCTGTTTAATAGACCCTGTATCTTTTTCTTCTTCTCCAGTATTTCTGTCTTTTACAATCTGACTGTTTCTCTTGTTAGCTGACCTTTTATACTGCTGGTAAACCTCTCTGCCTCTAAATAGAATTCTACCTTCTAGTTTGTTGCTTATAAGATATGAGCTAGGAGAAGTAATCAATGAACTTAAAAGTTCTAGTATAAATAAGTCATAGTGATTTCTAAGTGAGAAACTGAAGGGCTCTCCTAGGAATAAAACACTCAGAAACTTTGATTTTTTTTCTAGATTCTAGGATATACTATAGATTGTACTAATATGGTAGCCACTAGCCACATGTAGCTATTTCAATTTAATTATAATCACATAAAACTACTGATTTCAGTTTCTCAGTTATTTTCAAGTGCTCAAGGGCCATGCATGGCTAATGACCAGTTAATGGAAAGCAGAAATATAAATTTCCAATGTCACAGAAAATTCTATTAACAGTGATGTTTTAGACAACTGAAGCTGCTGGACAAATAAAATGTCATTAATAGTATCTATTTTCCAAAGCAGCAAATGGGCTGAAGAAAAGAGTAAGATCAATCACTAACTGCTACCTTTTCTCTAGCTATTTTAAAAAGATAAAAATTCTTACTAGTAGCTTCCATTAAAATGTAACCATCATATAGATTCATCAAAGCAAATAAATGGAGGCCAAGACATGCATATTTAAAGAAAATGGATTGGAAACAAATCAACACCGTCCTTGGTTCTTCAAGCCTATTCCAAAAACAAAAACAAAACAAAAAAAAATAAACTATCTGCAAAATAATGAAACCTACTGGGATAGACATTGAATCTACACTTCTTTTCTAGAGGAGCAGGCAAAGCCCCTGGCCAAGGCAAGATCAATTCAATACTAATAGTACTATCAAGCAGGTAGGACACTTGTATTTATTTATTATCTAAGCTCCCAAAAAGGAACTTAAGTAGTTTCAGAAACATTCTACACATAATAGAAAAGACTAAAAACTAAGCAGTTAAAGTCATCTGACTAAAGAGAAAATATGGGTAGGAAAATAAGATAAAGTCATGGTCAGTTACAAGATGTAATTATGAGATAAAAATGTACCAGCTGCTCAGGAAAAACTATGGTGACATCTAAGATAAGTATCTCATATGAGTCCTCATATAGGATACATTATGATATCAAGGACAATTCCTTCAATTAGCCACCCTAGGATATATAAAGTTGAGATCCATTTAGGTGTTTCTTACAGTAATGTAATCTCATAACGTAATGTTGCAAAAGCAATATGATTCAAATACTCAGCTTTCTAATAATCTGGCTTGATCTAAAAATAATATATTTAAAGTATATAGTAAACAAATAAACAATATCTGGTAAAGCCAAGGCCAGGAAACACTGTGTTGCCCCTAAGAGAGACAGAGATACTAATGCTCCCTAAAATTTCCCATTATTTATAGGGCAAATACATAAAGGCCATTTTTGTTTTGCAGCCCCTTCCAACATTCATTTCCCTTCAAGTCTGCCCAAAGGTTTCCAAGTAGTTCTCTTTCTGCCTCCCAGGTCCCTCGGAAAGTCCTCTAGAATACAGCCATGAACATTTAAAGACACTGCAGTGAACACACTTTACTTTCCCTACCCCACACGAAGTCAAAATTCACGCAATCCCAGAAAAGCCTGGAATAAAACCTAATTGCTAATTAATTAAAAAATAAAGTTTCTTATATGAACACTAAAGTACAGGAATTTTACCCTCAGAGAGCCACTATGTCTTTCTCATCCCCAGTAAGAACTTTCTTTATTCCCCACTTTTTCTCCTATGAATTGACATGCCAACATCAGTACACAACTGTTAAAGCTTTAGATTGCTACTTACTTTTGAATCTAATTTTTGTTTTACGTATGCACCATTTGCTGCTGTTAGGACATCGTTTATCAGAATAAAAGCATATCCTTCCAGATCAAATGCCAAGTCAGAGCTGCAAAACATAAGCAACACTTTAAGAACAACTTAAAGAACATGCATTTAATTTTAAATAGATATAAGCTAAAATATTTACAAGAACATATTCTCATCTAGGGAAGTGAATATTAGGCATTTTATCAGCTACTAGTATTTCTTGATTTCTGGTCATAGTTTGCAATTTCACCTCAATAAGGGATTCCTCAGAAATAAGAGGCACTAACATTTAAACACATAATTAGCAACGGTCATTCATGTCATTTAATAGCACACCGCTCTGCATTCAAAGCCAGATGACAACAAGCACCAAATTACCATTAAGTACATCTGTGAAGCAGGCAGAAGCAGGCAGAGCTCAATTTCATAGACAAGAAAACCAAAAGGATGAGGCCATTAACAAGTCATTTTCTGAAGGTCCACATGAAAGGTAGGACTATCTTGCATAGGTAGTTGGGCCCCTGGGTGAAATTTCTGAAGTGTGGATCATGGTTAGTTCTGAGATCAAGCTAGAACAATGTCTAAGCACATAGCAGGAACTCAAATACTTAAACAATAGCTCAATGAACCTGTGAAGTATAACTTGGGGGTTTAGGGAAACTGAAAATTTCTGGAACTTAGAGTACCAGGCACGAGATAAGAATTTAGTAAATTAAACAGAATAAATGAAAATCTGAGAAAGGTATGCCTTCAGCATACTTCAGCACCCTAGCTAAAATAGTGGCTGCACAGACTCTGATTTTGCAGAGATACTGTATAGGAGCCAAGACTTATCTAATGAGTTCTATGCCACTGCAATTTTAGGCAGGACTAACTTAATGCACACTCCCTACCCCAAGCAGTCTAACAACCTTCTGACTGACTTCAGAGGTCTGAGTTCCCTTCCTTTCAATCTTTTTCCAAGTCAAAGGGTCTAACCAGATAAGGCTGGTCCAGACAGTAATCCTTTTCAGAAGTTTTTGTAGACACAAGAAAGCCCTGAGGAACCCCTGTTGTTTGGTACAATTTTGGGTCCCATCAGCTTCAAGGAAATGTTTCAAAGACTAGCAGGGCACCTCTAAAAAGAAAGGTAGGAGGCTAGCATAGAATTTTTCTCCAAGGGGGGAATATGACATAGAAGGAAAAGCAGTTAGCTATATAGCCAATTTCTAGTAACCAATTACGCCACTCTCTTTTTTTTAGAATGAAATTTTACTTGGAGATTGGACTTGTAAAACAGGACTGGACTGATAATATTTTCTTCCACCTATACTACAGGAATGTGATGAAGGTAAATGAGTCAATTCAAGAAGTACACTGGAACTCCTGGATGGAAAACATATGTCTGGCAGAATGTGTGGCATTAGTAAATACATATATGCATGCCCTGGGCTGATTAAAATGTTGTAGAAGACTTCTAGCATCATTATAATTTTCTAGGTCTGTGGGTATACATTTTCCTCATGTATTTTAAAACTAAAACTTAAGAAAAATGGGAAAAGCTTTAATAACCTAATAGAATATCTAAGTTATGGCATTTGTGACATATCTTATGTGAGGCCAATTAAAGCAATGTTATTGTTCATTATTCGAAAAGGCAAGCAAATGTTTCATAGTCATTTTCCTCACCTCACAGAAGAGGAGACATGCTTTTCTTTAGCAGCATGCAAAATTAAGGAACGCCAGGCCAGGCGCGGTGGCTCACGCCTGTAATCCCAGCACTTT",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SLC35D1",
+      "1",
+      "67,052,009",
+      "T",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SLC35D1",
+      "1",
+      "67,052,776",
+      "G",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SLC35D1",
+      "1",
+      "67,047,264",
+      "C",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SLC35D1",
+      "1",
+      "67,009,112",
+      "C",
+      "T",
+      "Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "SLC35D1",
+      "1",
+      "67,053,888",
+      "CT",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,285,822",
+      "C",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,285,670",
+      "G",
+      "A",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,274,042",
+      "T",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,273,866",
+      "A",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,285,809",
+      "A",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,274,055",
+      "C",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,273,886",
+      "A",
+      "G",
+      "Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,274,060",
+      "G",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UBIAD1",
+      "1",
+      "11,273,836",
+      "A",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,015,389",
+      "G",
+      "A",
+      "Conflicting classifications of pathogenicity",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,014,976",
+      "C",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,014,017",
+      "C",
+      "T",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,013,928",
+      "T",
+      "G",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,015,006",
+      "G",
+      "A",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,014,996",
+      "A",
+      "G",
+      "Conflicting classifications of pathogenicity",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,013,187",
+      "C",
+      "T",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,014,835",
+      "C",
+      "G",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,013,933",
+      "G",
+      "A",
+      "Uncertain significance",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,014,071",
+      "G",
+      "C",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,014,803",
+      "G",
+      "A",
+      "Pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ],
+    [
+      "UROD",
+      "1",
+      "45,014,803",
+      "G",
+      "T",
+      "Pathogenic/Likely pathogenic",
+      "Not recorded",
+      "Not recorded"
+    ]
+  ]
+}

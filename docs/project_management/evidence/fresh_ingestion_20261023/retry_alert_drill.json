@@ -1,0 +1,73 @@
+{
+  "expected_failure": true,
+  "scheduled_run": {
+    "run_id": "scheduled__2026-10-22T00:00:00+00:00",
+    "run_type": "scheduled",
+    "state": "failed"
+  },
+  "tasks": [
+    {
+      "task_id": "permanent",
+      "state": "failed",
+      "try_number": 2
+    },
+    {
+      "task_id": "transient",
+      "state": "success",
+      "try_number": 2
+    }
+  ],
+  "events": [
+    {
+      "id": "01cb685cf1cdc1e415075da382c2c35afe7387731d4ff7e164d1d1ab08697ff1",
+      "dag_id": "genomeflow_local_retry_alert_once_v1",
+      "run_id": "scheduled__2026-10-22T00:00:00+00:00",
+      "task_id": "permanent",
+      "attempt": 1,
+      "event": "retry",
+      "error_type": "ConnectionError",
+      "created_utc": "2026-10-23T09:53:00.911462+00:00",
+      "delivery": "local_file",
+      "action": "Inspect the task log in local Airflow; reconcile source/manifest before retrying."
+    },
+    {
+      "id": "0eb2cd6e93e6adf7a7425220f5086a33286d9dc467dc20f9558ff573391a1d2d",
+      "dag_id": "genomeflow_local_retry_alert_once_v1",
+      "run_id": "scheduled__2026-10-22T00:00:00+00:00",
+      "task_id": "transient",
+      "attempt": 1,
+      "event": "retry",
+      "error_type": "ConnectionError",
+      "created_utc": "2026-10-23T09:52:59.799295+00:00",
+      "delivery": "local_file",
+      "action": "Inspect the task log in local Airflow; reconcile source/manifest before retrying."
+    },
+    {
+      "id": "61369691c4b6727de1753caf286934c67447f2703b80e96f5c6dd6b28198b901",
+      "dag_id": "genomeflow_local_retry_alert_once_v1",
+      "run_id": "scheduled__2026-10-22T00:00:00+00:00",
+      "task_id": "transient",
+      "attempt": 2,
+      "event": "recovered",
+      "error_type": "",
+      "created_utc": "2026-10-23T09:53:05.591120+00:00",
+      "delivery": "local_file",
+      "action": "Inspect the task log in local Airflow; reconcile source/manifest before retrying."
+    },
+    {
+      "id": "c8fc5419e04e8169c5342500bffac0ceb970db4bf999d2717a60e4e0f33144e6",
+      "dag_id": "genomeflow_local_retry_alert_once_v1",
+      "run_id": "scheduled__2026-10-22T00:00:00+00:00",
+      "task_id": "permanent",
+      "attempt": 2,
+      "event": "failure",
+      "error_type": "ConnectionError",
+      "created_utc": "2026-10-23T09:53:06.686995+00:00",
+      "delivery": "local_file",
+      "action": "Inspect the task log in local Airflow; reconcile source/manifest before retrying."
+    }
+  ],
+  "passed": true,
+  "external_messages_sent": false,
+  "delivery": "durable local files read back by controller"
+}

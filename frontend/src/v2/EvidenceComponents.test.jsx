@@ -1,8 +1,18 @@
 import { renderToStaticMarkup } from 'react-dom/server';
 import { describe, expect, it } from 'vitest';
 import { ConflictPanel, EmptyEvidenceState, EvidenceBadge, FreshnessBadge, LimitationPanel, MetricWithSource, ProvenanceDrawer, ProvenanceSummary } from './EvidenceComponents';
+import { ReviewStatus } from './EvidenceComponents';
 
 describe('evidence presentation contracts', () => {
+  it('keeps review states explicit and never infers promotion from a technical pass', () => {
+    for (const [status, label] of [['passed', 'Technical review passed'], ['blocked', 'Review blocked'], ['failed', 'Review failed'], ['pending', 'Review pending'], ['unavailable', 'Review status unavailable']]) {
+      const markup = renderToStaticMarkup(<ReviewStatus status={status} evidence="Recorded review evidence" />);
+      expect(markup).toContain(label);
+      expect(markup).toContain('Recorded review evidence');
+      expect(markup).toContain('does not establish scientific validity');
+    }
+    expect(renderToStaticMarkup(<ReviewStatus status="unknown" />)).toContain('Review status unavailable');
+  });
   it('renders each scientific state as visible text rather than color alone', () => {
     for (const [state, label] of [
       ['observed', 'Observed'],
@@ -45,6 +55,8 @@ describe('evidence presentation contracts', () => {
     expect(drawer).toContain('Evidence provenance');
     expect(drawer).toContain('gold/variants.parquet');
     expect(drawer).toContain('Research use only.');
+    expect(drawer).toContain('Freshness unknown');
+    expect(drawer).not.toContain('Current');
     expect(renderToStaticMarkup(<FreshnessBadge state="stale" />)).toContain('Stale');
     expect(renderToStaticMarkup(<LimitationPanel>Not clinically validated.</LimitationPanel>)).toContain('Not clinically validated.');
     expect(renderToStaticMarkup(<ConflictPanel>Sources disagree.</ConflictPanel>)).toContain('Sources disagree.');

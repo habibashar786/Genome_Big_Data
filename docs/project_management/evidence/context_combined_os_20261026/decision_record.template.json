@@ -1,0 +1,66 @@
+{
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "scientific_decisions": {
+    "SCI-01": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-02": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-03": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-04": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-05": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-06": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    }
+  },
+  "release_decisions": [
+    {
+      "id": "A11Y-NATIVE-01",
+      "decision_needed": "Resolve A11Y-COMBINED-01/02 with timestamped activation replay; independent combined Narrator/keyboard acceptance remains pending despite positive human speech feedback.",
+      "decision": null
+    },
+    {
+      "id": "SEC-OS-01\u201303",
+      "decision_needed": "Supported patches or independent scoped disposition of retained 28 API OS/one frontend musl findings",
+      "decision": null
+    },
+    {
+      "id": "SEC-DEPLOY-01",
+      "decision_needed": "External release TLS/identity/rate-limit/secrets/network/audit/penetration acceptance remains open by explicit user scope decision",
+      "decision": null
+    },
+    {
+      "id": "PERF-COLD-01",
+      "decision_needed": "Independent intended-host SLA/resource/cold/soak acceptance against exact final artifacts",
+      "decision": null
+    }
+  ],
+  "packet_sha256": "c9c16a3a6fee5a2e26c9e9bd999bec2fa4f61ef258f61a4d5b3628c5e19a5145",
+  "instructions": "Return a new named, dated, reasoned record, with exact artifact hashes, scope and restrictions. No implied activation."
+}

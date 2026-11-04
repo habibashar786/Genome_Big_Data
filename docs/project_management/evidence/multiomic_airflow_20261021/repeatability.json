@@ -1,0 +1,5 @@
+{
+  "model_bytes_identical_to_preflight": true,
+  "oof_predictions_identical_to_preflight": true,
+  "limitation": "Same cached inputs and environment, not independent scientific replication"
+}

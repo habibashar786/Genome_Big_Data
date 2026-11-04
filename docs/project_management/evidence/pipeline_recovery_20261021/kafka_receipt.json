@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "transport": "Actual Compose broker via Kafka CLI",
+  "handlers": "production schema validation, Bronze writer, DLQ record builder",
+  "sent": 2,
+  "valid_bronze_rows": 1,
+  "invalid_dlq_rows": 1,
+  "topics": [
+    "acceptance_variant_e46987563674",
+    "acceptance_dlq_e46987563674"
+  ],
+  "live_serving_data_modified": false,
+  "remaining": "Long-running consumer loops, offsets, crash/replay/exactly-once and broker-volume recovery not tested."
+}

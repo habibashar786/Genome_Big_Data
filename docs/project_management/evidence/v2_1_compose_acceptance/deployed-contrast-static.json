@@ -1,0 +1,65 @@
+[
+  {
+    "checked": 60,
+    "failures": [],
+    "minimum": 5.85,
+    "route": "/",
+    "skipped": 10
+  },
+  {
+    "checked": 93,
+    "failures": [],
+    "minimum": 5.82,
+    "route": "/data",
+    "skipped": 0
+  },
+  {
+    "checked": 952,
+    "failures": [],
+    "minimum": 4.95,
+    "route": "/variants",
+    "skipped": 0
+  },
+  {
+    "checked": 92,
+    "failures": [],
+    "minimum": 6.05,
+    "route": "/expression",
+    "skipped": 0
+  },
+  {
+    "checked": 31,
+    "failures": [],
+    "minimum": 6.18,
+    "route": "/models",
+    "skipped": 0
+  },
+  {
+    "checked": 54,
+    "failures": [],
+    "minimum": 6.69,
+    "route": "/knowledge",
+    "skipped": 0
+  },
+  {
+    "checked": 40,
+    "failures": [],
+    "minimum": 6.69,
+    "route": "/predict",
+    "skipped": 0
+  },
+  {
+    "checked": 90,
+    "failures": [],
+    "minimum": 6.43,
+    "route": "/evaluation",
+    "skipped": 0
+  },
+  {
+    "checked": 132,
+    "failures": [],
+    "minimum": 5.64,
+    "route": "/pipeline",
+    "skipped": 0
+  }
+]

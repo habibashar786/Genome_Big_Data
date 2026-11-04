@@ -1,0 +1,7 @@
+# Extra packages layered over the locked API runtime for local validation.
+pyspark==3.5.9
+kafka-python==2.3.2
+pytest==9.1.1
+httpx==0.28.1
+httpx2==2.16.0
+mlflow==3.17.1

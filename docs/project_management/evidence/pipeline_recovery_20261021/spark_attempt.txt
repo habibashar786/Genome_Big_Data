@@ -1,0 +1,166 @@
+data_lake_backup_restore passed
+2026-10-21 22:38:39,985 | INFO | EnsemblSilverPromoter | Reading bronze: C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-2\replay\bronze\ensembl\ingestion_date=2026-09-24\ensembl.parquet
+2026-10-21 22:38:40,228 | INFO | EnsemblSilverPromoter | Promoted ensembl: 78733 rows in -> 78733 rows out (0 duplicates dropped)
+silver_ensembl passed
+2026-10-21 22:38:40,247 | INFO | ClinVarSilverPromoter | Reading bronze: C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-2\replay\bronze\clinvar\ingestion_date=2026-09-24\clinvar.parquet
+2026-10-21 22:38:42,329 | INFO | ClinVarSilverPromoter | Promoted clinvar: 300000 rows in -> 299936 rows out (64 duplicates dropped)
+silver_clinvar passed
+2026-10-21 22:38:42,446 | INFO | CBioPortalClinicalSilverPromoter | Reading bronze: C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-2\replay\bronze\cbioportal_clinical\ingestion_date=2026-09-24\cbioportal_clinical.parquet
+2026-10-21 22:38:42,735 | INFO | CBioPortalClinicalSilverPromoter | Promoted cbioportal_clinical: 71571 rows in -> 71571 rows out (0 duplicates dropped)
+silver_cbioportal_clinical passed
+2026-10-21 22:38:42,759 | INFO | CBioPortalMutationSilverPromoter | Reading bronze: C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-2\replay\bronze\cbioportal_mutation\ingestion_date=2026-09-24\cbioportal_mutation.parquet
+2026-10-21 22:38:42,824 | INFO | CBioPortalMutationSilverPromoter | Promoted cbioportal_mutation: 2209 rows in -> 2200 rows out (9 duplicates dropped)
+2026-10-21 22:38:42,844 | INFO | GTExSilverPromoter | Reading bronze: C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-2\replay\bronze\gtex_expression\ingestion_date=2026-09-24\gtex_expression.parquet
+silver_cbioportal_mutation passed
+2026-10-21 22:38:43,754 | INFO | GTExSilverPromoter | Promoted gtex_expression: 56200 rows in -> 56200 rows out (0 duplicates dropped)
+silver_gtex_expression passed
+2026-10-21 22:38:45,887 | INFO | gold_builder | Wrote gold.dim_chromosome: 25 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-2\replay\gold\dim_chromosome.parquet
+2026-10-21 22:38:45,995 | INFO | gold_builder | Wrote gold.dim_gene: 78733 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-2\replay\gold\dim_gene.parquet
+2026-10-21 22:38:46,000 | INFO | gold_builder | Wrote gold.dim_tissue: 54 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-2\replay\gold\dim_tissue.parquet
+2026-10-21 22:38:46,005 | INFO | gold_builder | Wrote gold.dim_study: 3 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-2\replay\gold\dim_study.parquet
+2026-10-21 22:38:46,016 | INFO | gold_builder | Wrote gold.dim_subject: 2235 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-2\replay\gold\dim_subject.parquet
+2026-10-21 22:38:46,405 | WARNING | gold_builder | 36907/78733 dim_gene rows share a gene_symbol with another row -- using first match only for symbol-based fact joins (fact_variant, fact_mutation). dim_gene itself is unaffected.
+2026-10-21 22:38:46,617 | INFO | gold_builder | 14016/299936 fact_variant rows have no gene_key (gene_symbol did not resolve against dim_gene) -- see sample_queries.sql #5
+2026-10-21 22:38:49,242 | WARNING | gold_builder | 36907/78733 dim_gene rows share a gene_symbol with another row -- using first match only for symbol-based fact joins (fact_variant, fact_mutation). dim_gene itself is unaffected.
+2026-10-21 22:38:49,974 | INFO | gold_builder | Wrote gold.fact_variant: 299936 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-2\replay\gold\fact_variant.parquet
+2026-10-21 22:38:50,949 | INFO | gold_builder | Wrote gold.fact_expression: 3034800 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-2\replay\gold\fact_expression.parquet
+2026-10-21 22:38:50,960 | INFO | gold_builder | Wrote gold.fact_mutation: 2200 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-2\replay\gold\fact_mutation.parquet
+2026-10-21 22:38:51,004 | INFO | gold_builder | Wrote gold.fact_clinical_observation: 61860 rows -> C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-2\replay\gold\fact_clinical_observation.parquet
+gold_build passed
+26/10/21 22:39:13 WARN Shell: Did not find winutils.exe: java.io.FileNotFoundException: java.io.FileNotFoundException: HADOOP_HOME and hadoop.home.dir are unset. -see https://wiki.apache.org/hadoop/WindowsProblems
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/10/21 22:39:14 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+Traceback (most recent call last):
+  File "C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\scripts\local_pipeline_recovery.py", line 42, in stage
+    result = fn()
+             ^^^^
+  File "C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\scripts\local_pipeline_recovery.py", line 113, in spark
+    run()
+  File "C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\data_transformation\spark_clinvar_analytics.py", line 103, in main
+    df = load_clinvar_silver(spark)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\data_transformation\spark_clinvar_analytics.py", line 42, in load_clinvar_silver
+    df = spark.read.parquet(path)
+         ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.venv-win\Lib\site-packages\pyspark\sql\readwriter.py", line 544, in parquet
+    return self._df(self._jreader.parquet(_to_seq(self._spark._sc, paths)))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.venv-win\Lib\site-packages\py4j\java_gateway.py", line 1362, in __call__
+    return_value = get_return_value(
+                   ^^^^^^^^^^^^^^^^^
+  File "C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.venv-win\Lib\site-packages\pyspark\errors\exceptions\captured.py", line 179, in deco
+    return f(*a, **kw)
+           ^^^^^^^^^^^
+  File "C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.venv-win\Lib\site-packages\py4j\protocol.py", line 327, in get_return_value
+    raise Py4JJavaError(
+py4j.protocol.Py4JJavaError: An error occurred while calling o32.parquet.
+: java.lang.UnsatisfiedLinkError: 'boolean org.apache.hadoop.io.nativeio.NativeIO$Windows.access0(java.lang.String, int)'
+
+	at org.apache.hadoop.io.nativeio.NativeIO$Windows.access0(Native Method)
+
+	at org.apache.hadoop.io.nativeio.NativeIO$Windows.access(NativeIO.java:793)
+
+	at org.apache.hadoop.fs.FileUtil.canRead(FileUtil.java:1249)
+
+	at org.apache.hadoop.fs.FileUtil.list(FileUtil.java:1454)
+
+	at org.apache.hadoop.fs.RawLocalFileSystem.listStatus(RawLocalFileSystem.java:601)
+
+	at org.apache.hadoop.fs.FileSystem.listStatus(FileSystem.java:1972)
+
+	at org.apache.hadoop.fs.FileSystem.listStatus(FileSystem.java:2014)
+
+	at org.apache.hadoop.fs.ChecksumFileSystem.listStatus(ChecksumFileSystem.java:761)
+
+	at org.apache.spark.util.HadoopFSUtils$.listLeafFiles(HadoopFSUtils.scala:180)
+
+	at org.apache.spark.util.HadoopFSUtils$.$anonfun$parallelListLeafFilesInternal$1(HadoopFSUtils.scala:95)
+
+	at scala.collection.TraversableLike.$anonfun$map$1(TraversableLike.scala:286)
+
+	at scala.collection.mutable.ResizableArray.foreach(ResizableArray.scala:62)
+
+	at scala.collection.mutable.ResizableArray.foreach$(ResizableArray.scala:55)
+
+	at scala.collection.mutable.ArrayBuffer.foreach(ArrayBuffer.scala:49)
+
+	at scala.collection.TraversableLike.map(TraversableLike.scala:286)
+
+	at scala.collection.TraversableLike.map$(TraversableLike.scala:279)
+
+	at scala.collection.AbstractTraversable.map(Traversable.scala:108)
+
+	at org.apache.spark.util.HadoopFSUtils$.parallelListLeafFilesInternal(HadoopFSUtils.scala:85)
+
+	at org.apache.spark.util.HadoopFSUtils$.parallelListLeafFiles(HadoopFSUtils.scala:69)
+
+	at org.apache.spark.sql.execution.datasources.InMemoryFileIndex$.bulkListLeafFiles(InMemoryFileIndex.scala:163)
+
+	at org.apache.spark.sql.execution.datasources.InMemoryFileIndex.listLeafFiles(InMemoryFileIndex.scala:134)
+
+	at org.apache.spark.sql.execution.datasources.InMemoryFileIndex.refresh0(InMemoryFileIndex.scala:96)
+
+	at org.apache.spark.sql.execution.datasources.InMemoryFileIndex.<init>(InMemoryFileIndex.scala:68)
+
+	at org.apache.spark.sql.execution.datasources.DataSource.createInMemoryFileIndex(DataSource.scala:539)
+
+	at org.apache.spark.sql.execution.datasources.DataSource.resolveRelation(DataSource.scala:405)
+
+	at org.apache.spark.sql.DataFrameReader.loadV1Source(DataFrameReader.scala:229)
+
+	at org.apache.spark.sql.DataFrameReader.$anonfun$load$2(DataFrameReader.scala:211)
+
+	at scala.Option.getOrElse(Option.scala:189)
+
+	at org.apache.spark.sql.DataFrameReader.load(DataFrameReader.scala:211)
+
+	at org.apache.spark.sql.DataFrameReader.parquet(DataFrameReader.scala:563)
+
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+
+	at java.base/java.lang.reflect.Method.invoke(Method.java:569)
+
+	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+
+	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+
+	at py4j.Gateway.invoke(Gateway.java:282)
+
+	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+
+	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+
+	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:182)
+
+	at py4j.ClientServerConnection.run(ClientServerConnection.java:106)
+
+	at java.base/java.lang.Thread.run(Thread.java:840)
+
+
+2026-10-21 22:39:19,112 | INFO | data_quality.run_checks | [PASS] reference_build_consistency (ensembl): All 78733 rows are GRCh38
+2026-10-21 22:39:19,112 | INFO | data_quality.run_checks | [PASS] reference_build_consistency (clinvar): All 299936 rows are GRCh38
+2026-10-21 22:39:19,112 | INFO | data_quality.run_checks | [PASS] reference_build_consistency (gtex_expression): All 56200 rows are GRCh38
+2026-10-21 22:39:19,112 | INFO | data_quality.run_checks | [PASS] reference_build_consistency (gold.dim_chromosome): All 25 rows are GRCh38
+2026-10-21 22:39:19,112 | WARNING | data_quality.run_checks | [WARN] gene_key_resolution (gold.fact_variant): 4.67% of fact_variant rows have no gene_key (source identifier did not resolve against dim_gene). Diagnostic: 14016 ClinVar rows have non-empty symbols absent from dim_gene; they require an auditable cross-reference review and are not auto-aliased.
+2026-10-21 22:39:19,112 | WARNING | data_quality.run_checks | [WARN] gene_key_resolution (gold.fact_expression): 2.82% of fact_expression rows have no gene_key (source identifier did not resolve against dim_gene). Diagnostic: 1584 GTEx Ensembl IDs are absent from dim_gene; they require reference-release reconciliation and are not auto-mapped.
+2026-10-21 22:39:19,113 | INFO | data_quality.run_checks | [PASS] silver_drop_rate (cbioportal_clinical): cbioportal_clinical: dropped 0.00% of rows promoting bronze -> silver (71571 in -> 71571 out)
+2026-10-21 22:39:19,113 | INFO | data_quality.run_checks | [PASS] silver_drop_rate (cbioportal_mutation): cbioportal_mutation: dropped 0.41% of rows promoting bronze -> silver (2209 in -> 2200 out)
+2026-10-21 22:39:19,113 | INFO | data_quality.run_checks | [PASS] silver_drop_rate (clinvar): clinvar: dropped 0.02% of rows promoting bronze -> silver (300000 in -> 299936 out)
+2026-10-21 22:39:19,113 | INFO | data_quality.run_checks | [PASS] silver_drop_rate (ensembl): ensembl: dropped 0.00% of rows promoting bronze -> silver (78733 in -> 78733 out)
+2026-10-21 22:39:19,113 | INFO | data_quality.run_checks | [PASS] silver_drop_rate (gtex_expression): gtex_expression: dropped 0.00% of rows promoting bronze -> silver (56200 in -> 56200 out)
+2026-10-21 22:39:19,113 | INFO | data_quality.run_checks | Data quality report written to C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\.tools\pipeline-recovery-20261021-2\replay\data_quality_reports\latest_report.json -- overall status: WARN
+data_quality_gate passed
+2026-10-21 22:39:19,119 | INFO | analytics | Loaded gold.dim_chromosome into sqlite (25 rows)
+2026-10-21 22:39:19,413 | INFO | analytics | Loaded gold.dim_gene into sqlite (78733 rows)
+2026-10-21 22:39:19,425 | INFO | analytics | Loaded gold.dim_tissue into sqlite (54 rows)
+2026-10-21 22:39:19,439 | INFO | analytics | Loaded gold.dim_study into sqlite (3 rows)
+2026-10-21 22:39:19,457 | INFO | analytics | Loaded gold.dim_subject into sqlite (2235 rows)
+2026-10-21 22:39:21,028 | INFO | analytics | Loaded gold.fact_variant into sqlite (299936 rows)
+2026-10-21 22:39:26,954 | INFO | analytics | Loaded gold.fact_expression into sqlite (3034800 rows)
+2026-10-21 22:39:26,965 | INFO | analytics | Loaded gold.fact_mutation into sqlite (2200 rows)
+2026-10-21 22:39:27,121 | INFO | analytics | Loaded gold.fact_clinical_observation into sqlite (61860 rows)

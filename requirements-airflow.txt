@@ -1,0 +1,4 @@
+# Airflow is installed separately because it is an application with an
+# upstream-tested constraint set, not a normal library dependency.
+--constraint https://raw.githubusercontent.com/apache/airflow/constraints-3.3.2/constraints-3.12.txt
+apache-airflow==3.3.2

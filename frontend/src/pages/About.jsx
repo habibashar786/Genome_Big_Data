@@ -15,13 +15,13 @@ export default function About() {
     { n: 12, name: 'Machine Learning Pipeline',  status: 'done' },
     { n: 13, name: 'ML Explainability (SHAP)',   status: 'done' },
     { n: 14, name: 'API (FastAPI)',               status: 'done' },
-    { n: 15, name: 'React Frontend',             status: 'active' },
-    { n: 16, name: 'Docker & docker-compose',    status: 'planned' },
-    { n: 17, name: 'Testing / CI',               status: 'planned' },
-    { n: 18, name: 'MLOps',                      status: 'planned' },
-    { n: 19, name: 'Cloud Architecture',         status: 'planned' },
-    { n: 20, name: 'Observability',              status: 'planned' },
-    { n: 21, name: 'Security',                   status: 'planned' },
+    { n: 15, name: 'React Frontend',             status: 'done' },
+    { n: 16, name: 'Docker & docker-compose',    status: 'done' },
+    { n: 17, name: 'Testing / CI',               status: 'done' },
+    { n: 18, name: 'MLOps',                      status: 'done' },
+    { n: 19, name: 'Cloud Architecture',         status: 'done' },
+    { n: 20, name: 'Observability',              status: 'done' },
+    { n: 21, name: 'Security',                   status: 'done' },
     { n: 22, name: 'GitHub Repository',          status: 'planned' },
     { n: 23, name: 'Recruiter Positioning',      status: 'planned' },
     { n: 24, name: 'Final Scorecard',            status: 'planned' },
@@ -42,7 +42,7 @@ export default function About() {
               <div className="section-title">🧬 Project Overview</div>
             </div>
             <p style={{ fontSize: 13, color: 'var(--text-secondary)', lineHeight: 1.75, marginBottom: 16 }}>
-              <strong style={{ color: 'var(--text-primary)' }}>GenomeFlow</strong> is a production-grade Big Data Engineering &amp; Genomic Analytics platform built to demonstrate senior-level proficiency across the full data engineering stack — from raw ingestion through ML inference.
+              <strong style={{ color: 'var(--text-primary)' }}>GenomeFlow</strong> is a local research Big Data Engineering &amp; Genomic Analytics platform built to demonstrate senior-level proficiency across the full data engineering stack — from raw ingestion through ML inference.
             </p>
             <p style={{ fontSize: 13, color: 'var(--text-secondary)', lineHeight: 1.75, marginBottom: 16 }}>
               The platform integrates <strong style={{ color: 'var(--accent-primary)' }}>4 real public genomic datasets</strong>: GTEx RNA-seq expression matrices, ClinVar clinical variant classifications, cBioPortal/TCGA cancer cohort data, and Ensembl gene reference annotations — all standardized to GRCh38.
@@ -51,9 +51,9 @@ export default function About() {
               {[
                 { label: 'Reference Genome', value: 'GRCh38' },
                 { label: 'Data Sources',     value: '4 public APIs/FTPs' },
-                { label: 'Total Tests',      value: '93 passing' },
+                { label: 'Total Tests',      value: 'See verification evidence' },
                 { label: 'Pipeline Phases',  value: '24 total' },
-                { label: 'ML AUC (CV)',      value: '0.791 mean' },
+                { label: 'ML AUC (CV)',      value: 'See Model Evaluation' },
                 { label: 'Driver Gene Panel', value: '11 genes' },
               ].map(s => (
                 <div key={s.label} style={{ background: 'var(--bg-surface)', borderRadius: 8, padding: '10px 14px', border: '1px solid var(--border)' }}>
@@ -85,14 +85,15 @@ export default function About() {
           </div>
         </div>
 
+        <p className="v2-source">Roadmap snapshot recorded 2026-10-19 from docs/project_management/roadmap_gantt.md. Cloud completion refers to architecture and IaC only; no AWS deployment is claimed.</p>
         {/* Roadmap */}
         <div style={{ marginTop: 20 }} className="card">
           <div className="section-header">
             <div className="section-title">🗺️ 24-Phase Roadmap</div>
             <div style={{ display: 'flex', gap: 12, fontSize: 12, color: 'var(--text-muted)' }}>
-              <span>✅ Done: 15</span>
-              <span style={{ color: 'var(--accent-amber)' }}>🔄 Active: 1</span>
-              <span>○ Planned: 9</span>
+              <span>Static snapshot: phases 0–21 complete</span>
+              <span style={{ color: 'var(--accent-amber)' }}>V2.1 development active</span>
+              <span>Phases 22–24 planned</span>
             </div>
           </div>
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(240px, 1fr))', gap: 8 }}>

@@ -1,0 +1,8 @@
+{
+  "dag_id": "genomeflow_local_multiomic_daily_v1",
+  "is_paused": false,
+  "next_dagrun": "2026-10-22T00:00:00+00:00",
+  "next_dagrun_create_after": "2026-10-23T00:00:00+00:00",
+  "next_dagrun_data_interval_start": "2026-10-22T00:00:00+00:00",
+  "next_dagrun_data_interval_end": "2026-10-23T00:00:00+00:00"
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "environment": "flag_off",
+    "path": "/health",
+    "status": "passed"
+  },
+  {
+    "environment": "flag_off",
+    "path": "/api/v1/variants/search?gene=TP53&limit=2",
+    "status": "passed"
+  },
+  {
+    "environment": "restored_runtime",
+    "path": "/health",
+    "status": "passed"
+  },
+  {
+    "environment": "restored_runtime",
+    "path": "/api/v1/variants/search?gene=TP53&limit=2",
+    "status": "passed"
+  },
+  {
+    "environment": "restored_runtime",
+    "path": "/api/v1/predict/survival",
+    "status": "passed",
+    "explanation_statuses": [
+      {
+        "method": "SHAP",
+        "status": "available"
+      },
+      {
+        "method": "LIME",
+        "status": "available"
+      }
+    ]
+  }
+]

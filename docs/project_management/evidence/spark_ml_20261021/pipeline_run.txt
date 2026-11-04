@@ -1,0 +1,198 @@
+ Container genomeflow-pipeline-run-0d59271e1187 Creating
+ Container genomeflow-pipeline-run-0d59271e1187 Created
+data_lake_backup_restore passed
+2026-10-21 20:05:52,329 | INFO | EnsemblSilverPromoter | Reading bronze: /workspace/.tools/spark-ml-20261021-release/replay/bronze/ensembl/ingestion_date=2026-09-24/ensembl.parquet
+2026-10-21 20:05:52,960 | INFO | EnsemblSilverPromoter | Promoted ensembl: 78733 rows in -> 78733 rows out (0 duplicates dropped)
+silver_ensembl passed
+2026-10-21 20:05:53,010 | INFO | ClinVarSilverPromoter | Reading bronze: /workspace/.tools/spark-ml-20261021-release/replay/bronze/clinvar/ingestion_date=2026-09-24/clinvar.parquet
+2026-10-21 20:05:55,383 | INFO | ClinVarSilverPromoter | Promoted clinvar: 300000 rows in -> 299936 rows out (64 duplicates dropped)
+silver_clinvar passed
+2026-10-21 20:05:55,421 | INFO | CBioPortalClinicalSilverPromoter | Reading bronze: /workspace/.tools/spark-ml-20261021-release/replay/bronze/cbioportal_clinical/ingestion_date=2026-09-24/cbioportal_clinical.parquet
+2026-10-21 20:05:55,551 | INFO | CBioPortalClinicalSilverPromoter | Promoted cbioportal_clinical: 71571 rows in -> 71571 rows out (0 duplicates dropped)
+silver_cbioportal_clinical passed
+2026-10-21 20:05:55,592 | INFO | CBioPortalMutationSilverPromoter | Reading bronze: /workspace/.tools/spark-ml-20261021-release/replay/bronze/cbioportal_mutation/ingestion_date=2026-09-24/cbioportal_mutation.parquet
+2026-10-21 20:05:55,720 | INFO | CBioPortalMutationSilverPromoter | Promoted cbioportal_mutation: 2209 rows in -> 2200 rows out (9 duplicates dropped)
+silver_cbioportal_mutation passed
+2026-10-21 20:05:55,757 | INFO | GTExSilverPromoter | Reading bronze: /workspace/.tools/spark-ml-20261021-release/replay/bronze/gtex_expression/ingestion_date=2026-09-24/gtex_expression.parquet
+2026-10-21 20:05:56,890 | INFO | GTExSilverPromoter | Promoted gtex_expression: 56200 rows in -> 56200 rows out (0 duplicates dropped)
+silver_gtex_expression passed
+2026-10-21 20:05:59,309 | INFO | gold_builder | Wrote gold.dim_chromosome: 25 rows -> /workspace/.tools/spark-ml-20261021-release/replay/gold/dim_chromosome.parquet
+2026-10-21 20:05:59,413 | INFO | gold_builder | Wrote gold.dim_gene: 78733 rows -> /workspace/.tools/spark-ml-20261021-release/replay/gold/dim_gene.parquet
+2026-10-21 20:05:59,434 | INFO | gold_builder | Wrote gold.dim_tissue: 54 rows -> /workspace/.tools/spark-ml-20261021-release/replay/gold/dim_tissue.parquet
+2026-10-21 20:05:59,463 | INFO | gold_builder | Wrote gold.dim_study: 3 rows -> /workspace/.tools/spark-ml-20261021-release/replay/gold/dim_study.parquet
+2026-10-21 20:05:59,498 | INFO | gold_builder | Wrote gold.dim_subject: 2235 rows -> /workspace/.tools/spark-ml-20261021-release/replay/gold/dim_subject.parquet
+2026-10-21 20:05:59,624 | WARNING | gold_builder | 36907/78733 dim_gene rows share a gene_symbol with another row -- using first match only for symbol-based fact joins (fact_variant, fact_mutation). dim_gene itself is unaffected.
+2026-10-21 20:05:59,688 | INFO | gold_builder | 14016/299936 fact_variant rows have no gene_key (gene_symbol did not resolve against dim_gene) -- see sample_queries.sql #5
+2026-10-21 20:06:01,081 | WARNING | gold_builder | 36907/78733 dim_gene rows share a gene_symbol with another row -- using first match only for symbol-based fact joins (fact_variant, fact_mutation). dim_gene itself is unaffected.
+2026-10-21 20:06:01,435 | INFO | gold_builder | Wrote gold.fact_variant: 299936 rows -> /workspace/.tools/spark-ml-20261021-release/replay/gold/fact_variant.parquet
+2026-10-21 20:06:02,265 | INFO | gold_builder | Wrote gold.fact_expression: 3034800 rows -> /workspace/.tools/spark-ml-20261021-release/replay/gold/fact_expression.parquet
+2026-10-21 20:06:02,297 | INFO | gold_builder | Wrote gold.fact_mutation: 2200 rows -> /workspace/.tools/spark-ml-20261021-release/replay/gold/fact_mutation.parquet
+2026-10-21 20:06:02,350 | INFO | gold_builder | Wrote gold.fact_clinical_observation: 61860 rows -> /workspace/.tools/spark-ml-20261021-release/replay/gold/fact_clinical_observation.parquet
+gold_build passed
+Setting default log level to "WARN".
+To adjust logging level use sc.setLogLevel(newLevel). For SparkR, use setLogLevel(newLevel).
+26/10/21 20:06:05 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+
+[Stage 0:>                                                          (0 + 1) / 1]
+
+
+
+[Stage 1:>                                                          (0 + 2) / 2]
+
+
+Loaded 299936 ClinVar silver rows
+
+--- Partition skew profile (naive repartition by gene_symbol) ---
+
+[Stage 4:>                                                          (0 + 2) / 2]
+
+[Stage 4:=============================>                             (1 + 1) / 2]
+
+
++------------+-----+
+|partition_id|count|
++------------+-----+
+|           0|35528|
+|           1|36223|
+|           2|37261|
+|           3|37151|
+|           4|36465|
+|           5|35809|
+|           6|38337|
+|           7|43162|
++------------+-----+
+
+
+[Stage 10:>                                                         (0 + 2) / 2]
+
+
+
+[Stage 16:>                                                         (0 + 2) / 2]
+
+[Stage 16:=============================>                            (1 + 1) / 2]
+
+
+
+Naive and salted aggregation totals match: 299936 rows. Salting is correct.
+
+[Stage 26:>                                                         (0 + 2) / 2]
+
+[Stage 26:=============================>                            (1 + 1) / 2]
+
+
++-----------+----------------+--------------+
+|gene_symbol|pathogenic_count|total_variants|
++-----------+----------------+--------------+
+|      BRCA2|            2737|          7388|
+|        TTN|             288|          7094|
+|      BRCA1|            2486|          5539|
+|        ATM|             550|          3215|
+|        APC|             400|          3061|
+|       TSC2|             511|          2715|
+|       MSH6|             456|          2144|
+|       MSH2|             660|          1998|
+|       LDLR|             955|          1981|
+|        NF1|             569|          1913|
++-----------+----------------+--------------+
+only showing top 10 rows
+
+
+--- Genes ranked within chromosome 17 by variant count ---
++-----------+----------+-------------+------------------+
+|gene_symbol|chromosome|variant_count|rank_in_chromosome|
++-----------+----------+-------------+------------------+
+|      BRCA1|        17|         5539|                 1|
+|        NF1|        17|         1913|                 2|
+|      BRIP1|        17|         1065|                 3|
+|       TP53|        17|          891|                 4|
+|      AXIN2|        17|          434|                 5|
+|        GAA|        17|          409|                 6|
+|     RAD51C|        17|          390|                 7|
+|     MYO15A|        17|          381|                 8|
+|     COL1A1|        17|          353|                 9|
+|       FLCN|        17|          328|                10|
++-----------+----------+-------------+------------------+
+only showing top 10 rows
+
+
+--- Broadcast-joined against dim_gene ---
++--------------------+----------------+--------------+--------------+
+|         gene_symbol|pathogenic_count|total_variants|  gene_biotype|
++--------------------+----------------+--------------+--------------+
+|            SNRNP200|               5|            82|protein_coding|
+|               HADHA|              28|           102|protein_coding|
+|                IL1B|               0|             2|protein_coding|
+|      ABCG5;DYNC2LI1|               1|             1|          NULL|
+|subset of 52 gene...|               1|             1|          NULL|
++--------------------+----------------+--------------+--------------+
+only showing top 5 rows
+
+
+[Stage 48:=============================>                            (4 + 2) / 8]
+
+
+
+Wrote demo output to /workspace/.tools/spark-ml-20261021-release/replay/gold/spark_demo_gene_variant_burden.parquet
+spark_clinvar_analytics passed
+data_quality_gate passed
+2026-10-21 20:06:34,755 | INFO | data_quality.run_checks | [PASS] reference_build_consistency (ensembl): All 78733 rows are GRCh38
+2026-10-21 20:06:34,756 | INFO | data_quality.run_checks | [PASS] reference_build_consistency (clinvar): All 299936 rows are GRCh38
+2026-10-21 20:06:34,756 | INFO | data_quality.run_checks | [PASS] reference_build_consistency (gtex_expression): All 56200 rows are GRCh38
+2026-10-21 20:06:34,756 | INFO | data_quality.run_checks | [PASS] reference_build_consistency (gold.dim_chromosome): All 25 rows are GRCh38
+2026-10-21 20:06:34,756 | WARNING | data_quality.run_checks | [WARN] gene_key_resolution (gold.fact_variant): 4.67% of fact_variant rows have no gene_key (source identifier did not resolve against dim_gene). Diagnostic: 14016 ClinVar rows have non-empty symbols absent from dim_gene; they require an auditable cross-reference review and are not auto-aliased.
+2026-10-21 20:06:34,756 | WARNING | data_quality.run_checks | [WARN] gene_key_resolution (gold.fact_expression): 2.82% of fact_expression rows have no gene_key (source identifier did not resolve against dim_gene). Diagnostic: 1584 GTEx Ensembl IDs are absent from dim_gene; they require reference-release reconciliation and are not auto-mapped.
+2026-10-21 20:06:34,756 | INFO | data_quality.run_checks | [PASS] silver_drop_rate (cbioportal_clinical): cbioportal_clinical: dropped 0.00% of rows promoting bronze -> silver (71571 in -> 71571 out)
+2026-10-21 20:06:34,756 | INFO | data_quality.run_checks | [PASS] silver_drop_rate (cbioportal_mutation): cbioportal_mutation: dropped 0.41% of rows promoting bronze -> silver (2209 in -> 2200 out)
+2026-10-21 20:06:34,756 | INFO | data_quality.run_checks | [PASS] silver_drop_rate (clinvar): clinvar: dropped 0.02% of rows promoting bronze -> silver (300000 in -> 299936 out)
+2026-10-21 20:06:34,756 | INFO | data_quality.run_checks | [PASS] silver_drop_rate (ensembl): ensembl: dropped 0.00% of rows promoting bronze -> silver (78733 in -> 78733 out)
+2026-10-21 20:06:34,756 | INFO | data_quality.run_checks | [PASS] silver_drop_rate (gtex_expression): gtex_expression: dropped 0.00% of rows promoting bronze -> silver (56200 in -> 56200 out)
+2026-10-21 20:06:34,756 | INFO | data_quality.run_checks | Data quality report written to /workspace/.tools/spark-ml-20261021-release/replay/data_quality_reports/latest_report.json -- overall status: WARN
+2026-10-21 20:06:34,772 | INFO | analytics | Loaded gold.dim_chromosome into sqlite (25 rows)
+2026-10-21 20:06:34,951 | INFO | analytics | Loaded gold.dim_gene into sqlite (78733 rows)
+2026-10-21 20:06:34,969 | INFO | analytics | Loaded gold.dim_tissue into sqlite (54 rows)
+2026-10-21 20:06:34,982 | INFO | analytics | Loaded gold.dim_study into sqlite (3 rows)
+2026-10-21 20:06:35,001 | INFO | analytics | Loaded gold.dim_subject into sqlite (2235 rows)
+2026-10-21 20:06:36,112 | INFO | analytics | Loaded gold.fact_variant into sqlite (299936 rows)
+2026-10-21 20:06:45,699 | INFO | analytics | Loaded gold.fact_expression into sqlite (3034800 rows)
+2026-10-21 20:06:45,717 | INFO | analytics | Loaded gold.fact_mutation into sqlite (2200 rows)
+2026-10-21 20:06:45,816 | INFO | analytics | Loaded gold.fact_clinical_observation into sqlite (61860 rows)
+2026-10-21 20:06:49,315 | INFO | analytics.run_views | Wrote analytics.gene_cross_fact_rollup: 41826 rows -> /workspace/.tools/spark-ml-20261021-release/replay/gold/analytics/gene_cross_fact_rollup.parquet
+2026-10-21 20:06:49,364 | INFO | analytics.run_views | Wrote analytics.survival_by_mutation_status: 11 rows -> /workspace/.tools/spark-ml-20261021-release/replay/gold/analytics/survival_by_mutation_status.parquet
+2026-10-21 20:06:51,225 | INFO | analytics.run_views | Wrote analytics.tissue_expression_profile: 54 rows -> /workspace/.tools/spark-ml-20261021-release/replay/gold/analytics/tissue_expression_profile.parquet
+2026-10-21 20:06:51,250 | INFO | analytics.run_views | Wrote analytics.study_cohort_summary: 3 rows -> /workspace/.tools/spark-ml-20261021-release/replay/gold/analytics/study_cohort_summary.parquet
+2026-10-21 20:06:51,454 | INFO | analytics.run_views | Wrote analytics.chromosome_variant_density: 25 rows -> /workspace/.tools/spark-ml-20261021-release/replay/gold/analytics/chromosome_variant_density.parquet
+2026-10-21 20:06:51,516 | INFO | analytics.run_views | Wrote analytics.cross_study_driver_gene_comparison: 30 rows -> /workspace/.tools/spark-ml-20261021-release/replay/gold/analytics/cross_study_driver_gene_comparison.parquet
+2026-10-21 20:06:51,606 | INFO | analytics.run_views | Wrote analytics.clinical_attribute_coverage: 99 rows -> /workspace/.tools/spark-ml-20261021-release/replay/gold/analytics/clinical_attribute_coverage.parquet
+2026-10-21 20:06:54,968 | INFO | analytics.run_views | Wrote analytics.tissue_specificity_index: 40685 rows -> /workspace/.tools/spark-ml-20261021-release/replay/gold/analytics/tissue_specificity_index.parquet
+2026-10-21 20:06:54,983 | INFO | analytics.run_views | Phase 11 analytics complete: 8 views materialized
+analytics_views passed
+2026-10-21 20:06:55,337 | INFO | ml_run_pipeline | Starting GenomeFlow Phase 12 Machine Learning Pipeline...
+2026-10-21 20:06:55,753 | INFO | ml.feature_engineering | Constructed ML feature matrix X shape=(2179, 13), y class distribution:
+target_deceased
+0    1364
+1     815
+Name: count, dtype: int64
+2026-10-21 20:06:57,541 | INFO | ml.model_trainer | Cross-validation completed (5 folds): mean_roc_auc=0.7452, mean_f1=0.5913
+2026-10-21 20:06:59,103 | INFO | ml.model_trainer | Saved trained ML model artifact to /workspace/.tools/spark-ml-20261021-release/replay/gold/ml_models/survival_classifier.joblib and metadata to /workspace/.tools/spark-ml-20261021-release/replay/gold/ml_models/_model_metadata.json
+2026-10-21 20:06:59,104 | INFO | ml.evaluate | Top 10 Feature Importances:
+2026-10-21 20:06:59,104 | INFO | ml.evaluate |   age_at_diagnosis         : 0.5580
+2026-10-21 20:06:59,104 | INFO | ml.evaluate |   mut_PIK3CA               : 0.0980
+2026-10-21 20:06:59,104 | INFO | ml.evaluate |   mutation_count           : 0.0969
+2026-10-21 20:06:59,104 | INFO | ml.evaluate |   mut_PTEN                 : 0.0760
+2026-10-21 20:06:59,104 | INFO | ml.evaluate |   mut_EGFR                 : 0.0650
+2026-10-21 20:06:59,104 | INFO | ml.evaluate |   mut_TP53                 : 0.0434
+2026-10-21 20:06:59,104 | INFO | ml.evaluate |   mut_RB1                  : 0.0176
+2026-10-21 20:06:59,104 | INFO | ml.evaluate |   mut_KRAS                 : 0.0161
+2026-10-21 20:06:59,104 | INFO | ml.evaluate |   mut_BRCA2                : 0.0142
+2026-10-21 20:06:59,104 | INFO | ml.evaluate |   mut_BRCA1                : 0.0119
+2026-10-21 20:06:59,528 | INFO | matplotlib.font_manager | generated new fontManager
+2026-10-21 20:07:00,914 | INFO | ml.explainability | Saved SHAP explainability summary to /workspace/.tools/spark-ml-20261021-release/replay/gold/ml_models/shap_summary.json
+2026-10-21 20:07:01,016 | INFO | ml_run_pipeline | ML Pipeline execution complete. Model saved at /workspace/.tools/spark-ml-20261021-release/replay/gold/ml_models/survival_classifier.joblib
+2026-10-21 20:07:01,037 | INFO | ml.feature_engineering | Constructed ML feature matrix X shape=(2179, 13), y class distribution:
+target_deceased
+0    1364
+1     815
+Name: count, dtype: int64
+ml_training_and_inference passed
+{"passed": true, "live_data_unchanged": true}
+2026-10-21 20:07:04,112 | INFO | py4j.clientserver | Closing down clientserver connection

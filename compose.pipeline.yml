@@ -1,0 +1,22 @@
+# Use with: docker compose -f docker-compose.yml -f compose.pipeline.yml run --rm pipeline ...
+services:
+  pipeline:
+    profiles: [validation]
+    build:
+      context: .
+      dockerfile: Dockerfile.pipeline
+    image: genomeflow-pipeline:local
+    environment:
+      GENOMEFLOW_DRILL_NAME: spark-ml-20261021
+      GENOMEFLOW_EVIDENCE_DIR: docs/project_management/evidence/spark_ml_20261021
+      GENOMEFLOW_DATA_LAKE_ROOT: /workspace/data_lake
+      MLFLOW_ENABLED: "false"
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      KAFKA_BOOTSTRAP_SERVERS: kafka:9092
+      ML_INPUT_PROFILE: clinical_mutation
+      SPARK_MASTER: local[2]
+    volumes:
+      - .:/workspace:ro
+      - ./.tools:/workspace/.tools
+      - ./docs/project_management/evidence/spark_ml_20261021:/workspace/docs/project_management/evidence/spark_ml_20261021
+    networks: [genomeflow_net]

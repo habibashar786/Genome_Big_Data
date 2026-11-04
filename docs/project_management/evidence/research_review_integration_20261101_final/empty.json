@@ -1,0 +1,52 @@
+{
+  "schema_version": "context-review-v1",
+  "variation_id": "2374",
+  "record_shape": "ClassifiedRecord/SimpleAllele",
+  "acceptance_states": {
+    "review_display_export": "engineering_candidate",
+    "scientific_review": "pending_reviewer",
+    "accepted_identity": "not_approved",
+    "gene_analysis": "not_authorized",
+    "model_inputs": "not_authorized"
+  },
+  "identity_counts": {},
+  "capture_status": "source_empty",
+  "total_relationships": 0,
+  "offset": 0,
+  "limit": 0,
+  "relationships": [],
+  "components": [],
+  "source_loci": [
+    {
+      "chromosome": "9",
+      "start": "12891379",
+      "stop": "12891380",
+      "coordinate_match_on_same_chromosome": "exact_start_stop"
+    },
+    {
+      "chromosome": "20",
+      "start": "4720489",
+      "stop": "4720490",
+      "coordinate_match_on_same_chromosome": "exact_start_stop"
+    }
+  ],
+  "preferred_locus": null,
+  "coordinate_status": "multiple_source_loci_review",
+  "snapshot": {
+    "population_sha256": "d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f",
+    "contract_sha256": "5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c",
+    "candidate_contract_sha256": "2bdca798d74e0553cf92fa07eb480f368f7988473ba581511cfd16b65460c188",
+    "candidate_relationships_sha256": "55d74ea657ab310101134104bd30d6d0ce849b16bb36f411795ed6d1db7021e7",
+    "manifest_sha256": "95f82b6926b8605923712fe48fc0e34a6535e3625221e1d369332dade216a2a0",
+    "locus_review_sha256": "f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5",
+    "artifact_sha256": {
+      "annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+      "relationships.parquet": "dcd50c7f31bedbf4aea49181d4d10ec9c2ac221c8704bf7ef7579a85454b3364"
+    },
+    "retrieved_utc": "2026-10-23T21:09:48.485981+00:00"
+  },
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "disclaimer": "Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending."
+}

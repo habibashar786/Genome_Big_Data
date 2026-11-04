@@ -1,0 +1,171 @@
+{
+  "url": "http://127.0.0.1:5184/variants",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+  "viewport": {
+    "width": 390,
+    "height": 845
+  },
+  "scope": "page",
+  "context_result": "Gate blocked \u00b7 Independent approval pending\nVariationID 39353. Showing 1\u20131 of 1 source relationships.\n\nSource relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\n\nVariationID\n39353\nRecord shape\nClassifiedRecord/Haplotype\nCoordinate review\ncomponent_locations_only\nReview snapshot\ndd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\n\nComponent 1: VariationID 39353 \u00b7 AlleleID 47951\n\n1 source relationships; showing 1\u20131.\n\nSource entity\nCYP2C19 \u00b7 GeneID 1557\nEntity type\nprotein-coding\nRelationship\nsubmitted: within single gene\nContext\nClassifiedRecord/Haplotype/SimpleAllele \u00b7 Component 1\nIdentity review\nidentified\nEffects\nunassessed\nPrevious context page\nNext context page",
+  "context_requests": [
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 55,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 56.200000047683716,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 23.700000047683716,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    }
+  ],
+  "violations": [],
+  "incomplete": [],
+  "passes": [
+    {
+      "id": "aria-allowed-attr",
+      "nodes": 9
+    },
+    {
+      "id": "aria-conditional-attr",
+      "nodes": 9
+    },
+    {
+      "id": "aria-deprecated-role",
+      "nodes": 2
+    },
+    {
+      "id": "aria-hidden-body",
+      "nodes": 1
+    },
+    {
+      "id": "aria-hidden-focus",
+      "nodes": 13
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "nodes": 9
+    },
+    {
+      "id": "aria-required-attr",
+      "nodes": 2
+    },
+    {
+      "id": "aria-roles",
+      "nodes": 2
+    },
+    {
+      "id": "aria-valid-attr-value",
+      "nodes": 9
+    },
+    {
+      "id": "aria-valid-attr",
+      "nodes": 9
+    },
+    {
+      "id": "avoid-inline-spacing",
+      "nodes": 27
+    },
+    {
+      "id": "button-name",
+      "nodes": 12
+    },
+    {
+      "id": "bypass",
+      "nodes": 1
+    },
+    {
+      "id": "color-contrast",
+      "nodes": 1561
+    },
+    {
+      "id": "definition-list",
+      "nodes": 102
+    },
+    {
+      "id": "dlitem",
+      "nodes": 1420
+    },
+    {
+      "id": "document-title",
+      "nodes": 1
+    },
+    {
+      "id": "duplicate-id-aria",
+      "nodes": 2
+    },
+    {
+      "id": "form-field-multiple-labels",
+      "nodes": 4
+    },
+    {
+      "id": "html-has-lang",
+      "nodes": 1
+    },
+    {
+      "id": "html-lang-valid",
+      "nodes": 1
+    },
+    {
+      "id": "label",
+      "nodes": 2
+    },
+    {
+      "id": "link-name",
+      "nodes": 8
+    },
+    {
+      "id": "list",
+      "nodes": 2
+    },
+    {
+      "id": "listitem",
+      "nodes": 101
+    },
+    {
+      "id": "meta-viewport",
+      "nodes": 1
+    },
+    {
+      "id": "nested-interactive",
+      "nodes": 21
+    },
+    {
+      "id": "scrollable-region-focusable",
+      "nodes": 1
+    },
+    {
+      "id": "select-name",
+      "nodes": 2
+    },
+    {
+      "id": "summary-name",
+      "nodes": 2
+    }
+  ],
+  "gate_blocked": true,
+  "scientific_approval": false
+}

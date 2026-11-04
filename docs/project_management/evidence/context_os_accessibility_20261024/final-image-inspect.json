@@ -1,0 +1,158 @@
+[
+    {
+        "Id": "sha256:6b707be1398aa6dd359190cdab1ec5452adc31a1dc2f36d60b997040294c4a93",
+        "RepoTags": [
+            "genomeflow-context-api:os-review-20261024"
+        ],
+        "RepoDigests": [
+            "genomeflow-context-api@sha256:6b707be1398aa6dd359190cdab1ec5452adc31a1dc2f36d60b997040294c4a93"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-10-24T20:08:11.004842839Z",
+        "Config": {
+            "User": "appuser",
+            "ExposedPorts": {
+                "8000/tcp": {}
+            },
+            "Env": [
+                "PATH=/opt/venv/bin:/usr/local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "LANG=C.UTF-8",
+                "GPG_KEY=7169605F62C751356D054A26A821E680E5FA6305",
+                "PYTHON_VERSION=3.12.15",
+                "PYTHON_SHA256=c2c4321961fab0fb999d66e0cecf521c2ab3994c7992873ea99e306c1094fd5a",
+                "PYTHONDONTWRITEBYTECODE=1",
+                "PYTHONUNBUFFERED=1",
+                "GENOMEFLOW_LOG_LEVEL=INFO",
+                "GENOMEFLOW_DATA_LAKE_ROOT=/app/data_lake"
+            ],
+            "Cmd": [
+                "uvicorn",
+                "api.main:app",
+                "--host",
+                "0.0.0.0",
+                "--port",
+                "8000",
+                "--workers",
+                "2",
+                "--no-server-header"
+            ],
+            "WorkingDir": "/app",
+            "ArgsEscaped": true,
+            "Healthcheck": {
+                "Test": [
+                    "CMD-SHELL",
+                    "python -c \"import urllib.request; urllib.request.urlopen('http://localhost:8000/health')\" || exit 1"
+                ],
+                "Interval": 30000000000,
+                "Timeout": 10000000000,
+                "StartPeriod": 20000000000,
+                "Retries": 3
+            }
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 1171688320,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:a70f6272827f64e1427d048ced77491aab5d64ab95725e56920802ff391197d7",
+                "sha256:33d3a946838548b1885b1068b960a88e41537b6996342c8fc2c767a6879e62f4",
+                "sha256:500ecb68a701ad0437ae759f35178f2ddbc48e10a0bc6dc345548054f737df6a",
+                "sha256:93881a54803b57e0039f40fd78de98b41b69b55d025c431544788fd84f0904cd",
+                "sha256:9ccbcd59326d8b150bf798676a9d7a8cb3384fcb26149d02a99fb48f74f32a81",
+                "sha256:8eba5b482a865683de9bb46f6f7bf9715c9eeaecbd5a6e4ba3169e6d35fc8d39",
+                "sha256:290a0c80c300c7dd3f6e716199ca450bc4c87abf376b130feeddc09d4f478bc4",
+                "sha256:5f70bf18a086007016e948b04aed3b82103a36bea41755b6cddfaf10ace3c6ef"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-10-24T20:08:43.050423091Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:6b707be1398aa6dd359190cdab1ec5452adc31a1dc2f36d60b997040294c4a93",
+            "size": 856
+        },
+        "Identity": {
+            "Build": [
+                {
+                    "Ref": "ji74cth5506wymh7mjgicasb7",
+                    "CreatedAt": "2026-10-24T20:08:58.869050375Z"
+                }
+            ]
+        }
+    },
+    {
+        "Id": "sha256:d860588bf9d1f542505518b80987ad4654400579db4dce403580aafb905f1dd7",
+        "RepoTags": [
+            "genomeflow-context-frontend:os-final-20261024"
+        ],
+        "RepoDigests": [
+            "genomeflow-context-frontend@sha256:d860588bf9d1f542505518b80987ad4654400579db4dce403580aafb905f1dd7"
+        ],
+        "Comment": "buildkit.dockerfile.v0",
+        "Created": "2026-10-24T20:27:29.365117838Z",
+        "Config": {
+            "ExposedPorts": {
+                "80/tcp": {}
+            },
+            "Env": [
+                "PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+                "NGINX_VERSION=1.30.6",
+                "PKG_RELEASE=1",
+                "DYNPKG_RELEASE=1",
+                "NJS_VERSION=1.0.2",
+                "NJS_RELEASE=1",
+                "ACME_VERSION=0.4.1"
+            ],
+            "Entrypoint": [
+                "/docker-entrypoint.sh"
+            ],
+            "Cmd": [
+                "nginx",
+                "-g",
+                "daemon off;"
+            ],
+            "WorkingDir": "/",
+            "Labels": {
+                "maintainer": "NGINX Docker Maintainers <docker-maint@nginx.com>"
+            },
+            "StopSignal": "SIGQUIT"
+        },
+        "Architecture": "amd64",
+        "Os": "linux",
+        "Size": 94196451,
+        "RootFS": {
+            "Type": "layers",
+            "Layers": [
+                "sha256:75c137aedfb2760f88629236cb7b797630aed0c3d91d626d1d1bb694878fc2ba",
+                "sha256:5b91dba2fc11b3e6dab4d25e913db11e6e701065af717028e060dfb5ab8532e4",
+                "sha256:a8a09d37d441c540c613402fa23c75308b04f4801e80f6d193316949f3df4b42",
+                "sha256:d87f6628aa86314e48021285bd5dce15a2cf5166c1c80246d2e03dbb674abaf2",
+                "sha256:313dac429378b98567656151706777045067624f9a6678873dd6fdc7ecf35545",
+                "sha256:2ba21653acee34632d9eab26da39a5ff0cac12021817e6a5e9efac9507628575",
+                "sha256:3212502c73d1691bd2b186efdda493ca750fc99795b6b0b85741af01b4e79aa4",
+                "sha256:8ff2a17964b4a163c6ba0fa456ebd70ed12823a74324ba3b6f49d87bc25c1456",
+                "sha256:0c53a3518a52a6d605da77b98aacf9c15b3f1073d825e3bb68be0aef99d56798",
+                "sha256:4f92eb9e62fa55048bc8ec72095112c965aecbd5f74d42a313d42848bd22af42",
+                "sha256:79bf232bc842d27a17ffede1cc10aeafd97369db0d9f1ae1d5ec98da42023c4d"
+            ]
+        },
+        "Metadata": {
+            "LastTagTime": "2026-10-24T20:27:29.844354646Z"
+        },
+        "Descriptor": {
+            "mediaType": "application/vnd.oci.image.index.v1+json",
+            "digest": "sha256:d860588bf9d1f542505518b80987ad4654400579db4dce403580aafb905f1dd7",
+            "size": 856
+        },
+        "Identity": {
+            "Build": [
+                {
+                    "Ref": "x01rx9rycc3x070aer50l3j29",
+                    "CreatedAt": "2026-10-24T20:27:29.94841669Z"
+                }
+            ]
+        }
+    }
+]

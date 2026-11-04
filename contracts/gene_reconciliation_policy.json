@@ -1,0 +1,48 @@
+{
+  "policy_version": "gene-reconciliation-v3",
+  "technical_review_authority": "Codex automated exact-reference audit under user-requested reconciliation",
+  "independent_scientific_review": false,
+  "allowed_mapping_rules": [
+    "exact unique current dim_gene symbol",
+    "exact HGNC approved or previous symbol with one Ensembl target present in current dim_gene and matching chromosome",
+    "consistent explicit ClinVar GeneID/HGNC_ID mapped through HGNC to a current same-chromosome Ensembl target; source ID conflict rejects symbol match",
+    "exact unique current NCBI human Gene symbol and explicit Ensembl gene cross-references; all targets must exist locally, one must match chromosome, supplied GeneID/HGNC_ID must agree; existing identifier/chromosome conflicts remain blocked"
+  ],
+  "rejected_rules": [
+    "fuzzy matching",
+    "HGNC alias_symbol guessing",
+    "ambiguous current or historical identifiers",
+    "cross-chromosome candidates",
+    "GTEx stable-ID replacement by symbol",
+    "NCBI synonyms or numeric LOC suffix inference",
+    "biological-region/other/unknown entities and unrecognized gene types as gene assignments",
+    "partially missing or malformed NCBI Ensembl cross-reference sets"
+  ],
+  "variant_cardinality": "one fact row per source variant; zero or more explicit bridge gene links; multi-token annotations have no preferred scalar gene",
+  "quality_denominator": "all source variants, including non-gene annotations and partial matches",
+  "quality_failure_percent": 5,
+  "quality_warning_percent": 1,
+  "hgnc_source": "https://www.genenames.org/download/statistics-and-files/",
+  "structural_overlap_policy": {
+    "classification": "review candidates only; no gene assertion or quality credit",
+    "coordinate_convention": "GRCh38 1-based inclusive",
+    "interval_size_bounds_bp": [
+      50,
+      10000000
+    ],
+    "outside_bounds": "explicit review status; no inferred candidates"
+  },
+  "gtex_archive_policy": "classify exact stable ID archive responses; possible replacements remain unapplied even with score 1.0; batch omissions are explicitly unverified, never asserted absent or retired",
+  "ncbi_reference_source": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz",
+  "ncbi_taxonomy_policy": "Require exact taxonomy 9606; explicitly filter other taxonomy IDs in the species-named download and retain excluded counts",
+  "annotation_applicability_policy": {
+    "version": "annotation-applicability-v1",
+    "description_counts": "source-reported counts only, never complete gene sets or dosage interpretations",
+    "named_subset_mentions": "separate source mentions; optional exact unique same-chromosome candidate, no gene credit",
+    "biological_region_entities": "exact human NCBI symbol/identifier and chromosome evidence may verify source entity annotation; no gene projection or functional-effect approval",
+    "other_unknown_types": "model applicability remains unestablished",
+    "quality_credit": false,
+    "denominator_exemptions": false,
+    "independent_scientific_review": false
+  }
+}

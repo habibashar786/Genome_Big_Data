@@ -1,0 +1,98 @@
+{
+  "passed": 14,
+  "checks": [
+    "accepted preview artifact identity and both model contracts",
+    "complete 11-gene RSEM real inference and SHAP/LIME",
+    "reject wrong unit",
+    "reject mixed units",
+    "reject missing measurements",
+    "reject negative",
+    "reject nonfinite",
+    "reject unknown gene",
+    "reject stale version",
+    "reject missing version",
+    "reject unknown model",
+    "reject RSEM on TPM model",
+    "selected preview evaluation matches accepted OOF artifact",
+    "unchanged legacy probability and explicit missing-gene defaults"
+  ],
+  "synthetic_input_only": true,
+  "models": [
+    {
+      "model_id": "active",
+      "label": "Existing research model",
+      "available": true,
+      "model_sha256": "0668de6903aa970f8e6f43150dad05616a6e5466fcee401b69a85c405fcd5c46",
+      "expression_unit": "TPM",
+      "expression_genes": [
+        "TP53",
+        "BRCA1",
+        "BRCA2",
+        "EGFR",
+        "KRAS",
+        "PIK3CA",
+        "PTEN",
+        "MYC",
+        "RB1",
+        "BRAF",
+        "ERBB2"
+      ],
+      "mutation_genes": [
+        "TP53",
+        "BRCA1",
+        "BRCA2",
+        "EGFR",
+        "KRAS",
+        "PIK3CA",
+        "PTEN",
+        "MYC",
+        "RB1",
+        "BRAF",
+        "ERBB2"
+      ],
+      "input_profile": "legacy_not_recorded",
+      "promotion_status": "research_only_not_promoted",
+      "expression_policy": "legacy_zero_defaults_reported"
+    },
+    {
+      "model_id": "local_multiomic",
+      "label": "Local multi-omic preview",
+      "available": true,
+      "model_sha256": "6fcf74933dbd3a7f1859b055ebc34b0ab9e29054bc2faee2f78daec09f4f0488",
+      "expression_unit": "RSEM_normalized",
+      "expression_genes": [
+        "TP53",
+        "BRCA1",
+        "BRCA2",
+        "EGFR",
+        "KRAS",
+        "PIK3CA",
+        "PTEN",
+        "MYC",
+        "RB1",
+        "BRAF",
+        "ERBB2"
+      ],
+      "mutation_genes": [
+        "TP53",
+        "BRCA1",
+        "BRCA2",
+        "EGFR",
+        "KRAS",
+        "PIK3CA",
+        "PTEN",
+        "MYC",
+        "RB1",
+        "BRAF",
+        "ERBB2"
+      ],
+      "input_profile": "multiomic",
+      "promotion_status": "research_only_not_promoted",
+      "expression_policy": "complete_panel_required"
+    }
+  ],
+  "rsem_probability": 0.5618,
+  "legacy_probability": 0.36,
+  "oof_roc_auc": 0.7084646394368501,
+  "model_promoted": false
+}

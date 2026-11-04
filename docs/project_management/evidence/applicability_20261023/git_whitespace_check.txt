@@ -1,0 +1,2 @@
+Trailing whitespace and conflict-marker check passes with blank-at-eof excluded.
+One harmless terminal blank line in annotation_applicability.py is retained so the release source exactly matches the hash verified during fresh acceptance.

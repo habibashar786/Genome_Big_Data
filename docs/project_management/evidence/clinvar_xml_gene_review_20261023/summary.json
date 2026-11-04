@@ -1,0 +1,249 @@
+{
+  "retrieved_utc": "2026-10-23T19:34:09.134740+00:00",
+  "request_url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=clinvar&id=32105%2C5546%2C31956%2C32650%2C57319%2C57502%2C60257%2C33504%2C33926%2C38295%2C57342%2C32153&rettype=vcv&is_variationid=true&retmode=xml",
+  "response_sha256": "be2eb8a91f96e791dc518ccd49ae233ab286f04817c76597edd36ff8dfc8cf00",
+  "records": [
+    {
+      "variation_id": "32105",
+      "accession": "VCV000032105",
+      "version": "4",
+      "xml_gene_count": 53,
+      "relationship_counts": {
+        "calculated: genes overlapped by variant": 53
+      },
+      "diagnostic_symbol_counts": {
+        "unique_same_chromosome_symbol": 17,
+        "absent_or_ambiguous_symbol": 36
+      },
+      "retained_annotation": "subset of 53 genes: GJA5",
+      "retained_gene_link_status": "review_required"
+    },
+    {
+      "variation_id": "5546",
+      "accession": "VCV000005546",
+      "version": "2",
+      "xml_gene_count": 17,
+      "relationship_counts": {
+        "calculated: genes overlapped by variant": 15,
+        "submitted: asserted, but not computed": 1,
+        "submitted: genes overlapped by variant": 1
+      },
+      "diagnostic_symbol_counts": {
+        "absent_or_ambiguous_symbol": 13,
+        "unique_same_chromosome_symbol": 4
+      },
+      "retained_annotation": "covers 17 genes, none of which curated to show dosage sensitivity",
+      "retained_gene_link_status": "review_required"
+    },
+    {
+      "variation_id": "31956",
+      "accession": "VCV000031956",
+      "version": "3",
+      "xml_gene_count": 102,
+      "relationship_counts": {
+        "calculated: genes overlapped by variant": 102
+      },
+      "diagnostic_symbol_counts": {
+        "unique_same_chromosome_symbol": 30,
+        "absent_or_ambiguous_symbol": 72
+      },
+      "retained_annotation": "subset of 102 genes: PRRT2",
+      "retained_gene_link_status": "review_required"
+    },
+    {
+      "variation_id": "32650",
+      "accession": "VCV000032650",
+      "version": "3",
+      "xml_gene_count": 44,
+      "relationship_counts": {
+        "calculated: genes overlapped by variant": 44
+      },
+      "diagnostic_symbol_counts": {
+        "unique_same_chromosome_symbol": 18,
+        "absent_or_ambiguous_symbol": 26
+      },
+      "retained_annotation": "covers 44 genes, none of which curated to show dosage sensitivity",
+      "retained_gene_link_status": "review_required"
+    },
+    {
+      "variation_id": "57319",
+      "accession": "VCV000057319",
+      "version": "1",
+      "xml_gene_count": 4,
+      "relationship_counts": {
+        "calculated: genes overlapped by variant": 4
+      },
+      "diagnostic_symbol_counts": {
+        "unique_same_chromosome_symbol": 3,
+        "absent_or_ambiguous_symbol": 1
+      },
+      "retained_annotation": "NAIP;SERF1A;SMN-AS1;SMN1",
+      "retained_gene_link_status": "review_required"
+    },
+    {
+      "variation_id": "57502",
+      "accession": "VCV000057502",
+      "version": "1",
+      "xml_gene_count": 7,
+      "relationship_counts": {
+        "calculated: genes overlapped by variant": 7
+      },
+      "diagnostic_symbol_counts": {
+        "unique_same_chromosome_symbol": 3,
+        "absent_or_ambiguous_symbol": 4
+      },
+      "retained_annotation": "BTNL9;MIR8089;OR2V1;TRL-AAG1-1;TRL-AAG1-2;TRV-CAC1-2;TRV-CAC1-3",
+      "retained_gene_link_status": "review_required"
+    },
+    {
+      "variation_id": "60257",
+      "accession": "VCV000060257",
+      "version": "2",
+      "xml_gene_count": 2,
+      "relationship_counts": {
+        "calculated: within single gene": 1,
+        "calculated: genes overlapped by variant": 1
+      },
+      "diagnostic_symbol_counts": {
+        "unique_same_chromosome_symbol": 1,
+        "absent_or_ambiguous_symbol": 1
+      },
+      "retained_annotation": "CDH12;SNORA105A",
+      "retained_gene_link_status": "review_required"
+    },
+    {
+      "variation_id": "33504",
+      "accession": "VCV000033504",
+      "version": "2",
+      "xml_gene_count": 1,
+      "relationship_counts": {
+        "calculated: genes overlapped by variant": 1
+      },
+      "diagnostic_symbol_counts": {
+        "absent_or_ambiguous_symbol": 1
+      },
+      "retained_annotation": "TRH-GTG2-1",
+      "retained_gene_link_status": "review_required"
+    },
+    {
+      "variation_id": "33926",
+      "accession": "VCV000033926",
+      "version": "3",
+      "xml_gene_count": 2,
+      "relationship_counts": {
+        "calculated: genes overlapped by variant": 2
+      },
+      "diagnostic_symbol_counts": {
+        "unique_same_chromosome_symbol": 1,
+        "absent_or_ambiguous_symbol": 1
+      },
+      "retained_annotation": "GJA5;LOC122128420",
+      "retained_gene_link_status": "review_required"
+    },
+    {
+      "variation_id": "38295",
+      "accession": "VCV000038295",
+      "version": "3",
+      "xml_gene_count": 2,
+      "relationship_counts": {
+        "calculated: genes overlapped by variant": 2
+      },
+      "diagnostic_symbol_counts": {
+        "absent_or_ambiguous_symbol": 1,
+        "unique_same_chromosome_symbol": 1
+      },
+      "retained_annotation": "LOC129388752;SLC30A10",
+      "retained_gene_link_status": "review_required"
+    },
+    {
+      "variation_id": "57342",
+      "accession": "VCV000057342",
+      "version": "1",
+      "xml_gene_count": 7,
+      "relationship_counts": {
+        "calculated: genes overlapped by variant": 7
+      },
+      "diagnostic_symbol_counts": {
+        "unique_same_chromosome_symbol": 3,
+        "absent_or_ambiguous_symbol": 4
+      },
+      "retained_annotation": "AKT3;LOC122152351;LOC122152352;LOC126806073;LOC126806074;MIR4677;SDCCAG8",
+      "retained_gene_link_status": "review_required"
+    },
+    {
+      "variation_id": "32153",
+      "accession": "VCV000032153",
+      "version": "3",
+      "xml_gene_count": 149,
+      "relationship_counts": {
+        "calculated: genes overlapped by variant": 149
+      },
+      "diagnostic_symbol_counts": {
+        "unique_same_chromosome_symbol": 56,
+        "absent_or_ambiguous_symbol": 93
+      },
+      "retained_annotation": "subset of 149 genes: GJA5",
+      "retained_gene_link_status": "review_required"
+    }
+  ],
+  "relationship_counts": {
+    "calculated: genes overlapped by variant": 387,
+    "submitted: asserted, but not computed": 1,
+    "submitted: genes overlapped by variant": 1,
+    "calculated: within single gene": 1
+  },
+  "quality_recheck": {
+    "checks": [
+      {
+        "check_name": "gene_key_resolution",
+        "status": "fail",
+        "details": "5.79% of all 49981 variants lack complete audited gene links; 3074 scalar gene keys remain null, including multi-gene variants. All source rows remain in the denominator; non-gene annotations and partial/ambiguous matches remain unresolved.",
+        "actual_value": 5.79,
+        "threshold": 5.0,
+        "source": "gold.fact_variant"
+      },
+      {
+        "check_name": "gene_key_resolution",
+        "status": "warn",
+        "details": "2.82% of fact_expression rows have no gene_key (source identifier did not resolve against dim_gene). Diagnostic: 1584 GTEx Ensembl IDs are absent from dim_gene; they require reference-release reconciliation and are not auto-mapped.",
+        "actual_value": 2.82,
+        "threshold": 5.0,
+        "source": "gold.fact_expression"
+      }
+    ],
+    "gold_sha256": {
+      "fact_variant.parquet": "c651f80520dd072b7175de4370e5c636551c1c1263884c80cce520306f3a71af",
+      "bridge_variant_gene.parquet": "a08627c2fa58fa667c6687b2e87979dd4afcdeb9355e607f99cec2d5246ec29c",
+      "variant_gene_audit.parquet": "fa418bb4f1854465db165cb868ff654be46ffcc1ae1f97808caec01c996113f9",
+      "dim_gene.parquet": "6cc3df038b8d2eeed9a2761bce6d1efce7c3bd467052a897c3aedaa489749c55"
+    },
+    "xml_ncbi_entity_type_counts": {
+      "protein-coding": 104,
+      "ncRNA": 31,
+      "biological-region": 209,
+      "snRNA": 15,
+      "tRNA": 28,
+      "pseudo": 2,
+      "snoRNA": 1
+    },
+    "kind": "read-only retained-output recheck; not a fresh pipeline run"
+  },
+  "tests": {
+    "passed": 56,
+    "failed": 0
+  },
+  "new_pipeline_run": false,
+  "fresh_schedules_paused": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "quality_credit": false,
+  "decision": "contract review needed; original gate unchanged"
+}

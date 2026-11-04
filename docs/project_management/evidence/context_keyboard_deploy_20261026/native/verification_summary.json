@@ -1,0 +1,35 @@
+{
+  "native_browser": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0",
+  "trace_events": 30,
+  "trusted_key_events": 9,
+  "tab_order": [
+    "Review VariationID",
+    "Inspect source context",
+    "Source relationship table",
+    "Previous context page",
+    "Next context page"
+  ],
+  "enter_submit": true,
+  "unavailable_previous_guard": true,
+  "reverse_tab": true,
+  "space_previous": true,
+  "page_two_focus_node_retained": 7,
+  "observed_pending_interval_ms": 2055.6999999284744,
+  "page_offsets": [
+    0,
+    0,
+    50,
+    0
+  ],
+  "boundary_activation_did_not_advance_page": true,
+  "request_attribution_limit": "Two initial offset-zero responses retained; consistent with development StrictMode. Request timestamps were not captured, so no per-key network attribution is claimed.",
+  "mode": "Native Edge standard keyboard; Narrator exited before successful recorded sequence",
+  "narrator_mode_combined_acceptance": false,
+  "independent_accessibility_approval": false,
+  "negative_security_cases": 11,
+  "http_cases": 24,
+  "exact_fixtures": 7,
+  "scope_decision_verbatim": "Use localhost candidate checks; external security approval stays open",
+  "gate_blocked": true,
+  "scientific_approval": false
+}

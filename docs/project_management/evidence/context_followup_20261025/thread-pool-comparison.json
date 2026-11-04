@@ -1,0 +1,102 @@
+[
+  {
+    "label": "bounded-cold-1",
+    "bounded": true,
+    "pools": {
+      "cpu": 2,
+      "io": 2
+    },
+    "summary": {
+      "requests": 8,
+      "concurrency": 8,
+      "elapsed_s": 2.754174809087999,
+      "requests_per_second": 2.904681276439774,
+      "p50_ms": 2735.1128005539067,
+      "p95_ms": 2736.3521551014856,
+      "max_ms": 2741.9705480569974,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00016507692635059357,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "cold_max_under_5000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    }
+  },
+  {
+    "label": "uncapped-control",
+    "bounded": false,
+    "pools": {
+      "cpu": 18,
+      "io": 8
+    },
+    "summary": {
+      "requests": 8,
+      "concurrency": 8,
+      "elapsed_s": 2.241280109039508,
+      "requests_per_second": 3.56938874696406,
+      "p50_ms": 2192.6989854546264,
+      "p95_ms": 2227.1327700000256,
+      "max_ms": 2228.6937549943104,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00014598481357097626,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "cold_max_under_5000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    }
+  },
+  {
+    "label": "bounded-cold-2",
+    "bounded": true,
+    "pools": {
+      "cpu": 2,
+      "io": 2
+    },
+    "summary": {
+      "requests": 8,
+      "concurrency": 8,
+      "elapsed_s": 1.2831307590240613,
+      "requests_per_second": 6.234750389808077,
+      "p50_ms": 1103.5366595024243,
+      "p95_ms": 1268.3722759829834,
+      "max_ms": 1271.2802810128778,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.0004980247467756271,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "cold_max_under_5000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    }
+  },
+  {
+    "label": "bounded-cold-3",
+    "bounded": true,
+    "pools": {
+      "cpu": 2,
+      "io": 2
+    },
+    "summary": {
+      "requests": 8,
+      "concurrency": 8,
+      "elapsed_s": 1.3537150349002331,
+      "requests_per_second": 5.909663255376039,
+      "p50_ms": 1331.4993715030141,
+      "p95_ms": 1341.1914519965649,
+      "max_ms": 1341.2812820170075,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.000308966264128685,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "cold_max_under_5000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    }
+  }
+]

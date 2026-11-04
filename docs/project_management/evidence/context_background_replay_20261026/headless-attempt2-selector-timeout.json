@@ -1,0 +1,10 @@
+{
+  "mode": "headless isolated browser; no desktop input; no native Edge/Narrator qualification",
+  "browser": "Chrome/155.0.8059.41",
+  "cases": [],
+  "actions": [],
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "expected_cases": 6,
+  "completed": false
+}

@@ -1,0 +1,98 @@
+{
+  "date": "2026-10-26",
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "prior_packet": {
+    "path": "docs\\project_management\\evidence\\context_keyboard_deploy_20261026\\scientific_evidence_packet.json",
+    "sha256": "6f8cac79bd4d1bfa2ebc2fe8d90d2d01915628338bdadee05c52ffe29d019111"
+  },
+  "scientific_decisions": {
+    "SCI-01": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-02": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-03": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-04": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-05": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-06": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    }
+  },
+  "os_review": {
+    "candidate_image_ids": {
+      "api": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+      "frontend": "sha256:53668cbc0d1744d39d5d6ef1df51b12cf10f43982796c735375c5d297c51e718"
+    },
+    "advisories": 29,
+    "severity": {
+      "LOW": 26,
+      "MEDIUM": 1,
+      "HIGH": 1,
+      "UNSPECIFIED": 1
+    },
+    "candidate_counts": {
+      "api": 28,
+      "frontend": 1
+    },
+    "scientific_approval": false,
+    "gate_blocked": true,
+    "special_review": {
+      "CVE-2026-85091": "Debian tracker lists trixie vulnerable while its description names upstream 1.3.1.2\u20131.3.2; preserve discrepancy for qualified review. Do not mix unstable packages into supported runtime.",
+      "CVE-2026-107891": "Scanner names musl r6 fixed; supported Alpine repository still must be checked. Severity unspecified; unavailable vendor page is not evidence of absence."
+    }
+  },
+  "combined_acceptance": false,
+  "independent_release_approval": false,
+  "open_findings": [
+    "A11Y-COMBINED-01",
+    "A11Y-COMBINED-02",
+    "SEC-OS-01\u201303",
+    "external deployment security approval",
+    "independent performance acceptance"
+  ],
+  "artifact_sha256": {
+    "api-repository-check.command.json": "f6bfc43f37faf0fd631798577315eae7f09486d05826af26b6495d92b54905ac",
+    "api-repository-check.txt": "dca9486fc92a2b7a71d1c4f3848240b8e046da0d536fe8341068e6abaa30e5dc",
+    "api.sarif.json": "765df53c3afa616501a756a08f0590d7ee32425e996d66ef5e5aed6e69f6a2cb",
+    "api_service.json": "1d3ae638c8f9bd7ea075f91138d051c15642ad2c3b65540bf87a0b72b819ba76",
+    "browser-audit-1793042064341055700.json": "b5fac125a8aab3cf19473cd161c363908167b9931a44f5dfc926f6736d70717c",
+    "combined_findings.json": "cbc771d2214a0ba3f2171c5546f14377c2249d31808295b1d9071d88a1b29d41",
+    "focus-harness-initial.js": "d800d1d1ffedaa38971d87b8e52729f5826a5c03db55dea5a529e2aa5b24a1a4",
+    "frontend-repository-check.command.json": "39f2e515717f235d5577907f65a42f8d9dc8b326ccb06494104553b7a7ef01d2",
+    "frontend-repository-check.txt": "c75a4cf6d76ce5c12b2b690a832793d86141e44223aab27bfee44e693c7417eb",
+    "frontend.sarif.json": "419cc51c83c55ac0f4d1835d6ea24d6ec3b03abe885f12c9f906e321554234c6",
+    "isolation_verification.json": "a353fb5724ea89547ea52cd2bbf2852c334bcf21b57e45257c152d44716d8d95",
+    "os-advisory-review-queue.json": "a0c840ea036bbf6fd0f62308dfc48fd193f9fee4acc360e6d750fa39f9492098",
+    "os-review-summary.json": "a001836b173f64b7dcfa197fc85188238212358a138d0177a2e990a363a3443d",
+    "vendor_review_sources.json": "cef7a72f756bbe153f7e3dd38f2efd1ddd15720a17ed9cd0b14169a66ebffb51",
+    "source\\scripts\\review_os_advisories_20261026.py": "8ca25b5c2f78247a01e85257cc9156ef3571ca5c31fb0bda14d0a41215f2f3a7",
+    "source\\scripts\\seal_context_combined_os_20261026.py": "c29251225792e3118f7bf6fd68055ac827892d2c89ef11cc7627e3dd0258e823",
+    "source\\frontend\\src\\browserReviewAudit.js": "31a694eea2075245151e8a54b2fddf991e6ac8c27a95524ac9cc704921f5ac95"
+  }
+}

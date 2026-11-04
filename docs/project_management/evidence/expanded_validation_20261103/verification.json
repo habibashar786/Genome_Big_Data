@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-04",
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "checks": {
+    "backend": "50 focused tests passed",
+    "frontend": "36 focused tests passed; four graph tests passed after canonical-query URL fix",
+    "build": "pass",
+    "lint": "exit 0 with existing pagination ref warnings",
+    "pre_switch": "separate 5186/8096 browser verified new variant 198 and recovered variant 75 before main preview switch",
+    "post_switch": "5184/8094 verified candidate pin, new coverage, recovery state and pending flags",
+    "normalization": "all 1,697 population observations reproduced from retained raw responses",
+    "preservation": "all prior successful frequency observations preserved; 24 source/serving/policy pins unchanged"
+  },
+  "source_snapshot_sha256": "e2686298b9d84d095b15c903006deb680638e7d07d21bfeea2ed167e7c36d312",
+  "rollback_snapshot_sha256": "b4651783995d8099f679e27be18b74511db28e701f147754f3677e253e0726e1",
+  "limitations": [
+    "301-variant bounded panel, not full-population enrichment",
+    "73 variants retain at least one source failure",
+    "Scientific chronology/effect acceptance and native accessibility approval remain pending"
+  ],
+  "code_sha256": {
+    "scripts/fetch_biological_evidence.py": "95b67cd027a76757ff023a2eab13fdabf8c4337f3058c4f16db70b7d3d506831",
+    "scripts/compare_biological_snapshots.py": "738b9e01f2b06a4077d653e1786560058da4d270d2df20cb22714baab1561a59",
+    "scripts/verify_biological_integration.py": "ee7c81ff4ba2e74584608c66b2f65204fef6e3a1388bf5dead03a408898132c1",
+    "scripts/run_browser_review_api.py": "e43826bc08d14885c0ef41f3e970778d34928581f9b53c04e25b73bee7aaf68d",
+    "data_ingestion/source_fetch.py": "38b67e7cae1577b060b59a11151da223cc1b99bd67831a000294a70b20feffeb",
+    "data_ingestion/biological_evidence.py": "47d762d52a0bd538767fb6de7db05951508f651ee4bad2cfba482940478327a0",
+    "api/biological_evidence.py": "3d4f27d7dc8fc6f172f2dca04245a4c861d8d62cc7d9c751164012522a1c7e6e",
+    "frontend/src/pages/EvidenceGraph.jsx": "5fe55b09bab6016818e511d03635aef652eefcc2831c7b472a8a9f17b9f0a6fb",
+    "frontend/vite.expansion.config.js": "d40bc723316d22b69926ceb4cb8d5451c6ae4203aa558152343de219738b0cee",
+    "contracts/biological_evidence_expansion_candidate.json": "8bed20b6c7d6fd326346f4c92c5d05468d346d0db98431bac50731d17f87cbf0",
+    "tests/test_source_fetch.py": "5cc0331637a76718a7439c47ff5e844d1a3e29452ec5fcd609f8dd32dd6aecf8",
+    "tests/test_biological_evidence.py": "83d2cdf8b8d4ed8f849048df6a0cad626adc80992d0c53c8199a89d97042a1d7"
+  },
+  "artifact_sha256": {
+    "browser-post-switch.json": "e7444f8f23422da490e35c8395316de45b3c5ea7e7692e20a7c06ffc4e957b51",
+    "browser-pre-switch.json": "9554421a9f86769706316b99c2311d67019559db6dd55c886f740cbe470faf1a",
+    "expanded-preview.png": "01277e999d919ad742397385320167209dcff3679a9763d83768a7d1feeb7a66",
+    "expansion-cases.json": "ed2d0c528bd9beaacb432ed0dc4eb4ce3b91fa05a9987ddcdf5ee4c7e78da6a7",
+    "graph-1108.json": "8b799e7787e4722e56670b4b5d8ddd39535c36bece684fa2be6cbce5156dd4a0",
+    "integration.json": "870e09041a7e8fde67600a2a79df345b7d049e2e536ea6d8de23963e49011ef3",
+    "preview-before-switch.json": "5371ee7dbf3b69f644ab045cff068bea831e8b80acb535ddfa5769e1f56de907",
+    "preview-switch.json": "23c42871bbf3a96049c8f8d9eec5964e91de6b4fa55fea0dc4da8d702e09ba20",
+    "recovered-before-switch.png": "94fb928e37b5e0da4da1ecb8f6bc5966fd2d9cfca44be74fe8e17a8ecb183f5a",
+    "variants-agl.json": "de974780b09469e212093a01dd7eef2f1e663ca2f76246b6fce5c32ef470c0ed"
+  }
+}

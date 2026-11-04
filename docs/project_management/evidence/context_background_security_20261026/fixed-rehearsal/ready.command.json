@@ -1,0 +1,17 @@
+{
+  "args": [
+    "docker",
+    "compose",
+    "-p",
+    "genomeflow-context-background-security-20261026-fixed",
+    "-f",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\context-background-security-20261026-fixed\\compose.json",
+    "exec",
+    "-T",
+    "api",
+    "python",
+    "-c",
+    "import time,urllib.request\nfor n in range(90):\n try:\n  assert urllib.request.urlopen('http://127.0.0.1:8000/health',timeout=2).status==200\n  break\n except Exception: time.sleep(1)\nelse: raise RuntimeError('not ready')"
+  ],
+  "returncode": 0
+}

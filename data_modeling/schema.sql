@@ -84,6 +84,41 @@ CREATE TABLE fact_variant (
     number_submitters      SMALLINT,
     last_evaluated_date_key INTEGER REFERENCES dim_time (date_key)
 );
+-- Optional audited reconciliation columns; scalar gene_key stays NULL for multi-gene annotations.
+ALTER TABLE fact_variant ADD COLUMN source_gene_annotation TEXT;
+ALTER TABLE fact_variant ADD COLUMN gene_link_status VARCHAR(32);
+
+CREATE TABLE bridge_variant_gene (
+    variant_key BIGINT NOT NULL REFERENCES fact_variant(variant_key),
+    gene_key INTEGER NOT NULL REFERENCES dim_gene(gene_key),
+    method VARCHAR(64) NOT NULL,
+    PRIMARY KEY (variant_key, gene_key)
+);
+CREATE TABLE variant_gene_audit (
+    variant_key BIGINT NOT NULL REFERENCES fact_variant(variant_key),
+    source_identifier TEXT NOT NULL,
+    identifier_type VARCHAR(32) NOT NULL,
+    gene_key INTEGER REFERENCES dim_gene(gene_key),
+    proposed_ensembl_gene_id VARCHAR(32),
+    method VARCHAR(64) NOT NULL,
+    decision VARCHAR(32) NOT NULL,
+    hgnc_id TEXT,
+    reference_source TEXT NOT NULL,
+    reference_version TEXT NOT NULL,
+    reviewer TEXT NOT NULL,
+    decision_date DATE NOT NULL,
+    independent_scientific_review BOOLEAN NOT NULL,
+    policy_version VARCHAR(64) NOT NULL,
+    PRIMARY KEY (variant_key, source_identifier)
+);
+CREATE TABLE expression_identifier_review (
+    ensembl_gene_id VARCHAR(32) NOT NULL,
+    gene_symbol TEXT,
+    decision VARCHAR(32) NOT NULL,
+    method VARCHAR(64) NOT NULL,
+    application_status TEXT NOT NULL
+);
+
 CREATE INDEX idx_fact_variant_gene ON fact_variant (gene_key);
 CREATE INDEX idx_fact_variant_chromosome ON fact_variant (chromosome_key);
 
@@ -118,3 +153,115 @@ CREATE TABLE fact_clinical_observation (
     UNIQUE (subject_key, study_key, clinical_attribute_id)
 );
 CREATE INDEX idx_fact_clinical_obs_subject ON fact_clinical_observation (subject_key);
+
+-- Structural/GTEx reconciliation bootstrap schema; existing databases need a reviewed migration.
+ALTER TABLE fact_variant ADD COLUMN source_ncbi_gene_ids TEXT;
+ALTER TABLE fact_variant ADD COLUMN source_hgnc_ids TEXT;
+ALTER TABLE variant_gene_audit ADD COLUMN source_ncbi_gene_ids TEXT;
+ALTER TABLE variant_gene_audit ADD COLUMN source_hgnc_ids TEXT;
+ALTER TABLE variant_gene_audit ADD COLUMN source_stable_id_status VARCHAR(64);
+CREATE TABLE variant_interval_gene_candidate (
+    variant_key BIGINT REFERENCES fact_variant(variant_key),
+    gene_key INTEGER REFERENCES dim_gene(gene_key),
+    relationship TEXT NOT NULL CHECK (relationship='coordinate_overlap_candidate_only'),
+    reference_build TEXT NOT NULL,
+    coordinate_convention TEXT NOT NULL,
+    reference_version TEXT NOT NULL,
+    PRIMARY KEY (variant_key,gene_key)
+);
+CREATE TABLE variant_structural_review (
+    variant_key BIGINT PRIMARY KEY REFERENCES fact_variant(variant_key),
+    source_variant_type TEXT, source_start BIGINT, source_stop BIGINT,
+    status TEXT NOT NULL, overlap_gene_count INTEGER NOT NULL,
+    quality_credit BOOLEAN NOT NULL CHECK (quality_credit=false),
+    independent_scientific_review BOOLEAN NOT NULL,
+    reference_version TEXT NOT NULL
+);
+ALTER TABLE expression_identifier_review ADD COLUMN archive_status TEXT;
+ALTER TABLE expression_identifier_review ADD COLUMN archive_latest TEXT;
+ALTER TABLE expression_identifier_review ADD COLUMN archive_release TEXT;
+ALTER TABLE expression_identifier_review ADD COLUMN possible_replacements_json TEXT;
+ALTER TABLE expression_identifier_review ADD COLUMN candidate_ids_present_local TEXT;
+ALTER TABLE expression_identifier_review ADD COLUMN reference_source TEXT;
+ALTER TABLE expression_identifier_review ADD COLUMN reference_version TEXT;
+ALTER TABLE expression_identifier_review ADD COLUMN reviewer TEXT;
+ALTER TABLE expression_identifier_review ADD COLUMN decision_date DATE;
+ALTER TABLE expression_identifier_review ADD COLUMN independent_scientific_review BOOLEAN;
+
+-- NCBI entity review bootstrap additions; no existing database migration applied.
+ALTER TABLE variant_gene_audit ADD COLUMN ncbi_gene_id TEXT;
+ALTER TABLE variant_gene_audit ADD COLUMN ncbi_gene_type TEXT;
+ALTER TABLE variant_gene_audit ADD COLUMN ncbi_review_status TEXT;
+ALTER TABLE variant_gene_audit ADD COLUMN ncbi_reference_version TEXT;
+ALTER TABLE variant_structural_review ADD COLUMN unresolved_gene_tokens INTEGER;
+ALTER TABLE variant_structural_review ADD COLUMN non_gene_entity_tokens INTEGER;
+ALTER TABLE variant_structural_review ADD COLUMN review_bucket TEXT;
+
+-- Applicability review bootstrap only; no existing database migration applied.
+CREATE TABLE variant_description_review (
+    variant_key BIGINT NOT NULL REFERENCES fact_variant(variant_key),
+    source_identifier TEXT NOT NULL,
+    description_class TEXT NOT NULL,
+    reported_gene_count BIGINT,
+    named_symbols_json TEXT NOT NULL,
+    complete_gene_set_established BOOLEAN NOT NULL CHECK (complete_gene_set_established=false),
+    evidence_source TEXT NOT NULL,
+    review_policy_version TEXT NOT NULL,
+    reviewer TEXT NOT NULL,
+    decision_date DATE NOT NULL,
+    independent_scientific_review BOOLEAN NOT NULL CHECK (independent_scientific_review=false),
+    quality_credit BOOLEAN NOT NULL CHECK (quality_credit=false),
+    PRIMARY KEY (variant_key,source_identifier)
+);
+
+CREATE TABLE variant_source_gene_mention (
+    variant_key BIGINT NOT NULL REFERENCES fact_variant(variant_key),
+    source_identifier TEXT NOT NULL,
+    mentioned_symbol TEXT NOT NULL,
+    candidate_gene_key INTEGER REFERENCES dim_gene(gene_key),
+    relationship TEXT NOT NULL,
+    evidence_status TEXT NOT NULL,
+    reference_version TEXT NOT NULL,
+    review_policy_version TEXT NOT NULL,
+    reviewer TEXT NOT NULL,
+    decision_date DATE NOT NULL,
+    independent_scientific_review BOOLEAN NOT NULL CHECK (independent_scientific_review=false),
+    quality_credit BOOLEAN NOT NULL CHECK (quality_credit=false),
+    PRIMARY KEY (variant_key,source_identifier,mentioned_symbol),
+    FOREIGN KEY (variant_key,source_identifier) REFERENCES variant_description_review(variant_key,source_identifier)
+);
+
+CREATE TABLE variant_entity_annotation (
+    variant_key BIGINT NOT NULL REFERENCES fact_variant(variant_key),
+    source_identifier TEXT NOT NULL,
+    ncbi_gene_id TEXT NOT NULL,
+    entity_type TEXT NOT NULL,
+    reference_source TEXT NOT NULL,
+    reference_version TEXT NOT NULL,
+    evidence_status TEXT NOT NULL,
+    relationship TEXT NOT NULL,
+    gene_projection_approved BOOLEAN NOT NULL CHECK (gene_projection_approved=false),
+    review_policy_version TEXT NOT NULL,
+    reviewer TEXT NOT NULL,
+    decision_date DATE NOT NULL,
+    independent_scientific_review BOOLEAN NOT NULL CHECK (independent_scientific_review=false),
+    quality_credit BOOLEAN NOT NULL CHECK (quality_credit=false),
+    PRIMARY KEY (variant_key,source_identifier)
+);
+
+CREATE TABLE variant_applicability_review (
+    variant_key BIGINT PRIMARY KEY REFERENCES fact_variant(variant_key),
+    gene_link_status TEXT NOT NULL,
+    pending_gene_tokens INTEGER NOT NULL,
+    description_tokens INTEGER NOT NULL,
+    named_subset_mentions INTEGER NOT NULL,
+    entity_annotations INTEGER NOT NULL,
+    verified_biological_regions INTEGER NOT NULL,
+    gene_scope_class TEXT NOT NULL,
+    acceptance_disposition TEXT NOT NULL,
+    review_policy_version TEXT NOT NULL,
+    reviewer TEXT NOT NULL,
+    decision_date DATE NOT NULL,
+    independent_scientific_review BOOLEAN NOT NULL CHECK (independent_scientific_review=false),
+    quality_credit BOOLEAN NOT NULL CHECK (quality_credit=false)
+);

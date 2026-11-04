@@ -1,0 +1,68 @@
+         1676679 function calls (1676081 primitive calls) in 3.344 seconds
+
+   Ordered by: cumulative time
+   List reduced from 751 to 60 due to restriction <60>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+        1    0.000    0.000    3.344    3.344 /app/api/context_review.py:110(build_context_review)
+        1    0.000    0.000    3.315    3.315 /app/api/context_review.py:94(snapshot)
+        1    0.007    0.007    3.314    3.314 /app/api/context_review.py:62(_cached_snapshot)
+        8    0.000    0.000    2.296    0.287 /app/scripts/profile_context_cold.py:21(timed)
+        2    0.000    0.000    1.070    0.535 /app/scripts/profile_context_cold.py:29(<lambda>)
+        2    0.000    0.000    1.070    0.535 /opt/venv/lib/python3.12/site-packages/pandas/io/parquet.py:508(read_parquet)
+        2    0.000    0.000    0.947    0.474 /opt/venv/lib/python3.12/site-packages/pandas/core/groupby/groupby.py:557(indices)
+        2    0.000    0.000    0.947    0.474 /opt/venv/lib/python3.12/site-packages/pandas/core/groupby/ops.py:649(indices)
+        2    0.123    0.062    0.909    0.454 /opt/venv/lib/python3.12/site-packages/pandas/core/sorting.py:599(get_indexer_dict)
+        2    0.008    0.004    0.849    0.424 /opt/venv/lib/python3.12/site-packages/pandas/io/parquet.py:240(read)
+        2    0.000    0.000    0.795    0.397 /opt/venv/lib/python3.12/site-packages/pyarrow/parquet/core.py:1903(read_table)
+    99868    0.125    0.000    0.764    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/indexes/base.py:5384(__getitem__)
+        2    0.000    0.000    0.762    0.381 /app/scripts/profile_context_cold.py:30(<lambda>)
+        2    0.262    0.131    0.762    0.381 /app/api/context_review.py:50(_row_selections)
+    99910    0.443    0.000    0.616    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/arrays/arrow/array.py:778(__getitem__)
+        2    0.577    0.288    0.577    0.288 /opt/venv/lib/python3.12/site-packages/pyarrow/parquet/core.py:1540(read)
+    99911    0.110    0.000    0.500    0.000 {built-in method builtins.all}
+        4    0.000    0.000    0.465    0.116 /app/scripts/profile_context_cold.py:26(read)
+        4    0.000    0.000    0.464    0.116 /usr/local/lib/python3.12/pathlib.py:1015(read_bytes)
+       14    0.433    0.031    0.433    0.031 {method 'read' of '_io.BufferedReader' objects}
+   558432    0.390    0.000    0.390    0.000 /app/api/context_review.py:55(<genexpr>)
+     30/9    0.000    0.000    0.372    0.041 <frozen importlib._bootstrap>:1349(_find_and_load)
+     26/5    0.000    0.000    0.372    0.074 <frozen importlib._bootstrap>:1304(_find_and_load_unlocked)
+     25/5    0.000    0.000    0.368    0.074 <frozen importlib._bootstrap>:911(_load_unlocked)
+     10/5    0.000    0.000    0.368    0.074 <frozen importlib._bootstrap_external>:993(exec_module)
+    66/10    0.000    0.000    0.360    0.036 <frozen importlib._bootstrap>:480(_call_with_frames_removed)
+     10/5    0.000    0.000    0.360    0.072 {built-in method builtins.exec}
+        2    0.000    0.000    0.221    0.110 /opt/venv/lib/python3.12/site-packages/pandas/io/parquet.py:52(get_engine)
+        2    0.000    0.000    0.221    0.110 /opt/venv/lib/python3.12/site-packages/pandas/io/parquet.py:163(__init__)
+        2    0.069    0.035    0.218    0.109 /opt/venv/lib/python3.12/site-packages/pyarrow/parquet/core.py:1401(__init__)
+        1    0.000    0.000    0.209    0.209 /opt/venv/lib/python3.12/site-packages/pyarrow/parquet/__init__.py:1(<module>)
+       25    0.000    0.000    0.203    0.008 <frozen importlib._bootstrap>:806(module_from_spec)
+       15    0.000    0.000    0.202    0.013 <frozen importlib._bootstrap_external>:1291(create_module)
+       15    0.202    0.013    0.202    0.013 {built-in method _imp.create_dynamic}
+        1    0.000    0.000    0.196    0.196 /opt/venv/lib/python3.12/site-packages/pyarrow/parquet/core.py:1(<module>)
+        1    0.000    0.000    0.175    0.175 /opt/venv/lib/python3.12/site-packages/pyarrow/fs.py:1(<module>)
+     15/9    0.000    0.000    0.155    0.017 <frozen importlib._bootstrap_external>:1299(exec_module)
+     15/9    0.102    0.007    0.154    0.017 {built-in method _imp.exec_dynamic}
+        1    0.000    0.000    0.145    0.145 /opt/venv/lib/python3.12/site-packages/pyarrow/dataset.py:1(<module>)
+402080/402073    0.071    0.000    0.071    0.000 {built-in method builtins.isinstance}
+    99910    0.067    0.000    0.067    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/indexers/utils.py:441(check_array_indexer)
+        4    0.000    0.000    0.047    0.012 /usr/local/lib/python3.12/pathlib.py:1005(open)
+        4    0.047    0.012    0.047    0.012 {built-in method _io.open}
+        2    0.008    0.004    0.045    0.023 /opt/venv/lib/python3.12/site-packages/pandas/io/_util.py:78(arrow_table_to_pandas)
+        4    0.000    0.000    0.038    0.010 /opt/venv/lib/python3.12/site-packages/pandas/core/groupby/ops.py:768(result_index)
+        2    0.001    0.001    0.038    0.019 /opt/venv/lib/python3.12/site-packages/pandas/core/groupby/ops.py:776(result_index_and_ids)
+        2    0.010    0.005    0.037    0.019 /opt/venv/lib/python3.12/site-packages/pyarrow/pandas_compat.py:791(table_to_dataframe)
+        2    0.000    0.000    0.037    0.018 /opt/venv/lib/python3.12/site-packages/pandas/core/groupby/grouper.py:616(uniques)
+        2    0.000    0.000    0.037    0.018 /opt/venv/lib/python3.12/site-packages/pandas/core/groupby/grouper.py:620(_codes_and_uniques)
+        2    0.000    0.000    0.037    0.018 /opt/venv/lib/python3.12/site-packages/pandas/core/algorithms.py:652(factorize)
+        2    0.033    0.016    0.035    0.018 /opt/venv/lib/python3.12/site-packages/pandas/core/arrays/arrow/array.py:1533(factorize)
+       10    0.000    0.000    0.027    0.003 <frozen importlib._bootstrap_external>:1066(get_code)
+    99868    0.026    0.000    0.026    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/common.py:161(cast_scalar_indexer)
+        3    0.005    0.002    0.026    0.009 /opt/venv/lib/python3.12/site-packages/pandas/core/arrays/string_arrow.py:195(_from_sequence)
+       10    0.000    0.000    0.023    0.002 <frozen importlib._bootstrap_external>:1187(get_data)
+        4    0.000    0.000    0.023    0.006 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/managers.py:399(apply)
+        3    0.000    0.000    0.023    0.008 /opt/venv/lib/python3.12/site-packages/pandas/core/arrays/base.py:804(astype)
+       21    0.022    0.001    0.022    0.001 /opt/venv/lib/python3.12/site-packages/pyarrow/compute.py:349(cast)
+    99897    0.021    0.000    0.021    0.000 /opt/venv/lib/python3.12/site-packages/pyarrow/types.py:269(is_timestamp)
+        1    0.000    0.000    0.021    0.021 /opt/venv/lib/python3.12/site-packages/pandas/core/generic.py:6348(astype)
+
+

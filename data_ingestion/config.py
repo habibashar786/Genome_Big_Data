@@ -18,11 +18,17 @@ load_dotenv()
 
 # Repository root = two levels up from this file (data_ingestion/config.py -> repo root)
 REPO_ROOT = Path(__file__).resolve().parent.parent
+_configured_data_lake_root = Path(os.getenv("GENOMEFLOW_DATA_LAKE_ROOT", "./data_lake"))
+DATA_LAKE_ROOT = (
+    _configured_data_lake_root
+    if _configured_data_lake_root.is_absolute()
+    else REPO_ROOT / _configured_data_lake_root
+)
 
 
 @dataclass(frozen=True)
 class Settings:
-    data_lake_root: Path = REPO_ROOT / os.getenv("GENOMEFLOW_DATA_LAKE_ROOT", "./data_lake").lstrip("./")
+    data_lake_root: Path = DATA_LAKE_ROOT
     ensembl_rest_base_url: str = os.getenv("ENSEMBL_REST_BASE_URL", "https://rest.ensembl.org")
     ncbi_api_key: str = os.getenv("NCBI_API_KEY", "")
     clinvar_variant_summary_url: str = os.getenv(

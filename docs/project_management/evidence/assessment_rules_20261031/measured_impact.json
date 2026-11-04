@@ -1,0 +1,16 @@
+{
+  "explicit_tokens": 51,
+  "explicit_variants": 47,
+  "distinct_symbols": 39,
+  "symbol_groups_with_hgnc_local_target": 2,
+  "full_relationships": 508451,
+  "identity_issue_relationships": 803,
+  "variants_with_identity_issues_full_population": 686,
+  "identity_states": {
+    "identified": 507648,
+    "conflict": 556,
+    "missing": 247
+  },
+  "scope": "counterfactual full-population identity accounting with technical candidates; no approval",
+  "legacy_gate_changed": false
+}

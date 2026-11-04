@@ -1,0 +1,90 @@
+{
+  "scientific_approval": false,
+  "gate_blocked": true,
+  "approval_target_sha256": "5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c",
+  "packet_sha256": "b06acf04f7bbd60e623443ea1027252b6f80acb7fff008de3d3519c24bfd5b7d",
+  "execution_receipt_sha256": "39bb98121d14b318cfd2f4827bf652c441e4ddc2c7f2bfb58ccf377bd946bd80",
+  "instructions": "Return a new named, dated, reasoned record with exact scope/restrictions and evidence bindings. No implicit activation.",
+  "scientific_decisions": {
+    "SCI-01": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-02": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-03": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-04": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-05": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-06": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    }
+  },
+  "release_decisions": [
+    {
+      "id": "SEC-OS-01",
+      "required_decision": "Independent disposition of vendor-reported unfixed high zlib finding/applicability discrepancy",
+      "reviewer": null,
+      "decision": null,
+      "date": null
+    },
+    {
+      "id": "SEC-OS-02",
+      "required_decision": "Supported musl fixed build/rescan or independent security disposition; pinned repositories offer r3, scanner fixed r6",
+      "reviewer": null,
+      "decision": null,
+      "date": null
+    },
+    {
+      "id": "SEC-OS-03",
+      "required_decision": "Independent assessment of the other 27 remaining Debian advisories",
+      "reviewer": null,
+      "decision": null,
+      "date": null
+    },
+    {
+      "id": "A11Y-NATIVE-01",
+      "required_decision": "Native second-browser and actual spoken screen-reader acceptance; app approval timed out",
+      "reviewer": null,
+      "decision": null,
+      "date": null
+    },
+    {
+      "id": "A11Y-LEGACY-01",
+      "required_decision": "Manual/pixel narrow legacy-table contrast and focus acceptance across scrolling",
+      "reviewer": null,
+      "decision": null,
+      "date": null
+    },
+    {
+      "id": "PERF-COLD-01",
+      "required_decision": "Intended-host cold-load and soak acceptance retaining the initial 5.197 second miss",
+      "reviewer": null,
+      "decision": null,
+      "date": null
+    }
+  ]
+}

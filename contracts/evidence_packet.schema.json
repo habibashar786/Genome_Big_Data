@@ -1,0 +1,68 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://genomeflow.local/schemas/evidence-packet/v1",
+  "title": "GenomeFlow Evidence Packet",
+  "description": "Required handoff record for governed additive extensions.",
+  "type": "object",
+  "required": [
+    "schema_version", "packet_id", "created_at_utc", "stage", "status",
+    "input_artifacts", "output_artifacts", "provenance", "quality_gates",
+    "limitations", "owner", "review"
+  ],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "packet_id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]+$"},
+    "created_at_utc": {"type": "string", "format": "date-time"},
+    "stage": {"enum": ["contract", "data", "evidence", "model", "xai", "generation", "api_ui", "quality"]},
+    "status": {"enum": ["draft", "passed", "blocked", "rejected", "superseded"]},
+    "input_artifacts": {"type": "array", "items": {"$ref": "#/$defs/artifact"}},
+    "output_artifacts": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/artifact"}},
+    "provenance": {
+      "type": "object",
+      "required": ["source_type", "source_version", "retrieved_at_utc", "license_or_access"],
+      "properties": {
+        "source_type": {"enum": ["public", "synthetic", "licensed", "internal-derived"]},
+        "source_version": {"type": "string"},
+        "retrieved_at_utc": {"type": "string", "format": "date-time"},
+        "license_or_access": {"type": "string"},
+        "citations": {"type": "array", "items": {"type": "string", "format": "uri"}}
+      }
+    },
+    "quality_gates": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["name", "status", "evidence"],
+        "properties": {
+          "name": {"enum": ["provenance", "schema_data_quality", "reproducibility", "evaluation", "xai_fidelity", "generation_constraints", "safety_claims", "presentation"]},
+          "status": {"enum": ["passed", "failed", "not_applicable"]},
+          "evidence": {"type": "string"}
+        }
+      }
+    },
+    "limitations": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+    "owner": {"type": "string"},
+    "review": {
+      "type": "object",
+      "required": ["independent_reviewer", "decision"],
+      "properties": {
+        "independent_reviewer": {"type": "string"},
+        "decision": {"enum": ["approved", "blocked", "rejected", "pending"]},
+        "notes": {"type": "string"}
+      }
+    }
+  },
+  "$defs": {
+    "artifact": {
+      "type": "object",
+      "required": ["uri", "sha256", "kind"],
+      "properties": {
+        "uri": {"type": "string"},
+        "sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+        "kind": {"type": "string"},
+        "run_id": {"type": "string"}
+      }
+    }
+  }
+}

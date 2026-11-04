@@ -1,0 +1,110 @@
+{
+  "date": "2026-10-26",
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "prior_packet": {
+    "path": "docs\\project_management\\evidence\\context_combined_os_20261026\\scientific_evidence_packet.json",
+    "sha256": "c9c16a3a6fee5a2e26c9e9bd999bec2fa4f61ef258f61a4d5b3628c5e19a5145"
+  },
+  "scientific_decisions": {
+    "SCI-01": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-02": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-03": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-04": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-05": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-06": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    }
+  },
+  "timestamp_findings": {
+    "trace_file": "browser-audit-1793042666287615100.json",
+    "version": "activation-replay-v2",
+    "final_observed_url": "http://127.0.0.1:5184/",
+    "focus_reset_to_skip_ms": 1793042603608,
+    "focus_reset_after_result_ms": 458,
+    "next_recorded_tab_after_reset_ms": 19298,
+    "focus_reset_correlated_action": {
+      "inside_action_or_100ms_delivery_window": [],
+      "prior_action": "narrator-enter-submit",
+      "ms_after_prior_action": 941
+    },
+    "observed_requests": [
+      {
+        "offset": 0,
+        "started_ms": 93727.70000004768,
+        "finished_ms": 94145
+      },
+      {
+        "offset": 0,
+        "started_ms": 93728,
+        "finished_ms": 94171.20000004768
+      }
+    ],
+    "interpretation": "Focus was already on Skip before the later Tab; Tab then reached Discover. Actor causing intervening focus/reset and navigation is not established. No unsupported root-cause or clean-acceptance claim.",
+    "gate_blocked": true,
+    "scientific_approval": false
+  },
+  "open_findings": [
+    "A11Y-COMBINED-01",
+    "A11Y-COMBINED-02"
+  ],
+  "runtime_application_changed": false,
+  "combined_acceptance": false,
+  "independent_release_approval": false,
+  "artifact_sha256": {
+    "api_service.json": "1bb3693ea0a3a78c069dd741f66358772b1eb15b3729a43117f2777930b1878e",
+    "browser-audit-1793042510361864200.json": "5d804efcad095675ec039be46fc1f27720dd6593227870038c2b1083d1581bb3",
+    "browser-audit-1793042511223935700.json": "f37ce7d6b0067d39dfb8c0bac118e303b46e6ebecd4ad036b44f1109394bb254",
+    "browser-audit-1793042550585349200.json": "c0ee70b98692601f81acf8401e18dfdb0798d85d20c0ea04dcc2ecc1f694553d",
+    "browser-audit-1793042572018595000.json": "fc4a86a5d50f737501d0c44be4962db74fba427214c485b8517f29e50a0db114",
+    "browser-audit-1793042580065154800.json": "5fd3010ea181963e5b5080e2784c2eae1de75c2fd2ae4e34e7dbfdbe31fe702c",
+    "browser-audit-1793042597695638500.json": "195f2b0388428412e2a0471dcc5f957c42598261ba9547ae1649a1c55ae38c19",
+    "browser-audit-1793042598533946300.json": "38b3ed36135c23f2b5d9aaac7f57f8c5cb35900954b7fa884ff7fdfdfa2707b0",
+    "browser-audit-1793042603102002700.json": "63b2ef232536af2faca58d3fa507b6b5c960a8dd190a88058198ca22f6956c7c",
+    "browser-audit-1793042603561208400.json": "be25f8c4c642804b69664adeeeac1acd83095399577803d2671bf15ff1abf749",
+    "browser-audit-1793042604025936400.json": "c71793b162b1be034d0f9f20ddb290a72a3f0cb0256abf547b004e6cd5d7f94b",
+    "browser-audit-1793042606226747700.json": "2820494b724dd5d23633480957613e23d46bd96aa6baa5c05534a810975ac597",
+    "browser-audit-1793042623554228800.json": "f4fb58911fc8d612f08c53ee6d06c8e6dc9cb79407b58947bdb97ea00f4bceca",
+    "browser-audit-1793042624254740700.json": "88a525e8a252cc57d331e00ae708ef10bf5a8ef8e39cca69fbad8449a5970ce2",
+    "browser-audit-1793042628280314300.json": "9f12be316f106bd2f2086d34e432b3e09a79458bdf0be0b0bfce0b1eeb408e2c",
+    "browser-audit-1793042666287615100.json": "316f0b8f6a08e2dfc51524e02137ecc38892e0a05f0a36ae9462a271c88b0e35",
+    "browser-audit-1793042732806651300.json": "6af1f538be0503d6b3c510163dbf88097f4f084240111ae3f3ff22584e0ed6a9",
+    "focus-harness-v2.js": "faa8119eccd3a184a6f3bc6015b62ee2bacd64938da19c2e2485b6d1ecb863bd",
+    "isolation_verification.json": "6d37477b83eacb357e5e5eb3173a91a4e5f4f3a5387f19b3f4d982b73258c828",
+    "narrator-mode.json": "b6b8ccdf020e7a8dec90173ad56fafc522a04c0cbf9743a3d172a40a373250d6",
+    "native-actions.json": "462c810600d29d2737a582bd828d8379223474b4b1d854f44dd94f43dd40f62f",
+    "review_findings.json": "2343e7447fc5a13b98b3fcb47ba2961c771c4660853021145d02f03dff1f3d10",
+    "timestamp-correlation.json": "21b0c0c5f78870d6cf3cf04bed1fa1ca7801f298dc6e41043973200d78a3c95b",
+    "source\\scripts\\analyze_activation_replay_20261026.py": "e05590af4e67f35cae5ba59bae013c8aaadc4e589d0fa1037ccdabd29f6e3134",
+    "source\\scripts\\seal_activation_replay_20261026.py": "dd5b3be837b47bae0680d4c9d7162b387198dd110b1b97c0437fe0b26e203b15",
+    "source\\frontend\\src\\browserReviewAudit.js": "932cf1bd490e238ba3ac0f033ebcab37382549ebd3ad7db39426e8aae1004c7b"
+  }
+}

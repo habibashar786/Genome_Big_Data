@@ -1,0 +1,56 @@
+{
+  "scope": "in-process full application HTTP and staged filesystem rehearsal; no live activation or database migration",
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "checks": [
+    "haplotype: API, all pages and complete export equivalent",
+    "included: API, all pages and complete export equivalent",
+    "empty: API, all pages and complete export equivalent",
+    "conflict: API, all pages and complete export equivalent",
+    "paginated: API, all pages and complete export equivalent",
+    "Disable rollback: API and export fail closed",
+    "Bad manifest pin: warm-cache API and export fail closed",
+    "Cold restore: byte-equivalent JSON payload"
+  ],
+  "source_and_serving_pins_unchanged": {
+    ".tools\\population-shapes-20261024\\annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+    ".tools\\population-shapes-20261024\\relationships.parquet": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1",
+    ".tools\\population-shapes-20261024\\validation_summary.json": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6",
+    ".tools\\population-shapes-20261024\\multi_locus_investigation.json": "f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5",
+    ".tools\\identity-423-20261031\\candidate_relationships.parquet": "55d74ea657ab310101134104bd30d6d0ce849b16bb36f411795ed6d1db7021e7",
+    "contracts\\source_annotation_review_candidate.json": "2bdca798d74e0553cf92fa07eb480f368f7988473ba581511cfd16b65460c188",
+    "contracts\\gene_reconciliation_policy.json": "d6ade2f127857b80ca867fea6a2752090d7acab618f47d348a4ba1f9faaa2278",
+    "data_lake\\gold\\dim_chromosome.parquet": "0ea142af4ac90b7b30bafaba5c0ea3dfd17ba49cf445ee1118b64be0cf1714eb",
+    "data_lake\\gold\\dim_gene.parquet": "6cc3df038b8d2eeed9a2761bce6d1efce7c3bd467052a897c3aedaa489749c55",
+    "data_lake\\gold\\dim_study.parquet": "5afeda56c609bc9a337e29306c29420f6f054f5f49a73c19e9d0b4da2335c758",
+    "data_lake\\gold\\dim_subject.parquet": "35f90467ada419b2d7e14f1507988a52c498f34092ab28bef06bf78902f28498",
+    "data_lake\\gold\\dim_tissue.parquet": "6e7c493c6d4fc714be06adc643324d8cfe7f5fcc429c7d1297a601334182742b",
+    "data_lake\\gold\\fact_clinical_observation.parquet": "67db0ea0a160bd9275a96f906d638bd7caf2af49127038050b53e61f10b8c8a3",
+    "data_lake\\gold\\fact_expression.parquet": "3f87225d6a86574dad24883fbbc513b12da6485c18f86451ae7b4dc471417f6a",
+    "data_lake\\gold\\fact_mutation.parquet": "f2a2ada0c6e69bf5b88757459d5dfee63a8631c9727a2bcd7efc7c2e14cb79a4",
+    "data_lake\\gold\\fact_variant.parquet": "325017b60202b783cefbd3ab765cba1cd365f60a3fd2c46ed9c429a11d8000e2",
+    "data_lake\\gold\\analytics\\chromosome_variant_density.parquet": "5a7c44358c5e858417ecf68278874aa4c3650ea95fd394a2c405d45e40fac83f",
+    "data_lake\\gold\\analytics\\clinical_attribute_coverage.parquet": "7cce9b54cda73fd1cb1be6922248d1cf56f2a16600deca7897ec12da4d5bb2b9",
+    "data_lake\\gold\\analytics\\cross_study_driver_gene_comparison.parquet": "b2f22d8bebf9c82d94198b60cd4dcca92d8dc23c830ec10577a39ac5616cbf9b",
+    "data_lake\\gold\\analytics\\gene_cross_fact_rollup.parquet": "3dc33743ddc9cb56ec12aeb2d875b1ebe4711ed5d14818c1acc8461cb27a2c45",
+    "data_lake\\gold\\analytics\\study_cohort_summary.parquet": "7a3b02520b6d890388fc15d67ea483c1ccd11013aac98e5828f74ffcc55e77e0",
+    "data_lake\\gold\\analytics\\survival_by_mutation_status.parquet": "7e0c0d78ca955d0d0d9f66c8942c37fd873e163a98ad8282150243fa8d744f4d",
+    "data_lake\\gold\\analytics\\tissue_expression_profile.parquet": "b2a1046dbc51cda1fcd21827dd392f3045a14903ed35a5549e5ad86bf8a5d254",
+    "data_lake\\gold\\analytics\\tissue_specificity_index.parquet": "696ace21211c2565a6d61fb4016ba0f80878dc405ac071bb69e4a5ccb650cdd2"
+  },
+  "process_configuration_restored": true,
+  "candidate_identity_states": {
+    "identified": 507648,
+    "conflict": 556,
+    "missing": 247
+  },
+  "stage_manifest_sha256": "95f82b6926b8605923712fe48fc0e34a6535e3625221e1d369332dade216a2a0",
+  "artifacts": {
+    "api_cases.json": "60b3ba171c66207dd420cd000cee38919e6e9ff55a308259398ca99f626d8e44",
+    "conflict.json": "4309d1d82e33444ceb1f875f94a29c4e42a9efe03c5dab92dbd7a5d5eb9258b8",
+    "empty.json": "787c77eeba2cdb85ca983d241719f29dbbb14669f437d224d70f940cc03a06f2",
+    "haplotype.json": "1ba5230b8382a87d811c53a1fb84c52c1066661a8ff91c15c50773aaf3b191f8",
+    "included.json": "e6676222a139296b4802e4b090f89b203f26d3b4387a32490a4f48b013662c0b",
+    "paginated.json": "60b3aaa5f9fb78488d518023f9970fe22134af1969644a16f18689d7da052f43"
+  }
+}

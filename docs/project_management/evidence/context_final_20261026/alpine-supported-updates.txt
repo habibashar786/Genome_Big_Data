@@ -1,0 +1,10 @@
+v3.24.3-46-gc65a7b3f6d6 [https://dl-cdn.alpinelinux.org/alpine/v3.24/main]
+v3.24.3-51-gb02712468d0 [https://dl-cdn.alpinelinux.org/alpine/v3.24/community]
+OK: 28669 distinct packages available
+Installed:                                Available:
+musl policy:
+  1.2.6-r3:
+    lib/apk/db/installed
+    https://dl-cdn.alpinelinux.org/alpine/v3.24/main
+
+STDERR:

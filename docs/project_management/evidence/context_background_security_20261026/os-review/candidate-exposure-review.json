@@ -1,0 +1,12 @@
+{
+  "python_zlib_runtime": "1.3.1",
+  "files_parsed": 47,
+  "imports_requiring_review": [
+    {
+      "path": "/app/ml/reproducibility.py",
+      "line": 7,
+      "module": "subprocess"
+    }
+  ],
+  "scope": "First-party Python imports only; not proof of native-library reachability or non-applicability."
+}

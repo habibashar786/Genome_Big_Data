@@ -1,0 +1,14 @@
+{
+  "args": [
+    "docker",
+    "scout",
+    "cves",
+    "--format",
+    "sarif",
+    "--output",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\context-background-os-20261026\\frontend-fixed-fresh.sarif.json",
+    "local://sha256:98e7c4763386b60dad7a575433f4a593ce29411d1febacd559046c60a491a4ff"
+  ],
+  "returncode": 0,
+  "unfiltered": true
+}

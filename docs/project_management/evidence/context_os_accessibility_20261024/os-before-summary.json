@@ -1,0 +1,2034 @@
+{
+  "api": {
+    "count": 68,
+    "severity": {
+      "LOW": 50,
+      "MEDIUM": 9,
+      "HIGH": 9
+    },
+    "fixed_available": 0,
+    "findings": [
+      {
+        "id": "CVE-2005-2541",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/tar@1.34%2Bdfsg-1.2%2Bdeb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2007-5686",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/shadow@1%3A4.13%2Bdfsg1-1%2Bdeb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2010-0928",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/openssl@3.0.22-1~deb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2010-4756",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2011-3374",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/apt@2.6.1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2011-3389",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2011-4116",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/perl@5.36.0-7%2Bdeb12u4?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2013-4392",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/systemd@252.39-1~deb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2017-18018",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/coreutils@9.1-1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2018-20796",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2018-5709",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2018-6829",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/libgcrypt20@1.10.1-3%2Bdeb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2019-1010022",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2019-1010023",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2019-1010024",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2019-1010025",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2019-9192",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2021-45346",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2022-0563",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2022-27943",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/gcc-12@12.2.0-14%2Bdeb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2022-3219",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/gnupg2@2.2.40-1.1%2Bdeb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2023-31437",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/systemd@252.39-1~deb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2023-31438",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/systemd@252.39-1~deb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2023-31439",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/systemd@252.39-1~deb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2023-31486",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/perl@5.36.0-7%2Bdeb12u4?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2024-2236",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/libgcrypt20@1.10.1-3%2Bdeb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2024-26458",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2024-26461",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2025-14104",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2025-27587",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/openssl@3.0.22-1~deb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2025-29088",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2025-52099",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2025-5278",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/coreutils@9.1-1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2025-70873",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/sqlite3@3.40.1-2%2Bdeb12u2?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-102473",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/dash@0.5.12-2?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-102474",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/dash@0.5.12-2?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-11850",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/krb5@1.20.1-2%2Bdeb12u5?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-53910",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/diffutils@1%3A3.8-4?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-56391",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/coreutils@9.1-1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-56392",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/coreutils@9.1-1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-67693",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-88647",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-88648",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-95184",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-95209",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-95210",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/gnutls28@3.7.9-2%2Bdeb12u7?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-95818",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-54872",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/openssl@3.0.22-1~deb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-77696",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/openssl@3.0.22-1~deb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-97399",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2025-45582",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/tar@1.34%2Bdfsg-1.2%2Bdeb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-35189",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/openssl@3.0.22-1~deb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-75805",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/openssl@3.0.22-1~deb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-75806",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/openssl@3.0.22-1~deb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-85977",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/libtirpc@1.3.3%2Bds-1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-15534",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/perl@5.36.0-7%2Bdeb12u4?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-86805",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/glibc@2.36-9%2Bdeb12u14?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-85231",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/libtirpc@1.3.3%2Bds-1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-13595",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-53613",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-78409",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-82560",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/perl@5.36.0-7%2Bdeb12u4?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-78410",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-78408",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-53615",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-84782",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/openssl@3.0.22-1~deb12u1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-85091",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/zlib@1%3A1.2.13.dfsg-1?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      },
+      {
+        "id": "CVE-2026-76642",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:deb/debian/util-linux@2.38.1-5%2Bdeb12u3?os_distro=bookworm&os_name=debian&os_version=12"
+        ]
+      }
+    ]
+  },
+  "frontend": {
+    "count": 183,
+    "severity": {
+      "UNSPECIFIED": 17,
+      "LOW": 25,
+      "MEDIUM": 64,
+      "HIGH": 61,
+      "CRITICAL": 16
+    },
+    "fixed_available": 140,
+    "findings": [
+      {
+        "id": "CVE-2026-107891",
+        "severity": "UNSPECIFIED",
+        "fixed_version": "1.2.5-r12",
+        "packages": [
+          "pkg:apk/alpine/musl@1.2.5-r9?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-1965_1",
+        "severity": "UNSPECIFIED",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-1965_2",
+        "severity": "UNSPECIFIED",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-46675",
+        "severity": "UNSPECIFIED",
+        "fixed_version": "1.6.59-r0",
+        "packages": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-56131",
+        "severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-56132",
+        "severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-56403",
+        "severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-56404",
+        "severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-56405",
+        "severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-56406",
+        "severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-56407",
+        "severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-56408",
+        "severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-56409",
+        "severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-56410",
+        "severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-56411",
+        "severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-56412",
+        "severity": "UNSPECIFIED",
+        "fixed_version": "2.8.2-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-58055",
+        "severity": "UNSPECIFIED",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/nghttp2@1.64.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-9165",
+        "severity": "LOW",
+        "fixed_version": "4.7.1-r0",
+        "packages": [
+          "pkg:apk/alpine/tiff@4.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-34743",
+        "severity": "LOW",
+        "fixed_version": "5.8.3-r0",
+        "packages": [
+          "pkg:apk/alpine/xz@5.6.3-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-11979",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-8732",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-8961",
+        "severity": "LOW",
+        "fixed_version": "4.7.1-r0",
+        "packages": [
+          "pkg:apk/alpine/tiff@4.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2024-58251",
+        "severity": "LOW",
+        "fixed_version": "1.37.0-r14",
+        "packages": [
+          "pkg:apk/alpine/busybox@1.37.0-r12?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-6170",
+        "severity": "LOW",
+        "fixed_version": "2.13.9-r0",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-32415",
+        "severity": "LOW",
+        "fixed_version": "2.13.4-r6",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-24515",
+        "severity": "LOW",
+        "fixed_version": "2.7.4-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-27171",
+        "severity": "LOW",
+        "fixed_version": "1.3.2-r0",
+        "packages": [
+          "pkg:apk/alpine/zlib@1.3.1-r2?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-32778",
+        "severity": "LOW",
+        "fixed_version": "2.7.5-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-41080",
+        "severity": "LOW",
+        "fixed_version": "2.8.1-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-45186",
+        "severity": "LOW",
+        "fixed_version": "2.8.1-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-86137",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-86141",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-89156",
+        "severity": "LOW",
+        "fixed_version": "10.43-r1",
+        "packages": [
+          "pkg:apk/alpine/pcre2@10.43-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-15224",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-46394",
+        "severity": "LOW",
+        "fixed_version": "1.37.0-r14",
+        "packages": [
+          "pkg:apk/alpine/busybox@1.37.0-r12?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-0989",
+        "severity": "LOW",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-42768",
+        "severity": "LOW",
+        "fixed_version": "3.3.7-r1",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-42770",
+        "severity": "LOW",
+        "fixed_version": "3.3.7-r1",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-54872",
+        "severity": "LOW",
+        "fixed_version": "3.3.7-r2",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-54875",
+        "severity": "LOW",
+        "fixed_version": "3.3.7-r2",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-77696",
+        "severity": "LOW",
+        "fixed_version": "3.3.7-r2",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-89160",
+        "severity": "LOW",
+        "fixed_version": "10.43-r1",
+        "packages": [
+          "pkg:apk/alpine/pcre2@10.43-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-69418",
+        "severity": "MEDIUM",
+        "fixed_version": "3.3.6-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-32776",
+        "severity": "MEDIUM",
+        "fixed_version": "2.7.5-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-32777",
+        "severity": "MEDIUM",
+        "fixed_version": "2.7.5-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-10966",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-48174",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/libavif@1.0.4-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-48175",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/libavif@1.0.4-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-22184",
+        "severity": "MEDIUM",
+        "fixed_version": "1.3.2-r0",
+        "packages": [
+          "pkg:apk/alpine/zlib@1.3.1-r2?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-68160",
+        "severity": "MEDIUM",
+        "fixed_version": "3.3.6-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-27456",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/util-linux@2.40.4-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-5025",
+        "severity": "MEDIUM",
+        "fixed_version": "8.14.0-r0",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-45446",
+        "severity": "MEDIUM",
+        "fixed_version": "3.3.7-r1",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-6042",
+        "severity": "MEDIUM",
+        "fixed_version": "1.2.5-r10",
+        "packages": [
+          "pkg:apk/alpine/musl@1.2.5-r9?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-50219",
+        "severity": "MEDIUM",
+        "fixed_version": "2.8.2-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-76957",
+        "severity": "MEDIUM",
+        "fixed_version": "2.8.4-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-34757",
+        "severity": "MEDIUM",
+        "fixed_version": "1.6.57-r0",
+        "packages": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-10148",
+        "severity": "MEDIUM",
+        "fixed_version": "8.14.1-r2",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-14524",
+        "severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-14819",
+        "severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-15079",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-22796",
+        "severity": "MEDIUM",
+        "fixed_version": "3.3.6-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-23865",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/freetype@2.13.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-35189",
+        "severity": "MEDIUM",
+        "fixed_version": "3.3.7-r2",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-3783",
+        "severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-6429",
+        "severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-7168",
+        "severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-75804",
+        "severity": "MEDIUM",
+        "fixed_version": "3.3.7-r2",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-75805",
+        "severity": "MEDIUM",
+        "fixed_version": "3.3.7-r2",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-75806",
+        "severity": "MEDIUM",
+        "fixed_version": "3.3.7-r2",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-40930",
+        "severity": "MEDIUM",
+        "fixed_version": "1.6.59-r0",
+        "packages": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-22795",
+        "severity": "MEDIUM",
+        "fixed_version": "3.3.6-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-4367",
+        "severity": "MEDIUM",
+        "fixed_version": "3.5.19-r0",
+        "packages": [
+          "pkg:apk/alpine/libxpm@3.5.17-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-32414",
+        "severity": "MEDIUM",
+        "fixed_version": "2.13.4-r6",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-86144",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-89157",
+        "severity": "MEDIUM",
+        "fixed_version": "10.43-r1",
+        "packages": [
+          "pkg:apk/alpine/pcre2@10.43-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-13034",
+        "severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-15468",
+        "severity": "MEDIUM",
+        "fixed_version": "3.3.6-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-62408",
+        "severity": "MEDIUM",
+        "fixed_version": "1.34.6-r0",
+        "packages": [
+          "pkg:apk/alpine/c-ares@1.34.5-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-66199",
+        "severity": "MEDIUM",
+        "fixed_version": "3.3.6-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-9232",
+        "severity": "MEDIUM",
+        "fixed_version": "3.3.5-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-34085",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/fontconfig@2.15.0-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-42766",
+        "severity": "MEDIUM",
+        "fixed_version": "3.3.7-r1",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-4873",
+        "severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-6253",
+        "severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-76956",
+        "severity": "MEDIUM",
+        "fixed_version": "2.8.4-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-64505",
+        "severity": "MEDIUM",
+        "fixed_version": "1.6.53-r0",
+        "packages": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-64506",
+        "severity": "MEDIUM",
+        "fixed_version": "1.6.53-r0",
+        "packages": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-22695",
+        "severity": "MEDIUM",
+        "fixed_version": "1.6.54-r0",
+        "packages": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-14017",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-4947",
+        "severity": "MEDIUM",
+        "fixed_version": "8.14.0-r0",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-60876",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/busybox@1.37.0-r12?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-9231",
+        "severity": "MEDIUM",
+        "fixed_version": "3.3.5-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-1965",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-3784",
+        "severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-5545",
+        "severity": "MEDIUM",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-6732",
+        "severity": "MEDIUM",
+        "fixed_version": "2.13.9-r1",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-8458",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-89158",
+        "severity": "MEDIUM",
+        "fixed_version": "10.43-r1",
+        "packages": [
+          "pkg:apk/alpine/pcre2@10.43-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-41989",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/libgcrypt@1.10.3-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-22801",
+        "severity": "MEDIUM",
+        "fixed_version": "1.6.54-r0",
+        "packages": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-25210",
+        "severity": "MEDIUM",
+        "fixed_version": "2.7.4-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-86138",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-86139",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-86142",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-86143",
+        "severity": "MEDIUM",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-64720",
+        "severity": "HIGH",
+        "fixed_version": "1.6.53-r0",
+        "packages": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-65018",
+        "severity": "HIGH",
+        "fixed_version": "1.6.53-r0",
+        "packages": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-66293",
+        "severity": "HIGH",
+        "fixed_version": "1.6.53-r0",
+        "packages": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-9080",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-69419",
+        "severity": "HIGH",
+        "fixed_version": "3.3.6-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-13608",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-89161",
+        "severity": "HIGH",
+        "fixed_version": "10.43-r1",
+        "packages": [
+          "pkg:apk/alpine/pcre2@10.43-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-9547",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-49795",
+        "severity": "HIGH",
+        "fixed_version": "2.13.9-r0",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-5399",
+        "severity": "HIGH",
+        "fixed_version": "8.14.1-r0",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-59375",
+        "severity": "HIGH",
+        "fixed_version": "2.7.2-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-6021",
+        "severity": "HIGH",
+        "fixed_version": "2.13.9-r0",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-69420",
+        "severity": "HIGH",
+        "fixed_version": "3.3.6-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-69421",
+        "severity": "HIGH",
+        "fixed_version": "3.3.6-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-9086",
+        "severity": "HIGH",
+        "fixed_version": "8.14.1-r2",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-9230",
+        "severity": "HIGH",
+        "fixed_version": "3.3.5-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-12064",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-27135",
+        "severity": "HIGH",
+        "fixed_version": "1.68.1",
+        "packages": [
+          "pkg:apk/alpine/nghttp2@1.64.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-28388",
+        "severity": "HIGH",
+        "fixed_version": "3.3.7-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-28389",
+        "severity": "HIGH",
+        "fixed_version": "3.3.7-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-28390",
+        "severity": "HIGH",
+        "fixed_version": "3.3.7-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-31790",
+        "severity": "HIGH",
+        "fixed_version": "3.3.7-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-33416",
+        "severity": "HIGH",
+        "fixed_version": "1.6.56-r0",
+        "packages": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-33630",
+        "severity": "HIGH",
+        "fixed_version": "1.34.8-r0",
+        "packages": [
+          "pkg:apk/alpine/c-ares@1.34.5-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-34183",
+        "severity": "HIGH",
+        "fixed_version": "3.3.7-r1",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-3805",
+        "severity": "HIGH",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-45445",
+        "severity": "HIGH",
+        "fixed_version": "3.3.7-r1",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-5773",
+        "severity": "HIGH",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-6276",
+        "severity": "HIGH",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-63072",
+        "severity": "HIGH",
+        "fixed_version": "3.3.7-r1",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-63076",
+        "severity": "HIGH",
+        "fixed_version": "3.3.7-r1",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-72897",
+        "severity": "HIGH",
+        "fixed_version": "3.3.7-r2",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-80229",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-80230",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-80231",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-80255",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-82208",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-84784",
+        "severity": "HIGH",
+        "fixed_version": "3.3.7-r2",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-8932",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-9076",
+        "severity": "HIGH",
+        "fixed_version": "3.3.7-r1",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-9545",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-103111",
+        "severity": "HIGH",
+        "fixed_version": "10.43-r1",
+        "packages": [
+          "pkg:apk/alpine/pcre2@10.43-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-33636",
+        "severity": "HIGH",
+        "fixed_version": "1.6.56-r0",
+        "packages": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-4775",
+        "severity": "HIGH",
+        "fixed_version": "4.7.2-r0",
+        "packages": [
+          "pkg:apk/alpine/tiff@4.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-86140",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-28387",
+        "severity": "HIGH",
+        "fixed_version": "3.3.7-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-40200",
+        "severity": "HIGH",
+        "fixed_version": "1.2.5-r11",
+        "packages": [
+          "pkg:apk/alpine/musl@1.2.5-r9?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-8286",
+        "severity": "HIGH",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-92392",
+        "severity": "HIGH",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-102633",
+        "severity": "HIGH",
+        "fixed_version": "2.9.0-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-82209",
+        "severity": "HIGH",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-84782",
+        "severity": "HIGH",
+        "fixed_version": "3.3.7-r2",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-86145",
+        "severity": "HIGH",
+        "fixed_version": "10.43-r1",
+        "packages": [
+          "pkg:apk/alpine/pcre2@10.43-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-25646",
+        "severity": "HIGH",
+        "fixed_version": "1.6.55-r0",
+        "packages": [
+          "pkg:apk/alpine/libpng@1.6.47-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-77214",
+        "severity": "HIGH",
+        "fixed_version": "2.9.0-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-85091",
+        "severity": "HIGH",
+        "fixed_version": "1.3.2-r1",
+        "packages": [
+          "pkg:apk/alpine/zlib@1.3.1-r2?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-66046",
+        "severity": "HIGH",
+        "fixed_version": "2.8.4-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-76641",
+        "severity": "HIGH",
+        "fixed_version": "2.8.4-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-93990",
+        "severity": "HIGH",
+        "fixed_version": "2.8.5-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-15467",
+        "severity": "HIGH",
+        "fixed_version": "3.3.6-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-45447",
+        "severity": "HIGH",
+        "fixed_version": "3.3.7-r1",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-49794",
+        "severity": "CRITICAL",
+        "fixed_version": "2.13.9-r0",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2025-49796",
+        "severity": "CRITICAL",
+        "fixed_version": "2.13.9-r0",
+        "packages": [
+          "pkg:apk/alpine/libxml2@2.13.4-r5?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-18924",
+        "severity": "CRITICAL",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-34182",
+        "severity": "CRITICAL",
+        "fixed_version": "3.3.7-r1",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-75803",
+        "severity": "CRITICAL",
+        "fixed_version": "3.3.7-r1",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-8924",
+        "severity": "CRITICAL",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-8926",
+        "severity": "CRITICAL",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-8927",
+        "severity": "CRITICAL",
+        "fixed_version": "8.14.1-r3",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-111497",
+        "severity": "CRITICAL",
+        "fixed_version": "1.1.1-r0",
+        "packages": [
+          "pkg:apk/alpine/brotli@1.1.0-r2?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-10536",
+        "severity": "CRITICAL",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-11856",
+        "severity": "CRITICAL",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-19931",
+        "severity": "CRITICAL",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-31789",
+        "severity": "CRITICAL",
+        "fixed_version": "3.3.7-r0",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-32767",
+        "severity": "CRITICAL",
+        "fixed_version": "2.7.5-r0",
+        "packages": [
+          "pkg:apk/alpine/expat@2.7.0-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-63073",
+        "severity": "CRITICAL",
+        "fixed_version": "3.3.7-r1",
+        "packages": [
+          "pkg:apk/alpine/openssl@3.3.3-r0?os_name=alpine&os_version=3.21"
+        ]
+      },
+      {
+        "id": "CVE-2026-9079",
+        "severity": "CRITICAL",
+        "fixed_version": "not fixed",
+        "packages": [
+          "pkg:apk/alpine/curl@8.12.1-r1?os_name=alpine&os_version=3.21"
+        ]
+      }
+    ]
+  }
+}

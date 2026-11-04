@@ -1,0 +1,7 @@
+{
+  "complete": true,
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "independent_security_approval": false,
+  "scope": "local isolated candidate; not external TLS/auth/rate-limit acceptance"
+}

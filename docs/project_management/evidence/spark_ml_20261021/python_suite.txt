@@ -1,0 +1,11 @@
+ Container genomeflow-pipeline-run-f75d8fb74792 Creating
+ Container genomeflow-pipeline-run-f75d8fb74792 Created
+........................................................................ [ 65%]
+......................................                                   [100%]
+=============================== warnings summary ===============================
+tests/test_mlops.py::test_mlops_logging_local_tracking_uri
+  /opt/venv/lib/python3.12/site-packages/mlflow/store/tracking/sqlalchemy_store.py:327: SADeprecationWarning: The ``noload`` loader strategy is deprecated and will be removed in a future release.  This option produces incorrect results by returning ``None`` for related items. (deprecated since: 2.1)
+    sqlalchemy.orm.configure_mappers()
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+110 passed, 1 warning in 62.33s (0:01:02)

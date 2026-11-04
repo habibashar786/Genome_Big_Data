@@ -1,0 +1,14 @@
+{
+  "date": "2026-10-21",
+  "archive": ".tools/checkpoints/genomeflow-source-20261021T101314411267Z.zip",
+  "archive_sha256": "a6c7aa5045f76c43034a48a330ef16cc6d9c7764d8ccee2f558253d735fb86f7",
+  "manifest": ".tools/checkpoints/genomeflow-source-20261021T101314411267Z.manifest.json",
+  "file_count": 220,
+  "restored_and_verified_files": 220,
+  "restore_directory": ".tools/restore-drills/v2_1_20261021",
+  "frontend_tests": 34,
+  "frontend_lint": "pass",
+  "frontend_build": "pass",
+  "checkpoint_script_ruff": "pass",
+  "scope": "Source recovery verified; no runtime/dependency/data recovery claim. Receipt created after archive capture."
+}

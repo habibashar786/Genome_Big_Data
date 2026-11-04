@@ -1,0 +1,124 @@
+{
+  "run_id": "scheduled__2026-10-23T00:00:00+00:00",
+  "mode": "fresh_bounded_live_fetch",
+  "sources": [
+    {
+      "source": "ensembl",
+      "retrieval_started_utc": "2026-10-23T12:28:35.832434+00:00",
+      "retrieved_utc": "2026-10-23T12:28:45.300721+00:00",
+      "mode": "live_fetch",
+      "hashes": {
+        "ingestion_date=2026-10-23/ensembl.parquet": "eaf7a313de527d72155a3b97ccd35684d33e1fc9ddd71eaac7556cd440840c93"
+      },
+      "rows": 78733,
+      "endpoint": "https://rest.ensembl.org",
+      "scope": "configured reference/studies/panel"
+    },
+    {
+      "source": "clinvar",
+      "retrieval_started_utc": "2026-10-23T12:31:15.430851+00:00",
+      "retrieved_utc": "2026-10-23T12:31:20.957012+00:00",
+      "mode": "live_fetch",
+      "hashes": {
+        "ingestion_date=2026-10-23/clinvar.parquet": "219ea22f518f31ec756be89128bbff0c82b08381d616e1bca6fc727d5760fa81"
+      },
+      "rows": 50000,
+      "endpoint": "https://ftp.ncbi.nlm.nih.gov/pub/clinvar/tab_delimited/variant_summary.txt.gz",
+      "scope": "50000 GRCh38 rows"
+    },
+    {
+      "source": "cbioportal_clinical",
+      "retrieval_started_utc": "2026-10-23T12:28:45.941221+00:00",
+      "retrieved_utc": "2026-10-23T12:28:51.242125+00:00",
+      "mode": "live_fetch",
+      "hashes": {
+        "ingestion_date=2026-10-23/cbioportal_clinical.parquet": "ddde5d217516ec74eb21fae2aa8c5067c93378483e2f48d6c1e6643006cd8de6"
+      },
+      "rows": 71571,
+      "endpoint": "https://www.cbioportal.org/api",
+      "scope": "configured reference/studies/panel"
+    },
+    {
+      "source": "cbioportal_mutation",
+      "retrieval_started_utc": "2026-10-23T12:28:51.841131+00:00",
+      "retrieved_utc": "2026-10-23T12:28:57.973519+00:00",
+      "mode": "live_fetch",
+      "hashes": {
+        "ingestion_date=2026-10-23/cbioportal_mutation.parquet": "5881b534a978b2ca9d8446ccf51d984626fe067407d2550995487ae9ddfed4b2"
+      },
+      "rows": 2250,
+      "endpoint": "https://www.cbioportal.org/api",
+      "scope": "configured reference/studies/panel"
+    },
+    {
+      "source": "gtex_expression",
+      "retrieval_started_utc": "2026-10-23T12:28:31.212816+00:00",
+      "retrieved_utc": "2026-10-23T12:28:34.574802+00:00",
+      "mode": "live_fetch",
+      "hashes": {
+        "ingestion_date=2026-10-23/gtex_expression.parquet": "19290851556c541da380e02a99cc6e57d160fe670dd0d1f3a2b1c459736378e8"
+      },
+      "rows": 56200,
+      "endpoint": "https://storage.googleapis.com/adult-gtex/bulk-gex/v8/rna-seq/GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct.gz",
+      "scope": "GTEx v8 tissue medians"
+    },
+    {
+      "source": "cbioportal_expression",
+      "retrieval_started_utc": "2026-10-23T12:31:21.799598+00:00",
+      "retrieved_utc": "2026-10-23T12:31:33.245081+00:00",
+      "mode": "live_fetch",
+      "hashes": {
+        "brca_tcga_pan_can_atlas_2018.json": "d1c774e4112c1ac454a1cae8e88440f8b22a80b87d7ae9a708e06b93d8ee571c",
+        "expression.parquet": "628c6b65097bd0443f9483b3727c19fcd8c0b91e5ea408335c89fddd211cae67",
+        "gbm_tcga_pan_can_atlas_2018.json": "0c5763de23e73930263235d0f437f04594eeea1302694b1f2b5682f61d47eafc",
+        "luad_tcga_pan_can_atlas_2018.json": "65c4379735202e640c60865ff802600da4fb72df815b1b614092cf9b835a3125",
+        "manifest.json": "4530a95cf0be407705c998df05c8c3ff981855abaf2fb23a0442dc9adc20d298",
+        "mutations.parquet": "5881b534a978b2ca9d8446ccf51d984626fe067407d2550995487ae9ddfed4b2"
+      },
+      "rows": 19272,
+      "endpoint": "https://www.cbioportal.org/api",
+      "unit": "RSEM_normalized"
+    },
+    {
+      "source": "hgnc_reference",
+      "retrieval_started_utc": "2026-10-23T12:31:34.889851+00:00",
+      "retrieved_utc": "2026-10-23T12:31:40.708123+00:00",
+      "mode": "live_fetch",
+      "hashes": {
+        "hgnc_complete_set.tsv": "12363916be36f8f6f91879b0faade4eeaac973722de7136ec61329b77f2c2f91",
+        "manifest.json": "5623fcfae91560c7ec86ac32b9b4c7a0b3095262b7ab4e035b844589489b03ad"
+      },
+      "rows": 45277,
+      "endpoint": "https://storage.googleapis.com/public-download-files/hgnc/tsv/tsv/hgnc_complete_set.txt",
+      "reference_sha256": "12363916be36f8f6f91879b0faade4eeaac973722de7136ec61329b77f2c2f91"
+    },
+    {
+      "source": "ensembl_archive_reference",
+      "retrieval_started_utc": "2026-10-23T12:28:59.049071+00:00",
+      "retrieved_utc": "2026-10-23T12:31:14.154739+00:00",
+      "mode": "live_fetch",
+      "hashes": {
+        "archive_responses.json": "09f008c814f8caaedc59ccdc4fa83028724ce9cff04cf5a54ad8241a3db52fdc",
+        "manifest.json": "b34183f59fd4b83e3a7325c7047423d455b96c0dddb18a02ebca459d252677ae",
+        "raw_batch_responses.json": "b1d570442bb8084aa2f4e888ea0cc2914dcbabfbc8213d68f0527fa64b86cb56"
+      },
+      "rows": 1584,
+      "endpoint": "https://rest.ensembl.org/archive/id",
+      "reference_sha256": "09f008c814f8caaedc59ccdc4fa83028724ce9cff04cf5a54ad8241a3db52fdc"
+    },
+    {
+      "source": "ncbi_gene_reference",
+      "retrieval_started_utc": "2026-10-23T12:31:41.348061+00:00",
+      "retrieved_utc": "2026-10-23T12:31:46.793286+00:00",
+      "mode": "live_fetch",
+      "hashes": {
+        "human_gene_reference.tsv": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd",
+        "manifest.json": "d547a5563308ea7e2780e5858e4188c64ab0bf2ca9eef36180115f5a2d7e5978"
+      },
+      "rows": 193952,
+      "endpoint": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz",
+      "reference_sha256": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd"
+    }
+  ],
+  "cross_release_review": "required; retrieval date does not establish upstream release equivalence"
+}

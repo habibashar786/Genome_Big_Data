@@ -1,0 +1,14 @@
+{
+  "background_only": true,
+  "desktop_input_used": false,
+  "native_replay": "pending per user instruction",
+  "headless_edge": "launch exited before connection, sandboxed and escalated attempts; not qualified",
+  "headless_chrome": "six isolated keyboard replay cases passed",
+  "findings": {
+    "A11Y-COMBINED-01": "open; no focus reset reproduced headlessly",
+    "A11Y-COMBINED-02": "open; no extra page advance reproduced headlessly"
+  },
+  "scientific_approval": false,
+  "gate_blocked": true,
+  "runtime_application_changed": false
+}

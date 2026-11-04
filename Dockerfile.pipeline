@@ -1,0 +1,15 @@
+# Local Linux validation runtime; serving containers and data remain separate.
+FROM genomeflow-api:latest
+USER root
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    openjdk-17-jre-headless git procps \
+    && rm -rf /var/lib/apt/lists/*
+COPY requirements-pipeline.txt /tmp/requirements-pipeline.txt
+RUN pip install --no-cache-dir -r /tmp/requirements-pipeline.txt
+ENV JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64 \
+    PYSPARK_PYTHON=/opt/venv/bin/python \
+    PYSPARK_DRIVER_PYTHON=/opt/venv/bin/python \
+    PYTHONPATH=/workspace PYTHONDONTWRITEBYTECODE=1 \
+    SPARK_LOCAL_IP=127.0.0.1
+WORKDIR /workspace
+CMD ["python", "scripts/local_pipeline_recovery.py"]

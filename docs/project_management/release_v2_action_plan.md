@@ -1,5 +1,10 @@
 # GenomeFlow Version 2 — Controlled delivery action plan
 
+**Controlling release sequence updated 2026-10-21:** follow
+`local_first_completion_plan.md`. Complete and accept the agreed project locally
+before choosing a cost-approved public cloud. V2 gates below remain required;
+cloud provider selection is no longer fixed to the historical AWS reference.
+
 Status: V2.0 approved; V2.1 evidence-safe UX foundation active  
 Plan date: 2026-10-17  
 Product intent: evolve GenomeFlow from a genomic analytics dashboard into a
@@ -297,40 +302,37 @@ identifiers. A UI release must never imply that data or a model was refreshed.
 | Current model appears clinically useful | Persistent research-only banner and promotion blockers | Block release if absent |
 | New UI breaks current demo | Feature flags, route compatibility and baseline screenshots | Roll back affected slice |
 
-## 10. Immediate execution backlog
+## 10. Immediate execution backlog — updated 2026-10-21
 
-The first implementation slice is **V2.0 Baseline lock**, in this order:
+V2.0 is closed; V2.1 implementation has reached the acceptance-review stage.
+Shared evidence components, navigation, live inventory, missing-data handling,
+request states and ML result corrections are delivered. The latest frontend
+suite has 34 passing tests; full local acceptance is not yet complete.
 
-1. Create the frontend metric inventory.
-2. Mark each metric live, fixture, stale or unavailable.
-3. Capture the existing route/API matrix and screenshots.
-4. Add V2 ADRs for navigation, evidence states and literature policy.
-5. Define feature flags and rollback behavior.
-6. Run the baseline test, accessibility, performance and security evidence set.
-7. Review and approve the V2.0 evidence packet before starting V2.1.
+The controlling queue is now:
 
-Progress: items 1-6 are captured in `v2_baseline_inventory.md`,
-`v2_ui_001_implementation_evidence.md` and evidence packet
-`v2_0_gate_evidence.md`. Airflow DAG integrity passed in its Linux container.
-The five Java-dependent Spark tests and the evidence-only review passed. V2.0
-closed on 2026-10-18 and V2.1 may proceed behind feature flags. External
-release approval remains a V2.6 requirement.
+1. **L01:** reconcile all core/V2/E1–E6 requirements, finite research briefs,
+   source/runtime/dependency assets and a release baseline.
+2. **L02:** integrate the current source into a supported local Compose release,
+   verifying startup, persistent assets, health and modern UI/API agreement.
+3. **L03:** close V2.1 manual accessibility, review and runtime rollback gaps.
+4. **L04–L12:** complete data contracts, target workspaces, findings, literature,
+   ML/XAI, chemistry, synthesis and constrained generative research in dependency
+   order; preserve V2 gate sequencing.
+5. **L13–L14:** full local acceptance, documentation/repository and final demo.
+6. **C01–C02:** compare current total cloud costs using measured requirements,
+   obtain the budget/release decision, and publish only the accepted candidate.
 
-The UI/UX implementation sequence, scientific-motion policy, technology
-decisions and first controlled development ticket are defined in
-`v2_ui_ux_implementation_plan.md`.
-
-V2.1 slice 1 is complete: shared provenance, freshness, limitation and conflict
-components are implemented and verified. Evidence is recorded in
-`v2_1_foundation_evidence.md`. Navigation and route architecture remain the
-next bounded slice.
+Detailed deliverables, acceptance evidence and dependencies are recorded in
+`local_first_completion_plan.md`. Prior slice reports remain the implementation
+history; they do not replace the integrated release evidence.
 
 ## 11. Decision record
 
-The plan is ready for implementation when the user approves:
-
-- Version 2 scope and exclusions;
-- the sequential gate model;
-- V2.0 Baseline lock as the first slice;
-- the rule that no synthesis or external-source panel ships without provenance
-  and independent-review evidence.
+- 2026-10-18: V2.0 baseline approved for local V2.1 development.
+- 2026-10-21: user directed complete local deployment and scope/result verification
+  before public-cloud deployment; select the cheapest suitable cloud afterward.
+- The local-first plan is authorized for planning and local completion work.
+  It does not record final scientific/QA acceptance, cloud spending approval or
+  permission to expose services publicly.
+- Original provenance, research-only and independent-review requirements remain.

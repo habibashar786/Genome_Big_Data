@@ -1,0 +1,29 @@
+{
+  "date": "2026-10-21",
+  "pipeline_stages_passed": 11,
+  "python_tests_passed": 110,
+  "dag_assertions_passed": 10,
+  "serving_smoke_passed": 9,
+  "platform_connections_healthy": 7,
+  "pip_check": "passed",
+  "compose_validation": "passed",
+  "focused_ruff": "passed",
+  "repository_ruff": {
+    "findings": 1,
+    "file": "api/routers/evidence.py",
+    "code": "I001",
+    "preexisting": true
+  },
+  "api_image": "sha256:c215e8004d3a0fc41943c803b5af1486c6c437025d9176cedea7449916297647",
+  "pipeline_image": "sha256:9093fbf6d55beec149de3612c51e0fd3bc03fd8c8cf50fc1caa655243dc69d38",
+  "frontend_image": "sha256:8a4447bfd4f5a5de8edb4c97d756491d55af73451f1dd9ba022527c0b35072dc",
+  "full_project_acceptance": false,
+  "model_promoted": false,
+  "served_model_replaced": false,
+  "limitations": [
+    "Existing Bronze replay, not fresh ingestion",
+    "Explicit clinical_mutation profile; multiomic scope remains open",
+    "No scheduled full Airflow DAG execution",
+    "Coordinated recovery, soak, accessibility and independent acceptance remain open"
+  ]
+}

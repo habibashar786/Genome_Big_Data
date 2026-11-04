@@ -1,0 +1,10 @@
+{
+  "launch_started_wall_ms": 1793042569443,
+  "observed_wall_ms": 1793042589727,
+  "before": [
+    {
+      "app": "process:C:\\Windows\\System32\\Narrator.exe",
+      "id": 2758500
+    }
+  ]
+}

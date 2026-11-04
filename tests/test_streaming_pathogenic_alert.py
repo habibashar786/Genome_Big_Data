@@ -2,7 +2,11 @@
 
 from __future__ import annotations
 
-from streaming.consumer_pathogenic_alert import detect_significance_flip, load_state, save_state
+from streaming.consumer_pathogenic_alert import (
+    detect_significance_flip,
+    load_state,
+    save_state,
+)
 from streaming.schemas import build_variant_event
 
 

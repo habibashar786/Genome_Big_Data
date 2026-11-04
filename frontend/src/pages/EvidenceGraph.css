@@ -1,0 +1,12 @@
+.graph-summary{padding:16px;margin:16px 0;background:var(--bg-card,#152236);border:1px solid #718198;border-radius:12px}
+.graph-toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:18px 0}
+.graph-toolbar label{display:grid;gap:8px}
+.graph-toolbar input,.graph-toolbar select,.graph-toolbar button,.graph-node-list button{padding:10px 14px;border:1px solid #718198;border-radius:8px;background:#18263a;color:#f1f5f9}
+.graph-workspace{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(260px,1fr);gap:20px}
+.graph-canvas{overflow:auto;background:#101827;border:1px solid #718198;border-radius:14px;max-height:650px}
+.graph-node{cursor:pointer}.graph-node:focus{outline:none}.graph-node:focus circle{stroke:#fff;stroke-width:7;filter:drop-shadow(0 0 5px #7dd3fc)}
+.graph-inspector{padding:18px;border:1px solid #718198;border-radius:14px;overflow-wrap:anywhere}
+.graph-inspector dt{font-weight:700;margin-top:12px}.graph-inspector dd{margin:4px 0 12px}.graph-inspector li{margin:10px 0}
+.graph-inspector a{color:#7dd3fc;text-decoration:underline;text-underline-offset:3px}
+.graph-node-list{display:flex;flex-wrap:wrap;list-style:none;gap:8px;padding:0}.graph-provenance{white-space:pre-wrap;overflow-wrap:anywhere}
+@media(max-width:1000px){.graph-workspace{grid-template-columns:1fr}}

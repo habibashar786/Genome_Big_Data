@@ -1,0 +1,79 @@
+{
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "scientific_decisions": {
+    "SCI-01": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-02": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-03": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-04": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-05": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    },
+    "SCI-06": {
+      "reviewer": null,
+      "decision": null,
+      "date": null,
+      "rationale": null
+    }
+  },
+  "release_decisions": [
+    {
+      "id": "A11Y-NATIVE-01",
+      "decision_needed": "Complete controlled idle-input v3 replay, attribute intervening focus reset/extra activation, then obtain independent combined Narrator/keyboard acceptance.",
+      "decision": null
+    },
+    {
+      "id": "SEC-OS-01\u201303",
+      "decision_needed": "Supported patches or independent scoped disposition of retained 28 API OS/one frontend musl findings",
+      "decision": null
+    },
+    {
+      "id": "SEC-DEPLOY-01",
+      "decision_needed": "External release TLS/identity/rate-limit/secrets/network/audit/penetration acceptance remains open by explicit user scope decision",
+      "decision": null
+    },
+    {
+      "id": "PERF-COLD-01",
+      "decision_needed": "Independent intended-host SLA/resource/cold/soak acceptance against exact final artifacts",
+      "decision": null
+    }
+  ],
+  "packet_sha256": "3b972d400e3aa561fb273b5bb480f392e4f278353a7e0082d3f465e24e3f58c2",
+  "instructions": "Return a new named, dated, reasoned record, with exact artifact hashes, scope and restrictions. No implied activation.",
+  "background_security_addendum": {
+    "candidate_images": {
+      "api": "sha256:fcfc442d4f18ca39f46fca5335618f288c4ad3abf279596e8a47e9195194a118",
+      "frontend-fixed": "sha256:98e7c4763386b60dad7a575433f4a593ce29411d1febacd559046c60a491a4ff"
+    },
+    "required": [
+      "Qualified review of all 29 OS rows, especially zlib source/version discrepancy, tar disputed status and musl supported fix availability.",
+      "External HTTPS, identity, rate-limit, secrets, audit and network security acceptance remains open; localhost evidence does not qualify external ingress.",
+      "Native Edge/Narrator combined acceptance pending; no foreground interaction while user works.",
+      "Independent performance acceptance must bind the exact API/frontend/config artifacts, including the new config-only frontend candidate.",
+      "SCI-01\u2013SCI-06 signed decisions, authorized migration/backfill/rollback and release verification, then explicit activation and schedule/promotion authorization."
+    ]
+  }
+}

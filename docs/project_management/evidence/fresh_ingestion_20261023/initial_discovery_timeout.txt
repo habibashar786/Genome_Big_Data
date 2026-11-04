@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\scripts\run_fresh_acceptance.py", line 92, in <module>
+    main()
+  File "C:\Users\ashar\Documents\rpa_claude_desktop\Genome_Big_Data\scripts\run_fresh_acceptance.py", line 57, in main
+    raise TimeoutError("No scheduled run was created within 180 seconds")
+TimeoutError: No scheduled run was created within 180 seconds

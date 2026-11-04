@@ -1,0 +1,255 @@
+{
+  "scope": "isolated internal HTTP candidate",
+  "negative_cases_passed": true,
+  "cases": [
+    {
+      "path": "/.env",
+      "method": "GET",
+      "status": 404,
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 26 Oct 2026 19:40:16 GMT",
+        "Content-Type": "text/html",
+        "Content-Length": "146",
+        "Connection": "keep-alive",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "no-referrer",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "no-store"
+      },
+      "body_bytes": 146,
+      "body_sample": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+      "expected_status": 404
+    },
+    {
+      "path": "/.env.production",
+      "method": "GET",
+      "status": 404,
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 26 Oct 2026 19:40:16 GMT",
+        "Content-Type": "text/html",
+        "Content-Length": "146",
+        "Connection": "keep-alive",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "no-referrer",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "no-store"
+      },
+      "body_bytes": 146,
+      "body_sample": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+      "expected_status": 404
+    },
+    {
+      "path": "/.git/config",
+      "method": "GET",
+      "status": 404,
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 26 Oct 2026 19:40:16 GMT",
+        "Content-Type": "text/html",
+        "Content-Length": "146",
+        "Connection": "keep-alive",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "no-referrer",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "no-store"
+      },
+      "body_bytes": 146,
+      "body_sample": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+      "expected_status": 404
+    },
+    {
+      "path": "/%2eenv",
+      "method": "GET",
+      "status": 404,
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 26 Oct 2026 19:40:16 GMT",
+        "Content-Type": "text/html",
+        "Content-Length": "146",
+        "Connection": "keep-alive",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "no-referrer",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "no-store"
+      },
+      "body_bytes": 146,
+      "body_sample": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+      "expected_status": 404
+    },
+    {
+      "path": "/api/../.env",
+      "method": "GET",
+      "status": 404,
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 26 Oct 2026 19:40:16 GMT",
+        "Content-Type": "text/html",
+        "Content-Length": "146",
+        "Connection": "keep-alive",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "no-referrer",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "no-store"
+      },
+      "body_bytes": 146,
+      "body_sample": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+      "expected_status": 404
+    },
+    {
+      "path": "/api/v1/evidence/variant-context/not-numeric",
+      "method": "GET",
+      "status": 422,
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 26 Oct 2026 19:40:16 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "175",
+        "Connection": "keep-alive",
+        "vary": "Origin",
+        "x-request-id": "ef72ba7105c54e5bbaed8f7409361515",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "no-referrer",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "no-store"
+      },
+      "body_bytes": 175,
+      "body_sample": "{\"detail\":[{\"type\":\"string_pattern_mismatch\",\"loc\":[\"path\",\"variation_id\"],\"msg\":\"String should match pattern '^[0-9]+$'\",\"input\":\"not-numeric\",\"ctx\":{\"pattern\":\"^[0-9]+$\"}}]}",
+      "expected_status": 422
+    },
+    {
+      "path": "/api/v1/knowledge/ask",
+      "method": "POST",
+      "status": 422,
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 26 Oct 2026 19:40:16 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "158",
+        "Connection": "keep-alive",
+        "vary": "Origin",
+        "x-request-id": "6321dfad5f284eff90dd429f52d2a993",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "no-referrer",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "no-store"
+      },
+      "body_bytes": 158,
+      "body_sample": "{\"detail\":[{\"type\":\"json_invalid\",\"loc\":[\"body\",1],\"msg\":\"JSON decode error\",\"input\":{},\"ctx\":{\"error\":\"Expecting property name enclosed in double quotes\"}}]}",
+      "expected_status": 422
+    },
+    {
+      "path": "/api/v1/knowledge/ask",
+      "method": "POST",
+      "status": 413,
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 26 Oct 2026 19:40:16 GMT",
+        "Content-Type": "text/html",
+        "Content-Length": "176",
+        "Connection": "close",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "no-referrer",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "no-store"
+      },
+      "body_bytes": 176,
+      "body_sample": "<html>\r\n<head><title>413 Request Entity Too Large</title></head>\r\n<body>\r\n<center><h1>413 Request Entity Too Large</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+      "expected_status": 413
+    },
+    {
+      "path": "/api/v1/evidence/variant-context/39353",
+      "method": "TRACE",
+      "status": 405,
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 26 Oct 2026 19:40:16 GMT",
+        "Content-Type": "text/html",
+        "Content-Length": "150",
+        "Connection": "close",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "no-referrer",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "no-store"
+      },
+      "body_bytes": 150,
+      "body_sample": "<html>\r\n<head><title>405 Not Allowed</title></head>\r\n<body>\r\n<center><h1>405 Not Allowed</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+      "expected_status": 405
+    },
+    {
+      "path": "/api/v1/evidence/variant-context/39353",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 26 Oct 2026 19:40:16 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "2449",
+        "Connection": "keep-alive",
+        "Vary": "Accept-Encoding",
+        "vary": "Origin",
+        "x-request-id": "5de0555978034a739926471e6e00d7fb",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "no-referrer",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "no-store"
+      },
+      "body_bytes": 2449,
+      "body_sample": "{\"schema_version\":\"context-review-v1\",\"variation_id\":\"39353\",\"record_shape\":\"ClassifiedRecord/Haplotype\",\"capture_status\":\"captured\",\"total_relationships\":1,\"offset\":0,\"limit\":50,\"",
+      "expected_status": 200
+    },
+    {
+      "path": "/api/v1/evidence/variant-context/39353",
+      "method": "GET",
+      "status": 200,
+      "headers": {
+        "Server": "nginx",
+        "Date": "Mon, 26 Oct 2026 19:40:16 GMT",
+        "Content-Type": "application/json",
+        "Content-Length": "2449",
+        "Connection": "keep-alive",
+        "Vary": "Accept-Encoding",
+        "vary": "Origin",
+        "x-request-id": "a40cecb165984059a7738598fbdfdca7",
+        "X-Content-Type-Options": "nosniff",
+        "X-Frame-Options": "DENY",
+        "Referrer-Policy": "no-referrer",
+        "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+        "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+        "Cache-Control": "no-store"
+      },
+      "body_bytes": 2449,
+      "body_sample": "{\"schema_version\":\"context-review-v1\",\"variation_id\":\"39353\",\"record_shape\":\"ClassifiedRecord/Haplotype\",\"capture_status\":\"captured\",\"total_relationships\":1,\"offset\":0,\"limit\":50,\"",
+      "expected_status": 200
+    }
+  ],
+  "external_release_ready": false,
+  "observed_boundary": {
+    "unauthenticated_context_get_status": 200,
+    "transport": "HTTP internal bridge; no TLS tested",
+    "identity_and_rate_limit_acceptance": false
+  },
+  "gate_blocked": true,
+  "scientific_approval": false
+}

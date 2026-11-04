@@ -1,0 +1,674 @@
+[
+  {
+    "client_ms": 1430.1,
+    "asgi": 214.018,
+    "dispatch": 2.315,
+    "build": 207.151,
+    "serialize": 4.545
+  },
+  {
+    "client_ms": 1189.5,
+    "asgi": 115.813,
+    "dispatch": 1.163,
+    "build": 113.334,
+    "serialize": 1.313
+  },
+  {
+    "client_ms": 1342.8,
+    "asgi": 149.341,
+    "dispatch": 1.843,
+    "build": 143.794,
+    "serialize": 3.702
+  },
+  {
+    "client_ms": 1326.4,
+    "asgi": 128.394,
+    "dispatch": 1.934,
+    "build": 123.781,
+    "serialize": 2.677
+  },
+  {
+    "client_ms": 1327.6,
+    "asgi": 131.63,
+    "dispatch": 2.247,
+    "build": 121.088,
+    "serialize": 8.29
+  },
+  {
+    "client_ms": 1437.9,
+    "asgi": 138.86,
+    "dispatch": 1.793,
+    "build": 133.598,
+    "serialize": 3.465
+  },
+  {
+    "client_ms": 1086.3,
+    "asgi": 72.387,
+    "dispatch": 1.394,
+    "build": 69.606,
+    "serialize": 1.384
+  },
+  {
+    "client_ms": 1499.1,
+    "asgi": 202.903,
+    "dispatch": 2.154,
+    "build": 145.113,
+    "serialize": 55.633
+  },
+  {
+    "client_ms": 87.9,
+    "asgi": 84.036,
+    "dispatch": 2.03,
+    "build": 80.691,
+    "serialize": 1.312
+  },
+  {
+    "client_ms": 173.6,
+    "asgi": 158.895,
+    "dispatch": 1.927,
+    "build": 153.119,
+    "serialize": 3.843
+  },
+  {
+    "client_ms": 120.9,
+    "asgi": 114.541,
+    "dispatch": 1.457,
+    "build": 107.39,
+    "serialize": 5.691
+  },
+  {
+    "client_ms": 196.1,
+    "asgi": 181.801,
+    "dispatch": 7.867,
+    "build": 125.061,
+    "serialize": 47.951
+  },
+  {
+    "client_ms": 175.1,
+    "asgi": 170.567,
+    "dispatch": 1.877,
+    "build": 120.696,
+    "serialize": 47.989
+  },
+  {
+    "client_ms": 117.5,
+    "asgi": 113.154,
+    "dispatch": 1.15,
+    "build": 109.386,
+    "serialize": 2.614
+  },
+  {
+    "client_ms": 161.4,
+    "asgi": 156.932,
+    "dispatch": 2.499,
+    "build": 107.709,
+    "serialize": 46.721
+  },
+  {
+    "client_ms": 189.8,
+    "asgi": 182.194,
+    "dispatch": 2.501,
+    "build": 176.397,
+    "serialize": 3.289
+  },
+  {
+    "client_ms": 260.4,
+    "asgi": 256.094,
+    "dispatch": 2.372,
+    "build": 244.939,
+    "serialize": 8.776
+  },
+  {
+    "client_ms": 280.5,
+    "asgi": 263.578,
+    "dispatch": 44.985,
+    "build": 210.14,
+    "serialize": 8.451
+  },
+  {
+    "client_ms": 164.6,
+    "asgi": 154.491,
+    "dispatch": 44.593,
+    "build": 107.354,
+    "serialize": 2.54
+  },
+  {
+    "client_ms": 232.9,
+    "asgi": 224.638,
+    "dispatch": 3.222,
+    "build": 217.4,
+    "serialize": 4.01
+  },
+  {
+    "client_ms": 131.1,
+    "asgi": 128.193,
+    "dispatch": 2.808,
+    "build": 122.148,
+    "serialize": 3.235
+  },
+  {
+    "client_ms": 122.7,
+    "asgi": 119.633,
+    "dispatch": 4.754,
+    "build": 111.573,
+    "serialize": 3.304
+  },
+  {
+    "client_ms": 119.7,
+    "asgi": 115.262,
+    "dispatch": 2.179,
+    "build": 108.788,
+    "serialize": 4.292
+  },
+  {
+    "client_ms": 298.7,
+    "asgi": 291.57,
+    "dispatch": 1.892,
+    "build": 282.183,
+    "serialize": 7.493
+  },
+  {
+    "client_ms": 200.0,
+    "asgi": 129.15,
+    "dispatch": 2.056,
+    "build": 124.998,
+    "serialize": 2.09
+  },
+  {
+    "client_ms": 85.1,
+    "asgi": 82.495,
+    "dispatch": 4.239,
+    "build": 75.962,
+    "serialize": 2.287
+  },
+  {
+    "client_ms": 56.5,
+    "asgi": 52.597,
+    "dispatch": 4.132,
+    "build": 46.631,
+    "serialize": 1.831
+  },
+  {
+    "client_ms": 68.0,
+    "asgi": 64.037,
+    "dispatch": 1.03,
+    "build": 54.599,
+    "serialize": 8.404
+  },
+  {
+    "client_ms": 134.6,
+    "asgi": 128.01,
+    "dispatch": 2.326,
+    "build": 121.771,
+    "serialize": 3.908
+  },
+  {
+    "client_ms": 263.0,
+    "asgi": 258.115,
+    "dispatch": 2.111,
+    "build": 250.677,
+    "serialize": 5.324
+  },
+  {
+    "client_ms": 158.2,
+    "asgi": 148.258,
+    "dispatch": 4.134,
+    "build": 135.55,
+    "serialize": 8.569
+  },
+  {
+    "client_ms": 118.5,
+    "asgi": 115.721,
+    "dispatch": 0.999,
+    "build": 111.865,
+    "serialize": 2.854
+  },
+  {
+    "client_ms": 106.6,
+    "asgi": 103.088,
+    "dispatch": 1.541,
+    "build": 95.745,
+    "serialize": 5.798
+  },
+  {
+    "client_ms": 181.4,
+    "asgi": 177.548,
+    "dispatch": 1.815,
+    "build": 168.123,
+    "serialize": 7.607
+  },
+  {
+    "client_ms": 327.5,
+    "asgi": 322.552,
+    "dispatch": 1.012,
+    "build": 311.96,
+    "serialize": 9.575
+  },
+  {
+    "client_ms": 249.2,
+    "asgi": 245.397,
+    "dispatch": 3.911,
+    "build": 229.22,
+    "serialize": 12.263
+  },
+  {
+    "client_ms": 195.1,
+    "asgi": 184.73,
+    "dispatch": 2.613,
+    "build": 170.655,
+    "serialize": 11.457
+  },
+  {
+    "client_ms": 75.7,
+    "asgi": 72.696,
+    "dispatch": 1.075,
+    "build": 69.687,
+    "serialize": 1.926
+  },
+  {
+    "client_ms": 199.3,
+    "asgi": 194.805,
+    "dispatch": 4.982,
+    "build": 171.564,
+    "serialize": 18.255
+  },
+  {
+    "client_ms": 199.0,
+    "asgi": 194.475,
+    "dispatch": 2.322,
+    "build": 170.267,
+    "serialize": 21.878
+  },
+  {
+    "client_ms": 200.1,
+    "asgi": 192.867,
+    "dispatch": 4.424,
+    "build": 181.373,
+    "serialize": 7.067
+  },
+  {
+    "client_ms": 185.3,
+    "asgi": 180.043,
+    "dispatch": 2.085,
+    "build": 165.759,
+    "serialize": 12.197
+  },
+  {
+    "client_ms": 192.4,
+    "asgi": 186.55,
+    "dispatch": 1.579,
+    "build": 177.2,
+    "serialize": 7.767
+  },
+  {
+    "client_ms": 214.7,
+    "asgi": 207.659,
+    "dispatch": 11.619,
+    "build": 192.271,
+    "serialize": 3.763
+  },
+  {
+    "client_ms": 267.6,
+    "asgi": 252.116,
+    "dispatch": 2.308,
+    "build": 247.124,
+    "serialize": 2.679
+  },
+  {
+    "client_ms": 186.5,
+    "asgi": 182.988,
+    "dispatch": 1.386,
+    "build": 179.448,
+    "serialize": 2.151
+  },
+  {
+    "client_ms": 262.3,
+    "asgi": 251.388,
+    "dispatch": 1.584,
+    "build": 246.668,
+    "serialize": 3.133
+  },
+  {
+    "client_ms": 232.2,
+    "asgi": 186.26,
+    "dispatch": 1.875,
+    "build": 182.795,
+    "serialize": 1.588
+  },
+  {
+    "client_ms": 240.2,
+    "asgi": 233.466,
+    "dispatch": 3.962,
+    "build": 220.459,
+    "serialize": 9.042
+  },
+  {
+    "client_ms": 182.4,
+    "asgi": 176.839,
+    "dispatch": 1.541,
+    "build": 173.274,
+    "serialize": 2.023
+  },
+  {
+    "client_ms": 213.5,
+    "asgi": 206.558,
+    "dispatch": 2.38,
+    "build": 196.925,
+    "serialize": 7.252
+  },
+  {
+    "client_ms": 163.9,
+    "asgi": 135.202,
+    "dispatch": 1.76,
+    "build": 130.761,
+    "serialize": 2.677
+  },
+  {
+    "client_ms": 176.6,
+    "asgi": 172.263,
+    "dispatch": 54.888,
+    "build": 112.035,
+    "serialize": 5.337
+  },
+  {
+    "client_ms": 134.1,
+    "asgi": 129.895,
+    "dispatch": 1.088,
+    "build": 126.385,
+    "serialize": 2.419
+  },
+  {
+    "client_ms": 188.3,
+    "asgi": 184.576,
+    "dispatch": 3.962,
+    "build": 176.803,
+    "serialize": 3.807
+  },
+  {
+    "client_ms": 128.9,
+    "asgi": 122.768,
+    "dispatch": 1.227,
+    "build": 115.719,
+    "serialize": 5.821
+  },
+  {
+    "client_ms": 137.9,
+    "asgi": 130.967,
+    "dispatch": 7.192,
+    "build": 118.334,
+    "serialize": 5.437
+  },
+  {
+    "client_ms": 77.3,
+    "asgi": 74.516,
+    "dispatch": 0.785,
+    "build": 72.481,
+    "serialize": 1.247
+  },
+  {
+    "client_ms": 150.0,
+    "asgi": 140.901,
+    "dispatch": 1.791,
+    "build": 119.242,
+    "serialize": 19.866
+  },
+  {
+    "client_ms": 155.4,
+    "asgi": 148.432,
+    "dispatch": 4.0,
+    "build": 141.068,
+    "serialize": 3.362
+  },
+  {
+    "client_ms": 191.2,
+    "asgi": 184.248,
+    "dispatch": 0.978,
+    "build": 172.391,
+    "serialize": 10.876
+  },
+  {
+    "client_ms": 47.2,
+    "asgi": 44.182,
+    "dispatch": 1.156,
+    "build": 41.609,
+    "serialize": 1.415
+  },
+  {
+    "client_ms": 174.3,
+    "asgi": 168.67,
+    "dispatch": 1.307,
+    "build": 160.171,
+    "serialize": 7.19
+  },
+  {
+    "client_ms": 153.0,
+    "asgi": 144.529,
+    "dispatch": 1.954,
+    "build": 132.42,
+    "serialize": 10.153
+  },
+  {
+    "client_ms": 166.3,
+    "asgi": 158.756,
+    "dispatch": 1.111,
+    "build": 153.385,
+    "serialize": 4.258
+  },
+  {
+    "client_ms": 82.0,
+    "asgi": 78.834,
+    "dispatch": 1.931,
+    "build": 74.183,
+    "serialize": 2.717
+  },
+  {
+    "client_ms": 100.7,
+    "asgi": 95.94,
+    "dispatch": 1.022,
+    "build": 93.106,
+    "serialize": 1.807
+  },
+  {
+    "client_ms": 141.2,
+    "asgi": 137.077,
+    "dispatch": 0.733,
+    "build": 128.749,
+    "serialize": 7.589
+  },
+  {
+    "client_ms": 99.7,
+    "asgi": 95.393,
+    "dispatch": 3.264,
+    "build": 90.467,
+    "serialize": 1.659
+  },
+  {
+    "client_ms": 443.3,
+    "asgi": 438.983,
+    "dispatch": 1.283,
+    "build": 394.376,
+    "serialize": 43.317
+  },
+  {
+    "client_ms": 317.8,
+    "asgi": 314.639,
+    "dispatch": 1.1,
+    "build": 308.911,
+    "serialize": 4.622
+  },
+  {
+    "client_ms": 123.3,
+    "asgi": 119.138,
+    "dispatch": 1.495,
+    "build": 110.994,
+    "serialize": 6.647
+  },
+  {
+    "client_ms": 131.5,
+    "asgi": 126.128,
+    "dispatch": 2.991,
+    "build": 118.658,
+    "serialize": 4.476
+  },
+  {
+    "client_ms": 106.0,
+    "asgi": 103.084,
+    "dispatch": 1.35,
+    "build": 99.194,
+    "serialize": 2.534
+  },
+  {
+    "client_ms": 182.0,
+    "asgi": 175.137,
+    "dispatch": 2.248,
+    "build": 169.303,
+    "serialize": 3.583
+  },
+  {
+    "client_ms": 165.8,
+    "asgi": 162.494,
+    "dispatch": 1.254,
+    "build": 154.198,
+    "serialize": 7.036
+  },
+  {
+    "client_ms": 157.9,
+    "asgi": 148.421,
+    "dispatch": 2.648,
+    "build": 141.746,
+    "serialize": 4.022
+  },
+  {
+    "client_ms": 134.9,
+    "asgi": 128.328,
+    "dispatch": 1.387,
+    "build": 122.54,
+    "serialize": 4.398
+  },
+  {
+    "client_ms": 119.5,
+    "asgi": 115.496,
+    "dispatch": 2.11,
+    "build": 111.868,
+    "serialize": 1.516
+  },
+  {
+    "client_ms": 108.8,
+    "asgi": 104.298,
+    "dispatch": 0.96,
+    "build": 92.712,
+    "serialize": 10.623
+  },
+  {
+    "client_ms": 121.1,
+    "asgi": 117.941,
+    "dispatch": 2.24,
+    "build": 114.009,
+    "serialize": 1.691
+  },
+  {
+    "client_ms": 603.2,
+    "asgi": 599.464,
+    "dispatch": 1.407,
+    "build": 595.319,
+    "serialize": 2.735
+  },
+  {
+    "client_ms": 121.8,
+    "asgi": 117.69,
+    "dispatch": 1.709,
+    "build": 109.068,
+    "serialize": 6.91
+  },
+  {
+    "client_ms": 184.8,
+    "asgi": 180.725,
+    "dispatch": 39.891,
+    "build": 137.179,
+    "serialize": 3.653
+  },
+  {
+    "client_ms": 163.0,
+    "asgi": 118.532,
+    "dispatch": 1.856,
+    "build": 114.405,
+    "serialize": 2.266
+  },
+  {
+    "client_ms": 162.7,
+    "asgi": 159.392,
+    "dispatch": 39.33,
+    "build": 118.184,
+    "serialize": 1.875
+  },
+  {
+    "client_ms": 206.5,
+    "asgi": 199.158,
+    "dispatch": 3.549,
+    "build": 181.934,
+    "serialize": 13.67
+  },
+  {
+    "client_ms": 116.0,
+    "asgi": 112.619,
+    "dispatch": 2.518,
+    "build": 104.298,
+    "serialize": 5.8
+  },
+  {
+    "client_ms": 197.3,
+    "asgi": 190.188,
+    "dispatch": 2.397,
+    "build": 181.626,
+    "serialize": 6.162
+  },
+  {
+    "client_ms": 154.3,
+    "asgi": 149.842,
+    "dispatch": 3.154,
+    "build": 143.893,
+    "serialize": 2.788
+  },
+  {
+    "client_ms": 200.8,
+    "asgi": 196.513,
+    "dispatch": 1.566,
+    "build": 193.409,
+    "serialize": 1.534
+  },
+  {
+    "client_ms": 109.7,
+    "asgi": 107.146,
+    "dispatch": 1.992,
+    "build": 100.681,
+    "serialize": 4.468
+  },
+  {
+    "client_ms": 393.2,
+    "asgi": 388.793,
+    "dispatch": 2.424,
+    "build": 385.516,
+    "serialize": 0.851
+  },
+  {
+    "client_ms": 372.3,
+    "asgi": 368.019,
+    "dispatch": 1.646,
+    "build": 363.969,
+    "serialize": 2.403
+  },
+  {
+    "client_ms": 105.3,
+    "asgi": 97.824,
+    "dispatch": 1.203,
+    "build": 95.254,
+    "serialize": 1.364
+  },
+  {
+    "client_ms": 364.9,
+    "asgi": 362.218,
+    "dispatch": 1.888,
+    "build": 359.493,
+    "serialize": 0.834
+  }
+]

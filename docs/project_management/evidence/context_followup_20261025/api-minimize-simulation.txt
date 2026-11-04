@@ -1,0 +1,21 @@
+Reading package lists...
+Building dependency tree...
+Reading state information...
+The following packages will be REMOVED:
+  adduser* apt* debian-archive-keyring* libapt-pkg7.0* libhogweed6t64*
+  liblz4-1* libnettle8t64* libseccomp2* libxxhash0* sqv*
+WARNING: The following essential packages will be removed.
+This should NOT be done unless you know exactly what you are doing!
+  apt adduser (due to apt) sqv (due to apt) libapt-pkg7.0 (due to apt)
+  debian-archive-keyring (due to apt) libseccomp2 (due to apt)
+0 upgraded, 0 newly installed, 10 to remove and 0 not upgraded.
+Purg apt [3.0.3]
+Purg adduser [3.152]
+Purg debian-archive-keyring [2025.1]
+Purg libapt-pkg7.0 [3.0.3]
+Purg sqv [1.3.0-3+b2]
+Purg libhogweed6t64 [3.10.1-1]
+Purg liblz4-1 [1.10.0-4]
+Purg libnettle8t64 [3.10.1-1]
+Purg libseccomp2 [2.6.0-2]
+Purg libxxhash0 [0.8.3-2]

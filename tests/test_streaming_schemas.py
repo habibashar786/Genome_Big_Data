@@ -2,7 +2,7 @@
 
 from __future__ import annotations
 
-from streaming.schemas import build_variant_event, validate_event, SCHEMA_VERSION
+from streaming.schemas import SCHEMA_VERSION, build_variant_event, validate_event
 
 
 def _sample_record():

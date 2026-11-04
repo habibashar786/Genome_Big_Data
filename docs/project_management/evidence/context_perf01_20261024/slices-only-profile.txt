@@ -1,0 +1,58 @@
+         1042913 function calls (1028173 primitive calls) in 1.857 seconds
+
+   Ordered by: cumulative time
+   List reduced from 323 to 50 due to restriction <50>
+
+   ncalls  tottime  percall  cumtime  percall filename:lineno(function)
+      120    0.050    0.000    1.836    0.015 /app/api/context_review.py:110(build_context_review)
+     1800    0.006    0.000    1.173    0.001 /opt/venv/lib/python3.12/site-packages/pandas/core/indexing.py:1192(__getitem__)
+     1800    0.006    0.000    1.084    0.001 /opt/venv/lib/python3.12/site-packages/pandas/core/indexing.py:1740(_getitem_axis)
+       20    0.000    0.000    0.876    0.044 /opt/venv/lib/python3.12/site-packages/pandas/core/indexing.py:1717(_get_list_axis)
+       20    0.001    0.000    0.875    0.044 /opt/venv/lib/python3.12/site-packages/pandas/core/generic.py:3998(take)
+       20    0.000    0.000    0.874    0.044 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/managers.py:1065(take)
+       20    0.002    0.000    0.872    0.044 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/managers.py:813(reindex_indexer)
+      240    0.004    0.000    0.866    0.004 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/blocks.py:995(take_nd)
+      240    0.003    0.000    0.858    0.004 /opt/venv/lib/python3.12/site-packages/pandas/core/array_algos/take.py:57(take_nd)
+      240    0.011    0.000    0.854    0.004 /opt/venv/lib/python3.12/site-packages/pandas/core/arrays/arrow/array.py:1625(take)
+      240    0.830    0.003    0.831    0.003 /opt/venv/lib/python3.12/site-packages/pyarrow/compute.py:468(take)
+      120    0.001    0.000    0.428    0.004 /opt/venv/lib/python3.12/site-packages/pandas/core/frame.py:2125(to_dict)
+      120    0.047    0.000    0.427    0.004 /opt/venv/lib/python3.12/site-packages/pandas/core/methods/to_dict.py:97(to_dict)
+      120    0.002    0.000    0.187    0.002 /opt/venv/lib/python3.12/site-packages/pandas/core/frame.py:1591(itertuples)
+      120    0.001    0.000    0.175    0.001 {method 'extend' of 'list' objects}
+     1560    0.002    0.000    0.175    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/frame.py:1660(<genexpr>)
+     1440    0.005    0.000    0.145    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/indexing.py:1710(_getitem_tuple)
+     1800    0.003    0.000    0.137    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/frame.py:4292(_ixs)
+     1440    0.011    0.000    0.108    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/indexing.py:1058(_getitem_lowerdim)
+    75660    0.103    0.000    0.104    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/arrays/arrow/array.py:875(__iter__)
+    16860    0.016    0.000    0.098    0.000 /usr/local/lib/python3.12/json/__init__.py:299(loads)
+     6240    0.048    0.000    0.095    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/arrays/arrow/array.py:778(__getitem__)
+     5580    0.065    0.000    0.091    0.000 /opt/venv/lib/python3.12/site-packages/pydantic/main.py:746(model_validate)
+      120    0.004    0.000    0.085    0.001 /opt/venv/lib/python3.12/site-packages/pandas/core/frame.py:8130(sort_values)
+    16860    0.026    0.000    0.076    0.000 /usr/local/lib/python3.12/json/decoder.py:333(decode)
+      220    0.001    0.000    0.067    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/indexing.py:1777(_get_slice_axis)
+      220    0.008    0.000    0.064    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/generic.py:4296(_slice)
+216512/216392    0.043    0.000    0.060    0.000 {built-in method builtins.isinstance}
+     1680    0.004    0.000    0.054    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/frame.py:4956(_box_col_values)
+     2160    0.005    0.000    0.048    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/blocks.py:2089(slice_block_rows)
+      120    0.005    0.000    0.048    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/managers.py:1153(fast_xs)
+    66960    0.038    0.000    0.045    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/dtypes/cast.py:186(maybe_box_native)
+      240    0.001    0.000    0.039    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/generic.py:6309(dtypes)
+      840    0.003    0.000    0.039    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/generic.py:6179(__getattr__)
+      120    0.001    0.000    0.039    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/generic.py:6548(copy)
+      120    0.001    0.000    0.036    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/managers.py:739(copy)
+      120    0.003    0.000    0.033    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/managers.py:399(apply)
+      240    0.004    0.000    0.032    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/series.py:369(__init__)
+     1440    0.004    0.000    0.032    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/indexing.py:984(_validate_tuple_indexer)
+     1680    0.014    0.000    0.029    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/managers.py:1226(iget)
+     5700    0.028    0.000    0.028    0.000 {method 'validate_python' of 'pydantic_core._pydantic_core.SchemaValidator' objects}
+    16860    0.028    0.000    0.028    0.000 /usr/local/lib/python3.12/json/decoder.py:344(raw_decode)
+     1440    0.003    0.000    0.026    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/blocks.py:639(copy)
+      120    0.000    0.000    0.025    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/internals/managers.py:111(interleaved_dtype)
+  360/120    0.005    0.000    0.025    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/dtypes/cast.py:1306(find_common_type)
+     2880    0.003    0.000    0.024    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/indexing.py:1592(_validate_key)
+     1680    0.004    0.000    0.024    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/indexes/base.py:5384(__getitem__)
+     3840    0.004    0.000    0.023    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/arrays/arrow/array.py:481(_from_pyarrow_array)
+     4460    0.003    0.000    0.023    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/common.py:105(is_bool_indexer)
+     1440    0.001    0.000    0.023    0.000 /opt/venv/lib/python3.12/site-packages/pandas/core/arrays/base.py:2018(view)
+
+

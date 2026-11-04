@@ -1,0 +1,20 @@
+{
+  "runtime_activation": false,
+  "manifest_sha256": "6ab74178181a05afc2ec02d7fd5696fb0ade3c4c579720c031d8b7f30e117b58",
+  "retry_comparison": {
+    "recovered_sources": [
+      "ensembl"
+    ],
+    "still_failed_sources": [],
+    "new_source_failures": []
+  },
+  "coverage": {
+    "first": 0,
+    "evenly_spaced_sample": 200,
+    "centered_sample": true,
+    "baseline_variants": 301,
+    "total": 501
+  },
+  "scientific_approval": false,
+  "checked_utc": "2026-11-04T19:04:42.6992836Z"
+}

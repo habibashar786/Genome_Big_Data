@@ -1,0 +1,131 @@
+{
+  "base_url": "http://127.0.0.1:3000",
+  "checks": [
+    {
+      "check": "health_proxy",
+      "status": "passed",
+      "seconds": 0.086,
+      "summary": {
+        "status": "healthy",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "check": "platform_connectivity",
+      "status": "passed",
+      "seconds": 0.028,
+      "summary": {
+        "healthy_services": 7,
+        "services": [
+          {
+            "name": "api",
+            "status": "healthy"
+          },
+          {
+            "name": "airflow",
+            "status": "healthy"
+          },
+          {
+            "name": "mlflow",
+            "status": "healthy"
+          },
+          {
+            "name": "prometheus",
+            "status": "healthy"
+          },
+          {
+            "name": "grafana",
+            "status": "healthy"
+          },
+          {
+            "name": "postgres",
+            "status": "healthy"
+          },
+          {
+            "name": "kafka",
+            "status": "healthy"
+          }
+        ]
+      }
+    },
+    {
+      "check": "dataset_inventory",
+      "status": "passed",
+      "seconds": 0.244,
+      "summary": {
+        "registered_sources": 5,
+        "ready_core_sources": 4,
+        "additional_sources": [
+          {
+            "source_id": "cbioportal_patient_rsem",
+            "all_silver_available": false
+          }
+        ]
+      }
+    },
+    {
+      "check": "variant_query",
+      "status": "passed",
+      "seconds": 0.896,
+      "summary": {
+        "matches": 891,
+        "returned": 5
+      }
+    },
+    {
+      "check": "expression_query",
+      "status": "passed",
+      "seconds": 3.116,
+      "summary": {
+        "records": 54,
+        "returned": 5
+      }
+    },
+    {
+      "check": "persisted_evaluation",
+      "status": "passed",
+      "seconds": 0.031,
+      "summary": {
+        "roc_auc": 0.6051560379918589,
+        "claim_level": "exploratory_research_only"
+      }
+    },
+    {
+      "check": "evidence_manifest",
+      "status": "passed",
+      "seconds": 0.094,
+      "summary": {
+        "manifest_id": "evidence-989c7ecd5ae189b5",
+        "available_artifacts": 15,
+        "artifacts": 15
+      }
+    },
+    {
+      "check": "knowledge_citations",
+      "status": "passed",
+      "seconds": 0.017,
+      "summary": {
+        "response_type": "grounded_repository_answer",
+        "citations": 3
+      }
+    },
+    {
+      "check": "model_inference",
+      "status": "passed",
+      "seconds": 0.267,
+      "summary": {
+        "risk_score": 0.36,
+        "explanations": [
+          {
+            "method": "SHAP",
+            "status": "available"
+          },
+          {
+            "method": "LIME",
+            "status": "available"
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "run_id": "scheduled__2026-10-21T21:10:00+00:00",
+    "task_id": "verify_and_pause",
+    "errors": [
+      {
+        "type": "CalledProcessError",
+        "message": "Command '['airflow', 'dags', 'pause', 'genomeflow_local_multiomic']' returned non-zero exit status 1."
+      }
+    ]
+  },
+  {
+    "run_id": "scheduled__2026-10-21T21:16:00+00:00",
+    "task_id": "verify_outputs",
+    "errors": [
+      {
+        "type": "AssertionError",
+        "message": "Source changed during scheduled run"
+      }
+    ]
+  }
+]

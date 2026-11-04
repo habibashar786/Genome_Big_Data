@@ -1,0 +1,115 @@
+{
+  "analytics": {
+    "gene_cross_fact_rollup": {
+      "rows": 41826,
+      "before_sha256": "3b04b31286c7b56534af76ee0f60726d8f77aadd74b81bd74e9c69ec14cac1e9",
+      "after_sha256": "3b04b31286c7b56534af76ee0f60726d8f77aadd74b81bd74e9c69ec14cac1e9"
+    },
+    "survival_by_mutation_status": {
+      "rows": 12,
+      "before_sha256": "9840f5f457a8ca608b6934a01ff898c8a2647728d86cbd22bfdf37531b5b786b",
+      "after_sha256": "9840f5f457a8ca608b6934a01ff898c8a2647728d86cbd22bfdf37531b5b786b"
+    },
+    "tissue_expression_profile": {
+      "rows": 54,
+      "before_sha256": "cc688d8fe0101b877a40da67f2d72712877e2c8265c3781abd79d41155681379",
+      "after_sha256": "cc688d8fe0101b877a40da67f2d72712877e2c8265c3781abd79d41155681379"
+    },
+    "study_cohort_summary": {
+      "rows": 3,
+      "before_sha256": "14e6af95030c1999faf1a92318ab5c6e22c7bd9d9f77924f6877fc862f8e58c6",
+      "after_sha256": "14e6af95030c1999faf1a92318ab5c6e22c7bd9d9f77924f6877fc862f8e58c6"
+    },
+    "chromosome_variant_density": {
+      "rows": 25,
+      "before_sha256": "346fa13b9882fa40d8fca035c79b9db680a8752314f02809cc3910b1ee602039",
+      "after_sha256": "346fa13b9882fa40d8fca035c79b9db680a8752314f02809cc3910b1ee602039"
+    },
+    "cross_study_driver_gene_comparison": {
+      "rows": 33,
+      "before_sha256": "8d4e8e7e2b147d9d0dbed7d1196fdc1afadb4eb11e82938d117c495b6b9903e1",
+      "after_sha256": "8d4e8e7e2b147d9d0dbed7d1196fdc1afadb4eb11e82938d117c495b6b9903e1"
+    },
+    "clinical_attribute_coverage": {
+      "rows": 99,
+      "before_sha256": "58ab6d8923bfc2b8a2662e424617d6d9c8ea3b6d37c7ee47658dffb223cfccb0",
+      "after_sha256": "58ab6d8923bfc2b8a2662e424617d6d9c8ea3b6d37c7ee47658dffb223cfccb0"
+    },
+    "tissue_specificity_index": {
+      "rows": 40685,
+      "before_sha256": "de0f6e24855f3bf8d2fc28dffc9d077bc9cec307e74c701549ec7deaa19eef6a",
+      "after_sha256": "de0f6e24855f3bf8d2fc28dffc9d077bc9cec307e74c701549ec7deaa19eef6a"
+    }
+  },
+  "ml_features": {
+    "shape": [
+      1742,
+      24
+    ],
+    "features": [
+      "age_at_diagnosis",
+      "mutation_count",
+      "mut_TP53",
+      "mut_BRCA1",
+      "mut_BRCA2",
+      "mut_EGFR",
+      "mut_KRAS",
+      "mut_PIK3CA",
+      "mut_PTEN",
+      "mut_MYC",
+      "mut_RB1",
+      "mut_BRAF",
+      "mut_ERBB2",
+      "expr_rsem_TP53",
+      "expr_rsem_BRCA1",
+      "expr_rsem_BRCA2",
+      "expr_rsem_EGFR",
+      "expr_rsem_KRAS",
+      "expr_rsem_PIK3CA",
+      "expr_rsem_PTEN",
+      "expr_rsem_MYC",
+      "expr_rsem_RB1",
+      "expr_rsem_BRAF",
+      "expr_rsem_ERBB2"
+    ],
+    "X_sha256": "3817d34c9b1c35734ac59ffc8143efa647e7a4c1159c7608efcdd6f8af1dacf0",
+    "y_sha256": "b4cd76f8d07bbd6a7745a575b629431c386779288c8aa3f47a8c77ee0a8b6034",
+    "input_contract": {
+      "profile": "multiomic",
+      "subjects_input": 2235,
+      "subjects_used": 1742,
+      "excluded_missing_or_unknown_outcome": 56,
+      "expression_used": true,
+      "expression_unit": "RSEM_normalized",
+      "excluded_missing_patient_expression": 437,
+      "age_source": "age",
+      "mutation_gene_unresolved_rows": 0,
+      "limitations": [
+        "Research-only observed outcome classification, not time-to-event survival or clinical prognosis.",
+        "Mutation counts reflect the ingested panel/records, not a complete genome-wide burden.",
+        "Cross-study identity, ascertainment and held-out study validation require scientific review."
+      ]
+    }
+  },
+  "legacy_api_equal": true,
+  "literal_filter_passed": true,
+  "review_api_cases": {
+    "haplotype": "39353",
+    "included": "15592",
+    "empty": "2374",
+    "conflict": "6978",
+    "multi_locus": "2374",
+    "paginated": "3572"
+  },
+  "fixture_sha256": "8368245e0d64ed79dd0666b53dfb3079eaaa73a65a1120d8df189326b596ff09",
+  "review_api_schema": "context-review-v1",
+  "source_artifacts": {
+    "validation_summary.json": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6",
+    "annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+    "relationships.parquet": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1",
+    "multi_locus_investigation.json": "f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5"
+  },
+  "gate_blocked": true,
+  "training_executed": false,
+  "boundary": "Read-only in-memory consumer comparison on isolated Gold copy; no accepted pipeline run or model fitting"
+}

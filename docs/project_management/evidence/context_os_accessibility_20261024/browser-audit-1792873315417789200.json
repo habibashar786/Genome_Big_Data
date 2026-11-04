@@ -1,0 +1,167 @@
+{
+  "url": "http://127.0.0.1:5184/variants",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+  "viewport": {
+    "width": 390,
+    "height": 845
+  },
+  "scope": "context",
+  "context_result": "Gate blocked \u00b7 Independent approval pending\nVariationID 3572. Showing 51\u2013100 of 137 source relationships.\n\nSource relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\n\nVariationID\n3572\nRecord shape\nClassifiedRecord/SimpleAllele\nCoordinate review\nexact_outer_bounds\nReview snapshot\ndd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\n\n137 source relationships; showing 51\u2013100.\n\nSource entity\nWBP1L \u00b7 GeneID 54838\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nACTR1A \u00b7 GeneID 10121\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nARL3 \u00b7 GeneID 403\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nAS3MT \u00b7 GeneID 57412\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nATP5MK \u00b7 GeneID 84833\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nBORCS7 \u00b7 GeneID 119032\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nBORCS7-ASMT \u00b7 GeneID 100528007\nEntity type\nncRNA\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nC10orf95 \u00b7 GeneID 79946\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nC10orf95-AS1 \u00b7 GeneID 100505761\nEntity type\nncRNA\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nCALHM1 \u00b7 GeneID 255022\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nCALHM2 \u00b7 GeneID 51063\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nCALHM3 \u00b7 GeneID 119395\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nCFAP43 \u00b7 GeneID 80217\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nCFAP58 \u00b7 GeneID 159686\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nCFAP58-DT \u00b7 GeneID 100505869\nEntity type\nncRNA\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nCNNM2 \u00b7 GeneID 54805\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nCOL17A1 \u00b7 GeneID 1308\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nCYP17A1 \u00b7 GeneID 1586\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nCYP17A1-AS1 \u00b7 GeneID 102724307\nEntity type\nncRNA\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nGSTO1 \u00b7 GeneID 9446\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nGSTO2 \u00b7 GeneID 119391\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nINA \u00b7 GeneID 9118\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nITPRIP \u00b7 GeneID 85450\nEntity type\nprotein-coding\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nITPRIP-AS1 \u00b7 GeneID 101927472\nEntity type\nncRNA\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLINC02620 \u00b7 GeneID 101927523\nEntity type\nncRNA\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC107984265 \u00b7 GeneID 107984265\nEntity type\nncRNA\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC110408762 \u00b7 GeneID 110408762\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC111501773 \u00b7 GeneID 111501773\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC111875818 \u00b7 GeneID 111875818\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC111875819 \u00b7 GeneID 111875819\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC111875820 \u00b7 GeneID 111875820\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC111875821 \u00b7 GeneID 111875821\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC111875822 \u00b7 GeneID 111875822\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC116216120 \u00b7 GeneID 116216120\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC121366077 \u00b7 GeneID 121366077\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC121366078 \u00b7 GeneID 121366078\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC121366079 \u00b7 GeneID 121366079\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC121366080 \u00b7 GeneID 121366080\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC121815965 \u00b7 GeneID 121815965\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC121815966 \u00b7 GeneID 121815966\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC121815967 \u00b7 GeneID 121815967\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC124416895 \u00b7 GeneID 124416895\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC124416896 \u00b7 GeneID 124416896\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC124416897 \u00b7 GeneID 124416897\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC124416898 \u00b7 GeneID 124416898\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC126861024 \u00b7 GeneID 126861024\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC126861025 \u00b7 GeneID 126861025\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC126861026 \u00b7 GeneID 126861026\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC126861027 \u00b7 GeneID 126861027\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nSource entity\nLOC126861028 \u00b7 GeneID 126861028\nEntity type\nbiological-region\nRelationship\ncalculated: genes overlapped by variant\nContext\nClassifiedRecord/SimpleAllele\nIdentity review\nidentified\nEffects\nunassessed\nPrevious context page\nNext context page",
+  "context_requests": [
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 24.600000023841858,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 27.800000071525574,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/15592?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 24.299999952316284,
+      "variation_id": "15592",
+      "offset": 0,
+      "relationships_returned": 3,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/2374?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 15.5,
+      "variation_id": "2374",
+      "offset": 0,
+      "relationships_returned": 0,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/6978?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 15,
+      "variation_id": "6978",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 33.89999997615814,
+      "variation_id": "3572",
+      "offset": 0,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=50&limit=50",
+      "status": 200,
+      "duration_ms": 16.5,
+      "variation_id": "3572",
+      "offset": 50,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    }
+  ],
+  "violations": [],
+  "incomplete": [],
+  "passes": [
+    {
+      "id": "aria-allowed-attr",
+      "nodes": 4
+    },
+    {
+      "id": "aria-conditional-attr",
+      "nodes": 4
+    },
+    {
+      "id": "aria-deprecated-role",
+      "nodes": 1
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "nodes": 4
+    },
+    {
+      "id": "aria-required-attr",
+      "nodes": 1
+    },
+    {
+      "id": "aria-roles",
+      "nodes": 1
+    },
+    {
+      "id": "aria-valid-attr-value",
+      "nodes": 4
+    },
+    {
+      "id": "aria-valid-attr",
+      "nodes": 4
+    },
+    {
+      "id": "button-name",
+      "nodes": 3
+    },
+    {
+      "id": "color-contrast",
+      "nodes": 618
+    },
+    {
+      "id": "definition-list",
+      "nodes": 51
+    },
+    {
+      "id": "dlitem",
+      "nodes": 608
+    },
+    {
+      "id": "duplicate-id-aria",
+      "nodes": 1
+    },
+    {
+      "id": "form-field-multiple-labels",
+      "nodes": 1
+    },
+    {
+      "id": "label",
+      "nodes": 1
+    },
+    {
+      "id": "list",
+      "nodes": 1
+    },
+    {
+      "id": "listitem",
+      "nodes": 50
+    },
+    {
+      "id": "nested-interactive",
+      "nodes": 3
+    }
+  ],
+  "gate_blocked": true,
+  "scientific_approval": false
+}

@@ -1,0 +1,11 @@
+{
+  "source_unchanged": true,
+  "serving_data_unchanged": true,
+  "committed_fresh_inputs_unchanged": true,
+  "fresh_source_count": 6,
+  "mode": "fresh_bounded_live_fetch",
+  "data_quality_gate_bypassed": false,
+  "training_executed": false,
+  "model_promoted": false,
+  "mlflow_run_created": false
+}

@@ -1,0 +1,12 @@
+{
+  "date": "2026-10-21",
+  "live_images_match_integration_receipt": true,
+  "images": {
+    "api": "sha256:305dbddd6f851fb4cced1cec28aaae0321dc5b93d2e9f3a049a47ccb28a3df45",
+    "frontend": "sha256:03fff628f7edd4ffa145c28d672ad6d99aa4b7418cfc55cfffe57f9ce9d8398b"
+  },
+  "checkpoint_non_document_files_checked": 177,
+  "checkpoint_source_differences": [],
+  "api_container_source_files_match": 44,
+  "locked_runtime_packages_match": 55
+}

@@ -1,0 +1,153 @@
+[
+  {
+    "path": "/.env",
+    "method": "GET",
+    "status": 404,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Mon, 26 Oct 2026 18:56:34 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "146",
+      "Connection": "keep-alive",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY",
+      "Referrer-Policy": "no-referrer",
+      "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+      "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+      "Cache-Control": "no-store"
+    },
+    "body_bytes": 146,
+    "body_sample": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+    "expected_status": 404
+  },
+  {
+    "path": "/.env.production",
+    "method": "GET",
+    "status": 404,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Mon, 26 Oct 2026 18:56:34 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "146",
+      "Connection": "keep-alive",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY",
+      "Referrer-Policy": "no-referrer",
+      "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+      "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+      "Cache-Control": "no-store"
+    },
+    "body_bytes": 146,
+    "body_sample": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+    "expected_status": 404
+  },
+  {
+    "path": "/.git/config",
+    "method": "GET",
+    "status": 404,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Mon, 26 Oct 2026 18:56:34 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "146",
+      "Connection": "keep-alive",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY",
+      "Referrer-Policy": "no-referrer",
+      "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+      "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+      "Cache-Control": "no-store"
+    },
+    "body_bytes": 146,
+    "body_sample": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+    "expected_status": 404
+  },
+  {
+    "path": "/%2eenv",
+    "method": "GET",
+    "status": 404,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Mon, 26 Oct 2026 18:56:34 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "146",
+      "Connection": "keep-alive",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY",
+      "Referrer-Policy": "no-referrer",
+      "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+      "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+      "Cache-Control": "no-store"
+    },
+    "body_bytes": 146,
+    "body_sample": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+    "expected_status": 404
+  },
+  {
+    "path": "/api/../.env",
+    "method": "GET",
+    "status": 404,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Mon, 26 Oct 2026 18:56:34 GMT",
+      "Content-Type": "text/html",
+      "Content-Length": "146",
+      "Connection": "keep-alive",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY",
+      "Referrer-Policy": "no-referrer",
+      "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+      "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+      "Cache-Control": "no-store"
+    },
+    "body_bytes": 146,
+    "body_sample": "<html>\r\n<head><title>404 Not Found</title></head>\r\n<body>\r\n<center><h1>404 Not Found</h1></center>\r\n<hr><center>nginx</center>\r\n</body>\r\n</html>\r\n",
+    "expected_status": 404
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/not-numeric",
+    "method": "GET",
+    "status": 422,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Mon, 26 Oct 2026 18:56:34 GMT",
+      "Content-Type": "application/json",
+      "Content-Length": "175",
+      "Connection": "keep-alive",
+      "vary": "Origin",
+      "x-request-id": "9673986e95b446c9beaf4879042b6766",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY",
+      "Referrer-Policy": "no-referrer",
+      "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+      "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+      "Cache-Control": "no-store"
+    },
+    "body_bytes": 175,
+    "body_sample": "{\"detail\":[{\"type\":\"string_pattern_mismatch\",\"loc\":[\"path\",\"variation_id\"],\"msg\":\"String should match pattern '^[0-9]+$'\",\"input\":\"not-numeric\",\"ctx\":{\"pattern\":\"^[0-9]+$\"}}]}",
+    "expected_status": 422
+  },
+  {
+    "path": "/api/v1/knowledge/query",
+    "method": "POST",
+    "status": 404,
+    "headers": {
+      "Server": "nginx",
+      "Date": "Mon, 26 Oct 2026 18:56:34 GMT",
+      "Content-Type": "application/json",
+      "Content-Length": "22",
+      "Connection": "keep-alive",
+      "vary": "Origin",
+      "x-request-id": "bff0aba2ee0a49ccad8da88004624192",
+      "X-Content-Type-Options": "nosniff",
+      "X-Frame-Options": "DENY",
+      "Referrer-Policy": "no-referrer",
+      "Permissions-Policy": "camera=(), microphone=(), geolocation=()",
+      "Content-Security-Policy": "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'",
+      "Cache-Control": "no-store"
+    },
+    "body_bytes": 22,
+    "body_sample": "{\"detail\":\"Not Found\"}",
+    "expected_status": 422
+  }
+]

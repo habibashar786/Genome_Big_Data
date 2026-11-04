@@ -1,0 +1,12 @@
+
+STDERR:
+ Container genomeflow-context-security-20261026-frontend-1 Stopping 
+ Container genomeflow-context-security-20261026-frontend-1 Stopped 
+ Container genomeflow-context-security-20261026-frontend-1 Removing 
+ Container genomeflow-context-security-20261026-frontend-1 Removed 
+ Container genomeflow-context-security-20261026-api-1 Stopping 
+ Container genomeflow-context-security-20261026-api-1 Stopped 
+ Container genomeflow-context-security-20261026-api-1 Removing 
+ Container genomeflow-context-security-20261026-api-1 Removed 
+ Network genomeflow-context-security-20261026_default Removing 
+ Network genomeflow-context-security-20261026_default Removed 

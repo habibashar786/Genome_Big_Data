@@ -1,0 +1,17 @@
+{
+  "args": [
+    "docker",
+    "compose",
+    "-p",
+    "genomeflow-context-background-security-20261026",
+    "-f",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\context-background-security-20261026\\compose.json",
+    "exec",
+    "-T",
+    "frontend",
+    "sh",
+    "-c",
+    "id; cat /proc/1/status"
+  ],
+  "returncode": 0
+}

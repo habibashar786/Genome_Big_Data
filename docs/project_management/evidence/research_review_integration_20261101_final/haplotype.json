@@ -1,0 +1,98 @@
+{
+  "schema_version": "context-review-v1",
+  "variation_id": "39353",
+  "record_shape": "ClassifiedRecord/Haplotype",
+  "acceptance_states": {
+    "review_display_export": "engineering_candidate",
+    "scientific_review": "pending_reviewer",
+    "accepted_identity": "not_approved",
+    "gene_analysis": "not_authorized",
+    "model_inputs": "not_authorized"
+  },
+  "identity_counts": {
+    "identified": 1
+  },
+  "capture_status": "captured",
+  "total_relationships": 1,
+  "offset": 0,
+  "limit": 1,
+  "relationships": [
+    {
+      "source_ordinal": 1,
+      "raw_attributes": {
+        "Symbol": "CYP2C19",
+        "FullName": "cytochrome P450 family 2 subfamily C member 19",
+        "GeneID": "1557",
+        "HGNC_ID": "HGNC:2621",
+        "Source": "submitted",
+        "RelationshipType": "within single gene"
+      },
+      "relationship_context": {
+        "scope": "ClassifiedRecord/Haplotype/SimpleAllele",
+        "component_ordinal": 1,
+        "component_variation_id": "39353",
+        "component_allele_id": "47951"
+      },
+      "identity_status": "identified",
+      "identity_reasons": [],
+      "entity_type": "protein-coding",
+      "exact_entity_id": "1557",
+      "reference_sha256": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd",
+      "reference_evidence": {
+        "#tax_id": "9606",
+        "Symbol": "CYP2C19",
+        "chromosome": "10",
+        "dbXrefs": "MIM:124020|HGNC:HGNC:2621|Ensembl:ENSG00000165841|AllianceGenome:HGNC:2621",
+        "type_of_gene": "protein-coding"
+      },
+      "effect_status": "unassessed",
+      "quality_credit": false
+    }
+  ],
+  "components": [
+    {
+      "scope": "ClassifiedRecord/Haplotype/SimpleAllele",
+      "component_ordinal": 1,
+      "component_variation_id": "39353",
+      "component_allele_id": "47951",
+      "locations": [
+        {
+          "Assembly": "GRCh38",
+          "AssemblyAccessionVersion": "GCF_000001405.38",
+          "forDisplay": "true",
+          "AssemblyStatus": "current",
+          "Chr": "10",
+          "Accession": "NC_000010.11",
+          "start": "94781858",
+          "stop": "94781858",
+          "display_start": "94781858",
+          "display_stop": "94781858",
+          "variantLength": "1",
+          "positionVCF": "94781858",
+          "referenceAlleleVCF": "C",
+          "alternateAlleleVCF": "T"
+        }
+      ]
+    }
+  ],
+  "source_loci": [],
+  "preferred_locus": null,
+  "coordinate_status": "component_locations_only",
+  "snapshot": {
+    "population_sha256": "d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f",
+    "contract_sha256": "5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c",
+    "candidate_contract_sha256": "2bdca798d74e0553cf92fa07eb480f368f7988473ba581511cfd16b65460c188",
+    "candidate_relationships_sha256": "55d74ea657ab310101134104bd30d6d0ce849b16bb36f411795ed6d1db7021e7",
+    "manifest_sha256": "95f82b6926b8605923712fe48fc0e34a6535e3625221e1d369332dade216a2a0",
+    "locus_review_sha256": "f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5",
+    "artifact_sha256": {
+      "annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+      "relationships.parquet": "dcd50c7f31bedbf4aea49181d4d10ec9c2ac221c8704bf7ef7579a85454b3364"
+    },
+    "retrieved_utc": "2026-10-23T21:13:48.735399+00:00"
+  },
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "disclaimer": "Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending."
+}

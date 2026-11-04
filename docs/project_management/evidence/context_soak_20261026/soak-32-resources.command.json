@@ -1,0 +1,17 @@
+{
+  "args": [
+    "docker",
+    "compose",
+    "-p",
+    "genomeflow-context-soak-20261026",
+    "-f",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\context-soak-20261026\\compose.json",
+    "exec",
+    "-T",
+    "api",
+    "python",
+    "-c",
+    "import json,pathlib; p=pathlib.Path('/sys/fs/cgroup'); print(json.dumps({n:(p/n).read_text() for n in ['memory.current','memory.peak','memory.events','cpu.stat']}))"
+  ],
+  "returncode": 0
+}

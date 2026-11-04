@@ -30,6 +30,7 @@ export default function Overview() {
         <p>End-to-end genomic analytics platform · GRCh38 · GTEx + ClinVar + cBioPortal + Ensembl</p>
       </div>
       <div className="page-body">
+        <div className="alert alert-warn" role="note">Demonstration fixtures: metrics and charts on this legacy Overview are illustrative, including AUC and test counts. They are not current dataset, model or verification results. Roadmap is a static documentation snapshot.</div>
 
         {/* Stats */}
         <div className="stats-grid">
@@ -37,7 +38,7 @@ export default function Overview() {
             <div className="stat-card" key={s.label} style={{ '--accent-color': s.color }}>
               <div className="stat-icon">{s.icon}</div>
               <div className="stat-value">{s.value}</div>
-              <div className="stat-label">{s.label}</div>
+              <div className="stat-label">{s.label} · Fixture</div>
               <div className="stat-trend">{s.sub}</div>
             </div>
           ))}
@@ -47,7 +48,7 @@ export default function Overview() {
           {/* Variant trend */}
           <div className="card">
             <div className="section-header">
-              <div className="section-title">📈 Variant Ingestion Trend</div>
+              <div className="section-title">📈 Variant Ingestion Trend · Fixture</div>
             </div>
             <ResponsiveContainer width="100%" height={200}>
               <AreaChart data={trendData} margin={{ top: 4, right: 8, bottom: 0, left: -16 }}>
@@ -77,7 +78,7 @@ export default function Overview() {
           {/* Significance distribution */}
           <div className="card">
             <div className="section-header">
-              <div className="section-title">🗂️ Variant Significance Distribution</div>
+              <div className="section-title">🗂️ Variant Significance Distribution · Fixture</div>
             </div>
             <div style={{ display: 'flex', alignItems: 'center', gap: 24 }}>
               <ResponsiveContainer width={160} height={160}>
@@ -111,7 +112,7 @@ export default function Overview() {
           {/* Feature importances */}
           <div className="card">
             <div className="section-header">
-              <div className="section-title">🤖 ML Feature Importances (SHAP / MDI)</div>
+              <div className="section-title">🤖 Illustrative Feature Importances · Fixture</div>
               <span className="badge badge-info">Random Forest · 5-fold CV · AUC 0.791</span>
             </div>
             <ResponsiveContainer width="100%" height={200}>
@@ -133,10 +134,10 @@ export default function Overview() {
         <div style={{ marginTop: 20 }} className="card">
           <div className="section-header">
             <div className="section-title">🗺️ Build Progress (24-Phase Roadmap)</div>
-            <span className="badge badge-success">21 / 24 phases done</span>
+            <span className="badge badge-success">Static snapshot: phases 0–21 complete</span>
           </div>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(24, 1fr)', gap: 4, marginTop: 8 }}>
-            {Array.from({ length: 24 }, (_, i) => (
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(25, 1fr)', gap: 4, marginTop: 8 }}>
+            {Array.from({ length: 25 }, (_, i) => (
               <div
                 key={i}
                 title={`Phase ${i}`}

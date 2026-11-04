@@ -17,7 +17,7 @@ const WORKSPACES = {
   '/findings': {
     eyebrow: 'Scientific synthesis', title: 'Findings', icon: Network,
     summary: 'Turn pipeline outputs into traceable findings with explicit confidence, limitations, and conflicting evidence.',
-    actions: [{ to: '/knowledge', label: 'Open evidence graph' }, { to: '/evaluation', label: 'Inspect evaluation' }],
+    actions: [{ to: '/evidence-graph', label: 'Open evidence graph' }, { to: '/evaluation', label: 'Inspect evaluation' }],
     capabilities: ['Evidence-backed claims', 'Cross-dataset synthesis', 'Conflict and limitation review'],
   },
   '/literature': {

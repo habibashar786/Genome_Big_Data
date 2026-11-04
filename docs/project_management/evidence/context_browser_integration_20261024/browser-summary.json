@@ -1,0 +1,84 @@
+{
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+  "finalDesktop": {
+    "scope": "context",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "violations": 0,
+    "incomplete": 0
+  },
+  "keyboard": {
+    "skipLink": {
+      "activeId": "main-content",
+      "hash": "#main-content"
+    },
+    "focus": {
+      "outline": "rgb(125, 211, 252) solid 1.65289px",
+      "tag": "BUTTON",
+      "text": "Inspect source context"
+    },
+    "scrollBefore": 0,
+    "scrollAfter": {
+      "focused": true,
+      "outline": "rgb(125, 211, 252) solid 1.65289px",
+      "scrollLeft": 133.05784606933594
+    }
+  },
+  "actualService": true,
+  "mockResponses": false,
+  "reviewedCases": [
+    {
+      "name": "haplotype",
+      "id": "39353",
+      "text": "Gate blocked · Independent approval pending\n\nSource relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\n\nVariationID\n39353\nRecord shape\nClassifiedRecord/Haplotype\nCoordinate review\ncomponent_locations_only\nReview snapshot\ndd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\n\nComponent 1: VariationID 39353 · AlleleID 47951\n\n1 source relationships; showing 1–1.\n\nSource relationships · effects unassessed\nSOURCE ENTITY\tENTITY TYPE\tRELATIONSHIP\tCONTEXT\tIDENTITY REVIEW\tEFFECTS\nCYP2C19 · GeneID 1557\tprotein-coding\tsubmitted: within single gene\tClassifiedRecord/Haplotype/SimpleAllele · Component 1\tidentified\tunassessed\nPrevious context page\nNext context page"
+    },
+    {
+      "name": "included",
+      "id": "15592",
+      "text": "Gate blocked · Independent approval pending\n\nSource relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\n\nVariationID\n15592\nRecord shape\nIncludedRecord/SimpleAllele\nCoordinate review\nexact_start_stop\nReview snapshot\ndd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\n\n3 source relationships; showing 1–3.\n\nSource relationships · effects unassessed\nSOURCE ENTITY\tENTITY TYPE\tRELATIONSHIP\tCONTEXT\tIDENTITY REVIEW\tEFFECTS\nHBB · GeneID 3043\tprotein-coding\tsubmitted: within multiple genes by overlap\tIncludedRecord/SimpleAllele\tidentified\tunassessed\nLOC106099062 · GeneID 106099062\tbiological-region\tcalculated: within multiple genes by overlap\tIncludedRecord/SimpleAllele\tidentified\tunassessed\nLOC107133510 · GeneID 107133510\tbiological-region\tcalculated: within multiple genes by overlap\tIncludedRecord/SimpleAllele\tidentified\tunassessed\nPrevious context page\nNext context page"
+    },
+    {
+      "name": "empty_multi_locus",
+      "id": "2374",
+      "text": "Gate blocked · Independent approval pending\n\nSource relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\n\nVariationID\n2374\nRecord shape\nClassifiedRecord/SimpleAllele\nCoordinate review\nmultiple_source_loci_review\nReview snapshot\ndd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\n\nMultiple source loci · no preferred locus selected\n\nChr 9: 12891379–12891380\n\nChr 20: 4720489–4720490\n\nSource gene list is empty. This does not establish absence of biological effects."
+    },
+    {
+      "name": "conflict",
+      "id": "6978",
+      "text": "Gate blocked · Independent approval pending\n\nSource relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\n\nVariationID\n6978\nRecord shape\nClassifiedRecord/SimpleAllele\nCoordinate review\nexact_start_stop\nReview snapshot\ndd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\n\n1 source relationships; showing 1–1.\n\nSource relationships · effects unassessed\nSOURCE ENTITY\tENTITY TYPE\tRELATIONSHIP\tCONTEXT\tIDENTITY REVIEW\tEFFECTS\nSLC22A18 · GeneID 5002\tprotein-coding\tsubmitted: within single gene\tClassifiedRecord/SimpleAllele\tconflict · symbol_conflict\tunassessed\nPrevious context page\nNext context page"
+    },
+    {
+      "name": "pagination",
+      "id": "3572",
+      "text": "Gate blocked · Independent approval pending\n\nSource relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\n\nVariationID\n3572\nRecord shape\nClassifiedRecord/SimpleAllele\nCoordinate review\nexact_outer_bounds\nReview snapshot\ndd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\n\n137 source relationships; showing 1–50.\n\nSource relationships · effects unassessed\nSOURCE ENTITY\tENTITY TYPE\tRELATIONSHIP\tCONTEXT\tIDENTITY REVIEW\tEFFECTS\nLOC130004644 · GeneID 130004644\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004645 · GeneID 130004645\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004646 · GeneID 130004646\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004647 · GeneID 130004647\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004648 · GeneID 130004648\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004649 · GeneID 130004649\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004650 · GeneID 130004650\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004651 · GeneID 130004651\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004652 · GeneID 130004652\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004653 · GeneID 130004653\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004654 · GeneID 130004654\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004655 · GeneID 130004655\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004656 · GeneID 130004656\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004657 · GeneID 130004657\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004658 · GeneID 130004658\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004659 · GeneID 130004659\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004660 · GeneID 130004660\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004661 · GeneID 130004661\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004662 · GeneID 130004662\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004663 · GeneID 130004663\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004664 · GeneID 130004664\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004665 · GeneID 130004665\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004666 · GeneID 130004666\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004667 · GeneID 130004667\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004668 · GeneID 130004668\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004669 · GeneID 130004669\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC130004670 · GeneID 130004670\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nMIR1307 · GeneID 100302174\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nMIR4482 · GeneID 100616323\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nMIR609 · GeneID 693194\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nMIR936 · GeneID 100126326\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nNEURL1 · GeneID 9148\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nNEURL1-AS1 · GeneID 102724341\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nNT5C2 · GeneID 22978\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nPCGF6 · GeneID 84108\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nPDCD11 · GeneID 22984\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nRPEL1 · GeneID 729020\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSFR1 · GeneID 119392\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSFXN2 · GeneID 118980\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSH3PXD2A · GeneID 9644\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSH3PXD2A-AS1 · GeneID 100505839\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSLC68A1 · GeneID 79847\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSLK · GeneID 9748\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSORCS3 · GeneID 22986\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSORCS3-AS1 · GeneID 100505890\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSTN1 · GeneID 79991\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nSUFU · GeneID 51684\tprotein-coding\tsubmitted: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nTAF5 · GeneID 6877\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nTRIM8 · GeneID 81603\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nTRIM8-DT · GeneID 121232369\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nPrevious context page\nNext context page"
+    },
+    {
+      "name": "pagination_page2",
+      "id": "3572",
+      "row_count": 50,
+      "first_changed": true
+    },
+    {
+      "name": "unknown_id",
+      "text": "VariationID is not in this review snapshot. No source context was substituted."
+    },
+    {
+      "name": "actual_api_outage",
+      "text": "Source context review is unavailable. No source context was substituted.",
+      "result_regions": 0
+    },
+    {
+      "name": "same_id_recovery",
+      "id": "39353",
+      "recovered": true
+    }
+  ],
+  "limitations": [
+    "Single available in-app browser; no independent second engine tested",
+    "No native spoken screen-reader test",
+    "Responsive audits retain clipped-table contrast incomplete checks; computed styles recorded separately",
+    "Full-page legacy-table contrast remains incomplete"
+  ]
+}

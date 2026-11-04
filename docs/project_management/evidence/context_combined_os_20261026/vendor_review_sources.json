@@ -1,0 +1,20 @@
+[
+  {
+    "url": "https://security-tracker.debian.org/tracker/CVE-2026-85091",
+    "observed_date": "2026-10-26",
+    "note": "Tracker still marks trixie vulnerable and sid fixed. Description identifies upstream 1.3.1.2\u20131.3.2; installed source version is based on 1.3.1. Requires qualified applicability review; no automatic exception."
+  },
+  {
+    "url": "https://security.alpinelinux.org/vuln/CVE-2026-107891",
+    "observed_date": "2026-10-26",
+    "note": "Page inaccessible through web tool; supported repository policy and scanner evidence retained instead."
+  },
+  {
+    "url": "https://support.microsoft.com/en-us/accessibility/windows/narrator/appendix-b-narrator-keyboard-commands-and-touch-gestures",
+    "note": "Official reference documents Narrator+3 pass keys to application."
+  },
+  {
+    "url": "https://support.microsoft.com/en-US/accessibility/windows/narrator/chapter-3-using-scan-mode",
+    "note": "Official reference explains automatic scan mode in Edge and Narrator+Space mode toggle. No scan-mode setting was changed in this run."
+  }
+]

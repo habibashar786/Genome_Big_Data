@@ -1,0 +1,11 @@
+# Isolated local acceptance scheduler; does not replace the existing Airflow.
+FROM apache/airflow:3.3.2-python3.12
+USER root
+RUN apt-get update && apt-get install -y --no-install-recommends openjdk-17-jre-headless \
+    && rm -rf /var/lib/apt/lists/*
+USER airflow
+RUN pip install --no-cache-dir apache-airflow==3.3.2 pyspark==3.5.9 shap==0.53.0 lime==0.2.0.1 kafka-python==2.3.2 pytest==9.1.1 mlflow-skinny==3.17.1
+ENV JAVA_HOME=/usr/lib/jvm/java-17-openjdk-amd64 \
+    PYSPARK_PYTHON=/home/airflow/.local/bin/python \
+    PYSPARK_DRIVER_PYTHON=/home/airflow/.local/bin/python \
+    PYTHONPATH=/opt/airflow/project PYTHONDONTWRITEBYTECODE=1 SPARK_LOCAL_IP=127.0.0.1

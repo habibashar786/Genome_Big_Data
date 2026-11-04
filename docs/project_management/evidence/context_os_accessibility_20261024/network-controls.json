@@ -1,0 +1,64 @@
+[
+    {
+        "Name": "genomeflow-context-os-a11y-20261024_default",
+        "Id": "1c70e9b9c842b8224f25c4ad5823758f34394424158145eec1da5f963ddc2446",
+        "Created": "2026-10-24T20:19:57.104494893Z",
+        "Scope": "local",
+        "Driver": "bridge",
+        "EnableIPv4": true,
+        "EnableIPv6": false,
+        "IPAM": {
+            "Driver": "default",
+            "Options": null,
+            "Config": [
+                {
+                    "Subnet": "172.20.0.0/16",
+                    "Gateway": "172.20.0.1"
+                }
+            ]
+        },
+        "Internal": true,
+        "Attachable": false,
+        "Ingress": false,
+        "ConfigFrom": {
+            "Network": ""
+        },
+        "ConfigOnly": false,
+        "Options": {
+            "com.docker.network.enable_ipv4": "true",
+            "com.docker.network.enable_ipv6": "false"
+        },
+        "Labels": {
+            "com.docker.compose.config-hash": "ddf74f7b39b62393d2823f8bbbd1a699a62eb8ab36ef72b8090349dc4f80fdc1",
+            "com.docker.compose.network": "default",
+            "com.docker.compose.project": "genomeflow-context-os-a11y-20261024",
+            "com.docker.compose.version": "5.6.0"
+        },
+        "Containers": {
+            "01ea597d171fab7208e965d49b13910d2ca41839ebdfc390e01eff56bd42b508": {
+                "Name": "genomeflow-context-os-a11y-20261024-frontend-1",
+                "EndpointID": "652081392a37f6387c292bfd2756200e34331a5f7b31c0cf42268efabb989df7",
+                "MacAddress": "7e:c5:d0:6f:a5:df",
+                "IPv4Address": "172.20.0.3/16",
+                "IPv6Address": ""
+            },
+            "88e9fd7136c17692875ee681736e5d78541d51deb4556ebc3c3f9f74aae7901e": {
+                "Name": "genomeflow-context-os-a11y-20261024-api-1",
+                "EndpointID": "25a9fc091bc5374686e02e93d69de628284ed5bc9f342d839f4218222a9013eb",
+                "MacAddress": "02:90:0f:74:9c:e8",
+                "IPv4Address": "172.20.0.2/16",
+                "IPv6Address": ""
+            }
+        },
+        "Status": {
+            "IPAM": {
+                "Subnets": {
+                    "172.20.0.0/16": {
+                        "IPsInUse": 5,
+                        "DynamicIPsAvailable": 65531
+                    }
+                }
+            }
+        }
+    }
+]

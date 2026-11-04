@@ -1,0 +1,189 @@
+{
+  "url": "http://127.0.0.1:5184/variants",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "scope": "page",
+  "context_result": "Gate blocked \u00b7 Independent approval pending\nVariationID 39353. Showing 1\u20131 of 1 source relationships.\n\nSource relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\n\nVariationID\n39353\nRecord shape\nClassifiedRecord/Haplotype\nCoordinate review\ncomponent_locations_only\nReview snapshot\ndd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\n\nComponent 1: VariationID 39353 \u00b7 AlleleID 47951\n\n1 source relationships; showing 1\u20131.\n\nSource relationships \u00b7 effects unassessed\nSOURCE ENTITY\tENTITY TYPE\tRELATIONSHIP\tCONTEXT\tIDENTITY REVIEW\tEFFECTS\nCYP2C19 \u00b7 GeneID 1557\tprotein-coding\tsubmitted: within single gene\tClassifiedRecord/Haplotype/SimpleAllele \u00b7 Component 1\tidentified\tunassessed\nPrevious context page\nNext context page",
+  "context_requests": [
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 55,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 56.200000047683716,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 23.700000047683716,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 19.699999928474426,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 30.5,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    }
+  ],
+  "violations": [],
+  "incomplete": [],
+  "passes": [
+    {
+      "id": "aria-allowed-attr",
+      "nodes": 21
+    },
+    {
+      "id": "aria-conditional-attr",
+      "nodes": 21
+    },
+    {
+      "id": "aria-deprecated-role",
+      "nodes": 4
+    },
+    {
+      "id": "aria-hidden-body",
+      "nodes": 1
+    },
+    {
+      "id": "aria-hidden-focus",
+      "nodes": 14
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "nodes": 21
+    },
+    {
+      "id": "aria-required-attr",
+      "nodes": 4
+    },
+    {
+      "id": "aria-roles",
+      "nodes": 4
+    },
+    {
+      "id": "aria-valid-attr-value",
+      "nodes": 21
+    },
+    {
+      "id": "aria-valid-attr",
+      "nodes": 21
+    },
+    {
+      "id": "avoid-inline-spacing",
+      "nodes": 732
+    },
+    {
+      "id": "button-name",
+      "nodes": 16
+    },
+    {
+      "id": "bypass",
+      "nodes": 1
+    },
+    {
+      "id": "color-contrast",
+      "nodes": 973
+    },
+    {
+      "id": "definition-list",
+      "nodes": 1
+    },
+    {
+      "id": "dlitem",
+      "nodes": 8
+    },
+    {
+      "id": "document-title",
+      "nodes": 1
+    },
+    {
+      "id": "duplicate-id-aria",
+      "nodes": 1
+    },
+    {
+      "id": "form-field-multiple-labels",
+      "nodes": 4
+    },
+    {
+      "id": "html-has-lang",
+      "nodes": 1
+    },
+    {
+      "id": "html-lang-valid",
+      "nodes": 1
+    },
+    {
+      "id": "label",
+      "nodes": 2
+    },
+    {
+      "id": "link-name",
+      "nodes": 8
+    },
+    {
+      "id": "meta-viewport",
+      "nodes": 1
+    },
+    {
+      "id": "nested-interactive",
+      "nodes": 23
+    },
+    {
+      "id": "select-name",
+      "nodes": 2
+    },
+    {
+      "id": "summary-name",
+      "nodes": 1
+    },
+    {
+      "id": "td-headers-attr",
+      "nodes": 2
+    },
+    {
+      "id": "th-has-data-cells",
+      "nodes": 2
+    }
+  ],
+  "gate_blocked": true,
+  "scientific_approval": false
+}

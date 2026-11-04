@@ -1,0 +1,794 @@
+[
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 200,
+    "ms": 1119.886037078686,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:18 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "2449"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "00036d38f5634f858fa5a642ad3335b3"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 2449,
+    "body_sha256": "a12cda35541b36f7b4503d57bffad33ab6af2aa8b5bd7886db31becfa48bda58",
+    "body": "{\"schema_version\":\"context-review-v1\",\"variation_id\":\"39353\",\"record_shape\":\"ClassifiedRecord/Haplotype\",\"capture_status\":\"captured\",\"total_relationships\":1,\"offset\":0,\"limit\":50,\"relationships\":[{\"source_ordinal\":1,\"raw_attributes\":{\"Symbol\":\"CYP2C19\",\"FullName\":\"cytochrome P450 family 2 subfamily C member 19\",\"GeneID\":\"1557\",\"HGNC_ID\":\"HGNC:2621\",\"Source\":\"submitted\",\"RelationshipType\":\"within single gene\"},\"relationship_context\":{\"scope\":\"ClassifiedRecord/Haplotype/SimpleAllele\",\"component_ordinal\":1,\"component_variation_id\":\"39353\",\"component_allele_id\":\"47951\"},\"identity_status\":\"identified\",\"identity_reasons\":[],\"entity_type\":\"protein-coding\",\"exact_entity_id\":\"1557\",\"reference_sha256\":\"7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd\",\"reference_evidence\":{\"#tax_id\":\"9606\",\"Symbol\":\"CYP2C19\",\"chromosome\":\"10\",\"dbXrefs\":\"MIM:124020|HGNC:HGNC:2621|Ensembl:ENSG00000165841|AllianceGenome:HGNC:2621\",\"type_of_gene\":\"protein-coding\"},\"effect_status\":\"unassessed\",\"quality_credit\":false}],\"components\":[{\"scope\":\"ClassifiedRecord/Haplotype/SimpleAllele\",\"component_ordinal\":1,\"component_variation_id\":\"39353\",\"component_allele_id\":\"47951\",\"locations\":[{\"Assembly\":\"GRCh38\",\"AssemblyAccessionVersion\":\"GCF_000001405.38\",\"forDisplay\":\"true\",\"AssemblyStatus\":\"current\",\"Chr\":\"10\",\"Accession\":\"NC_000010.11\",\"start\":\"94781858\",\"stop\":\"94781858\",\"display_start\":\"94781858\",\"display_stop\":\"94781858\",\"variantLength\":\"1\",\"positionVCF\":\"94781858\",\"referenceAlleleVCF\":\"C\",\"alternateAlleleVCF\":\"T\"}]}],\"source_loci\":[],\"preferred_locus\":null,\"coordinate_status\":\"component_locations_only\",\"snapshot\":{\"population_sha256\":\"d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f\",\"contract_sha256\":\"5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c\",\"manifest_sha256\":\"dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\",\"locus_review_sha256\":\"f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5\",\"artifact_sha256\":{\"annotations.parquet\":\"1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee\",\"relationships.parquet\":\"cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1\"},\"retrieved_utc\":\"2026-10-23T21:13:48.735399+00:00\"},\"gate_blocked\":true,\"scientific_approval\":false,\"disclaimer\":\"Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/15592",
+    "status": 200,
+    "ms": 6.180610042065382,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:18 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "3215"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "e8977a76220f4cb8892767bc9ade4988"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 3215,
+    "body_sha256": "b255552729da4c3853b157f3a62643d61119e4b445193c65bca3ab3b49f91746",
+    "body": "{\"schema_version\":\"context-review-v1\",\"variation_id\":\"15592\",\"record_shape\":\"IncludedRecord/SimpleAllele\",\"capture_status\":\"captured\",\"total_relationships\":3,\"offset\":0,\"limit\":50,\"relationships\":[{\"source_ordinal\":1,\"raw_attributes\":{\"Symbol\":\"HBB\",\"FullName\":\"hemoglobin subunit beta\",\"GeneID\":\"3043\",\"HGNC_ID\":\"HGNC:4827\",\"Source\":\"submitted\",\"RelationshipType\":\"within multiple genes by overlap\"},\"relationship_context\":{\"scope\":\"IncludedRecord/SimpleAllele\",\"component_ordinal\":null},\"identity_status\":\"identified\",\"identity_reasons\":[],\"entity_type\":\"protein-coding\",\"exact_entity_id\":\"3043\",\"reference_sha256\":\"7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd\",\"reference_evidence\":{\"#tax_id\":\"9606\",\"Symbol\":\"HBB\",\"chromosome\":\"11\",\"dbXrefs\":\"MIM:141900|HGNC:HGNC:4827|Ensembl:ENSG00000244734|AllianceGenome:HGNC:4827\",\"type_of_gene\":\"protein-coding\"},\"effect_status\":\"unassessed\",\"quality_credit\":false},{\"source_ordinal\":2,\"raw_attributes\":{\"Symbol\":\"LOC106099062\",\"FullName\":\"HBB recombination region\",\"GeneID\":\"106099062\",\"Source\":\"calculated\",\"RelationshipType\":\"within multiple genes by overlap\"},\"relationship_context\":{\"scope\":\"IncludedRecord/SimpleAllele\",\"component_ordinal\":null},\"identity_status\":\"identified\",\"identity_reasons\":[],\"entity_type\":\"biological-region\",\"exact_entity_id\":\"106099062\",\"reference_sha256\":\"7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd\",\"reference_evidence\":{\"#tax_id\":\"9606\",\"Symbol\":\"LOC106099062\",\"chromosome\":\"11\",\"dbXrefs\":\"-\",\"type_of_gene\":\"biological-region\"},\"effect_status\":\"unassessed\",\"quality_credit\":false},{\"source_ordinal\":3,\"raw_attributes\":{\"Symbol\":\"LOC107133510\",\"FullName\":\"origin of replication at HBB\",\"GeneID\":\"107133510\",\"Source\":\"calculated\",\"RelationshipType\":\"within multiple genes by overlap\"},\"relationship_context\":{\"scope\":\"IncludedRecord/SimpleAllele\",\"component_ordinal\":null},\"identity_status\":\"identified\",\"identity_reasons\":[],\"entity_type\":\"biological-region\",\"exact_entity_id\":\"107133510\",\"reference_sha256\":\"7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd\",\"reference_evidence\":{\"#tax_id\":\"9606\",\"Symbol\":\"LOC107133510\",\"chromosome\":\"11\",\"dbXrefs\":\"-\",\"type_of_gene\":\"biological-region\"},\"effect_status\":\"unassessed\",\"quality_credit\":false}],\"components\":[],\"source_loci\":[],\"preferred_locus\":null,\"coordinate_status\":\"exact_start_stop\",\"snapshot\":{\"population_sha256\":\"d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f\",\"contract_sha256\":\"5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c\",\"manifest_sha256\":\"dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\",\"locus_review_sha256\":\"f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5\",\"artifact_sha256\":{\"annotations.parquet\":\"1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee\",\"relationships.parquet\":\"cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1\"},\"retrieved_utc\":\"2026-10-23T21:12:47.073226+00:00\"},\"gate_blocked\":true,\"scientific_approval\":false,\"disclaimer\":\"Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/2374",
+    "status": 200,
+    "ms": 4.486822988837957,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:18 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "1374"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "bf066de5376140d88f273f8a03c643c3"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 1374,
+    "body_sha256": "47fe0e6711519f1ee2b5a26c7b83527581656a6cbf63505165a0eda645d7ffda",
+    "body": "{\"schema_version\":\"context-review-v1\",\"variation_id\":\"2374\",\"record_shape\":\"ClassifiedRecord/SimpleAllele\",\"capture_status\":\"source_empty\",\"total_relationships\":0,\"offset\":0,\"limit\":50,\"relationships\":[],\"components\":[],\"source_loci\":[{\"chromosome\":\"9\",\"start\":\"12891379\",\"stop\":\"12891380\",\"coordinate_match_on_same_chromosome\":\"exact_start_stop\"},{\"chromosome\":\"20\",\"start\":\"4720489\",\"stop\":\"4720490\",\"coordinate_match_on_same_chromosome\":\"exact_start_stop\"}],\"preferred_locus\":null,\"coordinate_status\":\"multiple_source_loci_review\",\"snapshot\":{\"population_sha256\":\"d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f\",\"contract_sha256\":\"5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c\",\"manifest_sha256\":\"dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\",\"locus_review_sha256\":\"f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5\",\"artifact_sha256\":{\"annotations.parquet\":\"1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee\",\"relationships.parquet\":\"cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1\"},\"retrieved_utc\":\"2026-10-23T21:09:48.485981+00:00\"},\"gate_blocked\":true,\"scientific_approval\":false,\"disclaimer\":\"Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/6978",
+    "status": 200,
+    "ms": 4.402972990646958,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:18 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "1890"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "23c71ccf69f74af9ad3cdcbba37abb19"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 1890,
+    "body_sha256": "55e21c2bb27826a673fd4fa922ac0a15f0c3157cfaaba2c5ba78a2ecd4d8604e",
+    "body": "{\"schema_version\":\"context-review-v1\",\"variation_id\":\"6978\",\"record_shape\":\"ClassifiedRecord/SimpleAllele\",\"capture_status\":\"captured\",\"total_relationships\":1,\"offset\":0,\"limit\":50,\"relationships\":[{\"source_ordinal\":1,\"raw_attributes\":{\"Symbol\":\"SLC22A18\",\"FullName\":\"solute carrier family 22 member 18\",\"GeneID\":\"5002\",\"HGNC_ID\":\"HGNC:10964\",\"Source\":\"submitted\",\"RelationshipType\":\"within single gene\"},\"relationship_context\":{\"scope\":\"ClassifiedRecord/SimpleAllele\",\"component_ordinal\":null},\"identity_status\":\"conflict\",\"identity_reasons\":[\"symbol_conflict\"],\"entity_type\":\"protein-coding\",\"exact_entity_id\":null,\"reference_sha256\":\"7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd\",\"reference_evidence\":{\"#tax_id\":\"9606\",\"Symbol\":\"SLC67A1\",\"chromosome\":\"11\",\"dbXrefs\":\"MIM:602631|HGNC:HGNC:10964|Ensembl:ENSG00000110628|AllianceGenome:HGNC:10964\",\"type_of_gene\":\"protein-coding\"},\"effect_status\":\"unassessed\",\"quality_credit\":false}],\"components\":[],\"source_loci\":[],\"preferred_locus\":null,\"coordinate_status\":\"exact_start_stop\",\"snapshot\":{\"population_sha256\":\"d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f\",\"contract_sha256\":\"5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c\",\"manifest_sha256\":\"dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\",\"locus_review_sha256\":\"f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5\",\"artifact_sha256\":{\"annotations.parquet\":\"1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee\",\"relationships.parquet\":\"cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1\"},\"retrieved_utc\":\"2026-10-23T21:11:09.477854+00:00\"},\"gate_blocked\":true,\"scientific_approval\":false,\"disclaimer\":\"Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 200,
+    "ms": 5.624805926345289,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:18 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "2449"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "0316dd708443494c90e8f808175c150e"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 2449,
+    "body_sha256": "a12cda35541b36f7b4503d57bffad33ab6af2aa8b5bd7886db31becfa48bda58",
+    "body": "{\"schema_version\":\"context-review-v1\",\"variation_id\":\"39353\",\"record_shape\":\"ClassifiedRecord/Haplotype\",\"capture_status\":\"captured\",\"total_relationships\":1,\"offset\":0,\"limit\":50,\"relationships\":[{\"source_ordinal\":1,\"raw_attributes\":{\"Symbol\":\"CYP2C19\",\"FullName\":\"cytochrome P450 family 2 subfamily C member 19\",\"GeneID\":\"1557\",\"HGNC_ID\":\"HGNC:2621\",\"Source\":\"submitted\",\"RelationshipType\":\"within single gene\"},\"relationship_context\":{\"scope\":\"ClassifiedRecord/Haplotype/SimpleAllele\",\"component_ordinal\":1,\"component_variation_id\":\"39353\",\"component_allele_id\":\"47951\"},\"identity_status\":\"identified\",\"identity_reasons\":[],\"entity_type\":\"protein-coding\",\"exact_entity_id\":\"1557\",\"reference_sha256\":\"7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd\",\"reference_evidence\":{\"#tax_id\":\"9606\",\"Symbol\":\"CYP2C19\",\"chromosome\":\"10\",\"dbXrefs\":\"MIM:124020|HGNC:HGNC:2621|Ensembl:ENSG00000165841|AllianceGenome:HGNC:2621\",\"type_of_gene\":\"protein-coding\"},\"effect_status\":\"unassessed\",\"quality_credit\":false}],\"components\":[{\"scope\":\"ClassifiedRecord/Haplotype/SimpleAllele\",\"component_ordinal\":1,\"component_variation_id\":\"39353\",\"component_allele_id\":\"47951\",\"locations\":[{\"Assembly\":\"GRCh38\",\"AssemblyAccessionVersion\":\"GCF_000001405.38\",\"forDisplay\":\"true\",\"AssemblyStatus\":\"current\",\"Chr\":\"10\",\"Accession\":\"NC_000010.11\",\"start\":\"94781858\",\"stop\":\"94781858\",\"display_start\":\"94781858\",\"display_stop\":\"94781858\",\"variantLength\":\"1\",\"positionVCF\":\"94781858\",\"referenceAlleleVCF\":\"C\",\"alternateAlleleVCF\":\"T\"}]}],\"source_loci\":[],\"preferred_locus\":null,\"coordinate_status\":\"component_locations_only\",\"snapshot\":{\"population_sha256\":\"d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f\",\"contract_sha256\":\"5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c\",\"manifest_sha256\":\"dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\",\"locus_review_sha256\":\"f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5\",\"artifact_sha256\":{\"annotations.parquet\":\"1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee\",\"relationships.parquet\":\"cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1\"},\"retrieved_utc\":\"2026-10-23T21:13:48.735399+00:00\"},\"gate_blocked\":true,\"scientific_approval\":false,\"disclaimer\":\"Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/15592",
+    "status": 200,
+    "ms": 4.318876890465617,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:18 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "3215"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "8677e18578664e459365cb72c4e0d629"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 3215,
+    "body_sha256": "b255552729da4c3853b157f3a62643d61119e4b445193c65bca3ab3b49f91746",
+    "body": "{\"schema_version\":\"context-review-v1\",\"variation_id\":\"15592\",\"record_shape\":\"IncludedRecord/SimpleAllele\",\"capture_status\":\"captured\",\"total_relationships\":3,\"offset\":0,\"limit\":50,\"relationships\":[{\"source_ordinal\":1,\"raw_attributes\":{\"Symbol\":\"HBB\",\"FullName\":\"hemoglobin subunit beta\",\"GeneID\":\"3043\",\"HGNC_ID\":\"HGNC:4827\",\"Source\":\"submitted\",\"RelationshipType\":\"within multiple genes by overlap\"},\"relationship_context\":{\"scope\":\"IncludedRecord/SimpleAllele\",\"component_ordinal\":null},\"identity_status\":\"identified\",\"identity_reasons\":[],\"entity_type\":\"protein-coding\",\"exact_entity_id\":\"3043\",\"reference_sha256\":\"7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd\",\"reference_evidence\":{\"#tax_id\":\"9606\",\"Symbol\":\"HBB\",\"chromosome\":\"11\",\"dbXrefs\":\"MIM:141900|HGNC:HGNC:4827|Ensembl:ENSG00000244734|AllianceGenome:HGNC:4827\",\"type_of_gene\":\"protein-coding\"},\"effect_status\":\"unassessed\",\"quality_credit\":false},{\"source_ordinal\":2,\"raw_attributes\":{\"Symbol\":\"LOC106099062\",\"FullName\":\"HBB recombination region\",\"GeneID\":\"106099062\",\"Source\":\"calculated\",\"RelationshipType\":\"within multiple genes by overlap\"},\"relationship_context\":{\"scope\":\"IncludedRecord/SimpleAllele\",\"component_ordinal\":null},\"identity_status\":\"identified\",\"identity_reasons\":[],\"entity_type\":\"biological-region\",\"exact_entity_id\":\"106099062\",\"reference_sha256\":\"7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd\",\"reference_evidence\":{\"#tax_id\":\"9606\",\"Symbol\":\"LOC106099062\",\"chromosome\":\"11\",\"dbXrefs\":\"-\",\"type_of_gene\":\"biological-region\"},\"effect_status\":\"unassessed\",\"quality_credit\":false},{\"source_ordinal\":3,\"raw_attributes\":{\"Symbol\":\"LOC107133510\",\"FullName\":\"origin of replication at HBB\",\"GeneID\":\"107133510\",\"Source\":\"calculated\",\"RelationshipType\":\"within multiple genes by overlap\"},\"relationship_context\":{\"scope\":\"IncludedRecord/SimpleAllele\",\"component_ordinal\":null},\"identity_status\":\"identified\",\"identity_reasons\":[],\"entity_type\":\"biological-region\",\"exact_entity_id\":\"107133510\",\"reference_sha256\":\"7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd\",\"reference_evidence\":{\"#tax_id\":\"9606\",\"Symbol\":\"LOC107133510\",\"chromosome\":\"11\",\"dbXrefs\":\"-\",\"type_of_gene\":\"biological-region\"},\"effect_status\":\"unassessed\",\"quality_credit\":false}],\"components\":[],\"source_loci\":[],\"preferred_locus\":null,\"coordinate_status\":\"exact_start_stop\",\"snapshot\":{\"population_sha256\":\"d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f\",\"contract_sha256\":\"5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c\",\"manifest_sha256\":\"dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\",\"locus_review_sha256\":\"f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5\",\"artifact_sha256\":{\"annotations.parquet\":\"1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee\",\"relationships.parquet\":\"cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1\"},\"retrieved_utc\":\"2026-10-23T21:12:47.073226+00:00\"},\"gate_blocked\":true,\"scientific_approval\":false,\"disclaimer\":\"Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/2374",
+    "status": 200,
+    "ms": 3.7518219323828816,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:18 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "1374"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "d7c0e4db5d854673861ceb246414a814"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 1374,
+    "body_sha256": "47fe0e6711519f1ee2b5a26c7b83527581656a6cbf63505165a0eda645d7ffda",
+    "body": "{\"schema_version\":\"context-review-v1\",\"variation_id\":\"2374\",\"record_shape\":\"ClassifiedRecord/SimpleAllele\",\"capture_status\":\"source_empty\",\"total_relationships\":0,\"offset\":0,\"limit\":50,\"relationships\":[],\"components\":[],\"source_loci\":[{\"chromosome\":\"9\",\"start\":\"12891379\",\"stop\":\"12891380\",\"coordinate_match_on_same_chromosome\":\"exact_start_stop\"},{\"chromosome\":\"20\",\"start\":\"4720489\",\"stop\":\"4720490\",\"coordinate_match_on_same_chromosome\":\"exact_start_stop\"}],\"preferred_locus\":null,\"coordinate_status\":\"multiple_source_loci_review\",\"snapshot\":{\"population_sha256\":\"d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f\",\"contract_sha256\":\"5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c\",\"manifest_sha256\":\"dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\",\"locus_review_sha256\":\"f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5\",\"artifact_sha256\":{\"annotations.parquet\":\"1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee\",\"relationships.parquet\":\"cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1\"},\"retrieved_utc\":\"2026-10-23T21:09:48.485981+00:00\"},\"gate_blocked\":true,\"scientific_approval\":false,\"disclaimer\":\"Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/6978",
+    "status": 200,
+    "ms": 5.552264046855271,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:18 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "1890"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "91bea7acf770486e9c9b2259295e9bb1"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 1890,
+    "body_sha256": "55e21c2bb27826a673fd4fa922ac0a15f0c3157cfaaba2c5ba78a2ecd4d8604e",
+    "body": "{\"schema_version\":\"context-review-v1\",\"variation_id\":\"6978\",\"record_shape\":\"ClassifiedRecord/SimpleAllele\",\"capture_status\":\"captured\",\"total_relationships\":1,\"offset\":0,\"limit\":50,\"relationships\":[{\"source_ordinal\":1,\"raw_attributes\":{\"Symbol\":\"SLC22A18\",\"FullName\":\"solute carrier family 22 member 18\",\"GeneID\":\"5002\",\"HGNC_ID\":\"HGNC:10964\",\"Source\":\"submitted\",\"RelationshipType\":\"within single gene\"},\"relationship_context\":{\"scope\":\"ClassifiedRecord/SimpleAllele\",\"component_ordinal\":null},\"identity_status\":\"conflict\",\"identity_reasons\":[\"symbol_conflict\"],\"entity_type\":\"protein-coding\",\"exact_entity_id\":null,\"reference_sha256\":\"7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd\",\"reference_evidence\":{\"#tax_id\":\"9606\",\"Symbol\":\"SLC67A1\",\"chromosome\":\"11\",\"dbXrefs\":\"MIM:602631|HGNC:HGNC:10964|Ensembl:ENSG00000110628|AllianceGenome:HGNC:10964\",\"type_of_gene\":\"protein-coding\"},\"effect_status\":\"unassessed\",\"quality_credit\":false}],\"components\":[],\"source_loci\":[],\"preferred_locus\":null,\"coordinate_status\":\"exact_start_stop\",\"snapshot\":{\"population_sha256\":\"d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f\",\"contract_sha256\":\"5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c\",\"manifest_sha256\":\"dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\",\"locus_review_sha256\":\"f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5\",\"artifact_sha256\":{\"annotations.parquet\":\"1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee\",\"relationships.parquet\":\"cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1\"},\"retrieved_utc\":\"2026-10-23T21:11:09.477854+00:00\"},\"gate_blocked\":true,\"scientific_approval\":false,\"disclaimer\":\"Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 200,
+    "ms": 4.641205072402954,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:18 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "2449"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "f94a9e81ce464143b29ca7dbb146f186"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 2449,
+    "body_sha256": "a12cda35541b36f7b4503d57bffad33ab6af2aa8b5bd7886db31becfa48bda58",
+    "body": "{\"schema_version\":\"context-review-v1\",\"variation_id\":\"39353\",\"record_shape\":\"ClassifiedRecord/Haplotype\",\"capture_status\":\"captured\",\"total_relationships\":1,\"offset\":0,\"limit\":50,\"relationships\":[{\"source_ordinal\":1,\"raw_attributes\":{\"Symbol\":\"CYP2C19\",\"FullName\":\"cytochrome P450 family 2 subfamily C member 19\",\"GeneID\":\"1557\",\"HGNC_ID\":\"HGNC:2621\",\"Source\":\"submitted\",\"RelationshipType\":\"within single gene\"},\"relationship_context\":{\"scope\":\"ClassifiedRecord/Haplotype/SimpleAllele\",\"component_ordinal\":1,\"component_variation_id\":\"39353\",\"component_allele_id\":\"47951\"},\"identity_status\":\"identified\",\"identity_reasons\":[],\"entity_type\":\"protein-coding\",\"exact_entity_id\":\"1557\",\"reference_sha256\":\"7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd\",\"reference_evidence\":{\"#tax_id\":\"9606\",\"Symbol\":\"CYP2C19\",\"chromosome\":\"10\",\"dbXrefs\":\"MIM:124020|HGNC:HGNC:2621|Ensembl:ENSG00000165841|AllianceGenome:HGNC:2621\",\"type_of_gene\":\"protein-coding\"},\"effect_status\":\"unassessed\",\"quality_credit\":false}],\"components\":[{\"scope\":\"ClassifiedRecord/Haplotype/SimpleAllele\",\"component_ordinal\":1,\"component_variation_id\":\"39353\",\"component_allele_id\":\"47951\",\"locations\":[{\"Assembly\":\"GRCh38\",\"AssemblyAccessionVersion\":\"GCF_000001405.38\",\"forDisplay\":\"true\",\"AssemblyStatus\":\"current\",\"Chr\":\"10\",\"Accession\":\"NC_000010.11\",\"start\":\"94781858\",\"stop\":\"94781858\",\"display_start\":\"94781858\",\"display_stop\":\"94781858\",\"variantLength\":\"1\",\"positionVCF\":\"94781858\",\"referenceAlleleVCF\":\"C\",\"alternateAlleleVCF\":\"T\"}]}],\"source_loci\":[],\"preferred_locus\":null,\"coordinate_status\":\"component_locations_only\",\"snapshot\":{\"population_sha256\":\"d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f\",\"contract_sha256\":\"5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c\",\"manifest_sha256\":\"dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\",\"locus_review_sha256\":\"f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5\",\"artifact_sha256\":{\"annotations.parquet\":\"1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee\",\"relationships.parquet\":\"cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1\"},\"retrieved_utc\":\"2026-10-23T21:13:48.735399+00:00\"},\"gate_blocked\":true,\"scientific_approval\":false,\"disclaimer\":\"Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/15592",
+    "status": 200,
+    "ms": 4.347917973063886,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:18 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "3215"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "2dbe378a6d0c4a2bbf12e5fe06436989"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 3215,
+    "body_sha256": "b255552729da4c3853b157f3a62643d61119e4b445193c65bca3ab3b49f91746",
+    "body": "{\"schema_version\":\"context-review-v1\",\"variation_id\":\"15592\",\"record_shape\":\"IncludedRecord/SimpleAllele\",\"capture_status\":\"captured\",\"total_relationships\":3,\"offset\":0,\"limit\":50,\"relationships\":[{\"source_ordinal\":1,\"raw_attributes\":{\"Symbol\":\"HBB\",\"FullName\":\"hemoglobin subunit beta\",\"GeneID\":\"3043\",\"HGNC_ID\":\"HGNC:4827\",\"Source\":\"submitted\",\"RelationshipType\":\"within multiple genes by overlap\"},\"relationship_context\":{\"scope\":\"IncludedRecord/SimpleAllele\",\"component_ordinal\":null},\"identity_status\":\"identified\",\"identity_reasons\":[],\"entity_type\":\"protein-coding\",\"exact_entity_id\":\"3043\",\"reference_sha256\":\"7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd\",\"reference_evidence\":{\"#tax_id\":\"9606\",\"Symbol\":\"HBB\",\"chromosome\":\"11\",\"dbXrefs\":\"MIM:141900|HGNC:HGNC:4827|Ensembl:ENSG00000244734|AllianceGenome:HGNC:4827\",\"type_of_gene\":\"protein-coding\"},\"effect_status\":\"unassessed\",\"quality_credit\":false},{\"source_ordinal\":2,\"raw_attributes\":{\"Symbol\":\"LOC106099062\",\"FullName\":\"HBB recombination region\",\"GeneID\":\"106099062\",\"Source\":\"calculated\",\"RelationshipType\":\"within multiple genes by overlap\"},\"relationship_context\":{\"scope\":\"IncludedRecord/SimpleAllele\",\"component_ordinal\":null},\"identity_status\":\"identified\",\"identity_reasons\":[],\"entity_type\":\"biological-region\",\"exact_entity_id\":\"106099062\",\"reference_sha256\":\"7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd\",\"reference_evidence\":{\"#tax_id\":\"9606\",\"Symbol\":\"LOC106099062\",\"chromosome\":\"11\",\"dbXrefs\":\"-\",\"type_of_gene\":\"biological-region\"},\"effect_status\":\"unassessed\",\"quality_credit\":false},{\"source_ordinal\":3,\"raw_attributes\":{\"Symbol\":\"LOC107133510\",\"FullName\":\"origin of replication at HBB\",\"GeneID\":\"107133510\",\"Source\":\"calculated\",\"RelationshipType\":\"within multiple genes by overlap\"},\"relationship_context\":{\"scope\":\"IncludedRecord/SimpleAllele\",\"component_ordinal\":null},\"identity_status\":\"identified\",\"identity_reasons\":[],\"entity_type\":\"biological-region\",\"exact_entity_id\":\"107133510\",\"reference_sha256\":\"7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd\",\"reference_evidence\":{\"#tax_id\":\"9606\",\"Symbol\":\"LOC107133510\",\"chromosome\":\"11\",\"dbXrefs\":\"-\",\"type_of_gene\":\"biological-region\"},\"effect_status\":\"unassessed\",\"quality_credit\":false}],\"components\":[],\"source_loci\":[],\"preferred_locus\":null,\"coordinate_status\":\"exact_start_stop\",\"snapshot\":{\"population_sha256\":\"d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f\",\"contract_sha256\":\"5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c\",\"manifest_sha256\":\"dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\",\"locus_review_sha256\":\"f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5\",\"artifact_sha256\":{\"annotations.parquet\":\"1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee\",\"relationships.parquet\":\"cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1\"},\"retrieved_utc\":\"2026-10-23T21:12:47.073226+00:00\"},\"gate_blocked\":true,\"scientific_approval\":false,\"disclaimer\":\"Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/2374",
+    "status": 200,
+    "ms": 6.332914927043021,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:18 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "1374"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "6443aa46c560459f8e660c22aad41238"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 1374,
+    "body_sha256": "47fe0e6711519f1ee2b5a26c7b83527581656a6cbf63505165a0eda645d7ffda",
+    "body": "{\"schema_version\":\"context-review-v1\",\"variation_id\":\"2374\",\"record_shape\":\"ClassifiedRecord/SimpleAllele\",\"capture_status\":\"source_empty\",\"total_relationships\":0,\"offset\":0,\"limit\":50,\"relationships\":[],\"components\":[],\"source_loci\":[{\"chromosome\":\"9\",\"start\":\"12891379\",\"stop\":\"12891380\",\"coordinate_match_on_same_chromosome\":\"exact_start_stop\"},{\"chromosome\":\"20\",\"start\":\"4720489\",\"stop\":\"4720490\",\"coordinate_match_on_same_chromosome\":\"exact_start_stop\"}],\"preferred_locus\":null,\"coordinate_status\":\"multiple_source_loci_review\",\"snapshot\":{\"population_sha256\":\"d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f\",\"contract_sha256\":\"5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c\",\"manifest_sha256\":\"dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\",\"locus_review_sha256\":\"f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5\",\"artifact_sha256\":{\"annotations.parquet\":\"1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee\",\"relationships.parquet\":\"cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1\"},\"retrieved_utc\":\"2026-10-23T21:09:48.485981+00:00\"},\"gate_blocked\":true,\"scientific_approval\":false,\"disclaimer\":\"Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\"}"
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/6978",
+    "status": 200,
+    "ms": 5.727984011173248,
+    "headers": [
+      [
+        "Server",
+        "nginx"
+      ],
+      [
+        "Date",
+        "Sat, 24 Oct 2026 13:45:18 GMT"
+      ],
+      [
+        "Content-Type",
+        "application/json"
+      ],
+      [
+        "Content-Length",
+        "1890"
+      ],
+      [
+        "Connection",
+        "close"
+      ],
+      [
+        "Vary",
+        "Accept-Encoding"
+      ],
+      [
+        "vary",
+        "Origin"
+      ],
+      [
+        "x-request-id",
+        "17ceede3d3604afda1245fc3b5a81718"
+      ],
+      [
+        "X-Content-Type-Options",
+        "nosniff"
+      ],
+      [
+        "X-Frame-Options",
+        "DENY"
+      ],
+      [
+        "Referrer-Policy",
+        "no-referrer"
+      ],
+      [
+        "Permissions-Policy",
+        "camera=(), microphone=(), geolocation=()"
+      ],
+      [
+        "Content-Security-Policy",
+        "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self'; frame-ancestors 'none'; base-uri 'self'; form-action 'self'"
+      ],
+      [
+        "Cache-Control",
+        "no-store"
+      ]
+    ],
+    "bytes": 1890,
+    "body_sha256": "55e21c2bb27826a673fd4fa922ac0a15f0c3157cfaaba2c5ba78a2ecd4d8604e",
+    "body": "{\"schema_version\":\"context-review-v1\",\"variation_id\":\"6978\",\"record_shape\":\"ClassifiedRecord/SimpleAllele\",\"capture_status\":\"captured\",\"total_relationships\":1,\"offset\":0,\"limit\":50,\"relationships\":[{\"source_ordinal\":1,\"raw_attributes\":{\"Symbol\":\"SLC22A18\",\"FullName\":\"solute carrier family 22 member 18\",\"GeneID\":\"5002\",\"HGNC_ID\":\"HGNC:10964\",\"Source\":\"submitted\",\"RelationshipType\":\"within single gene\"},\"relationship_context\":{\"scope\":\"ClassifiedRecord/SimpleAllele\",\"component_ordinal\":null},\"identity_status\":\"conflict\",\"identity_reasons\":[\"symbol_conflict\"],\"entity_type\":\"protein-coding\",\"exact_entity_id\":null,\"reference_sha256\":\"7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd\",\"reference_evidence\":{\"#tax_id\":\"9606\",\"Symbol\":\"SLC67A1\",\"chromosome\":\"11\",\"dbXrefs\":\"MIM:602631|HGNC:HGNC:10964|Ensembl:ENSG00000110628|AllianceGenome:HGNC:10964\",\"type_of_gene\":\"protein-coding\"},\"effect_status\":\"unassessed\",\"quality_credit\":false}],\"components\":[],\"source_loci\":[],\"preferred_locus\":null,\"coordinate_status\":\"exact_start_stop\",\"snapshot\":{\"population_sha256\":\"d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f\",\"contract_sha256\":\"5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c\",\"manifest_sha256\":\"dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\",\"locus_review_sha256\":\"f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5\",\"artifact_sha256\":{\"annotations.parquet\":\"1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee\",\"relationships.parquet\":\"cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1\"},\"retrieved_utc\":\"2026-10-23T21:11:09.477854+00:00\"},\"gate_blocked\":true,\"scientific_approval\":false,\"disclaimer\":\"Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\"}"
+  }
+]

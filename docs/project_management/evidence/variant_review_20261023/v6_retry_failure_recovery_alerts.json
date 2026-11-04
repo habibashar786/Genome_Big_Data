@@ -1,0 +1,66 @@
+{
+  "delivery": "local_file",
+  "events": [
+    {
+      "id": "9e669674993421308fd11e2f6839cace4ae9fcd6d864113cdc94d696b27ea48e",
+      "dag_id": "genomeflow_local_fresh_daily_v6",
+      "run_id": "scheduled__2026-10-23T00:00:00+00:00",
+      "task_id": "ingest_ncbi_gene_reference",
+      "attempt": 3,
+      "event": "failure",
+      "error_type": "ValueError",
+      "created_utc": "2026-10-23T12:26:50.201169+00:00",
+      "delivery": "local_file",
+      "action": "Inspect the task log in local Airflow; reconcile source/manifest before retrying."
+    },
+    {
+      "id": "add61f5d724875659fbe02fa763602b341c955ddaf2299e2e369d7d44e52db3c",
+      "dag_id": "genomeflow_local_fresh_daily_v6",
+      "run_id": "scheduled__2026-10-23T00:00:00+00:00",
+      "task_id": "ingest_ncbi_gene_reference",
+      "attempt": 1,
+      "event": "retry",
+      "error_type": "ValueError",
+      "created_utc": "2026-10-23T12:22:16.955529+00:00",
+      "delivery": "local_file",
+      "action": "Inspect the task log in local Airflow; reconcile source/manifest before retrying."
+    },
+    {
+      "id": "ae04b2857cd30d4f45e229694d55e0257b7796c775de73a3fe339b65828aaee5",
+      "dag_id": "genomeflow_local_fresh_daily_v6",
+      "run_id": "scheduled__2026-10-23T00:00:00+00:00",
+      "task_id": "ingest_ncbi_gene_reference",
+      "attempt": 2,
+      "event": "retry",
+      "error_type": "ValueError",
+      "created_utc": "2026-10-23T12:24:57.944561+00:00",
+      "delivery": "local_file",
+      "action": "Inspect the task log in local Airflow; reconcile source/manifest before retrying."
+    },
+    {
+      "id": "b91aee7e68c2ad435a78bd364e3544f64566dc512134417fb1f7cd5f4708b94d",
+      "dag_id": "genomeflow_local_fresh_daily_v6",
+      "run_id": "scheduled__2026-10-23T00:00:00+00:00",
+      "task_id": "ingest_ensembl_archive_reference",
+      "attempt": 1,
+      "event": "retry",
+      "error_type": "HTTPError",
+      "created_utc": "2026-10-23T12:21:32.587399+00:00",
+      "delivery": "local_file",
+      "action": "Inspect the task log in local Airflow; reconcile source/manifest before retrying."
+    },
+    {
+      "id": "c7899e2ad369b05d9250c2222e81c7933b524d3be341537c9d5668ccc6c78ea1",
+      "dag_id": "genomeflow_local_fresh_daily_v6",
+      "run_id": "scheduled__2026-10-23T00:00:00+00:00",
+      "task_id": "ingest_ensembl_archive_reference",
+      "attempt": 2,
+      "event": "recovered",
+      "error_type": "",
+      "created_utc": "2026-10-23T12:24:52.951669+00:00",
+      "delivery": "local_file",
+      "action": "Inspect the task log in local Airflow; reconcile source/manifest before retrying."
+    }
+  ],
+  "count": 5
+}

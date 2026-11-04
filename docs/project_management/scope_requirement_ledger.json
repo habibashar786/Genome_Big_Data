@@ -1,0 +1,348 @@
+{
+  "date": "2026-10-21",
+  "scope_policy": "No core/V2/E requirement dropped. Historical delivery is distinct from current integrated acceptance. Research briefs must be bounded before implementation.",
+  "requirements": [
+    {
+      "id": "CORE-00",
+      "name": "Project Definition",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-01",
+      "name": "Dataset Discovery",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-02",
+      "name": "Genomics Domain Understanding",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-03",
+      "name": "System Architecture",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-04",
+      "name": "Data Engineering",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-05",
+      "name": "Data Lake",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-06",
+      "name": "SQL & Data Modeling",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-07",
+      "name": "Apache Spark",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-08",
+      "name": "Apache Kafka",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-09",
+      "name": "Airflow",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-10",
+      "name": "Data Quality",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-11",
+      "name": "Analytics",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-12",
+      "name": "Machine Learning",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-13",
+      "name": "ML Explainability",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-14",
+      "name": "API (FastAPI)",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-15",
+      "name": "React Frontend (Vite + React)",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-16",
+      "name": "Docker & docker-compose",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-17",
+      "name": "Testing / CI",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-18",
+      "name": "MLOps & Experiment Tracking",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-19",
+      "name": "Cloud Architecture & IaC",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-20",
+      "name": "Observability",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "CORE-21",
+      "name": "Security",
+      "recorded_status": "Done",
+      "release_status": "revalidation_required",
+      "package": "L13",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Integrated local release evidence for implemented phases; repository/demo evidence for final phases."
+    },
+    {
+      "id": "E1",
+      "name": "Evidence and artifact contracts",
+      "recorded_status": "active",
+      "release_status": "not_accepted",
+      "package": "L04",
+      "source": "PROJECT_SCOPE.md / roadmap_gantt.md",
+      "acceptance": "Bounded research brief, source contracts, reproducible artifacts, targeted tests and independent review; research-only claims."
+    },
+    {
+      "id": "E2",
+      "name": "Chemistry and assay normalization",
+      "recorded_status": "planned",
+      "release_status": "not_accepted",
+      "package": "L09",
+      "source": "PROJECT_SCOPE.md / roadmap_gantt.md",
+      "acceptance": "Bounded research brief, source contracts, reproducible artifacts, targeted tests and independent review; research-only claims."
+    },
+    {
+      "id": "E3",
+      "name": "Model evaluation and MLOps comparison",
+      "recorded_status": "active",
+      "release_status": "not_accepted",
+      "package": "L08",
+      "source": "PROJECT_SCOPE.md / roadmap_gantt.md",
+      "acceptance": "Bounded research brief, source contracts, reproducible artifacts, targeted tests and independent review; research-only claims."
+    },
+    {
+      "id": "E4",
+      "name": "SHAP/LIME and evidence graph",
+      "recorded_status": "active",
+      "release_status": "not_accepted",
+      "package": "L08/L10",
+      "source": "PROJECT_SCOPE.md / roadmap_gantt.md",
+      "acceptance": "Bounded research brief, source contracts, reproducible artifacts, targeted tests and independent review; research-only claims."
+    },
+    {
+      "id": "E5",
+      "name": "Constrained generative design",
+      "recorded_status": "planned",
+      "release_status": "not_accepted",
+      "package": "L11",
+      "source": "PROJECT_SCOPE.md / roadmap_gantt.md",
+      "acceptance": "Bounded research brief, source contracts, reproducible artifacts, targeted tests and independent review; research-only claims."
+    },
+    {
+      "id": "E6",
+      "name": "Evidence cockpit and independent audit",
+      "recorded_status": "planned",
+      "release_status": "not_accepted",
+      "package": "L12",
+      "source": "PROJECT_SCOPE.md / roadmap_gantt.md",
+      "acceptance": "Bounded research brief, source contracts, reproducible artifacts, targeted tests and independent review; research-only claims."
+    },
+    {
+      "id": "V2.0",
+      "name": "Baseline lock",
+      "recorded_status": "approved_local",
+      "release_status": "approved_local",
+      "package": "L01",
+      "source": "release_v2_action_plan.md",
+      "acceptance": "Original V2 gate exit criteria plus full local acceptance in local_first_completion_plan.md."
+    },
+    {
+      "id": "V2.1",
+      "name": "Evidence-safe UX",
+      "recorded_status": "implemented_gate_open",
+      "release_status": "not_accepted",
+      "package": "L03",
+      "source": "release_v2_action_plan.md",
+      "acceptance": "Original V2 gate exit criteria plus full local acceptance in local_first_completion_plan.md."
+    },
+    {
+      "id": "V2.2",
+      "name": "Data Atlas and target workspaces",
+      "recorded_status": "partial_inventory_only",
+      "release_status": "not_accepted",
+      "package": "L05",
+      "source": "release_v2_action_plan.md",
+      "acceptance": "Original V2 gate exit criteria plus full local acceptance in local_first_completion_plan.md."
+    },
+    {
+      "id": "V2.3",
+      "name": "Saved findings",
+      "recorded_status": "planned",
+      "release_status": "not_accepted",
+      "package": "L06",
+      "source": "release_v2_action_plan.md",
+      "acceptance": "Original V2 gate exit criteria plus full local acceptance in local_first_completion_plan.md."
+    },
+    {
+      "id": "V2.4",
+      "name": "Literature intelligence",
+      "recorded_status": "planned",
+      "release_status": "not_accepted",
+      "package": "L07",
+      "source": "release_v2_action_plan.md",
+      "acceptance": "Original V2 gate exit criteria plus full local acceptance in local_first_completion_plan.md."
+    },
+    {
+      "id": "V2.5",
+      "name": "Evidence synthesis",
+      "recorded_status": "planned",
+      "release_status": "not_accepted",
+      "package": "L10",
+      "source": "release_v2_action_plan.md",
+      "acceptance": "Original V2 gate exit criteria plus full local acceptance in local_first_completion_plan.md."
+    },
+    {
+      "id": "V2.6",
+      "name": "Usability audit and controlled release",
+      "recorded_status": "planned",
+      "release_status": "not_accepted",
+      "package": "L12",
+      "source": "release_v2_action_plan.md",
+      "acceptance": "Original V2 gate exit criteria plus full local acceptance in local_first_completion_plan.md."
+    },
+    {
+      "id": "CORE-22",
+      "name": "GitHub repository",
+      "recorded_status": "planned",
+      "release_status": "planned",
+      "package": "L14",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Reproducible repository, evidence-linked demo and final scorecard."
+    },
+    {
+      "id": "CORE-23",
+      "name": "Recruiter positioning",
+      "recorded_status": "planned",
+      "release_status": "planned",
+      "package": "L14",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Reproducible repository, evidence-linked demo and final scorecard."
+    },
+    {
+      "id": "CORE-24",
+      "name": "Recruiter scorecard",
+      "recorded_status": "planned",
+      "release_status": "planned",
+      "package": "L14",
+      "source": "roadmap_gantt.md",
+      "acceptance": "Reproducible repository, evidence-linked demo and final scorecard."
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "started_utc": "2026-10-22T19:02:12.915815+00:00",
+  "completed_utc": "2026-10-22T19:05:45.614810+00:00",
+  "selected_run": {
+    "run_id": "scheduled__2026-10-22T00:00:00+00:00",
+    "run_type": "scheduled",
+    "state": "success",
+    "start_date": "2026-10-22T19:02:19.254259+00:00",
+    "end_date": "2026-10-22T19:05:43.352599+00:00",
+    "data_interval_start": "2026-10-21T00:00:00+00:00",
+    "data_interval_end": "2026-10-22T00:00:00+00:00"
+  },
+  "tasks": [
+    {
+      "task_id": "analytics",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "gold",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "prepare",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "quality",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "silver",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "spark",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "track_model",
+      "state": "success",
+      "try_number": 3
+    },
+    {
+      "task_id": "train",
+      "state": "success",
+      "try_number": 1
+    },
+    {
+      "task_id": "verify_outputs",
+      "state": "success",
+      "try_number": 1
+    }
+  ],
+  "all_runs_retained": [
+    {
+      "run_id": "scheduled__2026-10-22T00:00:00+00:00",
+      "run_type": "scheduled",
+      "state": "success",
+      "start_date": "2026-10-22T19:02:19.254259+00:00",
+      "end_date": "2026-10-22T19:05:43.352599+00:00",
+      "data_interval_start": "2026-10-21T00:00:00+00:00",
+      "data_interval_end": "2026-10-22T00:00:00+00:00"
+    }
+  ],
+  "dag_paused": false,
+  "schedule": "0 0 * * *",
+  "timezone": "UTC",
+  "new_run_count": 1,
+  "schedule_control": "Daily schedule remains enabled after success; controller pauses on failure; no manual trigger"
+}

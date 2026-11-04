@@ -1,0 +1,10 @@
+{
+  "url": "https://rest.ensembl.org/archive/id",
+  "retrieved_utc": "2026-10-23T12:31:14.077967+00:00",
+  "sha256": "09f008c814f8caaedc59ccdc4fa83028724ce9cff04cf5a54ad8241a3db52fdc",
+  "requests": 7,
+  "raw_batch_sha256": "b1d570442bb8084aa2f4e888ea0cc2914dcbabfbc8213d68f0527fa64b86cb56",
+  "omitted_ids": 44,
+  "application_policy": "possible replacements are review candidates, never automatic expression remaps",
+  "requested_identifier_count": 1584
+}

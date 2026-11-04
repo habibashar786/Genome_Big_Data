@@ -1,0 +1,16 @@
+{
+  "api": {
+    "Id": "sha256:6b707be1398aa6dd359190cdab1ec5452adc31a1dc2f36d60b997040294c4a93",
+    "RepoDigests": [
+      "genomeflow-context-api@sha256:6b707be1398aa6dd359190cdab1ec5452adc31a1dc2f36d60b997040294c4a93"
+    ],
+    "Created": "2026-10-24T20:08:11.004842839Z"
+  },
+  "frontend": {
+    "Id": "sha256:874c23f50b2ba69e5b6637543c6faecc5286b9e743f94631e924a6f2adca969a",
+    "RepoDigests": [
+      "genomeflow-context-frontend@sha256:874c23f50b2ba69e5b6637543c6faecc5286b9e743f94631e924a6f2adca969a"
+    ],
+    "Created": "2026-10-24T20:19:03.29233811Z"
+  }
+}

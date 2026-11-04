@@ -1,0 +1,42 @@
+{
+  "delivery": "local_file",
+  "events": [
+    {
+      "id": "7209e7f2b17c7e31a605e4ca921b992112f3d057149e46823939d7e47db302e0",
+      "dag_id": "genomeflow_local_fresh_daily_v3",
+      "run_id": "scheduled__2026-10-23T00:00:00+00:00",
+      "task_id": "ingest_ensembl_archive_reference",
+      "attempt": 1,
+      "event": "retry",
+      "error_type": "ValueError",
+      "created_utc": "2026-10-23T11:42:29.156420+00:00",
+      "delivery": "local_file",
+      "action": "Inspect the task log in local Airflow; reconcile source/manifest before retrying."
+    },
+    {
+      "id": "a59fddc1808a5a325cb06e50f0806e8d606d977b12360dca0f83af32b94800ac",
+      "dag_id": "genomeflow_local_fresh_daily_v3",
+      "run_id": "scheduled__2026-10-23T00:00:00+00:00",
+      "task_id": "ingest_ensembl_archive_reference",
+      "attempt": 2,
+      "event": "retry",
+      "error_type": "ValueError",
+      "created_utc": "2026-10-23T11:43:34.623093+00:00",
+      "delivery": "local_file",
+      "action": "Inspect the task log in local Airflow; reconcile source/manifest before retrying."
+    },
+    {
+      "id": "e97a7ea22a83aa4b85fcca685a07021720b34ffdbfc804bcead44f5922a129cf",
+      "dag_id": "genomeflow_local_fresh_daily_v3",
+      "run_id": "scheduled__2026-10-23T00:00:00+00:00",
+      "task_id": "ingest_ensembl_archive_reference",
+      "attempt": 3,
+      "event": "failure",
+      "error_type": "ValueError",
+      "created_utc": "2026-10-23T11:45:41.511263+00:00",
+      "delivery": "local_file",
+      "action": "Inspect the task log in local Airflow; reconcile source/manifest before retrying."
+    }
+  ],
+  "count": 3
+}

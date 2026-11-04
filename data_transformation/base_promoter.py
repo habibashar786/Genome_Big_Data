@@ -23,7 +23,7 @@ from __future__ import annotations
 import json
 import logging
 import shutil
-from abc import ABC, abstractmethod
+from abc import ABC
 from datetime import datetime, timezone
 from pathlib import Path
 

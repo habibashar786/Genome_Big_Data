@@ -1,0 +1,17 @@
+{
+  "client": "cold-urllib",
+  "initialization_outside_measurement_ms": 0,
+  "ssl_context_creations": 8,
+  "ssl_context_durations_ms": [
+    539.9307289626449,
+    748.3942019753158,
+    842.954890918918,
+    938.0716709420085,
+    943.4654389042407,
+    949.1523669566959,
+    963.1527670426294,
+    963.2774130441248
+  ],
+  "tls_verification_disabled": false,
+  "counter_version": 2
+}

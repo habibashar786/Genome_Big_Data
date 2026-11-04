@@ -1,0 +1,79 @@
+{
+  "baseline_parent": "feb77acde56c642391a193fe411db80963c28558",
+  "date_local": "2026-10-23",
+  "timezone": "Asia/Riyadh",
+  "python_spark_tests_passed": 189,
+  "dag_checks_passed": 14,
+  "frontend_tests_passed": 36,
+  "serving_smoke_checks_passed": 9,
+  "rsem_http_checks_passed": 14,
+  "fresh_sources": 9,
+  "source_rows": {
+    "ensembl": 78733,
+    "clinvar": 50000,
+    "cbioportal_clinical": 71571,
+    "cbioportal_mutation": 2250,
+    "gtex_expression": 56200,
+    "cbioportal_expression": 19272,
+    "hgnc_reference": 45277,
+    "ensembl_archive_reference": 1584,
+    "ncbi_gene_reference": 193952
+  },
+  "fresh_acquisition_passed": true,
+  "pipeline_passed": false,
+  "pipeline_state": "failed",
+  "task_states": {
+    "success": 14,
+    "failed": 1,
+    "upstream_failed": 4
+  },
+  "variants": 49981,
+  "bridge_links": 48300,
+  "complete_variants": 47086,
+  "unresolved_variants": 2895,
+  "unresolved_percent": 5.792201,
+  "additional_complete_variants": 14,
+  "ncbi_token_mappings": 78,
+  "unique_ncbi_mappings": 46,
+  "ncbi_reference_rows": 193952,
+  "ncbi_excluded_nonhuman_rows": 73,
+  "pending_variant_review_buckets": {
+    "descriptive_or_missing_gene_annotation": 2431,
+    "non_gene_entity_applicability": 448,
+    "gene_identifier_or_target_unestablished": 11,
+    "identifier_or_chromosome_conflict": 5
+  },
+  "structural_review_buckets": {
+    "explicit_gene_links_complete; structural_effect_unreviewed": 7598,
+    "unresolved_identifiers_and_structural_effect": 2339,
+    "non_gene_entity_applicability_and_structural_effect": 408
+  },
+  "structural_quality_credit": false,
+  "gtex_identifiers_pending": 1584,
+  "gtex_archive_statuses": {
+    "retired_single_possible_replacement": 772,
+    "retired_no_replacement": 742,
+    "archive_batch_omitted_unverified": 44,
+    "retired_multiple_possible_replacements": 26
+  },
+  "quality_failure_threshold_percent": 5,
+  "all_variants_in_denominator": true,
+  "independent_scientific_review": false,
+  "training_executed": false,
+  "mlflow_run_created": false,
+  "model_promoted": false,
+  "daily_schedule_enabled": false,
+  "source_and_serving_data_unchanged": true,
+  "focused_ruff": "passed",
+  "airflow_pip_check": "passed",
+  "full_project_acceptance": false,
+  "pipeline_acceptance": "Fresh v7 acquired nine sources and completed Silver/Gold/Spark; unchanged quality gate rejected 2895/49981 incomplete variants (5.79%); analytics, training, tracking and final verification blocked; all local schedules paused",
+  "remaining_acceptance": [
+    "Blocking: 2895/49981 variants lack complete audited links (5.79%); unchanged all-variant denominator and 5% threshold",
+    "Independent structural/non-gene applicability review; descriptive annotations, absent/ambiguous reference targets and identifier/chromosome conflicts",
+    "GTEx retirement/replacement equivalence and unreturned-ID review; no substitutions applied",
+    "Pass fresh quality, analytics, training, MLflow and final verification before daily execution; reviewed database migration and bridge-aware serving/UI consumers",
+    "Multi-day soak, restart/missed-run, retention/capacity, alert acknowledgement/escalation/spool, coordinated stack/Kafka recovery and clean-host rebuild",
+    "Independent scientific/callability/held-out study/time-to-event, second browser/native screen reader/product acceptance and remaining L04-L14/V2 scope before public cloud deployment"
+  ]
+}

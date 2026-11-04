@@ -1,0 +1,488 @@
+{
+  "below45": [],
+  "kind": "computed rendered-style bound; not pixel certification",
+  "minRatio": 6.69180649287616,
+  "rows": [
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(226, 232, 240)",
+      "ratio": 13.91817556885022,
+      "tag": "H2",
+      "text": "Source context review"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(226, 232, 240)",
+      "ratio": 13.91817556885022,
+      "tag": "P",
+      "text": "This separately pinned research snapshot does not change serving results or gene mappings."
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(226, 232, 240)",
+      "ratio": 13.91817556885022,
+      "tag": "LABEL",
+      "text": "Review VariationID"
+    },
+    {
+      "background": [
+        56,
+        189,
+        248
+      ],
+      "flags": [],
+      "foreground": "rgb(8, 12, 20)",
+      "ratio": 9.135615110603778,
+      "tag": "BUTTON",
+      "text": "Inspect source context"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(226, 232, 240)",
+      "ratio": 13.91817556885022,
+      "tag": "STRONG",
+      "text": "Gate blocked · Independent approval pending"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(226, 232, 240)",
+      "ratio": 13.91817556885022,
+      "tag": "P",
+      "text": "Source relationships only. Included variants do not inherit classifications; component rel"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(226, 232, 240)",
+      "ratio": 13.91817556885022,
+      "tag": "DT",
+      "text": "VariationID"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(226, 232, 240)",
+      "ratio": 13.91817556885022,
+      "tag": "DD",
+      "text": "15592"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(226, 232, 240)",
+      "ratio": 13.91817556885022,
+      "tag": "DT",
+      "text": "Record shape"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(226, 232, 240)",
+      "ratio": 13.91817556885022,
+      "tag": "DD",
+      "text": "IncludedRecord/SimpleAllele"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(226, 232, 240)",
+      "ratio": 13.91817556885022,
+      "tag": "DT",
+      "text": "Coordinate review"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(226, 232, 240)",
+      "ratio": 13.91817556885022,
+      "tag": "DD",
+      "text": "exact_start_stop"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(226, 232, 240)",
+      "ratio": 13.91817556885022,
+      "tag": "DT",
+      "text": "Review snapshot"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(226, 232, 240)",
+      "ratio": 13.91817556885022,
+      "tag": "DD",
+      "text": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(226, 232, 240)",
+      "ratio": 13.91817556885022,
+      "tag": "P",
+      "text": "3 source relationships; showing 1–3."
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(226, 232, 240)",
+      "ratio": 13.91817556885022,
+      "tag": "CAPTION",
+      "text": "Source relationships · effects unassessed"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TH",
+      "text": "Source entity"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TH",
+      "text": "Entity type"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TH",
+      "text": "Relationship"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TH",
+      "text": "Context"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TH",
+      "text": "Identity review"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TH",
+      "text": "Effects"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "HBB · GeneID 3043"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "protein-coding"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "submitted: within multiple genes by overlap"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "IncludedRecord/SimpleAllele"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "identified"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "unassessed"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "LOC106099062 · GeneID 106099062"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "biological-region"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "calculated: within multiple genes by overlap"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "IncludedRecord/SimpleAllele"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "identified"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "unassessed"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "LOC107133510 · GeneID 107133510"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "biological-region"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "calculated: within multiple genes by overlap"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "IncludedRecord/SimpleAllele"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "identified"
+    },
+    {
+      "background": [
+        19,
+        27,
+        46
+      ],
+      "flags": [],
+      "foreground": "rgb(148, 163, 184)",
+      "ratio": 6.69180649287616,
+      "tag": "TD",
+      "text": "unassessed"
+    }
+  ],
+  "unresolved": []
+}

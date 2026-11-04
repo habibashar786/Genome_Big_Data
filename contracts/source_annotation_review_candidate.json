@@ -1,0 +1,104 @@
+{
+  "contract_version": "source-annotation-review-v3-candidate",
+  "status": "engineering_candidate_scientific_review_pending",
+  "effective": false,
+  "supersedes_active_policy": false,
+  "active_policy": "gene_reconciliation_policy.json",
+  "activation": {
+    "required_reviews": [
+      "data_contract",
+      "independent_scientific",
+      "consumer_and_migration",
+      "qa"
+    ],
+    "required_evidence": [
+      "full_bounded_source_validation",
+      "migration_and_rollback_drill",
+      "consumer_regression",
+      "signed_decisions_pinned_to_contract_hash"
+    ],
+    "automatic_activation": false
+  },
+  "scope": {
+    "variant_population": "Every fact_variant in a sealed fresh-run manifest; population cannot change after acquisition",
+    "xml_population": "Every variant in that population; any narrower connector scope requires a separately reviewed contract",
+    "reference_build": "GRCh38",
+    "supported_record_shape": "ClassifiedRecord or IncludedRecord with one SimpleAllele or Haplotype; haplotype component identities/locations and relationship contexts retained separately; ambiguous containers, Genotype and empty haplotypes remain unsupported",
+    "claims": "Source annotation identity and completeness only; IncludedRecord is not independently classified; component relationships/locations do not imply parent effects or parent interval"
+  },
+  "proposed_gates": {
+    "source_integrity": {
+      "required_variant_accounting_percent": 100,
+      "allowed_missing_duplicate_unexpected_records": 0,
+      "allowed_hash_or_identity_conflicts": 0,
+      "allowed_silent_relationship_drops": 0,
+      "unknown_relationship_types": "Retain raw value, classify unsupported and block acceptance",
+      "release_alignment": "Pin XML accession/version/date and summary/reference releases; documented alignment or reviewed reconciliation required; retrieval date alone is insufficient",
+      "empty_gene_list": "Explicit source-empty state with valid record and locations; not successful gene resolution or evidence of no biological effect",
+      "relationship_vocabulary": "Retain raw Source and RelationshipType; reviewed versioned allowlist required before acceptance; probe-observed values are not automatically authorized",
+      "location_validation": "Validate variant-level GRCh38 location, chromosome and bound semantics against source snapshot; never use Gene/Location as variant coordinates"
+    },
+    "entity_identity": {
+      "required_relationship_accounting_percent": 100,
+      "allowed_unresolved_conflicting_or_unsupported_relationships": 0,
+      "identity_method": "Exact stable IDs against pinned authoritative reference; supplied GeneID/HGNC and chromosome must agree",
+      "non_gene_entities": "Exact identified biological-region records remain typed entities and never enter a conventional gene bridge",
+      "other_unknown_retired_entities": "Explicit review-required states; no implicit acceptance",
+      "symbol_only_matching": "Diagnostic only, never resolves stable identifiers",
+      "scope": "Accepted identity output only; unresolved entries remain in the separate review dataset.",
+      "technical_identity_is_scientific_acceptance": false
+    },
+    "consumer_applicability": {
+      "allowed_silent_gene_projections": 0,
+      "allowed_silent_population_filters": 0,
+      "required_consumers": [
+        "analytics",
+        "training",
+        "api",
+        "ui",
+        "exports"
+      ],
+      "rule": "Each consumer declares supported entity and relationship types, rejected counts, denominator, missing-data treatment and blocking conditions; independent review required before changed inputs reach training",
+      "empty_supported_population": "Block affected consumer; never report zero burden or train on an empty population"
+    },
+    "biological_effect": {
+      "default": "unassessed",
+      "calculated_overlap_implies_effect": false,
+      "submitted_assertion_implies_effect": false,
+      "approval": "Independent named reviewer, explicit effect claim, evidence references, scope, decision and date; never inherited from identity acceptance"
+    },
+    "review_output": {
+      "scope": "research display and export only",
+      "required_source_accounting_percent": 100,
+      "unresolved_identity_handling": "Retain all entries with explicit unresolved states; never silently drop records or grant gene-resolution credit.",
+      "scientific_acceptance": "pending independent reviewer; technical readiness is not release acceptance"
+    }
+  },
+  "metrics": {
+    "all_variant_denominator": "All sealed source variants, including source-empty, non-gene, conflicting and unsupported records",
+    "relationship_denominator": "All source GeneList entries; malformed or duplicate entries remain accounted for and fail integrity",
+    "conventional_gene_coverage": "Report separately with all-variant numerator/denominator and explicit applicability strata; no automatic N/A exemptions",
+    "legacy_gene_link_metric": "Retain original 1% warning and 5% failure computation and history; it remains blocking until separately signed activation explicitly approves a successor release gate",
+    "new_thresholds": "Proposed exact-accounting gates above require review; not measured passes"
+  },
+  "runtime_constraints": {
+    "write_approved_bridge": false,
+    "replace_existing_quality_gate": false,
+    "resume_schedule": false,
+    "promote_model": false
+  },
+  "storage_review": {
+    "run_identity": "Composite run_id/variant_key; never attach isolated keys to live fact_variant",
+    "source_ordinal": "Retain raw GeneList order; no natural-ID deduplication; verify contiguous ordinals and exact row counts",
+    "publication": "Stage immutable batches; verify expected VariationID set and population hash, cardinality, references and provenance before atomic manifest publication; interrupted imports never visible",
+    "effect_reviews": "Append-only external review records; draft staging cannot approve effects or grant quality credit",
+    "draft_sql": "data_modeling/source_annotation_review.sql; transaction-only review prototype, not a production migration"
+  },
+  "review_state": {
+    "technical_contract": "reviewed_with_findings_addressed; design only",
+    "migration": "isolated staging constraints and rollback passed; production migration pending",
+    "qa": "67 focused tests and bounded SQL drill passed; full-population and consumer acceptance pending",
+    "independent_scientific": "pending; no approval inferred"
+  },
+  "engineering_authorization": "docs/project_management/research_review_authorization_20261101.json"
+}

@@ -1,0 +1,631 @@
+{
+  "url": "http://127.0.0.1:5184/variants",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36 Edg/155.0.0.0",
+  "viewport": {
+    "width": 1252,
+    "height": 517
+  },
+  "scope": "page",
+  "context_result": "Source relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\n\nVariationID\n3572\nRecord shape\nClassifiedRecord/SimpleAllele\nCoordinate review\nexact_outer_bounds\nReview snapshot\ndd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\n\n137 source relationships; showing 51\u2013100.\n\nSource relationships \u00b7 effects unassessed\nSOURCE ENTITY\tENTITY TYPE\tRELATIONSHIP\tCONTEXT\tIDENTITY REVIEW\tEFFECTS\nWBP1L \u00b7 GeneID 54838\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nACTR1A \u00b7 GeneID 10121\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nARL3 \u00b7 GeneID 403\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nAS3MT \u00b7 GeneID 57412\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nATP5MK \u00b7 GeneID 84833\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nBORCS7 \u00b7 GeneID 119032\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nBORCS7-ASMT \u00b7 GeneID 100528007\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nC10orf95 \u00b7 GeneID 79946\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nC10orf95-AS1 \u00b7 GeneID 100505761\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCALHM1 \u00b7 GeneID 255022\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCALHM2 \u00b7 GeneID 51063\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCALHM3 \u00b7 GeneID 119395\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCFAP43 \u00b7 GeneID 80217\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCFAP58 \u00b7 GeneID 159686\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCFAP58-DT \u00b7 GeneID 100505869\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCNNM2 \u00b7 GeneID 54805\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCOL17A1 \u00b7 GeneID 1308\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCYP17A1 \u00b7 GeneID 1586\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCYP17A1-AS1 \u00b7 GeneID 102724307\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nGSTO1 \u00b7 GeneID 9446\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nGSTO2 \u00b7 GeneID 119391\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nINA \u00b7 GeneID 9118\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nITPRIP \u00b7 GeneID 85450\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nITPRIP-AS1 \u00b7 GeneID 101927472\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLINC02620 \u00b7 GeneID 101927523\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC107984265 \u00b7 GeneID 107984265\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC110408762 \u00b7 GeneID 110408762\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC111501773 \u00b7 GeneID 111501773\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC111875818 \u00b7 GeneID 111875818\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC111875819 \u00b7 GeneID 111875819\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC111875820 \u00b7 GeneID 111875820\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC111875821 \u00b7 GeneID 111875821\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC111875822 \u00b7 GeneID 111875822\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC116216120 \u00b7 GeneID 116216120\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC121366077 \u00b7 GeneID 121366077\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC121366078 \u00b7 GeneID 121366078\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC121366079 \u00b7 GeneID 121366079\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC121366080 \u00b7 GeneID 121366080\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC121815965 \u00b7 GeneID 121815965\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC121815966 \u00b7 GeneID 121815966\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC121815967 \u00b7 GeneID 121815967\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC124416895 \u00b7 GeneID 124416895\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC124416896 \u00b7 GeneID 124416896\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC124416897 \u00b7 GeneID 124416897\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC124416898 \u00b7 GeneID 124416898\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC126861024 \u00b7 GeneID 126861024\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC126861025 \u00b7 GeneID 126861025\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC126861026 \u00b7 GeneID 126861026\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC126861027 \u00b7 GeneID 126861027\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC126861028 \u00b7 GeneID 126861028\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed",
+  "context_requests": [
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/15592?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 504.3000000715256,
+      "variation_id": "15592",
+      "offset": 0,
+      "relationships_returned": 3,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/15592?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 514.2999999523163,
+      "variation_id": "15592",
+      "offset": 0,
+      "relationships_returned": 3,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 31.700000047683716,
+      "variation_id": "3572",
+      "offset": 0,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=50&limit=50",
+      "status": 200,
+      "duration_ms": 70.30000007152557,
+      "variation_id": "3572",
+      "offset": 50,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    }
+  ],
+  "violations": [
+    {
+      "id": "button-name",
+      "impact": "critical",
+      "tags": [
+        "cat.name-role-value",
+        "wcag2a",
+        "wcag412",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT6.a",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "ACT",
+        "RGAAv4",
+        "RGAA-11.9.1"
+      ],
+      "description": "Ensure buttons have discernible text",
+      "help": "Buttons must have discernible text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "button-has-visible-text",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element does not have inner text that is visible to screen readers"
+            },
+            {
+              "id": "aria-label",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "aria-label attribute does not exist or is empty"
+            },
+            {
+              "id": "aria-labelledby",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+            },
+            {
+              "id": "non-empty-title",
+              "data": {
+                "messageKey": "noAttr"
+              },
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element has no title attribute"
+            },
+            {
+              "id": "implicit-label",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element does not have an implicit (wrapped) <label>"
+            },
+            {
+              "id": "explicit-label",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element does not have an explicit <label>"
+            },
+            {
+              "id": "presentational-role",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<button id=\"blackbox-toggle\" type=\"button\" class=\"flex  size-[48px] rounded-logo  items-center justify-center  bg-black text-white shadow-lg transition focus:outline-none hover:scale-110 duration-300 transform\" data-state=\"closed\" style=\"flex-shrink: 0;\">",
+          "target": [
+            [
+              "#chrome-extension-boilerplate-react-vite-content-view-root",
+              "#blackbox-toggle"
+            ]
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "any": [
+            {
+              "id": "button-has-visible-text",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element does not have inner text that is visible to screen readers"
+            },
+            {
+              "id": "aria-label",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "aria-label attribute does not exist or is empty"
+            },
+            {
+              "id": "aria-labelledby",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+            },
+            {
+              "id": "non-empty-title",
+              "data": {
+                "messageKey": "noAttr"
+              },
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element has no title attribute"
+            },
+            {
+              "id": "implicit-label",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element does not have an implicit (wrapped) <label>"
+            },
+            {
+              "id": "explicit-label",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element does not have an explicit <label>"
+            },
+            {
+              "id": "presentational-role",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<button class=\"merlin-cta-action-btn\" data-tooltip=\"Chat with page\">",
+          "target": [
+            [
+              "merlin-floating-cta",
+              "button[data-tooltip=\"Chat with page\"]"
+            ]
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "any": [
+            {
+              "id": "button-has-visible-text",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element does not have inner text that is visible to screen readers"
+            },
+            {
+              "id": "aria-label",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "aria-label attribute does not exist or is empty"
+            },
+            {
+              "id": "aria-labelledby",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+            },
+            {
+              "id": "non-empty-title",
+              "data": {
+                "messageKey": "noAttr"
+              },
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element has no title attribute"
+            },
+            {
+              "id": "implicit-label",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element does not have an implicit (wrapped) <label>"
+            },
+            {
+              "id": "explicit-label",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element does not have an explicit <label>"
+            },
+            {
+              "id": "presentational-role",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<button class=\"merlin-cta-action-btn\" data-tooltip=\"Settings\">",
+          "target": [
+            [
+              "merlin-floating-cta",
+              "button[data-tooltip=\"Settings\"]"
+            ]
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have inner text that is visible to screen readers\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element does not have an implicit (wrapped) <label>\n  Element does not have an explicit <label>\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        }
+      ]
+    },
+    {
+      "id": "image-alt",
+      "impact": "critical",
+      "tags": [
+        "cat.text-alternatives",
+        "wcag2a",
+        "wcag111",
+        "section508",
+        "section508.22.a",
+        "TTv5",
+        "TT7.a",
+        "TT7.b",
+        "EN-301-549",
+        "EN-9.1.1.1",
+        "ACT",
+        "RGAAv4",
+        "RGAA-1.1.1"
+      ],
+      "description": "Ensure <img> elements have alternative text or a role of none or presentation",
+      "help": "Images must have alternative text",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/image-alt?application=axeAPI",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "has-alt",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element does not have an alt attribute"
+            },
+            {
+              "id": "aria-label",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "aria-label attribute does not exist or is empty"
+            },
+            {
+              "id": "aria-labelledby",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+            },
+            {
+              "id": "non-empty-title",
+              "data": {
+                "messageKey": "noAttr"
+              },
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element has no title attribute"
+            },
+            {
+              "id": "presentational-role",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<img src=\"chrome-extension://eanggfilgoajaocelnaflolkadkeghjp/img/commands/main.svg\">",
+          "target": [
+            ".HrpQab__button_main > img"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        },
+        {
+          "any": [
+            {
+              "id": "has-alt",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element does not have an alt attribute"
+            },
+            {
+              "id": "aria-label",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "aria-label attribute does not exist or is empty"
+            },
+            {
+              "id": "aria-labelledby",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty"
+            },
+            {
+              "id": "non-empty-title",
+              "data": {
+                "messageKey": "noAttr"
+              },
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element has no title attribute"
+            },
+            {
+              "id": "presentational-role",
+              "data": null,
+              "relatedNodes": [],
+              "impact": "critical",
+              "message": "Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "critical",
+          "html": "<img src=\"chrome-extension://mcgbeeipkmelnpldkobichboakdfaeon/logo.png\" class=\"pointer-events-none rounded-logo select-none h-[48px] w-[48px]\" draggable=\"false\" style=\"flex-shrink: 0;\">",
+          "target": [
+            [
+              "#chrome-extension-boilerplate-react-vite-content-view-root",
+              ".pointer-events-none"
+            ]
+          ],
+          "failureSummary": "Fix any of the following:\n  Element does not have an alt attribute\n  aria-label attribute does not exist or is empty\n  aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\n  Element has no title attribute\n  Element's default semantics were not overridden with role=\"none\" or role=\"presentation\""
+        }
+      ]
+    }
+  ],
+  "incomplete": [
+    {
+      "id": "aria-prohibited-attr",
+      "impact": "serious",
+      "tags": [
+        "cat.aria",
+        "wcag2a",
+        "wcag412",
+        "EN-301-549",
+        "EN-9.4.1.2",
+        "RGAAv4",
+        "RGAA-7.1.1"
+      ],
+      "description": "Ensure ARIA attributes are not prohibited for an element's role",
+      "help": "Elements must only use permitted ARIA attributes",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/aria-prohibited-attr?application=axeAPI",
+      "nodes": [
+        {
+          "any": [],
+          "all": [],
+          "none": [
+            {
+              "id": "aria-prohibited-attr",
+              "data": {
+                "role": null,
+                "nodeName": "div",
+                "messageKey": "noRoleSingular",
+                "prohibited": [
+                  "aria-label"
+                ]
+              },
+              "relatedNodes": [],
+              "impact": "serious",
+              "message": "aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
+            }
+          ],
+          "impact": "serious",
+          "html": "<div class=\"context-review-pagination\" aria-label=\"Source context pagination\" aria-busy=\"false\">",
+          "target": [
+            ".context-review-pagination"
+          ],
+          "failureSummary": "Fix all of the following:\n  aria-label attribute is not well supported on \"div\" elements with no valid role attribute."
+        }
+      ]
+    },
+    {
+      "id": "color-contrast",
+      "impact": "serious",
+      "tags": [
+        "cat.color",
+        "wcag2aa",
+        "wcag143",
+        "TTv5",
+        "TT13.c",
+        "EN-301-549",
+        "EN-9.1.4.3",
+        "ACT",
+        "RGAAv4",
+        "RGAA-3.2.1"
+      ],
+      "description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+      "help": "Elements must meet minimum color contrast ratio thresholds",
+      "helpUrl": "https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=axeAPI",
+      "nodes": [
+        {
+          "any": [
+            {
+              "id": "color-contrast",
+              "data": {
+                "contrastRatio": 0,
+                "fontSize": "11.3pt (15px)",
+                "fontWeight": "bold",
+                "messageKey": "elmPartiallyObscured",
+                "expectedContrastRatio": "4.5:1"
+              },
+              "relatedNodes": [
+                {
+                  "html": "<aside class=\"sidebar\">",
+                  "target": [
+                    ".sidebar"
+                  ]
+                }
+              ],
+              "impact": "serious",
+              "message": "Element's background color could not be determined because it's partially obscured by another element"
+            }
+          ],
+          "all": [],
+          "none": [],
+          "impact": "serious",
+          "html": "<h2>GenomeFlow</h2>",
+          "target": [
+            ".logo-text > h2"
+          ],
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because it's partially obscured by another element"
+        }
+      ]
+    }
+  ],
+  "passes": [
+    {
+      "id": "aria-allowed-attr",
+      "nodes": 26
+    },
+    {
+      "id": "aria-conditional-attr",
+      "nodes": 26
+    },
+    {
+      "id": "aria-deprecated-role",
+      "nodes": 5
+    },
+    {
+      "id": "aria-hidden-body",
+      "nodes": 2
+    },
+    {
+      "id": "aria-hidden-focus",
+      "nodes": 14
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "nodes": 25
+    },
+    {
+      "id": "aria-required-attr",
+      "nodes": 5
+    },
+    {
+      "id": "aria-roles",
+      "nodes": 5
+    },
+    {
+      "id": "aria-valid-attr-value",
+      "nodes": 26
+    },
+    {
+      "id": "aria-valid-attr",
+      "nodes": 26
+    },
+    {
+      "id": "avoid-inline-spacing",
+      "nodes": 733
+    },
+    {
+      "id": "button-name",
+      "nodes": 17
+    },
+    {
+      "id": "bypass",
+      "nodes": 1
+    },
+    {
+      "id": "color-contrast",
+      "nodes": 1268
+    },
+    {
+      "id": "definition-list",
+      "nodes": 1
+    },
+    {
+      "id": "dlitem",
+      "nodes": 8
+    },
+    {
+      "id": "document-title",
+      "nodes": 1
+    },
+    {
+      "id": "duplicate-id-aria",
+      "nodes": 2
+    },
+    {
+      "id": "form-field-multiple-labels",
+      "nodes": 4
+    },
+    {
+      "id": "html-has-lang",
+      "nodes": 1
+    },
+    {
+      "id": "html-lang-valid",
+      "nodes": 1
+    },
+    {
+      "id": "image-alt",
+      "nodes": 1
+    },
+    {
+      "id": "label",
+      "nodes": 2
+    },
+    {
+      "id": "link-name",
+      "nodes": 8
+    },
+    {
+      "id": "meta-viewport",
+      "nodes": 1
+    },
+    {
+      "id": "nested-interactive",
+      "nodes": 30
+    },
+    {
+      "id": "scrollable-region-focusable",
+      "nodes": 2
+    },
+    {
+      "id": "select-name",
+      "nodes": 2
+    },
+    {
+      "id": "summary-name",
+      "nodes": 1
+    },
+    {
+      "id": "td-headers-attr",
+      "nodes": 2
+    },
+    {
+      "id": "th-has-data-cells",
+      "nodes": 2
+    }
+  ],
+  "gate_blocked": true,
+  "scientific_approval": false
+}

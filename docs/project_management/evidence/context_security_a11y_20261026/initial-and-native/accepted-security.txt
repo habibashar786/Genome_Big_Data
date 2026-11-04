@@ -1,0 +1,222 @@
+[
+  {
+    "path": "/variants",
+    "status": 200,
+    "cache": [
+      "no-cache"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/assets/missing-validation.js",
+    "status": 404,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 200,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/3572?offset=50&limit=50",
+    "status": 200,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/999999999999",
+    "status": 404,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/not-numeric",
+    "status": 422,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/1?limit=201",
+    "status": 422,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/1?offset=-1",
+    "status": 422,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 200,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 400,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/health",
+    "status": 400,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/docs",
+    "status": 404,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/openapi.json",
+    "status": 404,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/.env",
+    "status": 404,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/.git/config",
+    "status": 404,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/api/unknown-validation-path",
+    "status": 404,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/assets/index-Brih9lEH.js",
+    "status": 200,
+    "cache": [
+      "public, max-age=31536000, immutable"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/assets/index-Brih9lEH.js",
+    "status": 304,
+    "cache": [
+      "public, max-age=31536000, immutable"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/assets/index-Brih9lEH.js",
+    "status": 200,
+    "cache": [
+      "public, max-age=31536000, immutable"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/variants",
+    "status": 304,
+    "cache": [
+      "no-cache"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 200,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/version",
+    "status": 200,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/health",
+    "status": 200,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  },
+  {
+    "path": "/api/v1/evidence/variant-context/39353",
+    "status": 200,
+    "cache": [
+      "no-store"
+    ],
+    "csp_count": 1,
+    "security": true
+  }
+]
+
+STDERR:
+ Container genomeflow-context-security-20261026-runner-run-3575d883d36b Creating 
+ Container genomeflow-context-security-20261026-runner-run-3575d883d36b Created 

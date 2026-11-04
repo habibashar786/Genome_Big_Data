@@ -1,0 +1,299 @@
+{
+  "url": "http://127.0.0.1:5184/variants",
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/155.0.0.0 Safari/537.36",
+  "viewport": {
+    "width": 1280,
+    "height": 900
+  },
+  "scope": "context",
+  "context_result": "Gate blocked \u00b7 Independent approval pending\nVariationID 3572. Showing 51\u2013100 of 137 source relationships.\n\nSource relationships only. Included variants do not inherit classifications; component relationships do not establish parent effects. Independent approval is pending.\n\nVariationID\n3572\nRecord shape\nClassifiedRecord/SimpleAllele\nCoordinate review\nexact_outer_bounds\nReview snapshot\ndd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6\n\n137 source relationships; showing 51\u2013100.\n\nSource relationships \u00b7 effects unassessed\nSOURCE ENTITY\tENTITY TYPE\tRELATIONSHIP\tCONTEXT\tIDENTITY REVIEW\tEFFECTS\nWBP1L \u00b7 GeneID 54838\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nACTR1A \u00b7 GeneID 10121\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nARL3 \u00b7 GeneID 403\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nAS3MT \u00b7 GeneID 57412\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nATP5MK \u00b7 GeneID 84833\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nBORCS7 \u00b7 GeneID 119032\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nBORCS7-ASMT \u00b7 GeneID 100528007\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nC10orf95 \u00b7 GeneID 79946\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nC10orf95-AS1 \u00b7 GeneID 100505761\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCALHM1 \u00b7 GeneID 255022\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCALHM2 \u00b7 GeneID 51063\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCALHM3 \u00b7 GeneID 119395\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCFAP43 \u00b7 GeneID 80217\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCFAP58 \u00b7 GeneID 159686\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCFAP58-DT \u00b7 GeneID 100505869\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCNNM2 \u00b7 GeneID 54805\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCOL17A1 \u00b7 GeneID 1308\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCYP17A1 \u00b7 GeneID 1586\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nCYP17A1-AS1 \u00b7 GeneID 102724307\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nGSTO1 \u00b7 GeneID 9446\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nGSTO2 \u00b7 GeneID 119391\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nINA \u00b7 GeneID 9118\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nITPRIP \u00b7 GeneID 85450\tprotein-coding\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nITPRIP-AS1 \u00b7 GeneID 101927472\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLINC02620 \u00b7 GeneID 101927523\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC107984265 \u00b7 GeneID 107984265\tncRNA\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC110408762 \u00b7 GeneID 110408762\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC111501773 \u00b7 GeneID 111501773\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC111875818 \u00b7 GeneID 111875818\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC111875819 \u00b7 GeneID 111875819\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC111875820 \u00b7 GeneID 111875820\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC111875821 \u00b7 GeneID 111875821\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC111875822 \u00b7 GeneID 111875822\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC116216120 \u00b7 GeneID 116216120\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC121366077 \u00b7 GeneID 121366077\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC121366078 \u00b7 GeneID 121366078\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC121366079 \u00b7 GeneID 121366079\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC121366080 \u00b7 GeneID 121366080\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC121815965 \u00b7 GeneID 121815965\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC121815966 \u00b7 GeneID 121815966\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC121815967 \u00b7 GeneID 121815967\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC124416895 \u00b7 GeneID 124416895\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC124416896 \u00b7 GeneID 124416896\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC124416897 \u00b7 GeneID 124416897\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC124416898 \u00b7 GeneID 124416898\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC126861024 \u00b7 GeneID 126861024\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC126861025 \u00b7 GeneID 126861025\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC126861026 \u00b7 GeneID 126861026\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC126861027 \u00b7 GeneID 126861027\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nLOC126861028 \u00b7 GeneID 126861028\tbiological-region\tcalculated: genes overlapped by variant\tClassifiedRecord/SimpleAllele\tidentified\tunassessed\nPrevious context page\nNext context page",
+  "context_requests": [
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 24.600000023841858,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 27.800000071525574,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/15592?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 24.299999952316284,
+      "variation_id": "15592",
+      "offset": 0,
+      "relationships_returned": 3,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/2374?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 15.5,
+      "variation_id": "2374",
+      "offset": 0,
+      "relationships_returned": 0,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/6978?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 15,
+      "variation_id": "6978",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 33.89999997615814,
+      "variation_id": "3572",
+      "offset": 0,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=50&limit=50",
+      "status": 200,
+      "duration_ms": 16.5,
+      "variation_id": "3572",
+      "offset": 50,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 24,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/15592?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 21.59999990463257,
+      "variation_id": "15592",
+      "offset": 0,
+      "relationships_returned": 3,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/2374?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 23.899999976158142,
+      "variation_id": "2374",
+      "offset": 0,
+      "relationships_returned": 0,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/6978?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 14.699999928474426,
+      "variation_id": "6978",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 36.5,
+      "variation_id": "3572",
+      "offset": 0,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=50&limit=50",
+      "status": 200,
+      "duration_ms": 20.299999952316284,
+      "variation_id": "3572",
+      "offset": 50,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/39353?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 33.299999952316284,
+      "variation_id": "39353",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/15592?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 16.600000023841858,
+      "variation_id": "15592",
+      "offset": 0,
+      "relationships_returned": 3,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/2374?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 21.600000023841858,
+      "variation_id": "2374",
+      "offset": 0,
+      "relationships_returned": 0,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/6978?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 18.09999990463257,
+      "variation_id": "6978",
+      "offset": 0,
+      "relationships_returned": 1,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=0&limit=50",
+      "status": 200,
+      "duration_ms": 19.299999952316284,
+      "variation_id": "3572",
+      "offset": 0,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    },
+    {
+      "url": "http://127.0.0.1:5184/api/v1/evidence/variant-context/3572?offset=50&limit=50",
+      "status": 200,
+      "duration_ms": 15.100000023841858,
+      "variation_id": "3572",
+      "offset": 50,
+      "relationships_returned": 50,
+      "gate_blocked": true,
+      "scientific_approval": false,
+      "manifest_sha256": "dd06ce5d8a7bb20f7f6979c43921eb2ae8488b232378becfc3b69a96785d3ba6"
+    }
+  ],
+  "violations": [],
+  "incomplete": [],
+  "passes": [
+    {
+      "id": "aria-allowed-attr",
+      "nodes": 4
+    },
+    {
+      "id": "aria-conditional-attr",
+      "nodes": 4
+    },
+    {
+      "id": "aria-deprecated-role",
+      "nodes": 2
+    },
+    {
+      "id": "aria-prohibited-attr",
+      "nodes": 4
+    },
+    {
+      "id": "aria-required-attr",
+      "nodes": 2
+    },
+    {
+      "id": "aria-roles",
+      "nodes": 2
+    },
+    {
+      "id": "aria-valid-attr-value",
+      "nodes": 4
+    },
+    {
+      "id": "aria-valid-attr",
+      "nodes": 4
+    },
+    {
+      "id": "button-name",
+      "nodes": 3
+    },
+    {
+      "id": "color-contrast",
+      "nodes": 325
+    },
+    {
+      "id": "definition-list",
+      "nodes": 1
+    },
+    {
+      "id": "dlitem",
+      "nodes": 8
+    },
+    {
+      "id": "duplicate-id-aria",
+      "nodes": 1
+    },
+    {
+      "id": "form-field-multiple-labels",
+      "nodes": 1
+    },
+    {
+      "id": "label",
+      "nodes": 1
+    },
+    {
+      "id": "nested-interactive",
+      "nodes": 3
+    },
+    {
+      "id": "td-headers-attr",
+      "nodes": 1
+    },
+    {
+      "id": "th-has-data-cells",
+      "nodes": 1
+    }
+  ],
+  "gate_blocked": true,
+  "scientific_approval": false
+}

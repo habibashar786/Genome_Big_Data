@@ -1,0 +1,40 @@
+name: genomeflow-acceptance
+services:
+  airflow-local:
+    build:
+      context: .
+      dockerfile: Dockerfile.airflow-local
+    image: genomeflow-airflow-acceptance:local
+    command: standalone
+    environment:
+      AIRFLOW_HOME: /opt/airflow/acceptance-home
+      AIRFLOW__CORE__EXECUTOR: LocalExecutor
+      AIRFLOW__CORE__LOAD_EXAMPLES: "false"
+      AIRFLOW__CORE__DAGS_FOLDER: /opt/airflow/project/orchestration/local_dags
+      AIRFLOW__DATABASE__SQL_ALCHEMY_CONN: postgresql+psycopg2://airflow:airflow@postgres:5432/genomeflow_acceptance_20261021
+      AIRFLOW__CORE__AUTH_MANAGER: airflow.api_fastapi.auth.managers.simple.simple_auth_manager.SimpleAuthManager
+      AIRFLOW__CORE__PARALLELISM: "2"
+      AIRFLOW__CORE__MAX_ACTIVE_TASKS_PER_DAG: "1"
+      AIRFLOW__SCHEDULER__MIN_FILE_PROCESS_INTERVAL: "10"
+      AIRFLOW__API__BASE_URL: http://airflow-local:8080
+      AIRFLOW__CORE__EXECUTION_API_SERVER_URL: http://airflow-local:8080/execution/
+      GENOMEFLOW_DATA_LAKE_ROOT: /opt/airflow/project/.tools/airflow-multiomic-20261021/data_lake
+      GOLD_ROOT: /opt/airflow/project/.tools/airflow-multiomic-20261021/data_lake/gold
+      MODEL_OUTPUT_DIR: /opt/airflow/project/.tools/airflow-multiomic-20261021/data_lake/gold/ml_models
+      MLFLOW_ENABLED: "false"
+      MLFLOW_TRACKING_URI: http://mlflow:5000
+      MLFLOW_HTTP_REQUEST_TIMEOUT: "15"
+      MLFLOW_HTTP_REQUEST_MAX_RETRIES: "1"
+      ML_INPUT_PROFILE: multiomic
+      SPARK_MASTER: local[2]
+    volumes:
+      - .:/opt/airflow/project:ro
+      - ./.tools:/opt/airflow/project/.tools
+      - ./.tools/airflow-multiomic-20261021/home:/opt/airflow/acceptance-home
+      - ./docs/project_management/evidence/multiomic_airflow_20261021:/opt/airflow/project/docs/project_management/evidence/multiomic_airflow_20261021
+    ports: ["127.0.0.1:8081:8080"]
+    networks: [existing]
+networks:
+  existing:
+    external: true
+    name: genomeflow_genomeflow_net

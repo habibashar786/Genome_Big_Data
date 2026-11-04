@@ -1,0 +1,9 @@
+{
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "normalized_frequency_observations_reproduced": 2303,
+  "unchanged_source_serving_policy_pins": 24,
+  "backend_tests": "50 focused tests passed",
+  "preview_verified_before_switch": true,
+  "rollback_snapshot": ".tools/biological-evidence-expanded-20261102-v2"
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "name": "/genomeflow-context-deploy-20261024-api-1",
+    "image": "sha256:717b7976d890f74573c27421cd11859b042a44d77c7492e0609d165dd511d48f",
+    "user": "appuser",
+    "readonly_rootfs": true,
+    "security_opt": [
+      "no-new-privileges:true"
+    ],
+    "cap_drop": [
+      "ALL"
+    ],
+    "memory_limit_bytes": 3221225472,
+    "nano_cpus": 4000000000,
+    "privileged": false,
+    "published_ports": {
+      "8000/tcp": null
+    },
+    "mounts": [
+      {
+        "target": "/gold",
+        "writable": false
+      },
+      {
+        "target": "/review",
+        "writable": false
+      }
+    ]
+  },
+  {
+    "name": "/genomeflow-context-deploy-20261024-frontend-1",
+    "image": "sha256:2ece0b752e3413d1b2200c4db2d744794835da11c4ca4ab2c970d7c4c00f539f",
+    "user": "",
+    "readonly_rootfs": true,
+    "security_opt": [
+      "no-new-privileges:true"
+    ],
+    "cap_drop": null,
+    "memory_limit_bytes": 268435456,
+    "nano_cpus": 1000000000,
+    "privileged": false,
+    "published_ports": {
+      "80/tcp": null
+    },
+    "mounts": [
+      {
+        "target": "/etc/nginx/conf.d/default.conf",
+        "writable": false
+      },
+      {
+        "target": "/usr/share/nginx/html",
+        "writable": false
+      }
+    ]
+  }
+]

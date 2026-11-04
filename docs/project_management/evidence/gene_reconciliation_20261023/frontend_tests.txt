@@ -1,0 +1,16 @@
+
+> frontend@0.0.0 test
+> vitest run --maxWorkers=2
+
+
+ RUN  v5.0.5 C:/Users/ashar/Documents/rpa_claude_desktop/Genome_Big_Data/frontend
+
+Not implemented: HTMLCanvasElement's getContext() method: without installing the canvas npm package
+
+ Test Files  10 passed (10)
+      Tests  36 passed (36)
+   Start at  13:27:03
+   Duration  10.42s (environment 44%, tests 33%, import 22%, transform 1%)
+
+    Isolate  10 workers spawned · ~955ms startup each (spawn + environment, per file)
+             at least ~3.82s faster with isolate: false — reuses workers across files instead of one per file

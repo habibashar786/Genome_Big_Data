@@ -1,0 +1,41 @@
+source,relationship_type,entity_type,identity_status,entries,variants
+calculated,genes overlapped by variant,biological-region,identified,298424,2708
+calculated,genes overlapped by variant,ncRNA,conflict,338,243
+calculated,genes overlapped by variant,ncRNA,identified,48287,2386
+calculated,genes overlapped by variant,other,identified,2475,95
+calculated,genes overlapped by variant,protein-coding,conflict,368,340
+calculated,genes overlapped by variant,protein-coding,identified,94528,2585
+calculated,genes overlapped by variant,pseudo,conflict,229,211
+calculated,genes overlapped by variant,pseudo,identified,203,177
+calculated,genes overlapped by variant,rRNA,identified,198,14
+calculated,genes overlapped by variant,snRNA,identified,441,109
+calculated,genes overlapped by variant,snoRNA,identified,5390,749
+calculated,genes overlapped by variant,tRNA,conflict,4,4
+calculated,genes overlapped by variant,tRNA,identified,1485,396
+calculated,genes overlapped by variant,unknown,identified,33,33
+calculated,genes overlapped by variant,,missing,247,235
+calculated,within multiple genes by overlap,biological-region,identified,35,34
+calculated,within multiple genes by overlap,ncRNA,identified,15,15
+calculated,within multiple genes by overlap,other,identified,5,5
+calculated,within multiple genes by overlap,protein-coding,identified,41,17
+calculated,within single gene,biological-region,identified,1,1
+calculated,within single gene,ncRNA,identified,3,3
+calculated,within single gene,other,identified,1,1
+calculated,within single gene,protein-coding,identified,84,84
+submitted,"asserted, but not computed",other,conflict,3,3
+submitted,"asserted, but not computed",protein-coding,identified,5,5
+submitted,"asserted, but not computed",tRNA,conflict,1,1
+submitted,genes overlapped by variant,biological-region,identified,1,1
+submitted,genes overlapped by variant,protein-coding,identified,9,5
+submitted,"near gene, downstream",protein-coding,conflict,5,1
+submitted,"near gene, downstream",protein-coding,identified,4,4
+submitted,"near gene, downstream",rRNA,conflict,2,1
+submitted,"near gene, downstream",tRNA,conflict,14,2
+submitted,"near gene, upstream",protein-coding,conflict,11,3
+submitted,"near gene, upstream",protein-coding,identified,7,7
+submitted,"near gene, upstream",tRNA,conflict,15,2
+submitted,within multiple genes by overlap,biological-region,identified,11,11
+submitted,within multiple genes by overlap,ncRNA,identified,1,1
+submitted,within multiple genes by overlap,protein-coding,identified,39,27
+submitted,within single gene,protein-coding,conflict,2,2
+submitted,within single gene,rRNA,conflict,3,3

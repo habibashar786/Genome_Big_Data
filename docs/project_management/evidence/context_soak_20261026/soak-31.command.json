@@ -1,0 +1,20 @@
+{
+  "args": [
+    "docker",
+    "compose",
+    "-p",
+    "genomeflow-context-soak-20261026",
+    "-f",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\context-soak-20261026\\compose.json",
+    "run",
+    "--rm",
+    "--no-deps",
+    "runner",
+    "performance",
+    "--label",
+    "soak-31",
+    "--count",
+    "960"
+  ],
+  "returncode": 0
+}

@@ -1,0 +1,17 @@
+{
+  "experiments": [
+    {
+      "experiment_id": "2",
+      "name": "genomeflow-local-daily-v1"
+    },
+    {
+      "experiment_id": "1",
+      "name": "genomeflow-survival-prediction"
+    },
+    {
+      "experiment_id": "0",
+      "name": "Default"
+    }
+  ],
+  "fresh_v7_created": false
+}

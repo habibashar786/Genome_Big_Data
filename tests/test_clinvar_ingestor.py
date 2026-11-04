@@ -11,9 +11,7 @@ from __future__ import annotations
 import gzip
 import io
 
-import pandas as pd
-
-from data_ingestion.clinvar_ingestor import ClinVarIngestor, _RENAME_MAP
+from data_ingestion.clinvar_ingestor import _RENAME_MAP, ClinVarIngestor
 
 _HEADER = "\t".join(_RENAME_MAP.keys())
 _ROWS = [
@@ -83,3 +81,13 @@ def test_fetch_returns_empty_dataframe_when_no_grch38_rows(monkeypatch):
     df = ingestor.fetch()
 
     assert df.empty
+
+
+def test_optional_stable_identifiers_and_intervals_are_retained(monkeypatch):
+    extra_header = _HEADER+'\tGeneID\tHGNC_ID\tStart\tStop'
+    raw=io.BytesIO(gzip.compress((extra_header+'\n'+_ROWS[0]+'\t7157\tHGNC:11998\t7676154\t7676154\n').encode()))
+    ingestor=ClinVarIngestor()
+    monkeypatch.setattr(ingestor,'_open_stream',lambda:_FakeResponse(raw))
+    frame=ingestor.fetch()
+    assert frame.iloc[0].ncbi_gene_ids=='7157' and frame.iloc[0].hgnc_ids=='HGNC:11998'
+    assert frame.iloc[0].start_grch38=='7676154' and frame.iloc[0].stop_grch38=='7676154'

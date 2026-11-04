@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "created_at_utc": "2026-10-21T20:07:00.971472+00:00",
+  "code_revision": "78daa6bc03bbd977d1dcb7ff30a2a655b65c9d38",
+  "model_type": "random_forest",
+  "trained_at_utc": "2026-10-21T20:06:58.863063+00:00",
+  "dataset_context": {
+    "profile": "clinical_mutation",
+    "subjects_input": 2235,
+    "subjects_used": 2179,
+    "excluded_missing_or_unknown_outcome": 56,
+    "expression_used": false,
+    "age_source": "age",
+    "mutation_gene_unresolved_rows": 0,
+    "limitations": [
+      "Research-only observed outcome classification, not time-to-event survival or clinical prognosis.",
+      "Mutation counts reflect the ingested panel/records, not a complete genome-wide burden.",
+      "Cross-study identity, ascertainment and held-out study validation require scientific review."
+    ],
+    "synthetic_data": false,
+    "gold_input_sha256": {
+      "dim_subject.parquet": "da5e89615d2322391c1e3bfa1676be54faeb2c278738f408f973754b1acec402",
+      "dim_gene.parquet": "d664e5a0ff4fcae948cc4d5ce71369dd9d14ceef3a6a9802662846dd2816a58e",
+      "fact_mutation.parquet": "5ee65d0574e77ec6e450a1a82a5e95ef47c0511e99fc9ae2bc0f8a1200431785",
+      "fact_expression.parquet": "d8f66e6551aa60c4c39333f67c66b0ebda2f1a5f2244dea8a493e294907e20e0"
+    }
+  },
+  "random_seed": 42,
+  "cv_folds": 5,
+  "evaluation_type": "stratified_out_of_fold",
+  "claim_level": "exploratory_research_only",
+  "artifacts": {
+    "model": {
+      "path": ".tools/spark-ml-20261021-release/replay/gold/ml_models/survival_classifier.joblib",
+      "sha256": "c6ece9c1cd27a9747d66152edc4bf2d0d1f73300dcea52f48c818f987b5c35a3"
+    },
+    "metadata": {
+      "path": ".tools/spark-ml-20261021-release/replay/gold/ml_models/_model_metadata.json",
+      "sha256": "ac9ebf28a92d333119055b1903b4c67a17f9a1e0c8eef9d6e6a1711faf492432"
+    },
+    "evaluation": {
+      "path": ".tools/spark-ml-20261021-release/replay/gold/ml_models/evaluation_report.json",
+      "sha256": "51fa564ad71033191f31fee547c86471a4db34a04aafdfde3e8f901cb74f1416"
+    },
+    "xai_background": {
+      "path": ".tools/spark-ml-20261021-release/replay/gold/ml_models/explanation_background.csv",
+      "sha256": "8dfa93458f1d55f984130032af1c58a8f52d46834d663fd40db603122c34eb68"
+    },
+    "shap": {
+      "path": ".tools/spark-ml-20261021-release/replay/gold/ml_models/shap_summary.json",
+      "sha256": "075bb54a8e31cc1d3d5022bb5bf92c366de2c5e014a278453de5db8228b6cc12"
+    },
+    "source_registry": {
+      "path": "contracts/data_source_registry.json",
+      "sha256": "e669b0e5fa84d637d393517068783b7735de100f13a95d49764e9c1d908dd624"
+    },
+    "requirements": {
+      "path": "requirements.txt",
+      "sha256": "a19df9b7d4e52d5fea0aa41d9ea4553b1a2ac5b51b4e08ca5ae01ce2ee2cada6"
+    }
+  },
+  "reproducibility_status": "recorded",
+  "promotion_status": "research_only_not_promoted",
+  "promotion_blockers": [
+    "Locked split/holdout registration and independent source-release review have not been recorded.",
+    "Independent scientific and clinical review has not been recorded."
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "date": "2026-11-01",
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "checks": {
+    "focused_python": "23 passed; 1 Starlette/httpx deprecation warning; sandbox event-loop socketpair hang resolved by approved outside-sandbox test run",
+    "context_ui": "12 passed",
+    "frontend_build": "pass",
+    "frontend_lint": "exit 0; existing React ref-during-render warnings in pagination"
+  },
+  "code_sha256": {
+    "api/context_review.py": "ef27aefde43b4ca48689dff5e97515999fe1f64ca82863bf0ff54d533432c535",
+    "data_quality/assessment_candidate.py": "e4fc0fcea958709ca133bc2dcbb597aa6c11505d679601bb043379aeaa234516",
+    "scripts/run_assessment_candidate.py": "262be766801f7442e469c8f4a313c5a8064c4fbbdef1fa2d12461b6305db3329",
+    "frontend/src/v2/ContextReview.jsx": "346aad0054cc4d31b8c44b91caa9d6e043a579ea7c93af706c125656ba196e57",
+    "frontend/src/v2/ContextReview.test.jsx": "c45d7a30aea502b18810361a8a4159e40403f3b835260b96e647f6d1976d7127",
+    "tests/test_context_api.py": "5289463917181dd7034ee16d7c597301cc73fd405c7c043c2ab5187073ac8c07",
+    "tests/test_assessment_candidate.py": "e1976fb2e9e15b214bd4587ffab27dcf705a5dc45040799b54f8fb695229ea06",
+    "contracts/source_annotation_review_candidate.json": "2bdca798d74e0553cf92fa07eb480f368f7988473ba581511cfd16b65460c188",
+    "docs/project_management/research_review_authorization_20261101.json": "980c154b932a3f4777a3119bd3e438c385ce4b836e35c8874006b676042ff7eb"
+  },
+  "artifact_sha256": {
+    "assessment.json": "b72f1e99ce6cccb5dc2e658c2e19b673817afb4bfa94565be228776ae3ada0eb",
+    "quarantined_relationships.csv": "7179ca38f789dade78e56b938d75af9a6c07751fdcc515c576354e3d8f3dcaf0"
+  }
+}

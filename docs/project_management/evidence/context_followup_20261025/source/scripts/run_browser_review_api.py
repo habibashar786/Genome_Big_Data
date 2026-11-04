@@ -1,0 +1,43 @@
+"""Loopback-only service for browser review; no scheduling or deployment changes."""
+import json
+import os
+from pathlib import Path
+
+import uvicorn
+
+from api.config import api_settings
+from scripts.validate_population_xml import sha
+
+ROOT=Path(__file__).resolve().parents[1]
+
+
+def main():
+    evidence=ROOT/'.tools/population-shapes-20261024'
+    output=ROOT/os.environ.get('GENOMEFLOW_BROWSER_OUTPUT','.tools/context-os-a11y-20261024');output.mkdir(exist_ok=True)
+    api_settings.gold_root=ROOT/'.tools/airflow-fresh-20261023-v8/runs/94f1d592a7787780/data_lake/gold'
+    api_settings.context_review_dir=evidence
+    api_settings.context_review_manifest_sha256=sha(evidence/'validation_summary.json')
+    api_settings.context_review_locus_sha256=sha(evidence/'multi_locus_investigation.json')
+    api_settings.model_dir=output/'unconfigured-model'
+    api_settings.analytics_root=output/'unconfigured-analytics'
+    (output/'api_service.json').write_text(json.dumps({'pid':os.getpid(),'host':'127.0.0.1','port':8094,
+        'review_manifest_sha256':api_settings.context_review_manifest_sha256,'gate_blocked':True},indent=2))
+    from api.main import app
+    from fastapi import Request, HTTPException
+    @app.post('/_review/audit')
+    async def record_audit(request: Request):
+        if request.client.host not in {'127.0.0.1', '::1'}:
+            raise HTTPException(403)
+        payload = await request.body()
+        if len(payload) > 8_000_000:
+            raise HTTPException(413)
+        data=json.loads(payload)
+        import time
+        name=f"browser-audit-{time.time_ns()}.json"
+        (output/name).write_text(json.dumps(data,indent=2))
+        return {'file': name}
+
+    uvicorn.run(app,host='127.0.0.1',port=8094)
+
+
+if __name__=='__main__':main()

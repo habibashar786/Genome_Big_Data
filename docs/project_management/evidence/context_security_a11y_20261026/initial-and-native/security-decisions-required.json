@@ -1,0 +1,26 @@
+[
+  {
+    "id": "SEC-OS-01",
+    "decision": "Independent applicability/remediation or scoped risk disposition for retained high zlib advisory; no suppression inferred",
+    "reviewer": null,
+    "approval": null
+  },
+  {
+    "id": "SEC-OS-02",
+    "decision": "Disposition remaining Debian OS advisories against exact API image; earlier supported repository check had no upgrades",
+    "reviewer": null,
+    "approval": null
+  },
+  {
+    "id": "SEC-OS-03",
+    "decision": "Supported musl patch or explicit scoped disposition; final frontend still reports CVE-2026-107891",
+    "reviewer": null,
+    "approval": null
+  },
+  {
+    "id": "SEC-DEPLOY-01",
+    "decision": "Approve actual ingress TLS hostname/certificate/trust chain, identity issuer/audience/roles, rate budgets/storage/bypass tests, secret manager/rotation and fallback removal, network/audit policy, and independent penetration testing before exposure beyond localhost",
+    "reviewer": null,
+    "approval": null
+  }
+]

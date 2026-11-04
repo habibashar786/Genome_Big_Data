@@ -1,0 +1,9 @@
+{
+  "original_relationship_sha256": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1",
+  "scientific_approval": false,
+  "gate_blocked": true,
+  "corrupt_copy_sha256": "91f3d029dc1b7119b121e6d5cab89e4fa1912fb183b9fc47dbf4aa9b1dcaaa14",
+  "completed": true,
+  "restored_relationship_sha256": "cb8c0e116b5c51b99b5c011af55a65cc55d9938569c0a0e7ab134945901ae5a1",
+  "config_restored": true
+}

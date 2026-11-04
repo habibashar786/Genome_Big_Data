@@ -1,0 +1,18 @@
+{
+  "args": [
+    "docker",
+    "compose",
+    "-p",
+    "genomeflow-context-background-security-20261026-fixed",
+    "-f",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\context-background-security-20261026-fixed\\compose.json",
+    "run",
+    "--rm",
+    "--no-deps",
+    "--entrypoint",
+    "python",
+    "runner",
+    "/app/scripts/check_context_local_security.py"
+  ],
+  "returncode": 0
+}

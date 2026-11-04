@@ -1,0 +1,10 @@
+{
+  "url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz",
+  "retrieved_utc": "2026-10-24T10:46:53.755353+00:00",
+  "upstream_compressed_sha256": "17acb82a32c16eda08e9711a171b358ac7f882047abeba71b10b3cbb64ccd768",
+  "sha256": "e2405f20b9f19a0aa568876bd54748fd54e50c4d0f9ba9f8f9f5a78f96b994a0",
+  "last_modified": null,
+  "upstream_rows": 2,
+  "excluded_nonhuman_rows": 1,
+  "scope": "exact taxonomy 9606; all current human GeneID/Symbol/dbXrefs/type/chromosome records; no synonym lookup"
+}

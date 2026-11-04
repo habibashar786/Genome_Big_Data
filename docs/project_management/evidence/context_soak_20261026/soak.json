@@ -1,0 +1,855 @@
+{
+  "elapsed_s": 302.2419579999987,
+  "rounds": [
+    {
+      "label": "soak-1",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.7784490580670536,
+      "requests_per_second": 254.07250044840052,
+      "p50_ms": 29.07988557126373,
+      "p95_ms": 51.46320804487914,
+      "max_ms": 126.69664004351944,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00025099143385887146,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-2",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.8612129790708423,
+      "requests_per_second": 248.62653399425102,
+      "p50_ms": 29.04434548690915,
+      "p95_ms": 56.544210063293576,
+      "max_ms": 121.89225596375763,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00017997808754444122,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-3",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 4.2703098020283505,
+      "requests_per_second": 224.80804543595653,
+      "p50_ms": 34.648922039195895,
+      "p95_ms": 56.377740926109254,
+      "max_ms": 116.96708097588271,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00016100239008665085,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-4",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.995481175952591,
+      "requests_per_second": 240.27143608582253,
+      "p50_ms": 31.33634099503979,
+      "p95_ms": 52.05486202612519,
+      "max_ms": 126.04038696736097,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00014493707567453384,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-5",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.5812365090241656,
+      "requests_per_second": 268.06383705207617,
+      "p50_ms": 28.23195152450353,
+      "p95_ms": 48.50561509374529,
+      "max_ms": 115.07710604928434,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00010896474123001099,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-6",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.4423302349168807,
+      "requests_per_second": 278.8808552597163,
+      "p50_ms": 27.166977000888437,
+      "p95_ms": 45.300091966055334,
+      "max_ms": 100.63886491116136,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00013702083379030228,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-7",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.8878506949404255,
+      "requests_per_second": 246.92306246464804,
+      "p50_ms": 30.036145471967757,
+      "p95_ms": 53.22901194449514,
+      "max_ms": 130.4538989206776,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00015099067240953445,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-8",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.5572034619981423,
+      "requests_per_second": 269.8749200757697,
+      "p50_ms": 27.819429466035217,
+      "p95_ms": 45.82333902362734,
+      "max_ms": 104.9349500099197,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.000225030817091465,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-9",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.6430809730663896,
+      "requests_per_second": 263.5132205672513,
+      "p50_ms": 28.464347473345697,
+      "p95_ms": 50.02172291278839,
+      "max_ms": 119.73668192513287,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.0003689201548695564,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-10",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.5489790820283815,
+      "requests_per_second": 270.5003263787405,
+      "p50_ms": 27.873185521457344,
+      "p95_ms": 49.99672994017601,
+      "max_ms": 116.3619039580226,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00012095551937818527,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-11",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.342347835074179,
+      "requests_per_second": 287.22324766018676,
+      "p50_ms": 25.977701938245445,
+      "p95_ms": 42.57969802711159,
+      "max_ms": 121.91152991726995,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00014598481357097626,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-12",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.5329632700886577,
+      "requests_per_second": 271.72657245766084,
+      "p50_ms": 27.9484519851394,
+      "p95_ms": 44.988072011619806,
+      "max_ms": 110.42853898834437,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.0001300359144806862,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-13",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.5471643520286307,
+      "requests_per_second": 270.63871440041225,
+      "p50_ms": 27.59658551076427,
+      "p95_ms": 47.557760030031204,
+      "max_ms": 115.29511003755033,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.0001330627128481865,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-14",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.9428255090024322,
+      "requests_per_second": 243.48021433058244,
+      "p50_ms": 31.139589962549508,
+      "p95_ms": 50.5776540376246,
+      "max_ms": 122.35264398623258,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.0001200241968035698,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-15",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.832281715935096,
+      "requests_per_second": 250.50350448094736,
+      "p50_ms": 30.006028537172824,
+      "p95_ms": 51.320373080670834,
+      "max_ms": 119.84610999934375,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00012898817658424377,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-16",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.3768521960591897,
+      "requests_per_second": 284.2884272874977,
+      "p50_ms": 27.156825992278755,
+      "p95_ms": 41.98633600026369,
+      "max_ms": 112.14392806869,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00016298145055770874,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-17",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.3893385679693893,
+      "requests_per_second": 283.24110464277175,
+      "p50_ms": 26.184319460298866,
+      "p95_ms": 46.60350095946342,
+      "max_ms": 119.83060406055301,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00012200325727462769,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-18",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.684237431967631,
+      "requests_per_second": 260.569525641917,
+      "p50_ms": 27.41980698192492,
+      "p95_ms": 51.244409987702966,
+      "max_ms": 146.97937003802508,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00014505349099636078,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-19",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.4345254639629275,
+      "requests_per_second": 279.5145967246095,
+      "p50_ms": 26.96036553243175,
+      "p95_ms": 43.993868050165474,
+      "max_ms": 149.2322270059958,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.0001150183379650116,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-20",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.891685171984136,
+      "requests_per_second": 246.679769193805,
+      "p50_ms": 29.810245498083532,
+      "p95_ms": 55.05801399704069,
+      "max_ms": 124.9192770337686,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00015203841030597687,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-21",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.2711582370102406,
+      "requests_per_second": 293.4740328787692,
+      "p50_ms": 25.513656553812325,
+      "p95_ms": 44.09481503535062,
+      "max_ms": 100.19016393925995,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.0001050066202878952,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-22",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.470387696987018,
+      "requests_per_second": 276.62615356591704,
+      "p50_ms": 27.01274649007246,
+      "p95_ms": 45.20518996287137,
+      "max_ms": 112.89560701698065,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00015704426914453506,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-23",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.7893485649256036,
+      "requests_per_second": 253.3416980654161,
+      "p50_ms": 29.575724445749074,
+      "p95_ms": 52.907795063219965,
+      "max_ms": 106.78811895195395,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.000125030055642128,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-24",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.340201716986485,
+      "requests_per_second": 287.40779190608515,
+      "p50_ms": 25.9373594308272,
+      "p95_ms": 44.4324848940596,
+      "max_ms": 105.4247060092166,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00011397060006856918,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-25",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.638277353020385,
+      "requests_per_second": 263.8611372503083,
+      "p50_ms": 28.251194511540234,
+      "p95_ms": 51.18748405948281,
+      "max_ms": 111.61429493222386,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 9.39471647143364e-05,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-26",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.918732961989008,
+      "requests_per_second": 244.97714167100034,
+      "p50_ms": 29.485894017852843,
+      "p95_ms": 57.033049990423024,
+      "max_ms": 138.22605495806783,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.0001230509951710701,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-27",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.5546284100273624,
+      "requests_per_second": 270.07042347715054,
+      "p50_ms": 28.069181484170258,
+      "p95_ms": 47.1996950218454,
+      "max_ms": 130.68709906656295,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00010605435818433762,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-28",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.717495438992046,
+      "requests_per_second": 258.2383800476948,
+      "p50_ms": 28.082411969080567,
+      "p95_ms": 49.74179295822978,
+      "max_ms": 117.58077493868768,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.0001180451363325119,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-29",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.431652068044059,
+      "requests_per_second": 279.7486402947522,
+      "p50_ms": 26.128361001610756,
+      "p95_ms": 48.25688898563385,
+      "max_ms": 99.67839799355716,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00036903657019138336,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-30",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.240033588022925,
+      "requests_per_second": 296.29322472110357,
+      "p50_ms": 25.42691252892837,
+      "p95_ms": 43.010416091419756,
+      "max_ms": 103.1376050086692,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.0001100124791264534,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-31",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 4.218701689969748,
+      "requests_per_second": 227.5581613846899,
+      "p50_ms": 32.328050991054624,
+      "p95_ms": 61.14592298399657,
+      "max_ms": 146.04705292731524,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00013993121683597565,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-32",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.21385305095464,
+      "requests_per_second": 298.7068745146398,
+      "p50_ms": 25.188393017742783,
+      "p95_ms": 39.98111898545176,
+      "max_ms": 107.36483300570399,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00012700911611318588,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-33",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.470102373044938,
+      "requests_per_second": 276.64889873482934,
+      "p50_ms": 26.80373756447807,
+      "p95_ms": 46.868416015058756,
+      "max_ms": 120.93424401246011,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00015005934983491898,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-34",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.7789211929775774,
+      "requests_per_second": 254.04075686573765,
+      "p50_ms": 29.59667146205902,
+      "p95_ms": 51.66749702766538,
+      "max_ms": 122.10578005760908,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00011897645890712738,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-35",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.2105218209326267,
+      "requests_per_second": 299.0168120773367,
+      "p50_ms": 25.33117006532848,
+      "p95_ms": 40.5010610120371,
+      "max_ms": 116.41669494565576,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 9.802170097827911e-05,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-36",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.6607684830669314,
+      "requests_per_second": 262.24001994131237,
+      "p50_ms": 28.06741849053651,
+      "p95_ms": 51.222794922068715,
+      "max_ms": 108.62765496131033,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00010302755981683731,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-37",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 4.245084973983467,
+      "requests_per_second": 226.14388307501025,
+      "p50_ms": 32.053361530415714,
+      "p95_ms": 59.24562597647309,
+      "max_ms": 237.14863997884095,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00030105002224445343,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-38",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.7324532020138577,
+      "requests_per_second": 257.2034927275254,
+      "p50_ms": 29.004867537878454,
+      "p95_ms": 50.95043603796512,
+      "max_ms": 106.88755207229406,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.0001130392774939537,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-39",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.552436445024796,
+      "requests_per_second": 270.2370654215319,
+      "p50_ms": 27.39982953062281,
+      "p95_ms": 47.99953498877585,
+      "max_ms": 121.416439069435,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00010104849934577942,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-40",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 3.4793992940103635,
+      "requests_per_second": 275.90969557664704,
+      "p50_ms": 27.206303959246725,
+      "p95_ms": 44.9824359966442,
+      "max_ms": 107.09000308997929,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00015192199498414993,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-41",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 4.307006650953554,
+      "requests_per_second": 222.89262074565406,
+      "p50_ms": 32.627815497107804,
+      "p95_ms": 66.06547604314983,
+      "max_ms": 152.32157101854682,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00015797559171915054,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-42",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 4.448883653967641,
+      "requests_per_second": 215.78446969361508,
+      "p50_ms": 34.19093997217715,
+      "p95_ms": 63.25030396692455,
+      "max_ms": 125.65719208214432,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00015296973288059235,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-43",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 4.401792073971592,
+      "requests_per_second": 218.0929911879785,
+      "p50_ms": 33.6197484866716,
+      "p95_ms": 61.76800699904561,
+      "max_ms": 137.65986706130207,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00020791776478290558,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-44",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 5.189237636979669,
+      "requests_per_second": 184.99827280192855,
+      "p50_ms": 39.4203735049814,
+      "p95_ms": 71.7956000007689,
+      "max_ms": 170.42743298225105,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00027997884899377823,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-45",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 4.191237019025721,
+      "requests_per_second": 229.04932258475756,
+      "p50_ms": 32.84095600247383,
+      "p95_ms": 54.23122504726052,
+      "max_ms": 143.37968709878623,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00013899989426136017,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-46",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 4.613081624964252,
+      "requests_per_second": 208.10383991578283,
+      "p50_ms": 36.62303450983018,
+      "p95_ms": 63.296461943537,
+      "max_ms": 166.16492997854948,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.00011699739843606949,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    },
+    {
+      "label": "soak-47",
+      "requests": 960,
+      "concurrency": 8,
+      "elapsed_s": 4.633098653052002,
+      "requests_per_second": 207.2047396114932,
+      "p50_ms": 35.90748243732378,
+      "p95_ms": 64.56265901215374,
+      "max_ms": 126.03322206996381,
+      "errors": 0,
+      "client_setup_outside_measurement_ms": 0.0010149087756872177,
+      "population_quantile_sample": false,
+      "engineering_guardrails": {
+        "warm_p95_under_1000ms": true,
+        "no_errors_or_cross_id_responses": true
+      },
+      "not_a_production_sla_or_capacity_claim": true
+    }
+  ],
+  "requests": 45120,
+  "minimum_duration_s": 300,
+  "workload": "sequential 960-request batches, concurrency 8; runner/startup gaps included",
+  "independent_acceptance": false
+}

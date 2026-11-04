@@ -1,0 +1,13 @@
+{
+  "source_sha256": {
+    "data_modeling/source_annotation_context_review.sql": "35a84f5c85cf017e9524fd19cd94b0b93a39ea323f7a2b3808669a208aaaf58e",
+    "scripts/rehearse_context_migration.py": "1c407e2bcfdcef10ddac84f678f3713cbd5b7d0c7dd26eb04657600d8258cf0f",
+    "scripts/finalize_context_review.py": "9eab1b5992802021d0975c983af3ece0d08f0018f20471966408485b7d19d68e",
+    "tests/test_context_migration.py": "0bf4348e7ba6d163318aa262f774cd94d84de293802bdb8f5a458a98e78f0fe2"
+  },
+  "raw_rehearsal_receipt_sha256": "758ddee63ff778006ce87be968aaea4eefbb7c711adc2fea9f437021ba8d8b3f",
+  "packet_sha256": "77e33a10ac254f29cfabb21b6c68d143b5b275cb54731838f7aa0187de4123d5",
+  "gate_blocked": true,
+  "scientific_approval": false,
+  "report_sha256": "eb24eaf859c0886a2367a94d5441bc5046dc1efef0857a1e091411ec945f6d26"
+}

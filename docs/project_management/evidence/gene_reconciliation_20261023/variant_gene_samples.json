@@ -1,0 +1,152 @@
+{
+  "fully_resolved_multi_gene_variants": 165,
+  "samples": [
+    {
+      "variation_id": "5065",
+      "source_annotation": "CFHR1;CFHR3",
+      "scalar_gene_key": null,
+      "gene_links": [
+        {
+          "ensembl_gene_id": "ENSG00000244414",
+          "gene_symbol": "CFHR1",
+          "method": "exact_unique_current_symbol"
+        },
+        {
+          "ensembl_gene_id": "ENSG00000116785",
+          "gene_symbol": "CFHR3",
+          "method": "exact_unique_current_symbol"
+        }
+      ]
+    },
+    {
+      "variation_id": "6180",
+      "source_annotation": "DIPK1A;RPL5",
+      "scalar_gene_key": null,
+      "gene_links": [
+        {
+          "ensembl_gene_id": "ENSG00000154511",
+          "gene_symbol": "DIPK1A",
+          "method": "exact_unique_current_symbol"
+        },
+        {
+          "ensembl_gene_id": "ENSG00000122406",
+          "gene_symbol": "RPL5",
+          "method": "exact_unique_current_symbol"
+        }
+      ]
+    },
+    {
+      "variation_id": "21089",
+      "source_annotation": "CFH;CFHR1;CFHR3",
+      "scalar_gene_key": null,
+      "gene_links": [
+        {
+          "ensembl_gene_id": "ENSG00000000971",
+          "gene_symbol": "CFH",
+          "method": "exact_unique_current_symbol"
+        },
+        {
+          "ensembl_gene_id": "ENSG00000244414",
+          "gene_symbol": "CFHR1",
+          "method": "exact_unique_current_symbol"
+        },
+        {
+          "ensembl_gene_id": "ENSG00000116785",
+          "gene_symbol": "CFHR3",
+          "method": "exact_unique_current_symbol"
+        }
+      ]
+    },
+    {
+      "variation_id": "21484",
+      "source_annotation": "MASP2;TARDBP",
+      "scalar_gene_key": null,
+      "gene_links": [
+        {
+          "ensembl_gene_id": "ENSG00000009724",
+          "gene_symbol": "MASP2",
+          "method": "exact_unique_current_symbol"
+        },
+        {
+          "ensembl_gene_id": "ENSG00000120948",
+          "gene_symbol": "TARDBP",
+          "method": "exact_unique_current_symbol"
+        }
+      ]
+    },
+    {
+      "variation_id": "35698",
+      "source_annotation": "ATP1B1;NME7",
+      "scalar_gene_key": null,
+      "gene_links": [
+        {
+          "ensembl_gene_id": "ENSG00000143153",
+          "gene_symbol": "ATP1B1",
+          "method": "exact_unique_current_symbol"
+        },
+        {
+          "ensembl_gene_id": "ENSG00000143156",
+          "gene_symbol": "NME7",
+          "method": "exact_unique_current_symbol"
+        }
+      ]
+    },
+    {
+      "variation_id": "48504",
+      "source_annotation": "USH2A;USH2A-AS1",
+      "scalar_gene_key": null,
+      "gene_links": [
+        {
+          "ensembl_gene_id": "ENSG00000042781",
+          "gene_symbol": "USH2A",
+          "method": "exact_unique_current_symbol"
+        },
+        {
+          "ensembl_gene_id": "ENSG00000236292",
+          "gene_symbol": "USH2A-AS1",
+          "method": "exact_unique_current_symbol"
+        }
+      ]
+    },
+    {
+      "variation_id": "56593",
+      "source_annotation": "POMGNT1;TSPAN1",
+      "scalar_gene_key": null,
+      "gene_links": [
+        {
+          "ensembl_gene_id": "ENSG00000085998",
+          "gene_symbol": "POMGNT1",
+          "method": "exact_unique_current_symbol"
+        },
+        {
+          "ensembl_gene_id": "ENSG00000117472",
+          "gene_symbol": "TSPAN1",
+          "method": "exact_unique_current_symbol"
+        }
+      ]
+    },
+    {
+      "variation_id": "58538",
+      "source_annotation": "CFHR1;CFHR3",
+      "scalar_gene_key": null,
+      "gene_links": [
+        {
+          "ensembl_gene_id": "ENSG00000244414",
+          "gene_symbol": "CFHR1",
+          "method": "exact_unique_current_symbol"
+        },
+        {
+          "ensembl_gene_id": "ENSG00000116785",
+          "gene_symbol": "CFHR3",
+          "method": "exact_unique_current_symbol"
+        }
+      ]
+    }
+  ],
+  "artifact_sha256": {
+    "fact_variant.parquet": "17887a1db9d9bcc6142fae1ab71786caf3ea1ff0b190d45b5c4146f0c17e28e0",
+    "bridge_variant_gene.parquet": "e8069505cd25c40e74d20fb60532609b846e5acb03bfd1a80087572af5cdfebe",
+    "variant_gene_audit.parquet": "f1fc12f61f0bc75929225e64f8e376ff04779161cc4f1e38cf7f63b37e551c08",
+    "expression_identifier_review.parquet": "ea3663679e5ebb16082b22275cee7dd77b97a162faa9b2c1d9eb065b95866d7d"
+  }
+}

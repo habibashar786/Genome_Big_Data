@@ -1,0 +1,52 @@
+{
+  "base_url": "http://127.0.0.1:3000",
+  "checks": [
+    {
+      "check": "health_proxy",
+      "status": "passed",
+      "seconds": 0.035,
+      "summary": {
+        "status": "healthy",
+        "version": "1.0.0"
+      }
+    },
+    {
+      "check": "platform_connectivity",
+      "status": "passed",
+      "seconds": 0.022,
+      "summary": {
+        "healthy_services": 7,
+        "services": [
+          {
+            "name": "api",
+            "status": "healthy"
+          },
+          {
+            "name": "airflow",
+            "status": "healthy"
+          },
+          {
+            "name": "mlflow",
+            "status": "healthy"
+          },
+          {
+            "name": "prometheus",
+            "status": "healthy"
+          },
+          {
+            "name": "grafana",
+            "status": "healthy"
+          },
+          {
+            "name": "postgres",
+            "status": "healthy"
+          },
+          {
+            "name": "kafka",
+            "status": "healthy"
+          }
+        ]
+      }
+    }
+  ]
+}

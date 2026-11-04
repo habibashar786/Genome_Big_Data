@@ -1,0 +1,72 @@
+[
+  {
+    "name": "/genomeflow-context-perf01-20261024-api-1",
+    "image": "sha256:01250f3bfaf08e5ee3dfaea4131820676d2b531711afccd96cb3a1ede024008a",
+    "user": "appuser",
+    "command": [
+      "uvicorn",
+      "api.main:app",
+      "--host",
+      "0.0.0.0",
+      "--port",
+      "8000",
+      "--workers",
+      "2",
+      "--no-server-header"
+    ],
+    "readonly_rootfs": true,
+    "security_opt": [
+      "no-new-privileges:true"
+    ],
+    "cap_drop": [
+      "ALL"
+    ],
+    "memory_limit_bytes": 3221225472,
+    "nano_cpus": 4000000000,
+    "privileged": false,
+    "published_ports": {
+      "8000/tcp": null
+    },
+    "mounts": [
+      {
+        "target": "/gold",
+        "writable": false
+      },
+      {
+        "target": "/review",
+        "writable": false
+      }
+    ]
+  },
+  {
+    "name": "/genomeflow-context-perf01-20261024-frontend-1",
+    "image": "sha256:2ece0b752e3413d1b2200c4db2d744794835da11c4ca4ab2c970d7c4c00f539f",
+    "user": "",
+    "command": [
+      "nginx",
+      "-g",
+      "daemon off;"
+    ],
+    "readonly_rootfs": true,
+    "security_opt": [
+      "no-new-privileges:true"
+    ],
+    "cap_drop": null,
+    "memory_limit_bytes": 268435456,
+    "nano_cpus": 1000000000,
+    "privileged": false,
+    "published_ports": {
+      "80/tcp": null
+    },
+    "mounts": [
+      {
+        "target": "/etc/nginx/conf.d/default.conf",
+        "writable": false
+      },
+      {
+        "target": "/usr/share/nginx/html",
+        "writable": false
+      }
+    ]
+  }
+]

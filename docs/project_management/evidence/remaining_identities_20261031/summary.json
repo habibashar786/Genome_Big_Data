@@ -1,0 +1,27 @@
+{
+  "prior_affected_variants": 461,
+  "prior_issue_entries": 582,
+  "new_technical_identity_resolutions": 51,
+  "remaining_issue_entries": 531,
+  "remaining_affected_variants": 423,
+  "new_variants_with_all_identity_issues_resolved": 38,
+  "remaining_reason_counts": {
+    "symbol_conflict": 262,
+    "geneid_absent_pinned_reference": 247,
+    "hgnc_conflict": 15,
+    "chromosome_conflict": 7
+  },
+  "unique_target_candidate_tokens": 6,
+  "variants_with_unique_target_candidate": 6,
+  "gene_bridge_changes": 0,
+  "scientific_approval": false,
+  "original_candidate_unchanged": true,
+  "source_reference": {
+    "url": "https://ftp.ncbi.nlm.nih.gov/gene/DATA/GENE_INFO/Mammalia/Homo_sapiens.gene_info.gz",
+    "sha256": "d4c215ec6ae6c5922611ce3cfea9b5f899b547ee96d820b0a71b769d1c345b95",
+    "retrieved_utc": "2026-10-31T08:46:32.594038+00:00",
+    "last_modified": "Fri, 30 Oct 2026 09:28:22 GMT"
+  },
+  "prior_candidate_sha256": "0eb2a459f47ac6e5601601a04a6e3ccec1fd8319fddbc281a8cf32b7455c5e02",
+  "candidate_sha256": "55d74ea657ab310101134104bd30d6d0ce849b16bb36f411795ed6d1db7021e7"
+}

@@ -1,0 +1,654 @@
+{
+  "bound_positive_context_audits": [
+    {
+      "file": "browser-audit-1792873312133367100.json",
+      "sha256": "66c69e92ff15a67ca6bd62648999336a9df0a5485672eb7697e43f76c98b92f7",
+      "viewport": {
+        "width": 390,
+        "height": 845
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "39353",
+      "offset": 0,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873312622560300.json",
+      "sha256": "4e384acf3f816a9c8e8af57aa87470ccdbfaf44ef34ea9b7a1d4c286563f92e6",
+      "viewport": {
+        "width": 390,
+        "height": 845
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "15592",
+      "offset": 0,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873313116292700.json",
+      "sha256": "b86b78b1bb449631357aece58cbaa50cfe42ee8e647e09b55ccc570d82e667c4",
+      "viewport": {
+        "width": 390,
+        "height": 845
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "2374",
+      "offset": 0,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873313501321700.json",
+      "sha256": "967d9cd8c98e06d7b1f8a9fb1bacd89e215863dd9092df21034a479b78fcc4f5",
+      "viewport": {
+        "width": 390,
+        "height": 845
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "6978",
+      "offset": 0,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873314445274500.json",
+      "sha256": "f09dbcd7df99e1881a322b7f2a28eceb1b441f8ab9cd05beacc1dac4e65f4396",
+      "viewport": {
+        "width": 390,
+        "height": 845
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "3572",
+      "offset": 0,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873315417789200.json",
+      "sha256": "6aeeb12d91befbf58efce99e7ad5cd472d0069ba370e7fcbdd4878af34c8adeb",
+      "viewport": {
+        "width": 390,
+        "height": 845
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "3572",
+      "offset": 50,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873317114783300.json",
+      "sha256": "a705f5ec8380daf60ffb8bef21ef77fea982e914e3178be91aa2ea43c75d9b52",
+      "viewport": {
+        "width": 769,
+        "height": 1025
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "39353",
+      "offset": 0,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873317655915100.json",
+      "sha256": "5ea24bfc1235c9b81baf7b20f8a31da9890b80d58c0b53b68400329efd47639a",
+      "viewport": {
+        "width": 769,
+        "height": 1025
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "15592",
+      "offset": 0,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873318063525600.json",
+      "sha256": "08dd4861e7bd4e40bfd0982c8e79502129497fed5e818e460dea37548b941a1f",
+      "viewport": {
+        "width": 769,
+        "height": 1025
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "2374",
+      "offset": 0,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873318618915400.json",
+      "sha256": "465b08e13b5a543e311493f359d96cde47c94fe5cc8f1e7e2ef9be69e3618323",
+      "viewport": {
+        "width": 769,
+        "height": 1025
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "6978",
+      "offset": 0,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873319631389100.json",
+      "sha256": "1240e9f4bc3f53d9ecde1ce65c467837271e867a5c13eccf40c8a4acc7450273",
+      "viewport": {
+        "width": 769,
+        "height": 1025
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "3572",
+      "offset": 0,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873320730802000.json",
+      "sha256": "81020e9b734f6ccbd22bdfa87736c7f5909e57938e1bd32e1d9b5c943386f8a7",
+      "viewport": {
+        "width": 769,
+        "height": 1025
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "3572",
+      "offset": 50,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873322620975600.json",
+      "sha256": "b4e10d5e58b90fcdc43f5cd0da2b8caa1f6eaf8754619263d095ad8a522ce522",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "39353",
+      "offset": 0,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873323116965700.json",
+      "sha256": "5d117b2359f39a9a4f51a06a5a50306a7c75e9290af5fe89ea95e60a58b7ff98",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "15592",
+      "offset": 0,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873323634827300.json",
+      "sha256": "986dc6569c4616dccc71dac2536cceaae8b163f1f54e3b655ba68b80e655f1e1",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "2374",
+      "offset": 0,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873324131131400.json",
+      "sha256": "b5a76fdd5e3580f8397dd3f3e59b96ba381bdd362e0d4910d0bc705e4152bb53",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "6978",
+      "offset": 0,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873324745074500.json",
+      "sha256": "99176b3bf636d2d220963def4bf68f98303483ef0ecf8d3ecd06b0bff1bd47bb",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "3572",
+      "offset": 0,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873325378650400.json",
+      "sha256": "c86a6596eae271a986051938ebc6bd153a7d47c16ecda8020540f0e0e6a6d3d2",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "3572",
+      "offset": 50,
+      "bound_to_real_api": true
+    },
+    {
+      "file": "browser-audit-1792873532583661600.json",
+      "sha256": "395793c3d4b3b839f87175ab04aa3f63f9667d7b60f3b85652117b7bf2f145ab",
+      "viewport": {
+        "width": 321,
+        "height": 900
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": [],
+      "variation_id": "39353",
+      "offset": 0,
+      "bound_to_real_api": true
+    }
+  ],
+  "other_and_preliminary_audits": [
+    {
+      "file": "browser-audit-1792872622990315500.json",
+      "sha256": "9e199d902ac4319e6981a101b7b40a8e70abb9967f19c2e86620cd514b16ea99",
+      "viewport": {
+        "width": 1280,
+        "height": 721
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873076587511100.json",
+      "sha256": "7130b743a14dc71130435514a637e607103aa025e6c78f9c24ad27b959d78448",
+      "viewport": {
+        "width": 390,
+        "height": 845
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873119844634700.json",
+      "sha256": "2c633a41a959e6b1f2c32a1d0337f16382f619278a1813c2cf1b80b2b35df543",
+      "viewport": {
+        "width": 769,
+        "height": 1025
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873175867249200.json",
+      "sha256": "ce5b8979a8dcb24a0af3f7ad71b8bf54b6c2be011e5c0595ff8b966f1ca5cda8",
+      "viewport": {
+        "width": 769,
+        "height": 1025
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873238740336500.json",
+      "sha256": "7130b743a14dc71130435514a637e607103aa025e6c78f9c24ad27b959d78448",
+      "viewport": {
+        "width": 390,
+        "height": 845
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873239294183200.json",
+      "sha256": "a9e671b79808a65c5a528d52e2ceec22829842ed1cc53465fa46b8627d8b6902",
+      "viewport": {
+        "width": 390,
+        "height": 845
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873239849364600.json",
+      "sha256": "5940c3b41eed90a4925de6c7ac6f070180da2cddebb43721bd24ada50f475b41",
+      "viewport": {
+        "width": 390,
+        "height": 845
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873240413264200.json",
+      "sha256": "ad7ccc1c2a7b3b31f8034033512f5179ce242151a8124d57ce069219eaedbcdb",
+      "viewport": {
+        "width": 390,
+        "height": 845
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873241216784600.json",
+      "sha256": "27c698dd6aeba13ed3d75b1b67a1080af9366c3267d45757ff6439f573a074c6",
+      "viewport": {
+        "width": 390,
+        "height": 845
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873241825656700.json",
+      "sha256": "2c633a41a959e6b1f2c32a1d0337f16382f619278a1813c2cf1b80b2b35df543",
+      "viewport": {
+        "width": 769,
+        "height": 1025
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873242353473600.json",
+      "sha256": "ce5b8979a8dcb24a0af3f7ad71b8bf54b6c2be011e5c0595ff8b966f1ca5cda8",
+      "viewport": {
+        "width": 769,
+        "height": 1025
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873242808999400.json",
+      "sha256": "40cfd2bbd57d18aa345a91d4f4d5ba37db9d859c43f307ebaae5e6344658fc62",
+      "viewport": {
+        "width": 769,
+        "height": 1025
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873243296503900.json",
+      "sha256": "4353aa4ea171045569e590209eed854eb5202757f7428d27bc4003b8cb0ca0d4",
+      "viewport": {
+        "width": 769,
+        "height": 1025
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873244168310100.json",
+      "sha256": "4234b2efe6f4f5333f872b12034367ca47b8c17349ff65543eb16053ebc744d9",
+      "viewport": {
+        "width": 769,
+        "height": 1025
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873244943574900.json",
+      "sha256": "dd6a943a14536cc3fa547fd78c7057813aad45c039e0b24adca747bf72af7f89",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873245282242400.json",
+      "sha256": "15c72da2f0d9128cdd4bd2deb4e8d5e1bd0b20206f8a050c2e9f5b0e209d7363",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873245701514400.json",
+      "sha256": "0a3a78b4ccd0f0a664ec4d17fc80ed95ba1e11db1166d747bb933f7456c10c7b",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873246108140000.json",
+      "sha256": "229e6bcc9050a5a81bd9879dc9c1ef30eb543b6227263b0b38a68325f00039e4",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873246964296300.json",
+      "sha256": "f10eec180b831ab306d47afefd9339895d51a6754e9d68e7ee46876c93fa4918",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873316561752700.json",
+      "sha256": "8186a59d24e2ebffa11a2d8835b20aa2d5b3bfce20bce7bfa32b268ebd24b68f",
+      "viewport": {
+        "width": 390,
+        "height": 845
+      },
+      "scope": "page",
+      "violations": 0,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 701
+        }
+      ]
+    },
+    {
+      "file": "browser-audit-1792873321889873700.json",
+      "sha256": "f786fba1090502de150cbce54fa500fd47b92980d9264903dd823c9c45cd8735",
+      "viewport": {
+        "width": 769,
+        "height": 1025
+      },
+      "scope": "page",
+      "violations": 0,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 504
+        }
+      ]
+    },
+    {
+      "file": "browser-audit-1792873326188973400.json",
+      "sha256": "c1598fc75995f9bc34fd42b83f7cba8f660251f813b99f8da86b6fdcd337f62e",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "scope": "page",
+      "violations": 0,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 100
+        }
+      ]
+    },
+    {
+      "file": "browser-audit-1792873421605097700.json",
+      "sha256": "7fe0a4dfa7c4a55b8adb6852569a7fd710a29c6e8b4fa06674ebe285e1c9a5fa",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "scope": "page",
+      "violations": 0,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 100
+        }
+      ]
+    },
+    {
+      "file": "browser-audit-1792873479803211100.json",
+      "sha256": "1079835de29af6147ee8e7a860bf71b39bf61ef966aa096263234410904ceacd",
+      "viewport": {
+        "width": 1280,
+        "height": 900
+      },
+      "scope": "page",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873533070746500.json",
+      "sha256": "c467c472ebe36aa131c0037fc727496a60bcbdd7798457f796e12e1401fbfbe4",
+      "viewport": {
+        "width": 321,
+        "height": 900
+      },
+      "scope": "context",
+      "violations": 0,
+      "incomplete": []
+    },
+    {
+      "file": "browser-audit-1792873577853676500.json",
+      "sha256": "cb1669a46dfb41f341ba80af471e37b562e7f54174b2cef055034e30367cfe1d",
+      "viewport": {
+        "width": 390,
+        "height": 845
+      },
+      "scope": "page",
+      "violations": 0,
+      "incomplete": [
+        {
+          "id": "color-contrast",
+          "nodes": 701
+        }
+      ]
+    }
+  ],
+  "positive_context_zero_violations_and_incomplete": 19,
+  "final_desktop_page": {
+    "file": "browser-audit-1792873479803211100.json",
+    "sha256": "1079835de29af6147ee8e7a860bf71b39bf61ef966aa096263234410904ceacd",
+    "viewport": {
+      "width": 1280,
+      "height": 900
+    },
+    "scope": "page",
+    "violations": 0,
+    "incomplete": []
+  },
+  "final_mobile_page": {
+    "file": "browser-audit-1792873577853676500.json",
+    "sha256": "cb1669a46dfb41f341ba80af471e37b562e7f54174b2cef055034e30367cfe1d",
+    "viewport": {
+      "width": 390,
+      "height": 845
+    },
+    "scope": "page",
+    "violations": 0,
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 701
+      }
+    ]
+  },
+  "reflow": {
+    "contextOverflow": false,
+    "controls": [
+      {
+        "disabled": false,
+        "height": 43.9953498840332,
+        "name": "Review VariationID",
+        "width": 233.23861694335935
+      },
+      {
+        "disabled": false,
+        "height": 43.9953498840332,
+        "name": "Inspect source context",
+        "width": 233.23861694335935
+      },
+      {
+        "disabled": true,
+        "height": 43.9953498840332,
+        "name": "Previous context page",
+        "width": 164.3594970703125
+      },
+      {
+        "disabled": true,
+        "height": 43.9953498840332,
+        "name": "Next context page",
+        "width": 142.3037109375
+      }
+    ],
+    "pageOverflow": false,
+    "viewport": {
+      "height": 900,
+      "width": 321
+    }
+  },
+  "keyboard": {
+    "focused": true,
+    "maxScroll": 597,
+    "method": "ArrowRight from focused region",
+    "scrollLeft": 39.66941833496094
+  },
+  "native_browser_and_spoken_screen_reader_accepted": false,
+  "native_blocker": "Computer Use app approval timed out; no native input result or spoken output accepted",
+  "whole_application_accessibility_certified": false
+}
