@@ -1,0 +1,23 @@
+[
+  {
+    "loci": 2,
+    "id": "2374",
+    "relationships": 0,
+    "shape": "ClassifiedRecord/SimpleAllele",
+    "components": 0
+  },
+  {
+    "loci": 0,
+    "id": "39353",
+    "relationships": 1,
+    "shape": "ClassifiedRecord/Haplotype",
+    "components": 1
+  },
+  {
+    "loci": 0,
+    "id": "15592",
+    "relationships": 3,
+    "shape": "IncludedRecord/SimpleAllele",
+    "components": 0
+  }
+]

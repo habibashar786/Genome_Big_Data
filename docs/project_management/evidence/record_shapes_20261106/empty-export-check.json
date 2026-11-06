@@ -1,0 +1,12 @@
+{
+  "runtime_activation": false,
+  "browser_tool_wall_time_seconds": 190.7653,
+  "variation_id": "2374",
+  "backend_export_ms": 93,
+  "timing_limitation": "Browser download-tool wall time includes automation/transport; not an isolated application latency measurement",
+  "preferred_locus": null,
+  "download_api_parity": true,
+  "scientific_approval": false,
+  "relationships": 0,
+  "source_loci": 2
+}

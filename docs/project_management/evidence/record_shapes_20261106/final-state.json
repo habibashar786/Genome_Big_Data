@@ -1,0 +1,12 @@
+{
+  "scheduling_processes": [
+    "/genomeflow_airflow_scheduler exited",
+    "/genomeflow_airflow_dag_processor exited"
+  ],
+  "healthy_services": 7,
+  "paused_dags": 15,
+  "performance_acceptance": "pending",
+  "scientific_approval": false,
+  "new_application_defects_found": false,
+  "runtime_activation": false
+}
