@@ -1,0 +1,16 @@
+{
+  "new_issues_found": false,
+  "scientific_approval": false,
+  "paused_dags": 15,
+  "source_manifest": "698979885e03734a2cb32cf0eab95df0daadc50099600412e2c80c6414e95bd2",
+  "scheduling_containers": [
+    "/genomeflow_airflow_scheduler exited",
+    "/genomeflow_airflow_dag_processor exited"
+  ],
+  "healthy_services": 7,
+  "checks": [
+    "Browser Back restores shared query",
+    "Filtered graph export equals complete API payload"
+  ],
+  "runtime_activation": false
+}

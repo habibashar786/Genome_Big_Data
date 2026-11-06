@@ -1,0 +1,17 @@
+{
+  "all_node_kinds": [
+    "pathway",
+    "phenotype",
+    "population_frequency",
+    "source_entity",
+    "source_missingness",
+    "variant"
+  ],
+  "runtime_activation": false,
+  "variation_id": "1108",
+  "edge_count": 20,
+  "filter": "population_frequency",
+  "download_api_parity": true,
+  "node_count": 21,
+  "scientific_approval": false
+}

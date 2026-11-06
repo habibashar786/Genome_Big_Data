@@ -1,0 +1,24 @@
+[
+  {
+    "step": "browser_back",
+    "url": "http://127.0.0.1:3000/variants?gene=AGL&significance=Pathogenic",
+    "gene": "AGL",
+    "result": "15 rows restored"
+  },
+  {
+    "step": "filtered_graph_complete_export",
+    "url": "http://127.0.0.1:3000/evidence-graph?variation_id=1108",
+    "filter": "population_frequency",
+    "apiParity": true,
+    "nodes": 21,
+    "edges": 20,
+    "retainedKinds": [
+      "pathway",
+      "phenotype",
+      "population_frequency",
+      "source_entity",
+      "source_missingness",
+      "variant"
+    ]
+  }
+]
