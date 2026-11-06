@@ -1,0 +1,17 @@
+[
+  {
+    "step": "unknown_filter",
+    "url": "http://127.0.0.1:3000/variants?gene=AGL&significance=typo",
+    "error": "Unsupported significance filter \"typo\". Choose a listed filter or All to continue. No curated or mock variant panel is substituted.\nRetry variants"
+  },
+  {
+    "step": "correct_filter_recovery",
+    "url": "http://127.0.0.1:3000/variants?gene=AGL&significance=Pathogenic",
+    "result": "15 source-matched rows"
+  },
+  {
+    "step": "lowercase_shared_url",
+    "url": "http://127.0.0.1:3000/variants?gene=AGL&significance=pathogenic",
+    "result": "15 source-matched rows"
+  }
+]

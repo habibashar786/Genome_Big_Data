@@ -20,6 +20,21 @@ const variant = gene => ({ success: true, variants: [{ hgnc_symbol: gene }], pro
 const expression = rows => ({ success: true, records: rows, provenance: { mode: 'gold', source_name: 'gtex' } });
 
 describe('evidence request lifecycle', () => {
+  it('applies case-insensitive significance values from shared URLs', async () => {
+    searchVariantsLive.mockResolvedValue(variant('AGL'));
+    render(<MemoryRouter initialEntries={['/variants?gene=AGL&significance=pathogenic']}><VariantExplorer/></MemoryRouter>);
+    await waitFor(() => expect(searchVariantsLive).toHaveBeenCalledWith('AGL', 'Pathogenic', 100));
+  });
+  it('does not silently broaden an unsupported URL filter and recovers when corrected', async () => {
+    searchVariantsLive.mockResolvedValue(variant('AGL'));
+    render(<MemoryRouter initialEntries={['/variants?gene=AGL&significance=typo']}><VariantExplorer/></MemoryRouter>);
+    expect((await screen.findByRole('alert')).textContent).toContain('Unsupported significance filter "typo"');
+    expect(searchVariantsLive).not.toHaveBeenCalled();
+    expect(screen.queryByText(/variants in view/)).toBeNull();
+    await userEvent.click(screen.getByRole('button', { name: 'All', exact: true }));
+    await waitFor(() => expect(searchVariantsLive).toHaveBeenCalledWith('AGL', 'All', 100));
+    expect(await screen.findByText(/1 variants in view/)).toBeTruthy();
+  });
   it('retains combined and conflicting classifications returned by the filtered API', async () => {
     searchVariantsLive.mockResolvedValue({ success: true, variants: [
       { hgnc_symbol: 'AGL', clinical_significance: 'Pathogenic/Likely pathogenic' },

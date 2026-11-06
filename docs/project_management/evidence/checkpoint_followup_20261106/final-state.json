@@ -1,0 +1,13 @@
+{
+  "runtime_activation": false,
+  "scientific_approval": false,
+  "healthy_services": 7,
+  "scheduling_containers": [
+    "/genomeflow_airflow_scheduler exited",
+    "/genomeflow_airflow_dag_processor exited"
+  ],
+  "post_push_work": "local",
+  "paused_dags": 15,
+  "supplement_pin": "698979885e03734a2cb32cf0eab95df0daadc50099600412e2c80c6414e95bd2",
+  "pushed_checkpoint": "6ea8488ec9a6755cdbd5487e0ff0c7dba2333113"
+}

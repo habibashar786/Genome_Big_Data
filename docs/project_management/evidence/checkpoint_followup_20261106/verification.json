@@ -1,0 +1,15 @@
+{
+  "completed_date": "2026-11-06",
+  "frontend_tests_passed": 72,
+  "shared_url_browser_checks": ["unknown value shows an error without broadening", "valid correction restores 15 source-matched rows", "lowercase recognized value matches canonical query"],
+  "export_recovery_regression": "HTTP failure and changed snapshot pin create no download; same-snapshot retry succeeds once",
+  "healthy_services": 7,
+  "paused_dags": 15,
+  "scheduler_stopped": true,
+  "dag_processor_stopped": true,
+  "unchanged_source_serving_policy_pins": 24,
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "model_promotion": false,
+  "limitations": "Existing ContextReview ref lint warnings, missing RSEM/model artifacts, source failures, scientific acceptance and planned integrations remain open. No new full-release or GitHub CI acceptance is claimed."
+}

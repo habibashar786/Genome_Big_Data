@@ -6,7 +6,7 @@ import axe from 'axe-core';
 import ContextReview from './ContextReview';
 import cases from './fixtures/contextReview.json';
 
-afterEach(() => { cleanup(); vi.unstubAllGlobals(); });
+afterEach(() => { cleanup(); vi.restoreAllMocks(); vi.unstubAllGlobals(); });
 const response = data => ({ ok: true, json: async () => data });
 async function inspect(data) {
   vi.stubGlobal('fetch', vi.fn().mockResolvedValue(response(data)));
@@ -17,6 +17,31 @@ async function inspect(data) {
 }
 
 describe('source context review using actual API payloads', () => {
+  it('downloads nothing on export failure or a changed pin, then recovers with the same snapshot', async () => {
+    await inspect(cases.empty);
+    const payload = { ...cases.empty, runtime_activation: false, limit: 0,
+      acceptance_states: { scientific_review: 'pending_reviewer' } };
+    fetch.mockResolvedValueOnce({ ok: false, json: async () => ({ detail: 'Export temporarily unavailable' }) })
+      .mockResolvedValueOnce(response({ ...payload, snapshot: { ...payload.snapshot, manifest_sha256: '0'.repeat(64) } }))
+      .mockResolvedValueOnce(response(payload));
+    const makeBlob = vi.fn(() => 'blob:review-export');
+    vi.stubGlobal('URL', class extends URL {
+      static createObjectURL = makeBlob;
+      static revokeObjectURL = vi.fn();
+    });
+    const click = vi.spyOn(HTMLAnchorElement.prototype, 'click').mockImplementation(() => {});
+    const button = screen.getByRole('button', { name: 'Download complete review JSON' });
+    await userEvent.click(button);
+    expect((await screen.findByRole('alert')).textContent).toContain('Export temporarily unavailable');
+    expect(click).not.toHaveBeenCalled();
+    await userEvent.click(button);
+    expect((await screen.findByRole('alert')).textContent).toContain('Review snapshot changed');
+    expect(makeBlob).not.toHaveBeenCalled();
+    await userEvent.click(button);
+    expect(await screen.findByText('Review JSON prepared for download.')).toBeTruthy();
+    expect(click).toHaveBeenCalledTimes(1);
+    expect(click.mock.contexts[0].download).toBe(`research-review-${payload.variation_id}.json`);
+  });
   it('keeps IncludedRecord interpretation pending and supports keyboard access', async () => {
     await inspect(cases.included);
     expect(screen.getByText('IncludedRecord/SimpleAllele', { selector: 'dd' })).toBeTruthy();

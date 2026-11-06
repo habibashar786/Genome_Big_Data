@@ -38,7 +38,8 @@ export default function VariantExplorer() {
   const sortId = useId();
   const [searchParams, setSearchParams] = useSearchParams();
   const search = searchParams.get('gene') || '';
-  const sigFilter = SIG_FILTERS.includes(searchParams.get('significance')) ? searchParams.get('significance') : 'All';
+  const requestedSignificance = searchParams.get('significance')?.trim() || 'All';
+  const sigFilter = SIG_FILTERS.find(value => value.toLowerCase() === requestedSignificance.toLowerCase()) ?? null;
   function setSearch(value) {
     setSearchParams(previous => {
       const next = new URLSearchParams(previous);
@@ -57,11 +58,12 @@ export default function VariantExplorer() {
   const [sortDir, setSortDir] = useState('asc');
   const [attempt, setAttempt] = useState(0);
   const request = useCallback(async () => {
+    if (sigFilter === null) throw new Error(`Unsupported significance filter "${requestedSignificance}". Choose a listed filter or All to continue.`);
     const response = await searchVariantsLive(search.trim(), sigFilter === 'VUS' ? 'Uncertain significance' : sigFilter, 100);
     if (!response.success) throw new Error(response.error || 'The live variant source is unavailable.');
     return response;
-  }, [search, sigFilter]);
-  const state = useEvidenceRequest(JSON.stringify([search, sigFilter, attempt]), request);
+  }, [search, sigFilter, requestedSignificance]);
+  const state = useEvidenceRequest(JSON.stringify([search, requestedSignificance, attempt]), request);
   const loadError = state.error;
   const provenance = state.data?.provenance;
   const rawData = useMemo(() => (state.data?.variants || []).map(variantRow), [state.data]);
