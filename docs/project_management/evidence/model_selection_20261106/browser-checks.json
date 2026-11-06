@@ -1,0 +1,18 @@
+[
+  {
+    "step": "unknown_model_rejected",
+    "url": "http://127.0.0.1:3000/evaluation?model=unknown-model",
+    "alert": "Unknown model selection \"unknown-model\". Choose an existing research model link; no other model was substituted.",
+    "refreshEnabled": false
+  },
+  {
+    "step": "explicit_model_recovery",
+    "url": "http://127.0.0.1:3000/evaluation?model=local_multiomic",
+    "text": "Model Evaluation Evidence\n\nPersisted out-of-fold evaluation only — no dashboard metric is displayed without its run artifact.\n\nExploratory public/synthetic-data research output. Metrics measure this recorded evaluation procedure; they do not establish clinical validity or utility.\n\nRequested model: Local multi-omic preview · local_multiomic\n\nRefresh artifact\nEvidence artifact unavailable\n\nNo evaluation artifact is available for this selection. The platform will not substitute mock metrics. Pipeline execution and model promotion require their separate review and activation gates.\n\nEvaluation API error: 503"
+  },
+  {
+    "step": "refresh_same_model",
+    "url": "http://127.0.0.1:3000/evaluation?model=local_multiomic",
+    "text": "Model Evaluation Evidence\n\nPersisted out-of-fold evaluation only — no dashboard metric is displayed without its run artifact.\n\nExploratory public/synthetic-data research output. Metrics measure this recorded evaluation procedure; they do not establish clinical validity or utility.\n\nRequested model: Local multi-omic preview · local_multiomic\n\nRefresh artifact\nEvidence artifact unavailable\n\nNo evaluation artifact is available for this selection. The platform will not substitute mock metrics. Pipeline execution and model promotion require their separate review and activation gates.\n\nEvaluation API error: 503"
+  }
+]

@@ -4,11 +4,15 @@ import { Bar, BarChart, CartesianGrid, Cell, Line, LineChart, ResponsiveContaine
 import { fetchModelEvaluation } from '../apiClient';
 
 const metricLabel = { roc_auc: 'ROC-AUC', accuracy: 'Accuracy', precision: 'Precision', recall: 'Recall', f1: 'F1', brier_score: 'Brier score' };
+const modelLabels = { active: 'Existing research model', local_multiomic: 'Local multi-omic preview' };
 
 export default function ModelEvaluation() {
-  const modelId = new URLSearchParams(window.location.search).get('model') === 'local_multiomic' ? 'local_multiomic' : 'active';
+  const modelId = new URLSearchParams(window.location.search).get('model') ?? 'active';
+  const validModel = Object.hasOwn(modelLabels, modelId);
+  const selectionError = validModel ? null : `Unknown model selection "${modelId}". Choose an existing research model link; no other model was substituted.`;
   const [state, setState] = useState({ loading: true, data: null, error: null });
   const load = async () => {
+    if (!validModel) return;
     setState({ loading: true, data: null, error: null });
     try {
       const response = await fetchModelEvaluation(modelId);
@@ -18,6 +22,10 @@ export default function ModelEvaluation() {
     }
   };
   useEffect(() => {
+    if (!validModel) {
+      setState({ loading: false, data: null, error: selectionError });
+      return;
+    }
     let active = true;
     fetchModelEvaluation(modelId)
       .then((response) => {
@@ -27,7 +35,7 @@ export default function ModelEvaluation() {
         if (active) setState({ loading: false, data: null, error: error.message });
       });
     return () => { active = false; };
-  }, [modelId]);
+  }, [modelId, validModel, selectionError]);
 
   const metrics = state.data ? Object.entries(metricLabel).filter(([key]) => state.data[key] != null).map(([key, label]) => ({ label, value: state.data[key] })) : [];
   const cm = state.data?.confusion_matrix;
@@ -45,9 +53,10 @@ export default function ModelEvaluation() {
 
   return <div className="page-enter"><div className="page-header"><h1>Model Evaluation Evidence</h1><p>Persisted out-of-fold evaluation only — no dashboard metric is displayed without its run artifact.</p></div><div className="page-body">
     <div className="alert alert-warn"><AlertTriangle size={16} /> Exploratory public/synthetic-data research output. Metrics measure this recorded evaluation procedure; they do not establish clinical validity or utility.</div>
-    <button type="button" className="btn btn-secondary" onClick={load} style={{ marginBottom: 20 }}><RefreshCw size={14} /> Refresh artifact</button>
+    {validModel ? <p className="v2-source">Requested model: {modelLabels[modelId]} · {modelId}</p> : <nav className="workspace-actions" aria-label="Choose evaluation model"><a href="/evaluation?model=active">Existing research model</a><a href="/evaluation?model=local_multiomic">Local multi-omic preview</a></nav>}
+    <button type="button" className="btn btn-secondary" onClick={load} disabled={state.loading || !validModel} style={{ marginBottom: 20 }}><RefreshCw size={14} /> Refresh artifact</button>
     {state.loading && <div className="card">Loading evaluation artifact…</div>}
-    {!state.loading && !state.data && <div className="card"><div className="section-title">Evidence artifact unavailable</div><p style={{ color: 'var(--text-secondary)', marginTop: 10 }}>Run the ML pipeline to generate a versioned out-of-fold evaluation report. The platform will not substitute mock metrics.</p>{state.error && <p style={{ color: 'var(--accent-rose)', marginTop: 10 }}>{state.error}</p>}</div>}
+    {!state.loading && !state.data && <div className="card"><div className="section-title">Evidence artifact unavailable</div><p style={{ color: 'var(--text-secondary)', marginTop: 10 }}>No evaluation artifact is available for this selection. The platform will not substitute mock metrics. Pipeline execution and model promotion require their separate review and activation gates.</p>{state.error && <p role="alert" style={{ color: 'var(--accent-rose)', marginTop: 10 }}>{state.error}</p>}</div>}
     {state.data && <><div className="card" style={{ marginBottom: 20 }}><div className="section-header"><div className="section-title"><CheckCircle2 size={16} /> Artifact-backed run</div><span className="badge badge-info">{state.data.model_type}</span></div><div style={{ fontSize: 12, color: 'var(--text-secondary)' }}>Procedure: {state.data.evaluation_type} · folds: {state.data.cv_folds} · seed: {state.data.random_seed} · samples: {state.data.n_samples} · threshold: {state.data.threshold}</div></div>
     {state.data.model_contract && <p className="v2-source" style={{ overflowWrap: 'anywhere' }}>{state.data.model_contract.label} · {state.data.model_contract.expression_unit} · SHA-256: {state.data.model_contract.model_sha256} · research only, not promoted</p>}
     <div className="content-grid cols-2"><div className="card"><div className="section-title">Classification metrics</div><ResponsiveContainer width="100%" height={250}><BarChart data={metrics}><CartesianGrid stroke="rgba(99,179,237,0.08)" /><XAxis dataKey="label" tick={{ fill: '#94a3b8', fontSize: 11 }} /><YAxis domain={[0, 1]} tick={{ fill: '#94a3b8', fontSize: 11 }} /><Tooltip /><Bar dataKey="value" fill="#38bdf8" radius={[4, 4, 0, 0]} /></BarChart></ResponsiveContainer></div><div className="card"><div className="section-title">Threshold confusion counts</div><ResponsiveContainer width="100%" height={250}><BarChart data={confusion}><CartesianGrid stroke="rgba(99,179,237,0.08)" /><XAxis dataKey="name" tick={{ fill: '#94a3b8', fontSize: 10 }} /><YAxis tick={{ fill: '#94a3b8', fontSize: 11 }} /><Tooltip /><Bar dataKey="value" radius={[4, 4, 0, 0]}>{confusion.map(item => <Cell key={item.name} fill={item.color} />)}</Bar></BarChart></ResponsiveContainer></div></div>

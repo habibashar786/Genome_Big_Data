@@ -1,0 +1,2 @@
+/genomeflow_airflow_scheduler exited
+/genomeflow_airflow_dag_processor exited

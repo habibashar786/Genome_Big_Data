@@ -1,0 +1,2 @@
+/genomeflow_api sha256:8dd8366925b3a13f4d6308fa6962cb890e5172d5cccd3cf6aa4a371a4dc7ffa4
+/genomeflow_frontend sha256:9f1ec42e08fcb48a829edab5399ed6f0f02c52883923e5846c1e627ccb0ae1c9
