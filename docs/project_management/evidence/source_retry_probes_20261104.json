@@ -1,0 +1,316 @@
+{
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "preview_switched": false,
+  "baseline_manifest_sha256": "6ab74178181a05afc2ec02d7fd5696fb0ade3c4c579720c031d8b7f30e117b58",
+  "failed_urls_before": 240,
+  "transient_urls_before": 144,
+  "permanent_404_urls_not_retried": 96,
+  "selected": 12,
+  "recovered_lookups": 11,
+  "acceptance": "Staged raw responses only. Source-release recapture, exact-allele normalization, immutable candidate comparison and graph verification are required before use.",
+  "results": [
+    {
+      "url": "https://rest.ensembl.org/variation/human/rs104893622?pops=1;content-type=application/json",
+      "prior_error": {
+        "url": "https://rest.ensembl.org/variation/human/rs104893622?pops=1;content-type=application/json",
+        "attempt": 2,
+        "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+        "http_status": null
+      },
+      "attempts": [
+        {
+          "url": "https://rest.ensembl.org/variation/human/rs104893622?pops=1;content-type=application/json",
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "status": "lookup_recovered_pending_normalization",
+      "raw_file": "raw/6abbe7193f07cb8cdaac90424630543b939f28fc3550835205613cec7f3b3fa8.json",
+      "sha256": "b09a6833b224e54b05dd97f0c65b636427ca0fae3c7af22ffba133b0d1dd17c5",
+      "retrieved_utc": "2026-11-04T19:11:06.215864+00:00",
+      "response_url": "https://rest.ensembl.org/variation/human/rs104893622?pops=1;content-type=application/json",
+      "etag": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://rest.ensembl.org/variation/human/rs104893954?pops=1;content-type=application/json",
+      "prior_error": {
+        "url": "https://rest.ensembl.org/variation/human/rs104893954?pops=1;content-type=application/json",
+        "attempt": 2,
+        "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+        "http_status": null
+      },
+      "attempts": [
+        {
+          "url": "https://rest.ensembl.org/variation/human/rs104893954?pops=1;content-type=application/json",
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "status": "lookup_recovered_pending_normalization",
+      "raw_file": "raw/3b3fa1f4626cac2cd8483f46f314bd3ce63213d2fb92b39c4bd6a155c9967906.json",
+      "sha256": "a111af710d1a2b217dffca5b64253c8c41465331fd42bdf46414a4de8241831b",
+      "retrieved_utc": "2026-11-04T19:11:06.015487+00:00",
+      "response_url": "https://rest.ensembl.org/variation/human/rs104893954?pops=1;content-type=application/json",
+      "etag": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://rest.ensembl.org/variation/human/rs115813214?pops=1;content-type=application/json",
+      "prior_error": {
+        "url": "https://rest.ensembl.org/variation/human/rs115813214?pops=1;content-type=application/json",
+        "attempt": 2,
+        "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+        "http_status": null
+      },
+      "attempts": [
+        {
+          "url": "https://rest.ensembl.org/variation/human/rs115813214?pops=1;content-type=application/json",
+          "attempt": 1,
+          "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+          "http_status": null
+        },
+        {
+          "url": "https://rest.ensembl.org/variation/human/rs115813214?pops=1;content-type=application/json",
+          "attempt": 2,
+          "status": 200
+        }
+      ],
+      "status": "lookup_recovered_pending_normalization",
+      "raw_file": "raw/a793010abe89948b2f1608c1ab7a3f95db6e33d715f39e2272966ab572c4cbbe.json",
+      "sha256": "fe6707f69d9255f38fe8344abf977cdd72735ff341d128bd6e970a6df8d62478",
+      "retrieved_utc": "2026-11-04T19:11:16.880508+00:00",
+      "response_url": "https://rest.ensembl.org/variation/human/rs115813214?pops=1;content-type=application/json",
+      "etag": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://rest.ensembl.org/variation/human/rs116840823?pops=1;content-type=application/json",
+      "prior_error": {
+        "url": "https://rest.ensembl.org/variation/human/rs116840823?pops=1;content-type=application/json",
+        "attempt": 2,
+        "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+        "http_status": null
+      },
+      "attempts": [
+        {
+          "url": "https://rest.ensembl.org/variation/human/rs116840823?pops=1;content-type=application/json",
+          "attempt": 1,
+          "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+          "http_status": null
+        },
+        {
+          "url": "https://rest.ensembl.org/variation/human/rs116840823?pops=1;content-type=application/json",
+          "attempt": 2,
+          "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+          "http_status": null
+        }
+      ],
+      "status": "still_unavailable",
+      "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)"
+    },
+    {
+      "url": "https://rest.ensembl.org/variation/human/rs118203535?pops=1;content-type=application/json",
+      "prior_error": {
+        "url": "https://rest.ensembl.org/variation/human/rs118203535?pops=1;content-type=application/json",
+        "attempt": 2,
+        "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+        "http_status": null
+      },
+      "attempts": [
+        {
+          "url": "https://rest.ensembl.org/variation/human/rs118203535?pops=1;content-type=application/json",
+          "attempt": 1,
+          "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+          "http_status": null
+        },
+        {
+          "url": "https://rest.ensembl.org/variation/human/rs118203535?pops=1;content-type=application/json",
+          "attempt": 2,
+          "status": 200
+        }
+      ],
+      "status": "lookup_recovered_pending_normalization",
+      "raw_file": "raw/40e590ac652269c19186bb31ea9b737a59591866161c6e2062642d3eb7708664.json",
+      "sha256": "30640b12b0280d6552cd790bcb060544335986eb6528495994bfcfed4b1fa752",
+      "retrieved_utc": "2026-11-04T19:11:21.059491+00:00",
+      "response_url": "https://rest.ensembl.org/variation/human/rs118203535?pops=1;content-type=application/json",
+      "etag": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://rest.ensembl.org/variation/human/rs118203676?pops=1;content-type=application/json",
+      "prior_error": {
+        "url": "https://rest.ensembl.org/variation/human/rs118203676?pops=1;content-type=application/json",
+        "attempt": 2,
+        "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+        "http_status": null
+      },
+      "attempts": [
+        {
+          "url": "https://rest.ensembl.org/variation/human/rs118203676?pops=1;content-type=application/json",
+          "attempt": 1,
+          "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+          "http_status": null
+        },
+        {
+          "url": "https://rest.ensembl.org/variation/human/rs118203676?pops=1;content-type=application/json",
+          "attempt": 2,
+          "status": 200
+        }
+      ],
+      "status": "lookup_recovered_pending_normalization",
+      "raw_file": "raw/c30728fe5a6643818466f69f62bd1655a2f2a65b8707697c537654b87385b8fb.json",
+      "sha256": "4bbc085f72c9afb233dbb5c08f34f12f88d66adb67a77d4023539fe4d8bd8e87",
+      "retrieved_utc": "2026-11-04T19:11:23.230974+00:00",
+      "response_url": "https://rest.ensembl.org/variation/human/rs118203676?pops=1;content-type=application/json",
+      "etag": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://rest.ensembl.org/variation/human/rs121908123?pops=1;content-type=application/json",
+      "prior_error": {
+        "url": "https://rest.ensembl.org/variation/human/rs121908123?pops=1;content-type=application/json",
+        "attempt": 2,
+        "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+        "http_status": null
+      },
+      "attempts": [
+        {
+          "url": "https://rest.ensembl.org/variation/human/rs121908123?pops=1;content-type=application/json",
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "status": "lookup_recovered_pending_normalization",
+      "raw_file": "raw/15408b067f00788c8d70f14b3c0c6e8fa0027cb5fac27f33f1c101c9ee76cc3d.json",
+      "sha256": "295d8e25acb96ca86d66a5c1a6bdd25771afb9d881c453c4241091013a5d35f8",
+      "retrieved_utc": "2026-11-04T19:11:19.713597+00:00",
+      "response_url": "https://rest.ensembl.org/variation/human/rs121908123?pops=1;content-type=application/json",
+      "etag": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://rest.ensembl.org/variation/human/rs121908283?pops=1;content-type=application/json",
+      "prior_error": {
+        "url": "https://rest.ensembl.org/variation/human/rs121908283?pops=1;content-type=application/json",
+        "attempt": 2,
+        "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+        "http_status": null
+      },
+      "attempts": [
+        {
+          "url": "https://rest.ensembl.org/variation/human/rs121908283?pops=1;content-type=application/json",
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "status": "lookup_recovered_pending_normalization",
+      "raw_file": "raw/5ea7170a69a8057f2961705bd132cef77b35e6d75a4409ddc1a79cbf4bd2d4ab.json",
+      "sha256": "6b0bf236303906714de61047495448f656c823d0ecd14ecb5cd548b0678b3fc6",
+      "retrieved_utc": "2026-11-04T19:11:25.814799+00:00",
+      "response_url": "https://rest.ensembl.org/variation/human/rs121908283?pops=1;content-type=application/json",
+      "etag": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://rest.ensembl.org/variation/human/rs121908363?pops=1;content-type=application/json",
+      "prior_error": {
+        "url": "https://rest.ensembl.org/variation/human/rs121908363?pops=1;content-type=application/json",
+        "attempt": 2,
+        "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+        "http_status": null
+      },
+      "attempts": [
+        {
+          "url": "https://rest.ensembl.org/variation/human/rs121908363?pops=1;content-type=application/json",
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "status": "lookup_recovered_pending_normalization",
+      "raw_file": "raw/e31a610d53acc4b9b7c51b91d0adc8bd31a8d820967f330c6acc4e9429af8b05.json",
+      "sha256": "2293ae32abfdbbcfb916d511f47a727fdbe1463e875a00d89efb86249ee5be2d",
+      "retrieved_utc": "2026-11-04T19:11:26.788905+00:00",
+      "response_url": "https://rest.ensembl.org/variation/human/rs121908363?pops=1;content-type=application/json",
+      "etag": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://rest.ensembl.org/variation/human/rs121908984?pops=1;content-type=application/json",
+      "prior_error": {
+        "url": "https://rest.ensembl.org/variation/human/rs121908984?pops=1;content-type=application/json",
+        "attempt": 2,
+        "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+        "http_status": null
+      },
+      "attempts": [
+        {
+          "url": "https://rest.ensembl.org/variation/human/rs121908984?pops=1;content-type=application/json",
+          "attempt": 1,
+          "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+          "http_status": null
+        },
+        {
+          "url": "https://rest.ensembl.org/variation/human/rs121908984?pops=1;content-type=application/json",
+          "attempt": 2,
+          "status": 200
+        }
+      ],
+      "status": "lookup_recovered_pending_normalization",
+      "raw_file": "raw/5c4811f52d2000685f67e3a31940027b74273f8084b59b1eeaf9ebe958cd6369.json",
+      "sha256": "d6c5649c99dd7e8873a19d35079e93e1a0477d043953693b6ecddbc76574bcc2",
+      "retrieved_utc": "2026-11-04T19:11:45.815606+00:00",
+      "response_url": "https://rest.ensembl.org/variation/human/rs121908984?pops=1;content-type=application/json",
+      "etag": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://rest.ensembl.org/variation/human/rs121909530?pops=1;content-type=application/json",
+      "prior_error": {
+        "url": "https://rest.ensembl.org/variation/human/rs121909530?pops=1;content-type=application/json",
+        "attempt": 2,
+        "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+        "http_status": null
+      },
+      "attempts": [
+        {
+          "url": "https://rest.ensembl.org/variation/human/rs121909530?pops=1;content-type=application/json",
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "status": "lookup_recovered_pending_normalization",
+      "raw_file": "raw/3f147484bef061a50652d13eb0369c35ac8aa14ca00701926b039fa2262a3f48.json",
+      "sha256": "efcc8a483980ac6c7a46b2681027799ba533fd2148abdf8afbeb010a35c2bd64",
+      "retrieved_utc": "2026-11-04T19:11:28.927819+00:00",
+      "response_url": "https://rest.ensembl.org/variation/human/rs121909530?pops=1;content-type=application/json",
+      "etag": null,
+      "last_modified": null
+    },
+    {
+      "url": "https://rest.ensembl.org/variation/human/rs121909536?pops=1;content-type=application/json",
+      "prior_error": {
+        "url": "https://rest.ensembl.org/variation/human/rs121909536?pops=1;content-type=application/json",
+        "attempt": 2,
+        "error": "HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)",
+        "http_status": null
+      },
+      "attempts": [
+        {
+          "url": "https://rest.ensembl.org/variation/human/rs121909536?pops=1;content-type=application/json",
+          "attempt": 1,
+          "status": 200
+        }
+      ],
+      "status": "lookup_recovered_pending_normalization",
+      "raw_file": "raw/6b7015c469aaa7ea6b11ae74bf5c39b6cf3dbbf5ecf4bc87692367d10d765ff3.json",
+      "sha256": "d04602dc75737f9f1c1831aa80348769b1158e3920887f5e396b45ded9ca4578",
+      "retrieved_utc": "2026-11-04T19:11:33.120532+00:00",
+      "response_url": "https://rest.ensembl.org/variation/human/rs121909536?pops=1;content-type=application/json",
+      "etag": null,
+      "last_modified": null
+    }
+  ]
+}

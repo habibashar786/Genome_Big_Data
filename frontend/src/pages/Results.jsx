@@ -3,6 +3,8 @@ import { Link } from 'react-router-dom';
 import './Results.css';
 
 const features = [
+  ['/','Discover','Browse the project overview and available research workspaces.','Implemented route'],
+  ['/evidence-graph?variation_id=4826','Evidence graph','Inspect phenotype, pathways, population frequencies and source discrepancies.','Implemented route'],
   ['/data','Data Atlas','Inspect dataset provenance, coverage and lineage.','Implemented route'],
   ['/variants','Variant Explorer','Search variants and inspect source evidence.','Implemented route'],
   ['/expression','Expression','Explore tissue expression results.','Implemented route'],
@@ -13,6 +15,8 @@ const features = [
   ['/targets','Unified target workspace','Integrated target scorecards and tractability.','Planned integration'],
   ['/findings','Saved investigations','Versioned findings and reproducible research snapshots.','Planned integration'],
   ['/literature','Literature intelligence','Publication retrieval and evidence synthesis.','Planned integration'],
+  ['/models','Models workspace','Find existing prediction and evaluation tools; unified model workspace is planned.','Planned integration'],
+  ['/operations','Operations workspace','Find existing pipeline tools; unified operations workspace is planned.','Planned integration'],
   ['/about','Platform architecture','Project scope, architecture and research boundaries.','Implemented route'],
 ];
 
@@ -34,6 +38,20 @@ export default function Results() {
       <div className="outcome-tags"><span>Isolated candidate</span><span>{data.snapshot_label}</span><span>Scientific acceptance pending</span></div>
       <a className="outcome-download" href="/results/assessment.json" download>Download assessment & provenance ↓</a>
     </header>
+    <section className="outcome-panel" aria-labelledby="local-evaluation-guide">
+      <p className="outcome-kicker">LOCAL EVALUATION / RESEARCHERS & STUDENTS</p>
+      <h2 id="local-evaluation-guide">Try the platform</h2>
+      <p>Use this local review deployment to explore public research evidence and assess usability. Scientific approval and runtime activation remain pending. A working page does not establish scientific validity or full service readiness.</p>
+      <ol>
+        <li><strong>Understand the data:</strong> open <Link to="/data">Data Atlas</Link>, inspect source provenance and coverage, then search <Link to="/variants">Variant Explorer</Link> for AGL. Check that phenotype and population evidence retain their sources.</li>
+        <li><strong>Inspect known cases:</strong> compare <Link to="/evidence-graph?variation_id=4826">4826: recovered population evidence</Link>, <Link to="/evidence-graph?variation_id=47006">47006: multiple populations</Link>, and <Link to="/evidence-graph?variation_id=48788">48788: unavailable source</Link>. Select nodes, change evidence filters and inspect discrepancies. Missing frequencies must remain missing, not zero.</li>
+        <li><strong>Test reproducibility and access:</strong> download graph JSON and compare its variant ID, source URLs, timestamps and hashes with the display. Use Tab, Enter and Space to navigate controls. Try a narrow browser window and reduced motion.</li>
+        <li><strong>Explore every option:</strong> use the capability links below for expression, knowledge, models and operations. Planned integrations and unavailable inputs should say so clearly. Model scores require an available, reviewed model; an unavailable result must not be replaced by a demonstration score.</li>
+      </ol>
+      <p>For a student exercise, explain one source-reported relationship and one evidence gap. For researcher evaluation, record your question, variant ID, source release, downloaded snapshot and any discrepancy before drawing conclusions.</p>
+      <p><a href="/openapi.json" target="_blank" rel="noreferrer">Explore the local API schema</a> · <a href="/api/v1/platform/status" target="_blank" rel="noreferrer">Check current service connectivity</a></p>
+      <p>Report each test as pass, fail, unavailable or not tested, with the steps and expected result. Research review, accessibility acceptance, model approval and operational activation are separate decisions.</p>
+    </section>
     <section className="outcome-metrics" aria-label="Measured population">
       {[[n(data.population),'Variants accounted for'],[n(data.relationships),'Source relationships'],[n(identity.accepted_entries),'Technically identified entries'],[n(identity.quarantined_entries),'Quarantined identity entries']].map(([value,label])=><article key={label}><strong>{value}</strong><span>{label}</span></article>)}
     </section>

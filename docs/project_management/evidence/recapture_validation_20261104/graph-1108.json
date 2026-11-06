@@ -1,0 +1,1372 @@
+{
+  "schema_version": "evidence-graph-v1",
+  "variation_id": "1108",
+  "graph_kind": "pinned_source_evidence",
+  "nodes": [
+    {
+      "id": "clinvar:1108",
+      "kind": "variant",
+      "label": "ClinVar 1108",
+      "status": "captured",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1108/",
+      "record_shape": "ClassifiedRecord/SimpleAllele",
+      "coordinate_status": "exact_start_stop"
+    },
+    {
+      "id": "clinvar:1108:entity:1",
+      "kind": "source_entity",
+      "label": "AGL",
+      "status": "identified",
+      "evidence": {
+        "source_ordinal": 1,
+        "raw_attributes": {
+          "Symbol": "AGL",
+          "FullName": "amylo-alpha-1,6-glucosidase and 4-alpha-glucanotransferase",
+          "GeneID": "178",
+          "HGNC_ID": "HGNC:321",
+          "Source": "submitted",
+          "RelationshipType": "within single gene"
+        },
+        "relationship_context": {
+          "scope": "ClassifiedRecord/SimpleAllele",
+          "component_ordinal": null
+        },
+        "identity_status": "identified",
+        "identity_reasons": [],
+        "entity_type": "protein-coding",
+        "exact_entity_id": "178",
+        "reference_sha256": "7cec42499719ab708635fa4d3bd405279897152b78694ad8ae586f4b5cf613bd",
+        "reference_evidence": {
+          "#tax_id": "9606",
+          "Symbol": "AGL",
+          "chromosome": "1",
+          "dbXrefs": "MIM:610860|HGNC:HGNC:321|Ensembl:ENSG00000162688|AllianceGenome:HGNC:321",
+          "type_of_gene": "protein-coding"
+        },
+        "effect_status": "unassessed",
+        "quality_credit": false
+      }
+    },
+    {
+      "id": "clinvar:1108:phenotype:1",
+      "kind": "phenotype",
+      "label": "Glycogen storage disease IIIa",
+      "status": "source_reported",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1108/"
+    },
+    {
+      "id": "clinvar:1108:phenotype:2",
+      "kind": "phenotype",
+      "label": "Glycogen storage disease type III",
+      "status": "source_reported",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1108/"
+    },
+    {
+      "id": "clinvar:1108:phenotype:3",
+      "kind": "source_missingness",
+      "label": "not provided",
+      "status": "source_missing",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1108/"
+    },
+    {
+      "id": "clinvar:1108:phenotype:4",
+      "kind": "phenotype",
+      "label": "Acute rhabdomyolysis",
+      "status": "source_reported",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1108/"
+    },
+    {
+      "id": "clinvar:1108:phenotype:5",
+      "kind": "phenotype",
+      "label": "Autosomal recessive AGL-related disorders",
+      "status": "source_reported",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1108/"
+    },
+    {
+      "id": "clinvar:1108:phenotype:6",
+      "kind": "phenotype",
+      "label": "AGL-related disorder",
+      "status": "source_reported",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1108/"
+    },
+    {
+      "id": "reactome:R-HSA-6798695",
+      "kind": "pathway",
+      "label": "Neutrophil degranulation",
+      "status": "source_reported",
+      "source_url": "https://reactome.org/content/detail/R-HSA-6798695",
+      "external_evidence": {
+        "source_ordinal": 1,
+        "ensembl_gene_id": "ENSG00000162688",
+        "stable_id": "R-HSA-6798695",
+        "stable_id_version": "R-HSA-6798695.3",
+        "label": "Neutrophil degranulation",
+        "is_inferred": false,
+        "is_in_disease": false,
+        "provenance": {
+          "url": "https://reactome.org/ContentService/data/mapping/Ensembl/ENSG00000162688/pathways",
+          "retrieved_utc": "2026-11-02T18:10:16.899989+00:00",
+          "raw_file": "raw/50f6b9ffee1bedb241e4615b2f7f5098a8382a89eec8cbf1b471ea007fd05fb7.json",
+          "sha256": "aeb9a0cab895417119d094f790e5e067cbbbee34bf14a14f6ac5d8be574d007e",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Reactome",
+          "release": "98",
+          "license_url": "https://reactome.org/license"
+        },
+        "source_url": "https://reactome.org/content/detail/R-HSA-6798695"
+      }
+    },
+    {
+      "id": "reactome:R-HSA-70221",
+      "kind": "pathway",
+      "label": "Glycogen breakdown (glycogenolysis)",
+      "status": "source_reported",
+      "source_url": "https://reactome.org/content/detail/R-HSA-70221",
+      "external_evidence": {
+        "source_ordinal": 1,
+        "ensembl_gene_id": "ENSG00000162688",
+        "stable_id": "R-HSA-70221",
+        "stable_id_version": "R-HSA-70221.8",
+        "label": "Glycogen breakdown (glycogenolysis)",
+        "is_inferred": false,
+        "is_in_disease": false,
+        "provenance": {
+          "url": "https://reactome.org/ContentService/data/mapping/Ensembl/ENSG00000162688/pathways",
+          "retrieved_utc": "2026-11-02T18:10:16.899989+00:00",
+          "raw_file": "raw/50f6b9ffee1bedb241e4615b2f7f5098a8382a89eec8cbf1b471ea007fd05fb7.json",
+          "sha256": "aeb9a0cab895417119d094f790e5e067cbbbee34bf14a14f6ac5d8be574d007e",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Reactome",
+          "release": "98",
+          "license_url": "https://reactome.org/license"
+        },
+        "source_url": "https://reactome.org/content/detail/R-HSA-70221"
+      }
+    },
+    {
+      "id": "clinvar:1108:frequency:0",
+      "kind": "population_frequency",
+      "label": "gnomADe:ALL: 9.989e-05",
+      "status": "source_reported",
+      "external_evidence": {
+        "source_ordinal": 1,
+        "population": "gnomADe:ALL",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 9.989e-05,
+        "allele_count": 146,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      }
+    },
+    {
+      "id": "clinvar:1108:frequency:1",
+      "kind": "population_frequency",
+      "label": "gnomADe:amr: 8.957e-05",
+      "status": "source_reported",
+      "external_evidence": {
+        "source_ordinal": 4,
+        "population": "gnomADe:amr",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 8.957e-05,
+        "allele_count": 4,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      }
+    },
+    {
+      "id": "clinvar:1108:frequency:2",
+      "kind": "population_frequency",
+      "label": "gnomADe:nfe: 0.0001205",
+      "status": "source_reported",
+      "external_evidence": {
+        "source_ordinal": 11,
+        "population": "gnomADe:nfe",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 0.0001205,
+        "allele_count": 134,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      }
+    },
+    {
+      "id": "clinvar:1108:frequency:3",
+      "kind": "population_frequency",
+      "label": "gnomADe:remaining: 0.0001325",
+      "status": "source_reported",
+      "external_evidence": {
+        "source_ordinal": 14,
+        "population": "gnomADe:remaining",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 0.0001325,
+        "allele_count": 8,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      }
+    },
+    {
+      "id": "clinvar:1108:frequency:4",
+      "kind": "population_frequency",
+      "label": "gnomADg:nfe: 0.0001176",
+      "status": "source_reported",
+      "external_evidence": {
+        "source_ordinal": 17,
+        "population": "gnomADg:nfe",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 0.0001176,
+        "allele_count": 8,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      }
+    },
+    {
+      "id": "clinvar:1108:frequency:5",
+      "kind": "population_frequency",
+      "label": "gnomADg:remaining: 0.0004785",
+      "status": "source_reported",
+      "external_evidence": {
+        "source_ordinal": 22,
+        "population": "gnomADg:remaining",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 0.0004785,
+        "allele_count": 1,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      }
+    },
+    {
+      "id": "clinvar:1108:frequency:6",
+      "kind": "population_frequency",
+      "label": "gnomADg:ALL: 6.572e-05",
+      "status": "source_reported",
+      "external_evidence": {
+        "source_ordinal": 25,
+        "population": "gnomADg:ALL",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 6.572e-05,
+        "allele_count": 10,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      }
+    },
+    {
+      "id": "clinvar:1108:frequency:7",
+      "kind": "population_frequency",
+      "label": "gnomADg:amr: 6.552e-05",
+      "status": "source_reported",
+      "external_evidence": {
+        "source_ordinal": 28,
+        "population": "gnomADg:amr",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 6.552e-05,
+        "allele_count": 1,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      }
+    },
+    {
+      "id": "clinvar:1108:frequency:8",
+      "kind": "population_frequency",
+      "label": "ALFA:SAMN10492695: 0.0002633",
+      "status": "source_reported",
+      "external_evidence": {
+        "source_ordinal": 38,
+        "population": "ALFA:SAMN10492695",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 0.0002633,
+        "allele_count": 7,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      }
+    },
+    {
+      "id": "clinvar:1108:frequency:9",
+      "kind": "population_frequency",
+      "label": "ALFA:SAMN10492705: 0.0001949",
+      "status": "source_reported",
+      "external_evidence": {
+        "source_ordinal": 41,
+        "population": "ALFA:SAMN10492705",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 0.0001949,
+        "allele_count": 7,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      }
+    },
+    {
+      "id": "clinvar:1108:frequency:10",
+      "kind": "population_frequency",
+      "label": "TOPMed: 7.1674e-05",
+      "status": "source_reported",
+      "external_evidence": {
+        "source_ordinal": 45,
+        "population": "TOPMed",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 7.1674e-05,
+        "allele_count": null,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "relationship:1",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:entity:1",
+      "label": "within single gene",
+      "source_kind": "submitted",
+      "status": "identified",
+      "source_ordinal": 1,
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1108/"
+    },
+    {
+      "id": "phenotype:1",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:phenotype:1",
+      "label": "reported phenotype text",
+      "status": "source_reported",
+      "source_kind": "ClinVar summary",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1108/"
+    },
+    {
+      "id": "phenotype:2",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:phenotype:2",
+      "label": "reported phenotype text",
+      "status": "source_reported",
+      "source_kind": "ClinVar summary",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1108/"
+    },
+    {
+      "id": "phenotype:3",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:phenotype:3",
+      "label": "source missingness marker",
+      "status": "source_missing",
+      "source_kind": "ClinVar summary",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1108/"
+    },
+    {
+      "id": "phenotype:4",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:phenotype:4",
+      "label": "reported phenotype text",
+      "status": "source_reported",
+      "source_kind": "ClinVar summary",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1108/"
+    },
+    {
+      "id": "phenotype:5",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:phenotype:5",
+      "label": "reported phenotype text",
+      "status": "source_reported",
+      "source_kind": "ClinVar summary",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1108/"
+    },
+    {
+      "id": "phenotype:6",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:phenotype:6",
+      "label": "reported phenotype text",
+      "status": "source_reported",
+      "source_kind": "ClinVar summary",
+      "source_url": "https://www.ncbi.nlm.nih.gov/clinvar/variation/1108/"
+    },
+    {
+      "id": "reactome:1:R-HSA-6798695",
+      "source": "clinvar:1108:entity:1",
+      "target": "reactome:R-HSA-6798695",
+      "label": "gene product participates in pathway",
+      "status": "source_reported",
+      "source_kind": "Reactome",
+      "source_url": "https://reactome.org/content/detail/R-HSA-6798695",
+      "provenance": {
+        "url": "https://reactome.org/ContentService/data/mapping/Ensembl/ENSG00000162688/pathways",
+        "retrieved_utc": "2026-11-02T18:10:16.899989+00:00",
+        "raw_file": "raw/50f6b9ffee1bedb241e4615b2f7f5098a8382a89eec8cbf1b471ea007fd05fb7.json",
+        "sha256": "aeb9a0cab895417119d094f790e5e067cbbbee34bf14a14f6ac5d8be574d007e",
+        "etag": null,
+        "last_modified": null,
+        "provider": "Reactome",
+        "release": "98",
+        "license_url": "https://reactome.org/license"
+      }
+    },
+    {
+      "id": "reactome:1:R-HSA-70221",
+      "source": "clinvar:1108:entity:1",
+      "target": "reactome:R-HSA-70221",
+      "label": "gene product participates in pathway",
+      "status": "source_reported",
+      "source_kind": "Reactome",
+      "source_url": "https://reactome.org/content/detail/R-HSA-70221",
+      "provenance": {
+        "url": "https://reactome.org/ContentService/data/mapping/Ensembl/ENSG00000162688/pathways",
+        "retrieved_utc": "2026-11-02T18:10:16.899989+00:00",
+        "raw_file": "raw/50f6b9ffee1bedb241e4615b2f7f5098a8382a89eec8cbf1b471ea007fd05fb7.json",
+        "sha256": "aeb9a0cab895417119d094f790e5e067cbbbee34bf14a14f6ac5d8be574d007e",
+        "etag": null,
+        "last_modified": null,
+        "provider": "Reactome",
+        "release": "98",
+        "license_url": "https://reactome.org/license"
+      }
+    },
+    {
+      "id": "frequency:0",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:frequency:0",
+      "label": "observed alternate allele A frequency",
+      "status": "source_reported",
+      "source_kind": "Ensembl population evidence",
+      "source_url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+      "provenance": {
+        "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+        "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+        "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+        "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+        "etag": null,
+        "last_modified": null,
+        "provider": "Ensembl",
+        "server_data_release": {
+          "releases": [
+            116
+          ]
+        },
+        "population_dataset_release": null,
+        "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+      }
+    },
+    {
+      "id": "frequency:1",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:frequency:1",
+      "label": "observed alternate allele A frequency",
+      "status": "source_reported",
+      "source_kind": "Ensembl population evidence",
+      "source_url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+      "provenance": {
+        "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+        "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+        "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+        "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+        "etag": null,
+        "last_modified": null,
+        "provider": "Ensembl",
+        "server_data_release": {
+          "releases": [
+            116
+          ]
+        },
+        "population_dataset_release": null,
+        "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+      }
+    },
+    {
+      "id": "frequency:2",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:frequency:2",
+      "label": "observed alternate allele A frequency",
+      "status": "source_reported",
+      "source_kind": "Ensembl population evidence",
+      "source_url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+      "provenance": {
+        "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+        "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+        "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+        "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+        "etag": null,
+        "last_modified": null,
+        "provider": "Ensembl",
+        "server_data_release": {
+          "releases": [
+            116
+          ]
+        },
+        "population_dataset_release": null,
+        "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+      }
+    },
+    {
+      "id": "frequency:3",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:frequency:3",
+      "label": "observed alternate allele A frequency",
+      "status": "source_reported",
+      "source_kind": "Ensembl population evidence",
+      "source_url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+      "provenance": {
+        "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+        "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+        "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+        "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+        "etag": null,
+        "last_modified": null,
+        "provider": "Ensembl",
+        "server_data_release": {
+          "releases": [
+            116
+          ]
+        },
+        "population_dataset_release": null,
+        "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+      }
+    },
+    {
+      "id": "frequency:4",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:frequency:4",
+      "label": "observed alternate allele A frequency",
+      "status": "source_reported",
+      "source_kind": "Ensembl population evidence",
+      "source_url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+      "provenance": {
+        "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+        "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+        "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+        "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+        "etag": null,
+        "last_modified": null,
+        "provider": "Ensembl",
+        "server_data_release": {
+          "releases": [
+            116
+          ]
+        },
+        "population_dataset_release": null,
+        "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+      }
+    },
+    {
+      "id": "frequency:5",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:frequency:5",
+      "label": "observed alternate allele A frequency",
+      "status": "source_reported",
+      "source_kind": "Ensembl population evidence",
+      "source_url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+      "provenance": {
+        "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+        "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+        "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+        "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+        "etag": null,
+        "last_modified": null,
+        "provider": "Ensembl",
+        "server_data_release": {
+          "releases": [
+            116
+          ]
+        },
+        "population_dataset_release": null,
+        "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+      }
+    },
+    {
+      "id": "frequency:6",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:frequency:6",
+      "label": "observed alternate allele A frequency",
+      "status": "source_reported",
+      "source_kind": "Ensembl population evidence",
+      "source_url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+      "provenance": {
+        "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+        "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+        "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+        "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+        "etag": null,
+        "last_modified": null,
+        "provider": "Ensembl",
+        "server_data_release": {
+          "releases": [
+            116
+          ]
+        },
+        "population_dataset_release": null,
+        "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+      }
+    },
+    {
+      "id": "frequency:7",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:frequency:7",
+      "label": "observed alternate allele A frequency",
+      "status": "source_reported",
+      "source_kind": "Ensembl population evidence",
+      "source_url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+      "provenance": {
+        "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+        "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+        "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+        "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+        "etag": null,
+        "last_modified": null,
+        "provider": "Ensembl",
+        "server_data_release": {
+          "releases": [
+            116
+          ]
+        },
+        "population_dataset_release": null,
+        "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+      }
+    },
+    {
+      "id": "frequency:8",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:frequency:8",
+      "label": "observed alternate allele A frequency",
+      "status": "source_reported",
+      "source_kind": "Ensembl population evidence",
+      "source_url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+      "provenance": {
+        "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+        "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+        "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+        "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+        "etag": null,
+        "last_modified": null,
+        "provider": "Ensembl",
+        "server_data_release": {
+          "releases": [
+            116
+          ]
+        },
+        "population_dataset_release": null,
+        "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+      }
+    },
+    {
+      "id": "frequency:9",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:frequency:9",
+      "label": "observed alternate allele A frequency",
+      "status": "source_reported",
+      "source_kind": "Ensembl population evidence",
+      "source_url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+      "provenance": {
+        "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+        "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+        "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+        "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+        "etag": null,
+        "last_modified": null,
+        "provider": "Ensembl",
+        "server_data_release": {
+          "releases": [
+            116
+          ]
+        },
+        "population_dataset_release": null,
+        "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+      }
+    },
+    {
+      "id": "frequency:10",
+      "source": "clinvar:1108",
+      "target": "clinvar:1108:frequency:10",
+      "label": "observed alternate allele A frequency",
+      "status": "source_reported",
+      "source_kind": "Ensembl population evidence",
+      "source_url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+      "provenance": {
+        "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+        "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+        "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+        "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+        "etag": null,
+        "last_modified": null,
+        "provider": "Ensembl",
+        "server_data_release": {
+          "releases": [
+            116
+          ]
+        },
+        "population_dataset_release": null,
+        "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+      }
+    }
+  ],
+  "issues": [
+    {
+      "node_id": "clinvar:1108",
+      "kind": "cross_source_review",
+      "status": "review_required",
+      "detail": "Cross-source release chronology and biological effect acceptance remain pending."
+    }
+  ],
+  "biological_evidence": {
+    "variation_id": "1108",
+    "variant_key": {
+      "assembly": "GRCh38",
+      "chromosome": "1",
+      "position": 99913557,
+      "reference": "G",
+      "alternate": "A"
+    },
+    "status": "captured",
+    "frequencies": [
+      {
+        "source_ordinal": 1,
+        "population": "gnomADe:ALL",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 9.989e-05,
+        "allele_count": 146,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      },
+      {
+        "source_ordinal": 4,
+        "population": "gnomADe:amr",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 8.957e-05,
+        "allele_count": 4,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      },
+      {
+        "source_ordinal": 11,
+        "population": "gnomADe:nfe",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 0.0001205,
+        "allele_count": 134,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      },
+      {
+        "source_ordinal": 14,
+        "population": "gnomADe:remaining",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 0.0001325,
+        "allele_count": 8,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      },
+      {
+        "source_ordinal": 17,
+        "population": "gnomADg:nfe",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 0.0001176,
+        "allele_count": 8,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      },
+      {
+        "source_ordinal": 22,
+        "population": "gnomADg:remaining",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 0.0004785,
+        "allele_count": 1,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      },
+      {
+        "source_ordinal": 25,
+        "population": "gnomADg:ALL",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 6.572e-05,
+        "allele_count": 10,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      },
+      {
+        "source_ordinal": 28,
+        "population": "gnomADg:amr",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 6.552e-05,
+        "allele_count": 1,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      },
+      {
+        "source_ordinal": 38,
+        "population": "ALFA:SAMN10492695",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 0.0002633,
+        "allele_count": 7,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      },
+      {
+        "source_ordinal": 41,
+        "population": "ALFA:SAMN10492705",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 0.0001949,
+        "allele_count": 7,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      },
+      {
+        "source_ordinal": 45,
+        "population": "TOPMed",
+        "allele": "A",
+        "vcf_alternate": "A",
+        "frequency": 7.1674e-05,
+        "allele_count": null,
+        "allele_number": null,
+        "population_dataset_release": null,
+        "denominator_status": "not_reported_by_endpoint",
+        "provenance": {
+          "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+          "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+          "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+          "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Ensembl",
+          "server_data_release": {
+            "releases": [
+              116
+            ]
+          },
+          "population_dataset_release": null,
+          "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+        }
+      }
+    ],
+    "pathways": [
+      {
+        "source_ordinal": 1,
+        "ensembl_gene_id": "ENSG00000162688",
+        "stable_id": "R-HSA-6798695",
+        "stable_id_version": "R-HSA-6798695.3",
+        "label": "Neutrophil degranulation",
+        "is_inferred": false,
+        "is_in_disease": false,
+        "provenance": {
+          "url": "https://reactome.org/ContentService/data/mapping/Ensembl/ENSG00000162688/pathways",
+          "retrieved_utc": "2026-11-02T18:10:16.899989+00:00",
+          "raw_file": "raw/50f6b9ffee1bedb241e4615b2f7f5098a8382a89eec8cbf1b471ea007fd05fb7.json",
+          "sha256": "aeb9a0cab895417119d094f790e5e067cbbbee34bf14a14f6ac5d8be574d007e",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Reactome",
+          "release": "98",
+          "license_url": "https://reactome.org/license"
+        },
+        "source_url": "https://reactome.org/content/detail/R-HSA-6798695"
+      },
+      {
+        "source_ordinal": 1,
+        "ensembl_gene_id": "ENSG00000162688",
+        "stable_id": "R-HSA-70221",
+        "stable_id_version": "R-HSA-70221.8",
+        "label": "Glycogen breakdown (glycogenolysis)",
+        "is_inferred": false,
+        "is_in_disease": false,
+        "provenance": {
+          "url": "https://reactome.org/ContentService/data/mapping/Ensembl/ENSG00000162688/pathways",
+          "retrieved_utc": "2026-11-02T18:10:16.899989+00:00",
+          "raw_file": "raw/50f6b9ffee1bedb241e4615b2f7f5098a8382a89eec8cbf1b471ea007fd05fb7.json",
+          "sha256": "aeb9a0cab895417119d094f790e5e067cbbbee34bf14a14f6ac5d8be574d007e",
+          "etag": null,
+          "last_modified": null,
+          "provider": "Reactome",
+          "release": "98",
+          "license_url": "https://reactome.org/license"
+        },
+        "source_url": "https://reactome.org/content/detail/R-HSA-70221"
+      }
+    ],
+    "issues": [
+      "Cross-source release chronology and biological effect acceptance remain pending."
+    ],
+    "sources": [
+      {
+        "url": "https://rest.ensembl.org/variation/human/rs267606640?pops=1;content-type=application/json",
+        "retrieved_utc": "2026-11-02T18:13:39.450065+00:00",
+        "raw_file": "raw/20935b4a795c250140da9106da12e3faf3544511d75943914670b3f6f7eae619.json",
+        "sha256": "69a592efc9e7d72bfaf984bd86c00c8f836a68d0333ed84770112d3cd095738c",
+        "etag": null,
+        "last_modified": null,
+        "provider": "Ensembl",
+        "server_data_release": {
+          "releases": [
+            116
+          ]
+        },
+        "population_dataset_release": null,
+        "license_url": "https://www.ensembl.org/info/about/legal/disclaimer.html"
+      },
+      {
+        "url": "https://reactome.org/ContentService/data/mapping/Ensembl/ENSG00000162688/pathways",
+        "retrieved_utc": "2026-11-02T18:10:16.899989+00:00",
+        "raw_file": "raw/50f6b9ffee1bedb241e4615b2f7f5098a8382a89eec8cbf1b471ea007fd05fb7.json",
+        "sha256": "aeb9a0cab895417119d094f790e5e067cbbbee34bf14a14f6ac5d8be574d007e",
+        "etag": null,
+        "last_modified": null,
+        "provider": "Reactome",
+        "release": "98",
+        "license_url": "https://reactome.org/license"
+      }
+    ],
+    "scientific_approval": false,
+    "runtime_activation": false,
+    "prior_source_failures": [],
+    "pathway_entity_coverage": {
+      "eligible": 1,
+      "queried": 1,
+      "considered": 1,
+      "limit": 5
+    },
+    "coverage": {
+      "first": 0,
+      "evenly_spaced_sample": 200,
+      "centered_sample": true,
+      "baseline_variants": 301,
+      "total": 501
+    },
+    "baseline_manifest_sha256": "6ab74178181a05afc2ec02d7fd5696fb0ade3c4c579720c031d8b7f30e117b58",
+    "acquisition_attempts_sha256": "7240a9c3f990e76f96888fbb36c90d78ed46494f3ffdcdc285ec8628b36e0d18",
+    "retry_comparison": {
+      "recovered_sources": [],
+      "still_failed_sources": [],
+      "new_source_failures": []
+    },
+    "source_status": {
+      "Ensembl": "matched_observations",
+      "Reactome": "linked_pathways"
+    },
+    "manifest_sha256": "5bd3448c265b49edb7b40be57bfda937e611e3e86e4a1606994dcd394293a619",
+    "artifact_sha256": "c1168e8858eb21e5a29a19e8a12356927f086331d2288c3f5d83c4b5633af5c0"
+  },
+  "snapshot": {
+    "population_sha256": "d5c67aa19647e9c9477646c6f1488d3cd4a9f9b2cf61d3b2977d830c0071fb8f",
+    "contract_sha256": "5ef13828967d8504dc9f01561d0012983f01a77b54348b6db42c4484d471327c",
+    "candidate_contract_sha256": "2bdca798d74e0553cf92fa07eb480f368f7988473ba581511cfd16b65460c188",
+    "candidate_relationships_sha256": "55d74ea657ab310101134104bd30d6d0ce849b16bb36f411795ed6d1db7021e7",
+    "manifest_sha256": "95f82b6926b8605923712fe48fc0e34a6535e3625221e1d369332dade216a2a0",
+    "locus_review_sha256": "f5a62d9edd2cbb8f1cf46b7b1c9dfc61428c213d5b8bdee27af0639b511861c5",
+    "artifact_sha256": {
+      "annotations.parquet": "1155e635e0ef5130bba5e2b951b690d01d89aab813e45a5b1d3fd2a43dc806ee",
+      "relationships.parquet": "dcd50c7f31bedbf4aea49181d4d10ec9c2ac221c8704bf7ef7579a85454b3364"
+    },
+    "retrieved_utc": "2026-10-23T21:09:28.966555+00:00"
+  },
+  "phenotype_provenance": {
+    "source": "ClinVar PhenotypeList",
+    "reference_build": "GRCh38",
+    "artifacts_sha256": {
+      "silver\\clinvar\\chromosome=1\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "2e967822e1f3bba8187286d3fc65af1a0f772bf8017913712198beff478b131f",
+      "silver\\clinvar\\chromosome=10\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "6c94b5e49a041e291a462fd53be2d46acfb12fa1827be3e1a81fde872a7e748d",
+      "silver\\clinvar\\chromosome=11\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "dd5d2522cf38a4cc3d50e889a38f00990523d307ed93d9b46b9633b50d4b9ad8",
+      "silver\\clinvar\\chromosome=12\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "03be0080508488aa89b33b67c36f3de0bfac37ea8cbba0d4c0d8743bfea14fd7",
+      "silver\\clinvar\\chromosome=13\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "5f4c2655e3827b3e0a79055025d46b7218a65f6c379d3a8b3e503aeb6ce3ff19",
+      "silver\\clinvar\\chromosome=14\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "935cce011b322856fd4a3e72b113ebf16a4798b767c7871138bfd45284591f3d",
+      "silver\\clinvar\\chromosome=15\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "48fa4571f7f68990d49d41c5dc3f228ab8f0cbeac91075f98df2259eabdd5bdf",
+      "silver\\clinvar\\chromosome=16\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "91bf8eb010f859e688ed6062f11d72cbb7a7a44a5942103a626114bdfd5df614",
+      "silver\\clinvar\\chromosome=17\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9a50698f396bd3d9418b69f57918f6a3b16fab914c4645320af2b45cca4a959b",
+      "silver\\clinvar\\chromosome=18\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "175b24ddec1f561885606c2ce0809c09dd2702dcb50eb27a5e59d85e2e2ce157",
+      "silver\\clinvar\\chromosome=19\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4ee0a43ddf3e6ec90c7d4c04f573f3a05f96bcd16a6ea58373c0984c7a481798",
+      "silver\\clinvar\\chromosome=2\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "f8ab19ddd2cde127dfdb23c99b5273e3de7511ae61268fb8a78254e0fee81aa6",
+      "silver\\clinvar\\chromosome=20\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "32ab5034f6e4e28b0d3a77a06552421db8b2c70333dae3e19bbc11a866ff1009",
+      "silver\\clinvar\\chromosome=21\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "3c6ff4692bed90403758c709f94bcf9531f85847fa50c88b92f9217d411fb41a",
+      "silver\\clinvar\\chromosome=22\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "8e50995a87d174c6286be2a882521241bc8144669b7b08fdb28436c5eec33d2c",
+      "silver\\clinvar\\chromosome=3\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "84b90e07e878aa203a5ed7802ea0e33bdc4fde2b8e9aa4d424786c436a0fbdf0",
+      "silver\\clinvar\\chromosome=4\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "29153d4bcb1ef9aca741028513fb926ea386094384fc4dd0aed81bc52eaa9dce",
+      "silver\\clinvar\\chromosome=5\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "e77009385c2fea7e351f5e5aadd447fa9ee5f2a9c360f5822fc441c3a62baf6e",
+      "silver\\clinvar\\chromosome=6\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "840a97f2036b1aa85c47bc4cae13b74fb45ccb3935711bd4a869b0e265f1fb95",
+      "silver\\clinvar\\chromosome=7\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "069353c778855710025719bc26e2e5c9baf01fae5874d17b8d8184b1d5b168c4",
+      "silver\\clinvar\\chromosome=8\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "64bddd117d29da112e948dec915c36bd8676af8c32a3c11e716e536889faa9d8",
+      "silver\\clinvar\\chromosome=9\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "eabee3fbf1dfece6ae1bb3e119bf3cbecb3361e09bbfd810fc484806b1f787be",
+      "silver\\clinvar\\chromosome=MT\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "9e13289df75ac55448fa37cdc0a3e67bc9c38399eac1462757ea6917bfc04eaf",
+      "silver\\clinvar\\chromosome=X\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4b51f3f7b3b8372d8e3e153559fe1edae74ce4d3f884388cc47b2d2c01461dfb",
+      "silver\\clinvar\\chromosome=Y\\reference_build=GRCh38\\e199d134893a46f5b0543a9b5b371275-0.parquet": "4f7cf9d67b7e120e666757ec2531866b3d4ded884d105b3d24e73bcc9c21f48d"
+    }
+  },
+  "variant_artifact_sha256": "c651f80520dd072b7175de4370e5c636551c1c1263884c80cce520306f3a71af",
+  "acceptance_states": {
+    "review_display_export": "engineering_candidate",
+    "scientific_review": "pending_reviewer",
+    "accepted_identity": "not_approved",
+    "gene_analysis": "not_authorized",
+    "model_inputs": "not_authorized"
+  },
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "comparison_scope": "Pinned identity discrepancies, exact-allele population observations and Reactome pathway membership. Cross-source chronology, population comparability and variant effects remain under review; pathway membership does not establish a variant effect.",
+  "disclaimer": "Source-reported relationships and phenotype text are context, not causal effects. Repeated or unresolved entities remain separate. Independent scientific review is pending."
+}

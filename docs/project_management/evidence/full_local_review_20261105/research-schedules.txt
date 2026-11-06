@@ -1,0 +1,13 @@
+genomeflow_local_fresh_daily_v1|t
+genomeflow_local_fresh_daily_v2|t
+genomeflow_local_fresh_daily_v3|t
+genomeflow_local_fresh_daily_v4|t
+genomeflow_local_fresh_daily_v5|t
+genomeflow_local_fresh_daily_v6|t
+genomeflow_local_fresh_daily_v7|t
+genomeflow_local_fresh_daily_v8|t
+genomeflow_local_fresh_daily_v9|t
+genomeflow_local_multiomic|t
+genomeflow_local_multiomic_daily_v1|t
+genomeflow_local_multiomic_once|t
+genomeflow_local_retry_alert_once_v1|t

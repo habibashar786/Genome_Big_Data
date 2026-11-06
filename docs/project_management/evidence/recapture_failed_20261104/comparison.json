@@ -1,0 +1,40 @@
+{
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "baseline_manifest_sha256": "6ab74178181a05afc2ec02d7fd5696fb0ade3c4c579720c031d8b7f30e117b58",
+  "candidate_manifest_sha256": "33d142574e553d8c6a25a696c0ab1740a9b965b90858ff54255dbf683398dd5c",
+  "baseline": {
+    "variants": 501,
+    "variants_with_frequencies": 172,
+    "frequency_observations": 2303,
+    "variants_with_pathways": 456,
+    "pathway_memberships": 2942,
+    "variants_with_source_failures": 193
+  },
+  "expanded": {
+    "variants": 501,
+    "variants_with_frequencies": 172,
+    "frequency_observations": 2303,
+    "variants_with_pathways": 456,
+    "pathway_memberships": 2942,
+    "variants_with_source_failures": 193
+  },
+  "new_variants": 0,
+  "prior_failure_variants_with_recovery": 0,
+  "prior_failure_variants_fully_recovered": 0,
+  "prior_successful_observations_preserved": true,
+  "release_comparison": {
+    "baseline_ensembl": {
+      "releases": [
+        116
+      ]
+    },
+    "candidate_ensembl": {
+      "releases": [
+        116
+      ]
+    },
+    "baseline_reactome": "98",
+    "candidate_reactome": "98"
+  }
+}

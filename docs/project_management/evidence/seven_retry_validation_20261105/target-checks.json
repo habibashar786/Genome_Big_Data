@@ -1,0 +1,73 @@
+{
+  "runtime_activation": false,
+  "candidate_checks": [
+    {
+      "status": "partial_source_failure",
+      "pin": "8af577e2f77a52e9ed8b0bd96d33cace65ca14f57eea0cc886a8a4482af19969",
+      "id": "1233",
+      "issues": [
+        "Cross-source release chronology and biological effect acceptance remain pending.",
+        "ensembl_unavailable:HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)"
+      ]
+    },
+    {
+      "status": "partial_source_failure",
+      "pin": "8af577e2f77a52e9ed8b0bd96d33cace65ca14f57eea0cc886a8a4482af19969",
+      "id": "4465",
+      "issues": [
+        "Cross-source release chronology and biological effect acceptance remain pending.",
+        "ensembl_unavailable:500 Server Error: Internal Server Error for url: https://rest.ensembl.org/variation/human/rs121908123?pops=1&content-type=application/json"
+      ]
+    },
+    {
+      "status": "partial_source_failure",
+      "pin": "8af577e2f77a52e9ed8b0bd96d33cace65ca14f57eea0cc886a8a4482af19969",
+      "id": "8459",
+      "issues": [
+        "Unresolved or non-protein source entities are not projected into Reactome gene pathways.",
+        "Cross-source release chronology and biological effect acceptance remain pending.",
+        "ensembl_unavailable:500 Server Error: Internal Server Error for url: https://rest.ensembl.org/variation/human/rs104893954?pops=1&content-type=application/json"
+      ]
+    },
+    {
+      "status": "partial_source_failure",
+      "pin": "8af577e2f77a52e9ed8b0bd96d33cace65ca14f57eea0cc886a8a4482af19969",
+      "id": "18074",
+      "issues": [
+        "Unresolved or non-protein source entities are not projected into Reactome gene pathways.",
+        "reactome_unavailable:404 Client Error: Not Found for url: https://reactome.org/ContentService/data/mapping/Ensembl/ENSG00000258818/pathways",
+        "Cross-source release chronology and biological effect acceptance remain pending.",
+        "ensembl_unavailable:HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)"
+      ]
+    },
+    {
+      "status": "partial_source_failure",
+      "pin": "8af577e2f77a52e9ed8b0bd96d33cace65ca14f57eea0cc886a8a4482af19969",
+      "id": "18290",
+      "issues": [
+        "Cross-source release chronology and biological effect acceptance remain pending.",
+        "ensembl_unavailable:HTTPSConnectionPool(host='rest.ensembl.org', port=443): Read timed out. (read timeout=12)"
+      ]
+    },
+    {
+      "status": "partial_source_failure",
+      "pin": "8af577e2f77a52e9ed8b0bd96d33cace65ca14f57eea0cc886a8a4482af19969",
+      "id": "48788",
+      "issues": [
+        "Cross-source release chronology and biological effect acceptance remain pending.",
+        "ensembl_unavailable:500 Server Error: Internal Server Error for url: https://rest.ensembl.org/variation/human/rs118203535?pops=1&content-type=application/json"
+      ]
+    },
+    {
+      "status": "partial_source_failure",
+      "pin": "8af577e2f77a52e9ed8b0bd96d33cace65ca14f57eea0cc886a8a4482af19969",
+      "id": "48937",
+      "issues": [
+        "Cross-source release chronology and biological effect acceptance remain pending.",
+        "ensembl_unavailable:500 Server Error: Internal Server Error for url: https://rest.ensembl.org/variation/human/rs118203676?pops=1&content-type=application/json"
+      ]
+    }
+  ],
+  "preview_unchanged": true,
+  "scientific_approval": false
+}

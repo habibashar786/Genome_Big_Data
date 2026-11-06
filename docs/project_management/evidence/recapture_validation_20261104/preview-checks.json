@@ -1,0 +1,135 @@
+[
+  {
+    "variation_id": "1233",
+    "frequency_rows": 0,
+    "status": "partial_source_failure",
+    "retry": {
+      "recovered_sources": [],
+      "still_failed_sources": [
+        "ensembl"
+      ],
+      "new_source_failures": []
+    }
+  },
+  {
+    "variation_id": "4465",
+    "frequency_rows": 0,
+    "status": "partial_source_failure",
+    "retry": {
+      "recovered_sources": [],
+      "still_failed_sources": [
+        "ensembl"
+      ],
+      "new_source_failures": []
+    }
+  },
+  {
+    "variation_id": "4826",
+    "frequency_rows": 0,
+    "status": "partial_source_failure",
+    "retry": {
+      "recovered_sources": [],
+      "still_failed_sources": [
+        "ensembl"
+      ],
+      "new_source_failures": []
+    }
+  },
+  {
+    "variation_id": "6918",
+    "frequency_rows": 0,
+    "status": "partial_source_failure",
+    "retry": {
+      "recovered_sources": [],
+      "still_failed_sources": [
+        "ensembl"
+      ],
+      "new_source_failures": []
+    }
+  },
+  {
+    "variation_id": "7734",
+    "frequency_rows": 2,
+    "status": "captured",
+    "retry": {
+      "recovered_sources": [
+        "ensembl"
+      ],
+      "still_failed_sources": [],
+      "new_source_failures": []
+    }
+  },
+  {
+    "variation_id": "8459",
+    "frequency_rows": 0,
+    "status": "partial_source_failure",
+    "retry": {
+      "recovered_sources": [],
+      "still_failed_sources": [
+        "ensembl"
+      ],
+      "new_source_failures": []
+    }
+  },
+  {
+    "variation_id": "18074",
+    "frequency_rows": 0,
+    "status": "partial_source_failure",
+    "retry": {
+      "recovered_sources": [],
+      "still_failed_sources": [
+        "ensembl",
+        "reactome"
+      ],
+      "new_source_failures": []
+    }
+  },
+  {
+    "variation_id": "18290",
+    "frequency_rows": 0,
+    "status": "partial_source_failure",
+    "retry": {
+      "recovered_sources": [],
+      "still_failed_sources": [
+        "ensembl"
+      ],
+      "new_source_failures": []
+    }
+  },
+  {
+    "variation_id": "47006",
+    "frequency_rows": 31,
+    "status": "captured",
+    "retry": {
+      "recovered_sources": [
+        "ensembl"
+      ],
+      "still_failed_sources": [],
+      "new_source_failures": []
+    }
+  },
+  {
+    "variation_id": "48788",
+    "frequency_rows": 0,
+    "status": "partial_source_failure",
+    "retry": {
+      "recovered_sources": [],
+      "still_failed_sources": [
+        "ensembl"
+      ],
+      "new_source_failures": []
+    }
+  },
+  {
+    "variation_id": "48937",
+    "frequency_rows": 0,
+    "status": "partial_source_failure",
+    "retry": {
+      "recovered_sources": [],
+      "still_failed_sources": [
+        "ensembl"
+      ],
+      "new_source_failures": []
+    }
+  }
+]

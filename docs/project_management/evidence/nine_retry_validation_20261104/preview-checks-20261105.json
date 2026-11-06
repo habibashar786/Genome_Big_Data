@@ -1,0 +1,65 @@
+[
+  {
+    "status": "partial_source_failure",
+    "runtime_activation": false,
+    "frequency_rows": 0,
+    "scientific_approval": false,
+    "variation_id": "1233"
+  },
+  {
+    "status": "partial_source_failure",
+    "runtime_activation": false,
+    "frequency_rows": 0,
+    "scientific_approval": false,
+    "variation_id": "4465"
+  },
+  {
+    "status": "captured",
+    "runtime_activation": false,
+    "frequency_rows": 5,
+    "scientific_approval": false,
+    "variation_id": "4826"
+  },
+  {
+    "status": "captured",
+    "runtime_activation": false,
+    "frequency_rows": 3,
+    "scientific_approval": false,
+    "variation_id": "6918"
+  },
+  {
+    "status": "partial_source_failure",
+    "runtime_activation": false,
+    "frequency_rows": 0,
+    "scientific_approval": false,
+    "variation_id": "8459"
+  },
+  {
+    "status": "partial_source_failure",
+    "runtime_activation": false,
+    "frequency_rows": 0,
+    "scientific_approval": false,
+    "variation_id": "18074"
+  },
+  {
+    "status": "partial_source_failure",
+    "runtime_activation": false,
+    "frequency_rows": 0,
+    "scientific_approval": false,
+    "variation_id": "18290"
+  },
+  {
+    "status": "partial_source_failure",
+    "runtime_activation": false,
+    "frequency_rows": 0,
+    "scientific_approval": false,
+    "variation_id": "48788"
+  },
+  {
+    "status": "partial_source_failure",
+    "runtime_activation": false,
+    "frequency_rows": 0,
+    "scientific_approval": false,
+    "variation_id": "48937"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "merged": false,
+  "checkpoint_changed_paths": 2243,
+  "remote_sha_verified": true,
+  "excluded": [
+    ".tools/",
+    "credentials and ignored datasets/dependencies",
+    "temporary chart and seminar build caches",
+    "unrelated seminar artifacts",
+    "large local soak log"
+  ],
+  "retained_evidence_whitespace": "Historical logs preserved without rewriting",
+  "runtime_activation": false,
+  "repository": "https://github.com/habibashar786/Genome_Big_Data",
+  "active_branch_preserved": "codex/v2-ui-baseline",
+  "full_repository_ci": "not claimed",
+  "pushed": true,
+  "credential_scan_scope": "High-confidence key/token patterns; not a security audit",
+  "source_whitespace_check": "passed excluding retained evidence",
+  "main_index_preserved": true,
+  "commit": "d7a165a1399d19ddb5aca20c1eb850ef96e4418c",
+  "branch": "codex/research-review-checkpoint-20261104",
+  "scientific_approval": false,
+  "credential_pattern_hits": 0,
+  "date": "2026-11-04"
+}

@@ -1,0 +1,20 @@
+{
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "model_promotion": false,
+  "paused_dags": 15,
+  "scheduler_stopped": true,
+  "dag_processor_stopped": true,
+  "unchanged_source_serving_policy_pins": 24,
+  "service_health": "7/7",
+  "download_api_parity": true,
+  "browser_entry": "http://127.0.0.1:3000/results",
+  "docker_entry": "http://127.0.0.1:3000/results",
+  "limitations": [
+    "RSEM collection absent from pinned source run",
+    "Models and analytics deliberately unconfigured",
+    "Some integrated workspaces remain planned"
+  ],
+  "direct_docker_browser_verified": true,
+  "nginx_results_redirect_fixed": true
+}

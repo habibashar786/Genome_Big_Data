@@ -1,0 +1,13 @@
+# Seven-source retry review — 2026-11-05
+
+No recoveries were obtained in this iteration. The verified main preview remains unchanged at 501 variants and 2,344 frequency observations. Scientific approval and runtime activation remain pending and false.
+
+The first fresh capture fetched some source responses but its closing release request failed with HTTP 500. It published no manifest and is ineligible for serving. Its bounded attempt history remains in `.tools/biological-evidence-seven-retry-20261105/attempts.json`; responses without a successful closing release check were not substituted into a candidate.
+
+A second fresh capture used the equivalent release endpoint with JSON requested through the Accept header. Ensembl release 116 was stable before and after acquisition. All seven targets remain unavailable: 1233, 18074 and 18290 timed out; 4465, 8459, 48788 and 48937 returned HTTP 500. Provider failures remain missing evidence, never zero frequencies or negative biological findings.
+
+The isolated retry snapshot `.tools/biological-evidence-seven-retry-v2-20261105` has manifest SHA-256 `8af577e2f77a52e9ed8b0bd96d33cace65ca14f57eea0cc886a8a4482af19969`. It preserves all prior successful evidence, raw source hashes and original retrieval timestamps. Its release check responses, attempt history and latest errors are retained. Coverage remains bounded: 501 variants, 176 with frequency observations, 2,344 observations, 2,942 pathway memberships and 189 variants with at least one source failure across the entire panel.
+
+Comparison, raw hash validation, isolated API frequency parity, incorrect-pin rejection and disable/restore rollback checks passed. Eleven focused retry and normalization tests passed. Browser verification on separate ports 5186/8096 confirmed the visible HTTP 500 for 48788 and timeout for 1233, including missing-frequency explanations and pending acceptance. All seven isolated graphs were checked, and the main preview pin was confirmed unchanged. Evidence is retained in `evidence/seven_retry_comparison_20261105/` and `evidence/seven_retry_validation_20261105/`. Separate candidate services were stopped after verification.
+
+The earlier probe-only allele/locus mismatches for 48788 and 48937 remain staged and unapproved. Neither was replaced with unverified observations. Source completeness remains open independently of the unchanged scientific, gene-quality and runtime gates. No source context, Gold data, model, schedule, policy threshold or scientific decision was activated. The main preview continues using `.tools/biological-evidence-nine-retry-v2-20261104`, pin `698979885e03734a2cb32cf0eab95df0daadc50099600412e2c80c6414e95bd2`.

@@ -36,14 +36,28 @@ function SortIcon({ col, sortKey, sortDir }) {
 export default function VariantExplorer() {
   const compact = useCompactLayout();
   const sortId = useId();
-  const [searchParams] = useSearchParams();
-  const [search, setSearch] = useState(() => searchParams.get('gene') || '');
-  const [sigFilter, setSigFilter] = useState('All');
+  const [searchParams, setSearchParams] = useSearchParams();
+  const search = searchParams.get('gene') || '';
+  const sigFilter = SIG_FILTERS.includes(searchParams.get('significance')) ? searchParams.get('significance') : 'All';
+  function setSearch(value) {
+    setSearchParams(previous => {
+      const next = new URLSearchParams(previous);
+      if (value) next.set('gene', value); else next.delete('gene');
+      return next;
+    }, { replace: true });
+  }
+  function setSigFilter(value) {
+    setSearchParams(previous => {
+      const next = new URLSearchParams(previous);
+      if (value === 'All') next.delete('significance'); else next.set('significance', value);
+      return next;
+    }, { replace: true });
+  }
   const [sortKey, setSortKey] = useState('gene');
   const [sortDir, setSortDir] = useState('asc');
   const [attempt, setAttempt] = useState(0);
   const request = useCallback(async () => {
-    const response = await searchVariantsLive(search.trim(), sigFilter, 100);
+    const response = await searchVariantsLive(search.trim(), sigFilter === 'VUS' ? 'Uncertain significance' : sigFilter, 100);
     if (!response.success) throw new Error(response.error || 'The live variant source is unavailable.');
     return response;
   }, [search, sigFilter]);
@@ -62,9 +76,6 @@ export default function VariantExplorer() {
         v.significance.toLowerCase().includes(q)
       );
     }
-    if (sigFilter !== 'All') {
-      data = data.filter(v => v.significance === sigFilter);
-    }
     data = [...data].sort((a, b) => {
       let av = a[sortKey], bv = b[sortKey];
       if (typeof av === 'string') av = av.toLowerCase();
@@ -72,7 +83,7 @@ export default function VariantExplorer() {
       return sortDir === 'asc' ? (av > bv ? 1 : -1) : (av < bv ? 1 : -1);
     });
     return data;
-  }, [rawData, search, sigFilter, sortKey, sortDir]);
+  }, [rawData, search, sortKey, sortDir]);
 
   function toggleSort(key) {
     if (sortKey === key) setSortDir(d => d === 'asc' ? 'desc' : 'asc');
@@ -103,6 +114,7 @@ export default function VariantExplorer() {
         {import.meta.env.VITE_CONTEXT_REVIEW_ENABLED === 'true' && <ContextReview />}
         {provenance && <ProvenanceDrawer source={provenance.source_name} artifact={provenance.source_artifact} release={provenance.source_release} referenceBuild={provenance.reference_build || provenance.genome_build} run={provenance.pipeline_run_id} timestamp={provenance.lineage_recorded_at_utc} disclaimer={provenance.disclaimer} />}
         <p className="v2-source">Counts summarize up to 100 returned rows. Phenotypes are source-reported ClinVar text, including any source missingness labels. Population-specific frequencies are supplied by a separately pinned biological supplement when exact alleles match. Missing or unqueried frequency is not zero.</p>
+        <p className="v2-source">Significance filters search source classification text, including combined and conflicting classifications. Original labels are retained; matching a filter does not reclassify a variant. VUS searches Uncertain significance.</p>
         {loadError && <div className="alert alert-warn" role="alert"><Database size={16} /> {loadError} No curated or mock variant panel is substituted. <button className="btn btn-secondary" onClick={() => setAttempt(value => value + 1)}>Retry variants</button></div>}
         {/* Summary badges */}
         {!state.loading && !loadError && <div style={{ display: 'flex', gap: 12, marginBottom: 20, flexWrap: 'wrap' }}>

@@ -1,0 +1,158 @@
+{
+  "checks": [
+    {
+      "path": "/api/v1/platform/status",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/evidence/datasets",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/evidence/manifest",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/evidence/data-quality",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/evidence/gene-resolution-review",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/variants/search?gene=ZZZ_NOT_A_GENE&limit=100",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/variants/search?gene=AGL&limit=100",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/variants/search?gene=TP53&limit=100",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/variants/search?gene=BRCA1&limit=100",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/variants/search?gene=EGFR&limit=100",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/variants/search?gene=KRAS&limit=100",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/variants/search?gene=AGL&significance=Pathogenic&limit=100",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/variants/search?gene=AGL&significance=Likely%20pathogenic&limit=100",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/variants/search?gene=AGL&significance=Uncertain%20significance&limit=100",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/variants/search?gene=AGL&significance=Benign&limit=100",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/variants/search?gene=AGL&significance=Likely%20benign&limit=100",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/variants/search?limit=0",
+      "status": 422
+    },
+    {
+      "path": "/api/v1/expression/tissue?gene=TP53&limit=100",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/expression/tissue?gene=BRCA1&limit=100",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/expression/tissue?gene=ZZZ_NOT_A_GENE",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/evidence/graph/4826",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/evidence/variant-context/4826/export",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/evidence/graph/48788",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/evidence/variant-context/48788/export",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/evidence/graph/3572",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/evidence/variant-context/3572/export",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/evidence/graph/57",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/evidence/variant-context/57/export",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/evidence/graph/1108",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/evidence/variant-context/1108/export",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/evidence/graph/999999999",
+      "status": 404
+    },
+    {
+      "path": "/api/v1/evidence/variant-context/4826?offset=-1",
+      "status": 422
+    },
+    {
+      "path": "/api/v1/predict/models",
+      "status": 200
+    },
+    {
+      "path": "/api/v1/predict/evaluation",
+      "status": 404
+    },
+    {
+      "workflow": "repository_knowledge",
+      "expected": "grounded_repository_answer",
+      "response_type": "grounded_repository_answer"
+    },
+    {
+      "workflow": "repository_knowledge",
+      "expected": "grounded_repository_answer",
+      "response_type": "grounded_repository_answer"
+    },
+    {
+      "workflow": "repository_knowledge",
+      "expected": "safety_refusal",
+      "response_type": "safety_refusal"
+    }
+  ],
+  "passed": 37,
+  "scientific_approval": false,
+  "runtime_activation": false
+}

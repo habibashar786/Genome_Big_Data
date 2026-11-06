@@ -1,0 +1,24 @@
+{
+  "scientific_approval": false,
+  "runtime_activation": false,
+  "checks": [
+    "Exact-allele API/variant-table frequency parity",
+    "Pathway and population graph nodes",
+    "Bad pin hides only supplemental evidence",
+    "Disable preserves base evidence",
+    "Restore reproduces exact graph",
+    "All retained raw source hashes verified"
+  ],
+  "input_sha256_unchanged": {
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\airflow-fresh-20261023-v8\\runs\\94f1d592a7787780\\data_lake\\gold\\fact_variant.parquet": "c651f80520dd072b7175de4370e5c636551c1c1263884c80cce520306f3a71af",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\research-review-integration-20261101-final\\validation_summary.json": "95f82b6926b8605923712fe48fc0e34a6535e3625221e1d369332dade216a2a0",
+    "C:\\Users\\ashar\\Documents\\rpa_claude_desktop\\Genome_Big_Data\\.tools\\biological-evidence-seven-retry-v2-20261105\\manifest.json": "8af577e2f77a52e9ed8b0bd96d33cace65ca14f57eea0cc886a8a4482af19969",
+    "contracts\\gene_reconciliation_policy.json": "d6ade2f127857b80ca867fea6a2752090d7acab618f47d348a4ba1f9faaa2278"
+  },
+  "process_configuration_restored": true,
+  "manifest_sha256": "8af577e2f77a52e9ed8b0bd96d33cace65ca14f57eea0cc886a8a4482af19969",
+  "variant_count": 501,
+  "example_frequency_rows": 11,
+  "example_pathways": 2,
+  "expansion_examples": {}
+}

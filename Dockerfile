@@ -73,6 +73,7 @@ COPY ml/            ./ml/
 COPY analytics/     ./analytics/
 COPY data_quality/  ./data_quality/
 COPY data_ingestion/ ./data_ingestion/
+COPY data_transformation/ ./data_transformation/
 COPY contracts/     ./contracts/
 COPY data_governance/ ./data_governance/
 # Keep the knowledge API's explicit document allowlist. Historical review/SBOM

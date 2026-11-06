@@ -1,0 +1,8 @@
+{
+  "download_api_parity": true,
+  "runtime_activation": false,
+  "population_rows": 5,
+  "scientific_approval": false,
+  "phenotype_nodes": 5,
+  "manifest_sha256": "698979885e03734a2cb32cf0eab95df0daadc50099600412e2c80c6414e95bd2"
+}

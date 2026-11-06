@@ -1,0 +1,66 @@
+[
+  {
+    "http_status": 200,
+    "path": "/results"
+  },
+  {
+    "http_status": 200,
+    "path": "/data"
+  },
+  {
+    "http_status": 200,
+    "path": "/variants"
+  },
+  {
+    "http_status": 200,
+    "path": "/expression"
+  },
+  {
+    "http_status": 200,
+    "path": "/predict"
+  },
+  {
+    "http_status": 200,
+    "path": "/evaluation"
+  },
+  {
+    "http_status": 200,
+    "path": "/knowledge"
+  },
+  {
+    "http_status": 200,
+    "path": "/pipeline"
+  },
+  {
+    "http_status": 200,
+    "path": "/targets"
+  },
+  {
+    "http_status": 200,
+    "path": "/findings"
+  },
+  {
+    "http_status": 200,
+    "path": "/literature"
+  },
+  {
+    "http_status": 200,
+    "path": "/models"
+  },
+  {
+    "http_status": 200,
+    "path": "/operations"
+  },
+  {
+    "http_status": 200,
+    "path": "/about"
+  },
+  {
+    "http_status": 200,
+    "path": "/evidence-graph?variation_id=4826"
+  },
+  {
+    "http_status": 200,
+    "path": "/openapi.json"
+  }
+]

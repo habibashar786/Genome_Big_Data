@@ -3,7 +3,7 @@ import { afterEach, describe, expect, it, vi } from 'vitest';
 import { act, cleanup, render, screen, waitFor } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import axe from 'axe-core';
-import { MemoryRouter } from 'react-router-dom';
+import { MemoryRouter, useLocation } from 'react-router-dom';
 import VariantExplorer from './VariantExplorer';
 import Expression from './Expression';
 import { searchVariantsLive, fetchTissueExpressionLive } from '../apiClient';
@@ -20,6 +20,37 @@ const variant = gene => ({ success: true, variants: [{ hgnc_symbol: gene }], pro
 const expression = rows => ({ success: true, records: rows, provenance: { mode: 'gold', source_name: 'gtex' } });
 
 describe('evidence request lifecycle', () => {
+  it('retains combined and conflicting classifications returned by the filtered API', async () => {
+    searchVariantsLive.mockResolvedValue({ success: true, variants: [
+      { hgnc_symbol: 'AGL', clinical_significance: 'Pathogenic/Likely pathogenic' },
+      { hgnc_symbol: 'AGL', clinical_significance: 'Conflicting classifications of pathogenicity' },
+    ] });
+    render(<MemoryRouter initialEntries={['/variants?gene=AGL&significance=Pathogenic']}><VariantExplorer/></MemoryRouter>);
+    expect(await screen.findByText('Pathogenic/Likely pathogenic')).toBeTruthy();
+    expect(screen.getByText('Conflicting classifications of pathogenicity')).toBeTruthy();
+    expect(screen.getByText(/2 variants in view/)).toBeTruthy();
+  });
+  it('queries source Uncertain significance for the VUS shortcut', async () => {
+    searchVariantsLive.mockResolvedValue({ success: true, variants: [{ hgnc_symbol: 'AGL', clinical_significance: 'Uncertain significance' }] });
+    render(<MemoryRouter initialEntries={['/variants?gene=AGL&significance=VUS']}><VariantExplorer/></MemoryRouter>);
+    await waitFor(() => expect(searchVariantsLive).toHaveBeenCalledWith('AGL', 'Uncertain significance', 100));
+    expect(await screen.findByText(/1 variants in view/)).toBeTruthy();
+  });
+  it('reopens the gene and significance shown in a shared variant URL', async () => {
+    function QueryLocation() { return <output aria-label="Current query">{useLocation().search}</output>; }
+    searchVariantsLive.mockResolvedValue(variant('BRCA1'));
+    const view = render(<MemoryRouter initialEntries={['/variants?gene=AGL']}><VariantExplorer/><QueryLocation/></MemoryRouter>);
+    const { fireEvent } = await import('@testing-library/react');
+    fireEvent.change(screen.getByLabelText('Search variants by gene'), { target: { value: 'BRCA1' } });
+    await userEvent.click(screen.getByRole('button', { name: 'Pathogenic', exact: true }));
+    const query = screen.getByLabelText('Current query').textContent;
+    expect(new URLSearchParams(query).get('gene')).toBe('BRCA1');
+    expect(new URLSearchParams(query).get('significance')).toBe('Pathogenic');
+    view.unmount();
+    render(<MemoryRouter initialEntries={['/variants'+query]}><VariantExplorer/></MemoryRouter>);
+    expect(screen.getByLabelText('Search variants by gene').value).toBe('BRCA1');
+    await waitFor(() => expect(searchVariantsLive).toHaveBeenLastCalledWith('BRCA1', 'Pathogenic', 100));
+  });
   it('preserves all variant fields and sorting in compact cards', async () => {
     vi.stubGlobal('matchMedia', vi.fn(() => ({ matches: true, addEventListener: vi.fn(), removeEventListener: vi.fn() })));
     const longAllele = 'ACGT'.repeat(40);

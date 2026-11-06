@@ -1,0 +1,68 @@
+{
+  "status": "healthy",
+  "healthy_services": 7,
+  "total_services": 7,
+  "services": [
+    {
+      "name": "api",
+      "status": "healthy",
+      "latency_ms": 0,
+      "url": "http://localhost:8000/docs",
+      "error": null
+    },
+    {
+      "name": "airflow",
+      "status": "healthy",
+      "latency_ms": 10,
+      "url": "http://localhost:8080",
+      "error": null
+    },
+    {
+      "name": "mlflow",
+      "status": "healthy",
+      "latency_ms": 4,
+      "url": "http://localhost:5000",
+      "error": null
+    },
+    {
+      "name": "prometheus",
+      "status": "healthy",
+      "latency_ms": 3,
+      "url": "http://localhost:9090",
+      "error": null
+    },
+    {
+      "name": "grafana",
+      "status": "healthy",
+      "latency_ms": 3,
+      "url": "http://localhost:3001",
+      "error": null
+    },
+    {
+      "name": "postgres",
+      "status": "healthy",
+      "latency_ms": 1,
+      "url": null,
+      "error": null
+    },
+    {
+      "name": "kafka",
+      "status": "healthy",
+      "latency_ms": 1,
+      "url": null,
+      "error": null
+    }
+  ],
+  "roadmap": {
+    "completed": 21,
+    "total": 24,
+    "next_phase": 22
+  },
+  "verification": {
+    "status": "unavailable",
+    "python_tests": null,
+    "airflow_dags": null,
+    "known_vulnerabilities": null,
+    "limitations": "Connectivity checks do not execute tests or vulnerability scans. Consult dated verification evidence."
+  }
+}

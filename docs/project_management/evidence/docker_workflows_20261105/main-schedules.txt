@@ -1,0 +1,2 @@
+genomeflow_batch_pipeline|t
+genomeflow_streaming_demo|t

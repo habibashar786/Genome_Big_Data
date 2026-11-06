@@ -15,7 +15,7 @@ it('shows measured blocked gates and filters planned capabilities',async()=>{
   expect(screen.getByText(/Overall release remains blocked/)).toBeTruthy();
   fireEvent.change(screen.getByLabelText('Show'),{target:{value:'Planned integration'}});
   expect(screen.getByText('Saved investigations')).toBeTruthy();
-  expect(screen.queryByText('Variant Explorer')).toBeNull();
+  expect(screen.queryByRole('heading',{name:'Variant Explorer',exact:true})).toBeNull();
 });
 it('reports missing evidence without substituting a pass',async()=>{
   vi.stubGlobal('fetch',vi.fn().mockResolvedValue({ok:false}));
