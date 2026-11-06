@@ -122,6 +122,6 @@ export default function ContextReview() {
       <button className="btn btn-primary" type="submit" aria-describedby={statusId}>Inspect source context</button>
     </form>
     <p className="context-review-status" id={statusId} role="status" aria-live="polite" aria-atomic="true">{announcement}</p>
-    {query && <Results query={query} statusId={statusId} onAnnounce={setAnnouncement} onPage={offset => setQuery({ ...query, offset })} />}
+    {query && <Results query={query} statusId={statusId} onAnnounce={setAnnouncement} onPage={offset => setQuery(previous => ({ ...previous, offset, attempt: previous.attempt + 1 }))} />}
   </section>;
 }

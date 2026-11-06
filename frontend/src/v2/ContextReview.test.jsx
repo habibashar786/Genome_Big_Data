@@ -17,6 +17,23 @@ async function inspect(data) {
 }
 
 describe('source context review using actual API payloads', () => {
+  it('retries the failed next page without requiring the user to restart the investigation', async () => {
+    vi.stubGlobal('fetch', vi.fn().mockResolvedValueOnce(response(cases.paginated))
+      .mockRejectedValueOnce(new Error('Temporary page outage'))
+      .mockResolvedValueOnce(response(cases.next_page)));
+    render(<ContextReview/>);
+    await userEvent.type(screen.getByLabelText('Review VariationID'), cases.paginated.variation_id);
+    await userEvent.click(screen.getByRole('button', { name: 'Inspect source context' }));
+    const next = await screen.findByRole('button', { name: 'Next context page' });
+    await userEvent.click(next);
+    expect((await screen.findByRole('alert')).textContent).toContain('Temporary page outage');
+    expect(screen.queryByRole('table')).toBeNull();
+    await userEvent.click(next);
+    expect(await screen.findByText(`${cases.next_page.total_relationships} source relationships; showing 51–${50 + cases.next_page.relationships.length}.`)).toBeTruthy();
+    expect(fetch).toHaveBeenCalledTimes(3);
+    expect(fetch.mock.calls[1][0]).toBe(fetch.mock.calls[2][0]);
+    expect(document.activeElement).toBe(next);
+  });
   it('downloads nothing on export failure or a changed pin, then recovers with the same snapshot', async () => {
     await inspect(cases.empty);
     const payload = { ...cases.empty, runtime_activation: false, limit: 0,

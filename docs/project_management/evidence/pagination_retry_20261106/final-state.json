@@ -1,0 +1,14 @@
+{
+  "source_manifest": "698979885e03734a2cb32cf0eab95df0daadc50099600412e2c80c6414e95bd2",
+  "paused_dags": 15,
+  "frontend_tests": 75,
+  "runtime_activation": false,
+  "pushed_checkpoint": "f12333a530e806a62c9d014b4e3bf76aa1e03eee",
+  "healthy_services": 7,
+  "scientific_approval": false,
+  "scheduling_processes": [
+    "/genomeflow_airflow_scheduler exited",
+    "/genomeflow_airflow_dag_processor exited"
+  ],
+  "pagination_fix": "local"
+}

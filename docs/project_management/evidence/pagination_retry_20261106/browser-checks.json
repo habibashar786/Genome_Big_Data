@@ -1,0 +1,17 @@
+[
+  {
+    "step": "docker_keyboard_pagination",
+    "ranges": [
+      "1–50",
+      "51–100",
+      "1–50"
+    ],
+    "total": 137
+  },
+  {
+    "step": "graph_zoom_reset",
+    "initialZoom": "width: 100%; min-width: 650px;",
+    "zoomed": "width: 125%; min-width: 650px;",
+    "resetZoom": "width: 100%; min-width: 650px;"
+  }
+]
