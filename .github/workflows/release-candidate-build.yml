@@ -1,0 +1,58 @@
+name: GenomeFlow release candidate build
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [codex/release-reproduction-20261109]
+    paths: [.github/workflows/release-candidate-build.yml]
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    env:
+      CANDIDATE_SHA: ea6d6064795b2a99f5a61fadf3a28607f2aaf44c
+      PUPPETEER_SKIP_DOWNLOAD: 'true'
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ea6d6064795b2a99f5a61fadf3a28607f2aaf44c
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: frontend/package-lock.json
+      - name: Verify candidate and runner
+        run: |
+          test "$(git rev-parse HEAD)" = "$CANDIDATE_SHA"
+          test -z "$(git status --porcelain)"
+          node -v
+          npm -v
+          docker version
+          docker compose version
+      - name: Install locked frontend dependencies
+        working-directory: frontend
+        run: npm ci
+      - name: Build frontend assets
+        working-directory: frontend
+        run: npm run build
+      - name: Build API and frontend images
+        run: |
+          cp .env.example .env
+          docker compose -p genomeflow config --quiet
+          docker compose -p genomeflow build api frontend
+          {
+            printf '### Candidate `%s`\n\n' "$CANDIDATE_SHA"
+            printf 'Node: `%s`\n\n' "$(node -v)"
+            docker image inspect --format='- {{index .RepoTags 0}}: {{.Id}}' \
+              genomeflow-api:latest genomeflow-frontend:latest
+          } >> "$GITHUB_STEP_SUMMARY"
+      - name: Verify frontend tests and lint
+        working-directory: frontend
+        run: |
+          npm test
+          npm run lint
